@@ -151,6 +151,7 @@ export type QuestionsMeta = {
 };
 
 export type QuestionsResponse = {
+  display_locale?: string;
   ok: boolean;
   scale_code?: string;
   scale_code_legacy?: string;
@@ -3182,12 +3183,14 @@ export async function startAttempt({
 }
 
 export async function fetchScaleQuestions({
+  displayLocale,
   scaleCode,
   formCode,
   anonId,
   locale,
   region,
 }: {
+  displayLocale?: "zh-TW";
   scaleCode: string;
   formCode?: string;
   anonId?: string;
@@ -3200,6 +3203,7 @@ export async function fetchScaleQuestions({
   if (locale) query.set("locale", locale);
   if (region) query.set("region", region);
 
+  if (displayLocale) query.set("display_locale", displayLocale);
   const suffix = query.toString();
   const response = await runWithScaleCodeCandidates(scaleCode, (resolvedScaleCode) =>
     apiClient.get<QuestionsResponse>(
@@ -3210,6 +3214,9 @@ export async function fetchScaleQuestions({
 
   assertApiOk(response, "Failed to load questions.");
 
+  if (displayLocale && response.display_locale !== displayLocale) {
+    throw new Error("繁體題目暫時無法載入，請稍後再試。");
+  }
   const items = Array.isArray(response.questions?.items) ? response.questions.items : [];
   const options =
     response.options && typeof response.options === "object"

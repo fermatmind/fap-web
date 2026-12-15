@@ -307,6 +307,12 @@ describe("RIASEC shared QuizStore take flow contract", () => {
     const landingPath = "/zh-TW/career/jobs/accountants-and-auditors";
     hoisted.pathname = "/zh-TW/tests/holland-career-interest-test-riasec/take";
     hoisted.search = "form=riasec_60";
+    const bank = buildRiasecQuestionResponse();
+    bank.questions.items.forEach((item, i) => {
+      item.text_zh = `RIASEC 第 ${i + 1} 題`;
+      item.options.forEach(option => { option.text_zh = `選項 ${option.code}`; });
+    });
+    hoisted.fetchScaleQuestions.mockResolvedValue({ ...bank, display_locale: "zh-TW" });
     setAnalyticsConsent("granted");
     rememberTraditionalHollandEntry(new URLSearchParams({
       landing_path: landingPath, utm_source: "newsletter", entry_surface: "career_job_detail",
@@ -317,6 +323,9 @@ describe("RIASEC shared QuizStore take flow contract", () => {
       renderClient("riasec_60");
       expect(screen.getByRole("status")).toHaveTextContent("正在載入題目");
       expect(await screen.findByText("RIASEC 第 1 題")).toBeInTheDocument();
+      expect(hoisted.fetchScaleQuestions).toHaveBeenCalledWith(expect.objectContaining({
+        locale: "zh-CN", displayLocale: "zh-TW", formCode: "riasec_60",
+      }));
       expect(screen.getByTestId("quiz-header")).toHaveTextContent("霍蘭德職業興趣測驗（免費 60 題）");
       expect(screen.getByTestId("quiz-header")).toHaveAttribute("data-progress-text", "第 1 題 / 共 2 題");
       expect(screen.getByRole("button", { name: "上一題" })).toBeDisabled();

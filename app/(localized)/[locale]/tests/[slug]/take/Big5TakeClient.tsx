@@ -1,5 +1,6 @@
 "use client";
 
+import { retryLabel, takeMessage } from "@/lib/tests/takeMessages";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { QuizShell } from "@/components/quiz/QuizShell";
@@ -45,7 +46,7 @@ import { normalizeBig5FormCode, resolveBig5FormMeta } from "@/lib/big5/forms";
 import { useBig5AttemptStore } from "@/lib/big5/attemptStore";
 import { getDictSync } from "@/lib/i18n/getDict";
 import { getLocaleFromPathname } from "@/lib/i18n/locales";
-import { assessmentChineseCopy, assessmentDisplayLocale, assessmentDisplayPath, projectTraditionalQuestionDisplay } from "@/lib/tests/traditionalAssessmentDisplay";
+import { assessmentChineseCopy, assessmentDisplayLocale, assessmentDisplayPath } from "@/lib/tests/traditionalAssessmentDisplay";
 import { classifyApiError } from "@/lib/observability/httpError";
 import { useConstrainQuizUrlTokens } from "@/lib/quiz/urlTokenGuard";
 import { isImmersiveSingleFlowEnabled } from "@/lib/quiz/uxFlags";
@@ -182,7 +183,7 @@ export default function Big5TakeClient({
     formatBig5RetryCountdown(locale, seconds, big5RetakeCopy)
   ), [big5RetakeCopy, locale]);
   const inCooldown = cooldownSeconds > 0;
-  const progressStatus = locale === "zh"
+  const progressStatus = displayLocale === "zh-TW" ? `${answeredCount}/${total} 已答 · 約 ${effectiveEstimatedMinutes} 分鐘` : locale === "zh"
     ? `${answeredCount}/${total} 已答 · 约 ${effectiveEstimatedMinutes} 分钟`
     : `${answeredCount}/${total} answered · about ${effectiveEstimatedMinutes} min`;
   const trackingFallback = useMemo<Big5TrackingContext>(
@@ -486,15 +487,15 @@ export default function Big5TakeClient({
       setQuestionError(null);
 
       try {
-        const rawResponse = await runWithAuthRetry("questions", () =>
+        const response = await runWithAuthRetry("questions", () =>
           fetchBig5Questions({
+            ...(displayLocale === "zh-TW" ? { displayLocale } : {}),
             locale: testKpiMetadata.apiLocale,
             anonId: anonId || undefined,
             formCode: testKpiMetadata.formCode,
           })
         );
 
-        const response = await projectTraditionalQuestionDisplay(rawResponse, displayLocale);
         const ordered = [...response.questions.items].sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
         const options = ordered.map((item, index) => {
           const questionText =
@@ -1099,7 +1100,7 @@ export default function Big5TakeClient({
             ? locale === "zh"
               ? assessmentChineseCopy(displayLocale, "正在检查可用性...", "正在檢查可用性...")
               : "Checking assessment availability..."
-            : "Loading BIG5 questions..."}
+            : locale === "zh" ? assessmentChineseCopy(displayLocale, "正在加载大五人格题目…", "正在載入五大人格題目…") : "Loading BIG5 questions..."}
         </p>
       </div>
     );
@@ -1108,11 +1109,11 @@ export default function Big5TakeClient({
   if ((authBlockError || questionError) && questions.length === 0) {
     return (
       <div className="space-y-[var(--fm-gap-sm)] rounded-2xl border border-slate-200 bg-white p-[var(--fm-space-5)] shadow-sm">
-        <Alert>{authBlockError ?? questionError}</Alert>
+        <Alert>{takeMessage(displayLocale, "load", authBlockError ?? questionError)}</Alert>
         {inCooldown ? <p className="m-0 text-xs text-amber-700">{retryCountdownText(cooldownSeconds)}</p> : null}
         {rolloutBlocked ? null : (
           <Button type="button" variant="outline" onClick={() => window.location.reload()} disabled={inCooldown}>
-            Retry
+            {retryLabel(displayLocale)}
           </Button>
         )}
       </div>
@@ -1123,7 +1124,8 @@ export default function Big5TakeClient({
     return (
       <StaleDraftResetPrompt
         locale={locale}
-        message={staleDraftError}
+        traditional={displayLocale === "zh-TW"}
+        message={takeMessage(displayLocale, "draft", staleDraftError) ?? staleDraftError}
         onReset={() => {
           cancelPendingSubmitSideEffects();
           autoRecoveryAttemptedRef.current = false;
@@ -1159,7 +1161,7 @@ export default function Big5TakeClient({
           headerSlot={
             <QuizTakeHeaderV2
               appearance="focused"
-              brand={getAssessmentTakeUi(slug, locale)?.title ?? (locale === "zh" ? assessmentChineseCopy(displayLocale, "大五人格免费测试", "大五人格免費測試") : "Free Big Five Test")}
+              brand={displayLocale === "zh-TW" ? "免費五大人格測驗" : getAssessmentTakeUi(slug, locale)?.title ?? (locale === "zh" ? assessmentChineseCopy(displayLocale, "大五人格免费测试", "大五人格免費測試") : "Free Big Five Test")}
               completedPrefix={dict.header.completedPrefix}
               completedSuffix={dict.header.completedSuffix}
               estimatedTimeLabel={dict.quiz.estimatedTimeLabel}
@@ -1233,7 +1235,7 @@ export default function Big5TakeClient({
 
             <div className={takeStyles.feedback}><p>{dict.quiz.answerTip}</p></div>
             {startError ? <Alert>{startError}</Alert> : null}
-            {submitError ? <Alert>{submitError}</Alert> : null}
+            {submitError ? <Alert>{takeMessage(displayLocale, "submit", submitError)}</Alert> : null}
             {inCooldown ? <p className="m-0 text-xs text-amber-700">{retryCountdownText(cooldownSeconds)}</p> : null}
           </article>
         </ImmersiveTakeLayout>
@@ -1250,7 +1252,7 @@ export default function Big5TakeClient({
   return (
     <QuizShell>
       <QuizTakeHeaderV2
-        brand={getAssessmentTakeUi(slug, locale)?.title ?? (locale === "zh" ? assessmentChineseCopy(displayLocale, "大五人格免费测试", "大五人格免費測試") : "Free Big Five Test")}
+        brand={displayLocale === "zh-TW" ? "免費五大人格測驗" : getAssessmentTakeUi(slug, locale)?.title ?? (locale === "zh" ? assessmentChineseCopy(displayLocale, "大五人格免费测试", "大五人格免費測試") : "Free Big Five Test")}
         completedPrefix={dict.header.completedPrefix}
         completedSuffix={dict.header.completedSuffix}
         estimatedTimeLabel={dict.quiz.estimatedTimeLabel}
@@ -1270,7 +1272,7 @@ export default function Big5TakeClient({
 
       <article className="space-y-[var(--fm-space-5)] rounded-2xl border border-[var(--fm-border-strong)] bg-white p-[var(--fm-space-6)] shadow-[var(--fm-shadow-md)]">
         <p className="m-0 text-xs font-semibold uppercase tracking-[0.12em] text-[var(--fm-text-muted)]">
-          {locale === "zh" ? `第 ${currentIndex + 1} 题` : `Question ${currentIndex + 1}`} / {total}
+          {displayLocale === "zh-TW" ? `第 ${currentIndex + 1} 題` : locale === "zh" ? `第 ${currentIndex + 1} 题` : `Question ${currentIndex + 1}`} / {total}
         </p>
         <h2 className="m-0 text-2xl font-semibold leading-9 text-[var(--fm-text)]">{currentQuestion.text}</h2>
 
@@ -1290,7 +1292,7 @@ export default function Big5TakeClient({
         />
 
         {startError ? <Alert>{startError}</Alert> : null}
-        {submitError ? <Alert>{submitError}</Alert> : null}
+        {submitError ? <Alert>{takeMessage(displayLocale, "submit", submitError)}</Alert> : null}
         {inCooldown ? <p className="m-0 text-xs text-amber-700">{retryCountdownText(cooldownSeconds)}</p> : null}
       </article>
 

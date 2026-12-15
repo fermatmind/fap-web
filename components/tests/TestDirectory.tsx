@@ -102,7 +102,7 @@ const CORE_IDENTITIES = [
       en: "Four-dimensional emotion and relationship self-report",
     },
     description: {
-      zh: "采用60题自评，从自我觉察、情绪调节、共情理解与关系管理四个维度，描述个体对自身情绪和互动习惯的认识。结合具体事件与他人反馈阅读各维结果，为情绪反思和沟通实践提供线索。", "zh-TW": "採用60題自評，從自我覺察、情緒調節、同理理解與關係管理四個維度，描述個體對自身情緒和互動習慣的認識。結合具體事件與他人反饋閱讀各維結果，為情緒反思和溝通實踐提供線索。",
+      zh: "采用60题自评，从自我觉察、情绪调节、共情理解与关系管理四个维度，描述个体对自身情绪和互动习惯的认识。结合具体事件与他人反馈阅读各维结果，为情绪反思和沟通实践提供线索。", "zh-TW": "採用60題自評，從自我覺察、情緒調節、同理理解與關係管理四個維度，描述個體對自身情緒和互動習慣的認識。結合具體事件與他人回饋閱讀各維結果，為情緒反思和溝通實踐提供線索。",
       en: "Use 60 self-report items to describe your perceptions of emotional awareness, regulation, empathy and relationship management. Read the four dimensions alongside real events and feedback to identify ideas for emotional reflection and communication practice.",
     },
     purpose: { zh: "理解情绪", "zh-TW": "理解情緒", en: "Emotions" },
@@ -172,16 +172,12 @@ const VERIFIED_TAIWAN_TAKE_SLUGS = new Set<string>([
   SCALE_CANONICAL_SLUG_MAP.ENNEAGRAM,
   SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN,
   SCALE_CANONICAL_SLUG_MAP.EQ_60,
-]);
-
-const TAIWAN_LANDING_SIMPLIFIED_TAKE_SLUGS = new Set<string>([
   SCALE_CANONICAL_SLUG_MAP.JUNG_ARCHETYPES,
   "jung-test",
 ]);
 
 export type TaiwanCardLanguageState =
   | "zh-TW"
-  | "zh-TW-landing-zh-CN-take"
   | "zh-CN-fallback"
   | "unknown";
 
@@ -209,9 +205,6 @@ export function resolveTaiwanCoreCardLanguage(href: string): {
     const canonicalSlug = resolveCanonicalSlug(testMatch[1]);
     if (VERIFIED_TAIWAN_TAKE_SLUGS.has(canonicalSlug)) {
       return { hrefLang: "zh-TW", state: "zh-TW" };
-    }
-    if (TAIWAN_LANDING_SIMPLIFIED_TAKE_SLUGS.has(canonicalSlug)) {
-      return { hrefLang: "zh-TW", state: "zh-TW-landing-zh-CN-take" };
     }
   }
   return { hrefLang: "zh-TW", state: "unknown" };
@@ -288,8 +281,8 @@ export function TestDirectory({
                   (taiwan ? "找到適合你的測驗。" : zh ? "找到适合你的测试。" : "Find your next discovery.")}
               </Heading>
               <div className="catalog-free">
-                {(taiwan ? ["免費作答", "完整解讀", "無需註冊"] : zh
-                  ? ["免费作答", "完整解读", "无需注册"]
+                {(taiwan ? ["免註冊作答", "基礎結果免費", "部分進階報告可按次選購"] : zh
+                  ? ["免注册作答", "基础结果免费", "部分深度报告可按次选购"]
                   : ["Free to take", "Full interpretations", "No signup"]
                 ).map((label) => (
                   <span key={label}>{label}</span>
@@ -381,12 +374,7 @@ export function TestDirectory({
                     const isStandaloneLanding = identity.className === "disc" || identity.className === "career";
                     const targetHref = item.detailsHref ?? item.href;
                     const taiwanLanguage = taiwan ? resolveTaiwanCoreCardLanguage(targetHref) : null;
-                    const taiwanSuffix =
-                      taiwanLanguage?.state === "zh-TW-landing-zh-CN-take"
-                        ? "（作答為簡體中文）"
-                        : taiwanLanguage?.state === "zh-CN-fallback"
-                          ? "（簡體中文）"
-                          : "";
+                    const taiwanSuffix = taiwanLanguage?.state === "zh-CN-fallback" ? "（簡體中文）" : "";
                     const coreVisibleLabel = taiwan
                       ? taiwanLanguage?.state === "unknown"
                         ? "查看測驗"

@@ -1,5 +1,6 @@
 "use client";
 
+import { retryLabel, takeMessage } from "@/lib/tests/takeMessages";
 import { useCallback, useEffect, useMemo, useRef, useState, type Dispatch, type SetStateAction } from "react";
 import Link from "next/link";
 import type { ReadonlyURLSearchParams } from "next/navigation";
@@ -41,7 +42,7 @@ import { ApiError } from "@/lib/api-client";
 import { trackEvent, trackObservableFunnelEvent } from "@/lib/analytics";
 import { getDictSync } from "@/lib/i18n/getDict";
 import { getLocaleFromPathname, localizedPath } from "@/lib/i18n/locales";
-import { assessmentChineseCopy, assessmentDisplayLocale, assessmentDisplayPath, loadTraditionalAssessmentText, projectTraditionalQuestionDisplay } from "@/lib/tests/traditionalAssessmentDisplay";
+import { assessmentChineseCopy, assessmentDisplayLocale, assessmentDisplayPath, projectTraditionalQuestionDisplay } from "@/lib/tests/traditionalAssessmentDisplay";
 import { getAssessmentTakeUi } from "@/lib/quiz/assessmentTakeUi";
 import { isMbtiScaleCode } from "@/lib/mbti/forms";
 import { classifyApiError } from "@/lib/observability/httpError";
@@ -161,17 +162,6 @@ function resolveRateLimitMessage(locale: "en" | "zh", retryAfterSeconds: number 
     return "请求过于频繁，请稍后重试。";
   }
   return "Too many requests. Please retry later.";
-}
-
-function resolveRetryButtonLabel(locale: "en" | "zh", retryAfterSeconds: number | null): string {
-  if (retryAfterSeconds && retryAfterSeconds > 0) {
-    if (locale === "zh") {
-      return `请等待 ${retryAfterSeconds} 秒`;
-    }
-    return `Wait ${retryAfterSeconds}s`;
-  }
-
-  return "Retry";
 }
 
 function resolveTakeLoadingCopy(locale: "en" | "zh", isIqScale: boolean): string {
@@ -476,19 +466,6 @@ function QuizTakeInner({
     },
     [hollandInline, inlineContinueHref, pathname, scaleCode, searchParams]
   );
-  const traditionalHollandTake = !hollandInline && displayLocale === "zh-TW" && isRiasecScaleCode(scaleCode);
-  const [takeErrorTranslator, setTakeErrorTranslator] = useState<((text: string) => string) | null>(null);
-  useEffect(() => {
-    if (!traditionalHollandTake) return;
-    let active = true;
-    void loadTraditionalAssessmentText().then(translate => {
-      if (active) setTakeErrorTranslator(() => translate);
-    }).catch(() => {});
-    return () => { active = false; };
-  }, [traditionalHollandTake]);
-  const localizeTakeError = (message: string) => traditionalHollandTake
-    ? takeErrorTranslator?.(message) ?? "目前無法繼續作答，請稍後再試。"
-    : message;
   const forceNewAttemptRequested = !hollandInline && searchParams.get("force_new_attempt") === "1";
   const editorialTake = inlineEditorial || (
     isIqScaleCode(scaleCode) && searchParams.get("skin") === "iq-an"
@@ -904,20 +881,20 @@ function QuizTakeInner({
 
           setQuestions(normalizedQuestions);
         } else {
-          const rawResponse = await runWithAuthRetry("questions", () =>
+          const cognitiveTaiwan = scaleCode === "JUNG_COGNITIVE_FUNCTIONS" && displayLocale === "zh-TW";
+          const response = await runWithAuthRetry("questions", () =>
             fetchScaleQuestions({
+              ...(displayLocale === "zh-TW" && !cognitiveTaiwan ? { displayLocale } : {}),
               scaleCode: testKpiMetadata.scaleCode,
               formCode: testKpiMetadata.formCode,
               anonId,
               locale: testKpiMetadata.apiLocale,
             })
           );
-          const cognitiveTaiwan = scaleCode === "JUNG_COGNITIVE_FUNCTIONS" && displayLocale === "zh-TW";
-          if (cognitiveTaiwan && (rawResponse.meta?.content_manifest_hash !== cognitiveHash || rawResponse.form_code !== cognitiveForm)) {
+          if (cognitiveTaiwan && (response.meta?.content_manifest_hash !== cognitiveHash || response.form_code !== cognitiveForm)) {
             throw new Error("題本版本不符");
           }
-          const response = cognitiveTaiwan ? rawResponse : await projectTraditionalQuestionDisplay(rawResponse, displayLocale);
-          payloadBytes = estimatePayloadBytes(rawResponse);
+          payloadBytes = estimatePayloadBytes(response);
 
           if (!active) return;
 
@@ -1290,7 +1267,7 @@ function QuizTakeInner({
   const progressText = scaleCode === "JUNG_COGNITIVE_FUNCTIONS"
     ? (locale === "en" ? `Set ${cognitiveGroup}/8 · Question ${currentIndex + 1}/64`
       : `第 ${cognitiveGroup} ${displayLocale === "zh-TW" ? "組" : "组"} · ${currentIndex + 1}/64`)
-    : traditionalHolland60 || traditionalEq || (displayLocale === "zh-TW" && scaleCode === "JUNG_ARCHETYPES")
+    : displayLocale === "zh-TW"
     ? `第 ${currentIndex + 1} 題 / 共 ${Math.max(total, 1)} 題`
     : locale === "zh"
       ? `第 ${currentIndex + 1} 题 / 共 ${Math.max(total, 1)} 题`
@@ -1717,9 +1694,9 @@ function QuizTakeInner({
         <Link href={inlineContinueHref} prefetch={false}>{displayLocale === "en" ? "Continue the test" : assessmentChineseCopy(displayLocale, "继续答题", "繼續作答")}</Link>
       </div>
     );
-    return attemptError ? <div role="alert"><p>{attemptError}</p>
+    return attemptError ? <div role="alert"><p>{takeMessage(displayLocale, "start", attemptError)}</p>
       <Button type="button" disabled={Boolean(retryAfterSeconds && retryAfterSeconds > 0)}
-        onClick={() => void ensureAttempt()}>{resolveRetryButtonLabel(locale, retryAfterSeconds)}</Button></div>
+        onClick={() => void ensureAttempt()}>{retryLabel(displayLocale, retryAfterSeconds)}</Button></div>
       : <p role="status">{displayLocale === "en" ? "Opening question four…" : assessmentChineseCopy(displayLocale, "正在打开第 4 题…", "正在開啟第 4 題…")}</p>;
   }
 
@@ -1731,7 +1708,7 @@ function QuizTakeInner({
       return <IqInlineQuestionLoading inline={false} editorial={editorialTake} />;
     }
     if (inlineEditorial && inlineContinueHref) return <IqInlineQuestionLoading locale={displayLocale} />;
-    if (hollandInline) return <p role="status">{resolveTakeLoadingCopy(locale, false)}</p>;
+    if (hollandInline) return <p role="status">{displayLocale === "zh-TW" ? "正在載入題目…" : resolveTakeLoadingCopy(locale, false)}</p>;
     return (
       <QuizShell>
         <div
@@ -1744,7 +1721,7 @@ function QuizTakeInner({
             <div className="h-3 w-24 animate-pulse rounded-full bg-[var(--fm-surface-muted)]" />
             <div className="h-7 w-2/3 animate-pulse rounded-full bg-[var(--fm-surface-muted)]" />
             <p className="m-0 text-sm leading-6 text-[var(--fm-text-muted)]">
-              {traditionalHollandTake || (displayLocale === "zh-TW" && slug === "jung-archetypes")
+              {displayLocale === "zh-TW"
                 ? "正在載入題目…" : resolveTakeLoadingCopy(locale, isIqScale)}
             </p>
           </div>
@@ -1772,9 +1749,9 @@ function QuizTakeInner({
         >
           <div className="space-y-2">
             <h2 className="m-0 text-lg font-semibold text-[var(--fm-text)]">
-              {traditionalHollandTake ? "暫時無法繼續" : resolveStatusTitle(locale, "error")}
+              {displayLocale === "zh-TW" ? "暫時無法繼續" : resolveStatusTitle(locale, "error")}
             </h2>
-            <p className="m-0 text-sm leading-6 text-rose-700">{localizeTakeError(loadError)}</p>
+            <p className="m-0 text-sm leading-6 text-rose-700">{takeMessage(displayLocale, "load", loadError)}</p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
             <Button
@@ -1783,9 +1760,7 @@ function QuizTakeInner({
               disabled={Boolean(retryAfterSeconds && retryAfterSeconds > 0)}
               onClick={() => window.location.reload()}
             >
-              {traditionalHollandTake
-                ? (retryAfterSeconds && retryAfterSeconds > 0 ? `請等待 ${retryAfterSeconds} 秒` : "重試")
-                : resolveRetryButtonLabel(locale, retryAfterSeconds)}
+              {retryLabel(displayLocale, retryAfterSeconds)}
             </Button>
           </div>
         </div>
@@ -1798,8 +1773,8 @@ function QuizTakeInner({
       <QuizShell>
         <StaleDraftResetPrompt
           locale={locale}
-          traditional={traditionalHollandTake}
-          message={localizeTakeError(staleDraftError)}
+          traditional={displayLocale === "zh-TW"}
+          message={takeMessage(displayLocale, "draft", staleDraftError) ?? staleDraftError}
           onReset={() => {
             cancelPendingSubmitSideEffects();
             autoRecoveryAttemptedRef.current = false;
@@ -1821,10 +1796,10 @@ function QuizTakeInner({
           data-testid="iq-take-empty-state"
         >
           <h2 className="m-0 text-lg font-semibold text-[var(--fm-text)]">
-            {traditionalHollandTake ? "暫無內容" : resolveStatusTitle(locale, "empty")}
+            {displayLocale === "zh-TW" ? "暫無內容" : resolveStatusTitle(locale, "empty")}
           </h2>
           <p className="m-0 text-sm leading-6 text-[var(--fm-text-muted)]">
-            {traditionalHollandTake ? "目前沒有可用的題目。" : resolveTakeEmptyCopy(locale, isIqScale)}
+            {displayLocale === "zh-TW" ? "目前沒有可用的題目。" : resolveTakeEmptyCopy(locale, isIqScale)}
           </p>
         </div>
       </QuizShell>
@@ -1904,14 +1879,17 @@ function QuizTakeInner({
           )}
         </>}>
         {renderIqOptions()}
-        {attemptError && <p className="m-0 text-sm text-rose-700" role="alert" data-testid="iq-attempt-error">{attemptError}</p>}
-        {submitError && <p className="m-0 text-sm text-rose-700" role="alert" data-testid="iq-submit-error">{submitError}</p>}
+        {attemptError && <p className="m-0 text-sm text-rose-700" role="alert" data-testid="iq-attempt-error">{takeMessage(displayLocale, "start", attemptError)}</p>}
+        {submitError && <p className="m-0 text-sm text-rose-700" role="alert" data-testid="iq-submit-error">{takeMessage(displayLocale, "submit", submitError)}</p>}
       </IqFocusedTake>
       <SubmitPhaseOverlay visible={submitOverlayVisible} phases={dict.quiz.immersive.submitPhases} phaseIndex={0} />
     </>;
   }
 
-  const takeHeaderTitle = traditionalEq ? "免費情商測驗（EQ）｜60 題四向度自評" : traditionalHolland60 ? "霍蘭德職業興趣測驗（免費 60 題）" : takeUi?.title ?? quizHeaderBrand;
+  const takeHeaderTitle = displayLocale === "zh-TW" && isMbtiScaleCode(normalizedScaleCode)
+    ? "免費 MBTI 人格測驗"
+    : displayLocale === "zh-TW" && scaleCode === "JUNG_ARCHETYPES" ? quizHeaderBrand
+    : traditionalEq ? "免費情商測驗（EQ）｜60 題四向度自評" : traditionalHolland60 ? "霍蘭德職業興趣測驗（免費 60 題）" : takeUi?.title ?? quizHeaderBrand;
 
   if (immersiveEnabled) {
     return (
@@ -2079,12 +2057,12 @@ function QuizTakeInner({
 
             {attemptError ? (
               <p className="m-0 rounded-xl border border-rose-200 bg-rose-50 px-3 py-2 text-sm leading-6 text-rose-700" data-testid="iq-attempt-error">
-                {attemptError}
+                {takeMessage(displayLocale, "start", attemptError)}
               </p>
             ) : null}
             {submitError ? (
               <p className="m-0 rounded-xl border border-rose-200 bg-rose-50 px-3 py-2 text-sm leading-6 text-rose-700" data-testid="iq-submit-error">
-                {submitError}
+                {takeMessage(displayLocale, "submit", submitError)}
               </p>
             ) : null}
           </article>
@@ -2186,12 +2164,12 @@ function QuizTakeInner({
 
         {attemptError ? (
           <p className="m-0 rounded-xl border border-rose-200 bg-rose-50 px-3 py-2 text-sm leading-6 text-rose-700" data-testid="iq-attempt-error">
-            {attemptError}
+            {takeMessage(displayLocale, "start", attemptError)}
           </p>
         ) : null}
         {submitError ? (
           <p className="m-0 rounded-xl border border-rose-200 bg-rose-50 px-3 py-2 text-sm leading-6 text-rose-700" data-testid="iq-submit-error">
-            {submitError}
+            {takeMessage(displayLocale, "submit", submitError)}
           </p>
         ) : null}
       </article>

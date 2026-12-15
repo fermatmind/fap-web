@@ -18,10 +18,10 @@ function roleStories(locale: HollandLocale): readonly FlagshipPortrait[] {
     { personId: "leonardo-da-vinci", evidenceId: "e1", activity: text.sketchedTheMechanismOfALathe, interest: text.rMakingAndBuilding },
     { personId: "marie-curie", evidenceId: "e1", activity: text.separatedOreFractionsAndMeasuredTheir, interest: text.iTestingAHypothesis },
     { personId: "du-fu", evidenceId: "e1", activity: text.wroteAPoemAboutHisLeaking, interest: text.aWritingToExpressAnExperience },
-    { personId: "florence-nightingale", evidenceId: "e1", activity: text.usedChartsToCompareCausesOf, interest: text.iAnalyzingData },
-    { personId: "benjamin-franklin", evidenceId: "e1", activity: text.urgedDelegatesAtTheConstitutionalConvention, interest: text.ePersuadingAGroup },
-    { personId: "ada-lovelace", evidenceId: "e1", activity: text.putTheStepsForCalculatingBernoulli, interest: text.cOrganizingAProcess },
-    { personId: "william-shakespeare", evidenceId: "e1", activity: text.retoldAClassicalStoryInVenus, interest: text.aCreativeWriting },
+    { personId: "florence-nightingale", displayName: locale === "zh-TW" ? "佛羅倫斯·南丁格爾" : undefined, evidenceId: "e1", activity: text.usedChartsToCompareCausesOf, interest: text.iAnalyzingData },
+    { personId: "benjamin-franklin", displayName: locale === "zh-TW" ? "班傑明·富蘭克林" : undefined, evidenceId: "e1", activity: text.urgedDelegatesAtTheConstitutionalConvention, interest: text.ePersuadingAGroup },
+    { personId: "ada-lovelace", displayName: locale === "zh-TW" ? "艾達·洛夫萊斯" : undefined, evidenceId: "e1", activity: text.putTheStepsForCalculatingBernoulli, interest: text.cOrganizingAProcess },
+    { personId: "william-shakespeare", displayName: locale === "zh-TW" ? "威廉·莎士比亞" : undefined, evidenceId: "e1", activity: text.retoldAClassicalStoryInVenus, interest: text.aCreativeWriting },
     { personId: "charles-darwin", evidenceId: "e1", activity: text.comparedBreedsOfDomesticPigeonsAnd, interest: text.iComparingAndReasoningFromEvidence },
   ] as const;
 }

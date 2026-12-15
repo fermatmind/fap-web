@@ -7,7 +7,7 @@ import { notFound } from "next/navigation";
 import { MainstreamSampleReport } from "@/components/commerce/MainstreamSampleReport";
 import { loadFixedSample, loadFixedMbtiSampleContent } from "@/lib/reports/fixedSamples";
 import { LocalizedJungSample } from "@/components/result/jung/JungReportPreview";
-import { loadTraditionalAssessmentText, projectTraditionalResultDisplay } from "@/lib/tests/traditionalAssessmentDisplay";
+import { loadTraditionalReportText, projectTraditionalResultDisplay } from "@/lib/tests/traditionalAssessmentDisplay";
 import { findDiscPreviewProfile } from "@/components/result/disc/discPreviewProfiles";
 import { DiscResultDesignPreview } from "@/components/result/disc/DiscResultDesignPreview";
 import { Career94PublicSample, career94SampleMetadata } from "@/components/tests/Career94PublicSample";
@@ -53,7 +53,7 @@ export default async function Sample({params,searchParams}:{params:Promise<{loca
    return wrap(<LocalizedJungSample locale={display} copy={copy} pdfHref={samplePdf} />, true);
  }
  if (test === "enneagram") {
-   const translate = display === "zh-TW" ? await loadTraditionalAssessmentText() : undefined;
+   const translate = display === "zh-TW" ? await loadTraditionalReportText() : undefined;
    return wrap(<EnneagramPublicSample locale={display} translate={translate} />);
  }
  if (test === "big5" && pdfHref && display === "zh") {
@@ -82,7 +82,15 @@ export default async function Sample({params,searchParams}:{params:Promise<{loca
  if (test === "disc") {
   const profile = findDiscPreviewProfile(query?.result ?? "single-d");
   if (!profile) notFound();
-  return wrap(<DiscResultDesignPreview key={profile.id} profileId={profile.id} counts={profile.scores} locale={display} mode={process.env.NODE_ENV === "development" ? "preview" : "sample"} pdfHref={pdfHref} />, true);
+  return wrap(<>
+    {display !== "en" && <p className="mx-auto max-w-6xl px-4 py-3 text-sm">
+      {display === "zh-TW" ? "舊版 24 題報告範例" : "旧版 24 题报告示例"} · {" "}
+      <a className="underline" href={`/${display}/reports/samples/disc?version=2`}>
+        {display === "zh-TW" ? "查看現行 60 題範例" : "查看现行 60 题示例"}
+      </a>
+    </p>}
+    <DiscResultDesignPreview key={profile.id} profileId={profile.id} counts={profile.scores} locale={display} mode={process.env.NODE_ENV === "development" ? "preview" : "sample"} pdfHref={pdfHref} />
+  </>, true);
  }
  const displayData = await projectTraditionalResultDisplay(data, display);
  return wrap(<MainstreamSampleReport mbtiContent={test === "mbti" ? await loadFixedMbtiSampleContent(display) : null}

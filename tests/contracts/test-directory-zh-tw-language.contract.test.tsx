@@ -86,14 +86,14 @@ describe("TestDirectory /zh-TW/tests card language presentation contract", () =>
       hrefLang: "zh-TW",
       state: "zh-TW",
     });
-    // Jung production route: zh-TW landing -> /zh/tests/jung-archetypes/take
+    // Both archetype routes now have a Traditional Chinese question bank.
     expect(resolveTaiwanCoreCardLanguage("/zh-TW/tests/jung-archetypes")).toEqual({
       hrefLang: "zh-TW",
-      state: "zh-TW-landing-zh-CN-take",
+      state: "zh-TW",
     });
     expect(resolveTaiwanCoreCardLanguage("/zh-TW/tests/jung-test")).toEqual({
       hrefLang: "zh-TW",
-      state: "zh-TW-landing-zh-CN-take",
+      state: "zh-TW",
     });
     // Verified /zh/ Simplified Chinese fallback
     expect(resolveTaiwanCoreCardLanguage("/zh/tests/legacy-simplified-only")).toEqual({
@@ -202,11 +202,11 @@ describe("TestDirectory /zh-TW/tests card language presentation contract", () =>
     expect(careerLink?.textContent?.trim()).toBe("查看費馬職業測驗");
     expect(careerLink?.getAttribute("aria-label")).toBe("查看費馬職業測驗");
 
-    // Counterexample 1: Jung production route (zh-TW landing -> /zh/tests/jung-archetypes/take)
+    // Both archetype routes now have a Traditional Chinese question bank.
     const jungLink = coreLinks.find((el) => el.getAttribute("href") === "/zh-TW/tests/jung-archetypes");
     expect(jungLink?.getAttribute("hreflang")).toBe("zh-TW");
-    expect(jungLink?.textContent?.trim()).toBe("開始測驗（作答為簡體中文）");
-    expect(jungLink?.getAttribute("aria-label")).toBe("開始免費 榮格原型 測驗（作答為簡體中文）");
+    expect(jungLink?.textContent?.trim()).toBe("開始測驗");
+    expect(jungLink?.getAttribute("aria-label")).toBe("開始免費 榮格原型 測驗");
 
     // Counterexample 2: Unknown /zh-TW/ taking language -> neutral copy, never falsely claims Simplified Chinese
     const unknownTwLink = coreLinks.find((el) => el.getAttribute("href") === "/zh-TW/tests/unverified-pilot");

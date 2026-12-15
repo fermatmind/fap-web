@@ -34,7 +34,7 @@ export function IqStandardResult({ locale, presentation, sample = false, notice,
 }) {
   const t = iqText(locale);
   const { total, correct, percentCorrect, standardScore, scoreKind, referenceSource, dimensions, blocked } = presentation;
-  const title = t("智商测试", "智商測驗", "IQ Test");
+  const title = t("智商测试", "智力測驗（IQ）", "IQ Test");
   const { irt } = presentation;
   const irtNotice = irt?.status === "invalid"
     ? t("本次作答未达到参考分的估算条件，仍可查看答对题数和正确率。建议在安静环境下重测。", "本次作答未達到參考分的估算條件，仍可查看答對題數和答對率。建議在安靜環境下重測。", "This attempt did not meet the criteria for estimating a reference score. Your correct answers and accuracy are available. Consider retaking the test in a quiet setting.")

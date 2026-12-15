@@ -517,7 +517,7 @@ export const chapters = [
           {
             badge: "03",
             title: "我有沒有向對方確認自己的理解？",
-            text: "把「他不想理我」暫時當作一種猜測。下次聯絡時，先問「昨天后來怎麼樣了」，聽聽他怎樣講那段經歷。",
+            text: "把「他不想理我」暫時當作一種猜測。下次聯絡時，先問「昨天後來怎麼樣了」，聽聽他怎樣講那段經歷。",
             link: link("練習核對彼此的理解", practice.href),
           },
           {
@@ -729,7 +729,7 @@ export const chapters = [
           {
             badge: "09",
             title: "測量本身也會波動",
-            text: "同一句話，兩次想到的例子不同，就可能選到相鄰的選項。缺少適用的測量誤差資料時，僅憑几分之差，很難斷定自己有了穩定的改變。",
+            text: "同一句話，兩次想到的例子不同，就可能選到相鄰的選項。缺少適用的測量誤差資料時，僅憑幾分之差，很難斷定自己有了穩定的改變。",
           },
         ],
       },
@@ -926,7 +926,7 @@ export const chapters = [
           ],
         ],
       },
-      { type: "links", items: [practice, link("想了解人格偏好？查看榮格人格測驗", "/zh-TW/tests/jung-test")] },
+      { type: "links", items: [practice, link("想知道自己常扮演哪些角色？查看榮格十二原型測驗", "/zh-TW/tests/jung-test")] },
     ],
   },
   {
