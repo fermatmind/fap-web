@@ -71,7 +71,8 @@ describe("English assessment search copy", () => {
       title: "免費 MBTI 人格測驗｜查看 16 型結果與四組偏好",
       description: "93 題約 10 分鐘，144 題約 15 分鐘。交卷後可免費查看基本人格類型與四組偏好，也可先看實際計分的報告範例。",
     });
-    expect(traditional.heroDescription).toContain("93 题约 10 分钟");
+    expect(traditional.heroDescription).toContain("93 題約 10 分鐘，144 題約 15 分鐘");
+    expect(traditional.heroDescription).not.toMatch(/题|组|结果|分钟|付费/);
     expect(simplified.heroDescription).toContain("时间有限，可以先做 93 题版");
     expect(getAssessmentLandingUi(SCALE_CANONICAL_SLUG_MAP.RIASEC, "zh", "zh-TW")?.traditionalSearchCopy).toBeUndefined();
   });
