@@ -282,13 +282,12 @@ describe("flagship content integrity", () => {
 
   it("limits locale fallback to the exact approved purpose and destination", () => {
     const tw = career94Delivery("zh-TW");
-    expect(tw).toMatchObject({ page: "zh-TW", form: "zh", report: "zh-TW", formLocale: "zh-CN" });
-    expect(tw.notice).toContain("簡體中文");
-    expect(validFlagshipLink("zh-TW", "/zh/career/assessment/take", { purpose: "careerStart" })).toBe(true);
+    expect(tw).toMatchObject({ page: "zh-TW", form: "zh-TW", report: "zh-TW", formLocale: "zh-TW" });
+    expect(validFlagshipLink("zh-TW", "/zh/career/assessment/take", { purpose: "careerStart" })).toBe(false);
     expect(validFlagshipLink("zh-TW", "/zh-TW/reports/samples/career94", { purpose: "careerSample" })).toBe(true);
     expect(validFlagshipLink("zh-TW", "/zh/reports/samples/career94", { purpose: "careerSample" })).toBe(false);
     expect(validFlagshipLink("zh-TW", "/zh/reports/samples/career94", { purpose: "editorial" })).toBe(false);
-    expect(validFlagshipLink("zh-TW", "/zh-TW/career/assessment/take", { purpose: "careerStart" })).toBe(false);
+    expect(validFlagshipLink("zh-TW", "/zh-TW/career/assessment/take", { purpose: "careerStart" })).toBe(true);
     expect(validFlagshipLink("en", tw.start, { purpose: "careerStart" })).toBe(false);
     expect(validFlagshipLink("zh-TW", tw.start + "?x=1", { purpose: "careerStart" })).toBe(false);
     expect(validFlagshipLink("en", "/en/career/assessment/take", { purpose: "careerStart" })).toBe(true);

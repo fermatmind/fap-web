@@ -4,7 +4,7 @@ import { type ReactNode, useEffect, useState } from "react";
 import { EQResultPage, parseEqResultPage } from "./EQResultPage";
 import { EqDisplayContext, useEqDisplay } from "./display";
 import type { ReportResponse } from "@/lib/api/v0_3";
-import { loadTraditionalAssessmentText } from "@/lib/tests/traditionalAssessmentDisplay";
+import { useResultCopyLoader } from "@/components/result/TaiwanResultMessages";
 import type { DisplayLocale, Locale } from "@/lib/i18n/locales";
 import { isEqPrivateResultLocaleCompatible } from "@/lib/eq/privateResultLocale";
 import { ResultExportPanel } from "@/components/result-export/ResultExportPanel";
@@ -42,15 +42,16 @@ export function EQResultV5(props: EqResultProps) {
   const displayLocale = props.displayLocale ?? props.locale;
   const [translate, setTranslate] = useState<((source: string) => string) | null>(null);
   const [unavailable, setUnavailable] = useState(false);
+  const loadCopy = useResultCopyLoader();
   useEffect(() => {
     if (displayLocale !== "zh-TW") return;
     let active = true;
-    void loadTraditionalAssessmentText().then(
+    void loadCopy().then(
       (convert) => { if (active) setTranslate(() => convert); },
       () => { if (active) setUnavailable(true); },
     );
     return () => { active = false; };
-  }, [displayLocale]);
+  }, [loadCopy, displayLocale]);
 
   const resultPage = parseEqResultPage((props.reportData as unknown as Record<string, unknown>).eq60_result_page_v1);
   if (!isEqV5AccessRestricted(props.reportData) && isEqPrivateResultLocaleCompatible(props.reportData, props.locale) && resolveEqV5Authority(props.reportData, props.locale) && resultPage) {

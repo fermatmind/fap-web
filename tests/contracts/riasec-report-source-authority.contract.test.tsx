@@ -91,7 +91,8 @@ describe("native RIASEC report-source consumer", () => {
     for (let minor = 0; minor <= 9; minor++) {
       expect(parseRiasecPrivateResultAuthority({ ...zh, compiler_version: `1.${minor}.0` })?.mode).toBe("canonical");
     }
-    expect(parseRiasecPrivateResultAuthority({ ...zh, compiler_version: "1.10.0" })).toBeNull();
+    expect(parseRiasecPrivateResultAuthority({ ...zh, compiler_version: "1.10.0" })).toMatchObject({ compilerVersion: "1.10.0" });
+    expect(parseRiasecPrivateResultAuthority({ ...zh, compiler_version: "1.11.0" })).toBeNull();
     expect(parseRiasecPrivateResultAuthority({ ...zh, locale: "en", authority_id: "FERMATMIND_RIASEC_PRIVATE_RESULT_EN_SELECTED", coverage_scope: "selected_modules" })).toBeNull();
     expect(parseRiasecPrivateResultAuthority({ schema_version: "fap.riasec.private_result_authority.v1", mode: "immutable_legacy_snapshot", source_hash: "", compiled_hash: "" })?.mode).toBe("immutable_legacy_snapshot");
     for (const version of ["1.8", "1.9"]) {

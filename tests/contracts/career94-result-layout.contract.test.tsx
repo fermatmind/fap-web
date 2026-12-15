@@ -42,6 +42,37 @@ describe("Career94 result and separate reading routes", () => {
     expect(screen.queryByRole("link", { name: "查看本次免费兴趣报告" })).not.toBeInTheDocument();
   });
 
+  it("keeps the Taiwan result, scores, and report links in the same language", async () => {
+    const vm = model();
+    render(<CareerAssessmentResult model={vm} locale="zh" displayLocale="zh-TW" />);
+    const result = await screen.findByTestId("career-assessment-result");
+    expect(result).toHaveTextContent("費馬職涯測驗");
+    expect(result).toHaveTextContent("IRA");
+    expect(result).toHaveTextContent("實作型");
+    expect(result).toHaveTextContent("常規型");
+    expect(within(result).getByRole("link", { name: "查看報告範例" })).toHaveAttribute("href", "/zh-TW/reports/samples/career94");
+    expect(vm.dimensions[1]).toMatchObject({ label: "现实型", score: 75 });
+  });
+
+  it("renders a native Taiwan deep report immediately with the original API wording", () => {
+    const vm = model();
+    vm.dimensions[1].label = "實作型";
+    render(<CareerAssessmentResult model={vm} locale="zh" displayLocale="zh-TW" nativeTaiwan premium={{
+      dimensions: [{ label: "實作型", score: 75, detail: "操作工具、使用設備或處理材料" }],
+      preferences: [{ label: "學習與進修資源", score: 80, detail: "你很重視這項條件。" }],
+      condition_note: "請確認是否需要經常出差過夜。",
+      actions: ["選兩則職缺，各列出三項日常任務。"],
+      ai_prompt: "資料不足的地方請標示「待確認」。",
+    }} />);
+    const report = screen.getByRole("region", { name: "已解鎖的職涯深度報告" });
+    expect(report).toHaveTextContent("實作型 · 75");
+    expect(report).toHaveTextContent("學習與進修資源 · 80");
+    expect(report).toHaveTextContent("經常出差過夜");
+    expect(report).toHaveTextContent("七天職涯行動計畫");
+    expect(report).toHaveTextContent("資料不足的地方請標示「待確認」。");
+    expect(within(report).getByRole("button", { name: "列印或儲存為 PDF" })).toBeVisible();
+  });
+
   it("rejects malformed or expired browser reports", () => {
     const vm = model();
     expect(saveCareer94FreeReport(vm, "zh")).toBe(true);

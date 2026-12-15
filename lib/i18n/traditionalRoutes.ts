@@ -54,7 +54,7 @@ export function traditionalPath(pathname: string): string | null {
   if (process.env.NODE_ENV === "development" && prefix === "zh-TW"
     && (path === "/tests/holland-career-interest-test-riasec/preview" || path === "/career/assessment/preview-v2" || path === "/career/assessment/preview-v2/report.pdf" || path === "/dev/mainstream-unlock")) return `/zh-TW${path}`;
   if (cognitiveDetail(path)) return `/zh-TW${path}`;
-  if (isSavedCareerAssessmentPath(path)) return `/zh-TW${path}`;
+  if (path === "/career/assessment/take" || isSavedCareerAssessmentPath(path)) return `/zh-TW${path}`;
   if (ACCOUNT_DISPLAY_PATHS.some(entry => entry === path) || HISTORY_DISPLAY_PATHS.some(entry => entry === path)) return `/zh-TW${path}`;
   if (EMAIL_DISPLAY_PATHS.some(entry => entry === path)) return `/zh-TW${path}`;
   if (path === "/results/lookup") return "/zh-TW/results/lookup";

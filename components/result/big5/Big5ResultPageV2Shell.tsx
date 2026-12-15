@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { projectBig5V2DisplayCopy } from "@/lib/big5/resultPageV2DisplayCopy";
-import { loadTraditionalAssessmentText } from "@/lib/tests/traditionalAssessmentDisplay";
+import { useResultCopyLoader } from "@/components/result/TaiwanResultMessages";
 
 import { Big5CoreSummary, buildBig5V2CoreSummaryItems } from "@/components/result/big5/Big5CoreSummary";
 import {
@@ -48,15 +48,16 @@ export function Big5ResultPageV2Shell({
   const taiwanFull = displayLocale === "zh-TW" && mode === "full";
   const [translate, setTranslate] = useState<((source: string) => string) | null>(null);
   const [unavailable, setUnavailable] = useState(false);
+  const loadCopy = useResultCopyLoader();
   useEffect(() => {
     if (!taiwanFull) return;
     let active = true;
-    void loadTraditionalAssessmentText().then(
+    void loadCopy().then(
       convert => { if (active) setTranslate(() => convert); },
       () => { if (active) setUnavailable(true); },
     );
     return () => { active = false; };
-  }, [taiwanFull]);
+  }, [loadCopy, taiwanFull]);
   const displayPayload = useMemo(() => taiwanFull && translate
     ? projectBig5V2DisplayCopy(payload, translate)
     : payload, [payload, taiwanFull, translate]);

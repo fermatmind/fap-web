@@ -1,5 +1,8 @@
 "use client";
 
+import { TaiwanResultMessages } from "@/components/result/TaiwanResultMessages";
+import { TaiwanArchetypeResult } from "./TaiwanArchetypeResult";
+import { resultMessages, unavailableCopy } from "@/lib/tests/taiwanResultMessages";
 import { DiscReport } from "@/components/disc60/DiscReport";
 import { DiscPaidReport } from "@/components/result/disc/DiscPaidReport";
 import { MainstreamPaidResult } from "@/components/commerce/MainstreamPaidResult";
@@ -2005,6 +2008,7 @@ export default function ResultClient({
   const onDownloadPdf = !printMode && canDownloadReportPdf(accessView) ? async () => {
     const root = a4ReportRoot.current;
     if (!root?.isConnected || !accessView || !resolvedScaleCode) throw new Error("REPORT_NOT_READY");
+    if (displayLocale === "zh-TW" && root.textContent?.includes(unavailableCopy)) throw new Error("REPORT_COPY_UNAVAILABLE");
     const authorize = async () => canExportCurrentReportImage(
       accessView,
       normalizeAttemptReportAccess(await fetchReportAccessWithAuthMismatchRetry(), locale),
@@ -2029,22 +2033,25 @@ export default function ResultClient({
       />
     : null;
 
+  const localized = (content: React.ReactNode) => displayLocale === "zh-TW"
+    ? <TaiwanResultMessages data={reportData ?? resultData}>{content}</TaiwanResultMessages>
+    : content;
   const withPurchase = (children: React.ReactNode) => !printMode && webReport?.report_purchase
     ? <MainstreamPaidResult data={webReport} purchase={webReport.report_purchase} locale={displayLocale}>{children}</MainstreamPaidResult>
     : children;
   if (webReport?.report_purchase && !webReport.report_purchase.unlocked) return withPurchase(null);
   if (webReport?.report_purchase && resolvedScaleCode === "DISC_BEHAVIOR") {
-    return withPurchase(
+    return localized(withPurchase(
       <div ref={a4ReportRoot}>
         {reportData?.meta?.form_code==="disc_likert_60"
           ? <DiscReport mode="full" payload={reportData.report?.disc} locale={displayLocale} pdfAction={completePdfAction}/>
           : <DiscPaidReport payload={reportData?.report?.disc} locale={locale} displayLocale={displayLocale} pdfAction={completePdfAction} />}
       </div>
-    );
+    ));
   }
 
   if (reportData && resolvedScaleCode === "JUNG_COGNITIVE_FUNCTIONS") {
-    return withPurchase(<CognitiveProfile key={attemptId} mode="full" locale={displayLocale} value={reportData.report?.jung} pdfAction={reportData.report?.jung && !printMode && accessView?.completePdfAvailable && canDownloadReportPdf(accessView)
+    return localized(withPurchase(<CognitiveProfile key={attemptId} mode="full" locale={displayLocale} value={reportData.report?.jung} pdfAction={reportData.report?.jung && !printMode && accessView?.completePdfAvailable && canDownloadReportPdf(accessView)
         ? <PdfDownloadButton
             attemptId={attemptId}
             locked={false}
@@ -2053,19 +2060,21 @@ export default function ResultClient({
             filenamePrefix={`FermatMind-${resolvedScaleCode}-report`}
             taiwanPdf={displayLocale === "zh-TW" && accessView.traditionalPdfAvailable ? { accessToken: null } : undefined}
           />
-        : null} />);
+        : null} />));
   }
 
   if (reportData && resolvedScaleCode === "JUNG_ARCHETYPES") {
-    return withPurchase(
+    return localized(withPurchase(
       <div ref={a4ReportRoot}>
-        <JungResult scale={resolvedScaleCode} locale={locale} displayLocale={displayLocale} payload={reportData.report?.jung} pdfAction={completePdfAction} />
+        {displayLocale === "zh-TW" && resultMessages(reportData)
+          ? <TaiwanArchetypeResult payload={reportData.report?.jung} pdfAction={completePdfAction} />
+          : <JungResult scale={resolvedScaleCode} locale={locale} displayLocale={displayLocale} payload={reportData.report?.jung} pdfAction={completePdfAction} />}
       </div>
-    );
+    ));
   }
 
   if (isIqScaleCode(resolvedScaleCode)) {
-    return withPurchase(
+    return localized(withPurchase(
       <div data-result-visible-root className="space-y-[var(--fm-gap-md)]">
         <div ref={a4ReportRoot}>
           <IqResultShell
@@ -2080,11 +2089,11 @@ export default function ResultClient({
         </div>
         {renderOptionalEmailRecoveryCard()}
       </div>
-    );
+    ));
   }
 
   if (hasEqV5Report && reportData) {
-    return withPurchase(
+    return localized(withPurchase(
       <div data-result-visible-root className="space-y-[var(--fm-gap-md)]">
         {renderOptionalEmailRecoveryCard()}
         <div ref={a4ReportRoot}>
@@ -2099,14 +2108,14 @@ export default function ResultClient({
           />
         </div>
       </div>
-    );
+    ));
   }
 
   const paidRiasec = reportData?.riasec_purchase ? reportData : resultData?.riasec_purchase ? resultData : null;
   if (paidRiasec?.riasec_purchase) {
-    return <div ref={a4ReportRoot}>
+    return localized(<div ref={a4ReportRoot}>
       <RiasecPaidResult data={paidRiasec} purchase={paidRiasec.riasec_purchase} locale={displayLocale} pdfAction={completePdfAction} />
-    </div>;
+    </div>);
   }
 
 
@@ -2134,7 +2143,7 @@ export default function ResultClient({
           ? { accessToken: resultAccessToken } : undefined}
       />
     );
-    return withPurchase(
+    return localized(withPurchase(
       <div data-result-visible-root className="space-y-[var(--fm-gap-md)]">
         {resolvedScaleCode !== "MBTI" && (resolvedScaleCode !== "RIASEC" || !hasRiasecProjection(reportData)) ? renderOptionalEmailRecoveryCard() : null}
         {printMode ? richReport : <div ref={a4ReportRoot}>{richReport}</div>}
@@ -2143,7 +2152,7 @@ export default function ResultClient({
         {resolvedScaleCode === "MBTI" && !printMode ? <><CognitiveRecommendation locale={displayLocale}/>{renderOptionalEmailRecoveryCard()}</> : null}
         {renderPdfReadyMarker()}
       </div>
-    );
+    ));
   }
 
   if (!hasReadyResultPayload(resultData)) {
@@ -2153,7 +2162,7 @@ export default function ResultClient({
   if (hasRiasecProjection(resultData)) {
     const riasecExport = !printMode && (!accessView || (accessView.reportState === "ready" && ["ready", "locked"].includes(accessView.accessState)))
       ? buildRiasecResultExport(resultData, locale) : null;
-    return (
+    return localized(
       <div data-result-visible-root className="space-y-[var(--fm-gap-md)]">
         <div ref={a4ReportRoot}>
           <RiasecResultShell

@@ -1,3 +1,4 @@
+import { traditionalPath } from "@/lib/i18n/traditionalRoutes";
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import { FreeAssessmentLanding, freeAssessmentMetadata } from "@/components/tests/FreeAssessmentLanding";
@@ -169,12 +170,17 @@ describe("Career94 landing page", () => {
   });
 
   it.each(["en", "zh-TW"] as const)("keeps the correct Career94 and sole Jung form in %s", locale => {
-    const takeLocale = locale === "zh-TW" ? "zh" : locale;
+    const takeLocale = locale;
     const career = render(<FreeAssessmentLanding assessment="career" locale={locale} />);
     expect(career.getByTestId("free-assessment-start")).toHaveAttribute("href", `/${takeLocale}/career/assessment/take`);
     expect(career.container.querySelector('[data-career-hero] a[href$="/reports/samples/career94"]'))
       .toHaveAttribute("href", `/${locale}/reports/samples/career94`);
-    if (locale === "zh-TW") expect(career.getByTestId("free-assessment-start")).toHaveTextContent("簡體中文");
+    if (locale === "zh-TW") {
+      expect(traditionalPath("/zh-TW/career/assessment/take")).toBe("/zh-TW/career/assessment/take");
+      expect(career.getByTestId("free-assessment-start")).toHaveTextContent("免費開始職涯測驗");
+      expect(career.container).toHaveTextContent("用手動工具修好一扇關不嚴的門");
+      expect(career.container).not.toHaveTextContent(/簡中|簡體中文/);
+    }
     career.unmount();
 
     const jung = render(<FreeAssessmentLanding assessment="jung" locale={locale} />);
