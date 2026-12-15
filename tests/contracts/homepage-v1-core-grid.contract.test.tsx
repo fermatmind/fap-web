@@ -219,14 +219,14 @@ describe("homepage v1 core grid contract", () => {
     expect(cards[8]).not.toHaveTextContent(/48/);
     expect(within(fun).getAllByRole("heading", { level: 3 })).toHaveLength(9);
     expect(Array.from(fun.querySelectorAll("h3"), heading => heading.closest("a")?.getAttribute("href"))).toEqual([
-      "explore/gta-6-character-quiz", "explore/friendship-quiz", "explore/seven-sins-virtues-test",
-      "explore/mental-age", "explore/global-history-quiz", "explore/tsundere-dere-type",
-      "explore/chiikawa", "explore/cyberpunk-edgerunners", "explore/moral-alignment",
+      "explore/seven-sins-virtues-test", "explore/tsundere-dere-type", "explore/reaction-time-test",
+      "explore/cps-test", "explore/would-you-rather", "explore/friendship-quiz",
+      "explore/spirit-animal", "explore/mental-age", "explore/political-coordinates",
     ].map(path => `/${locale}/tests/${path}`));
     if (locale === "en") {
       expect(fun.textContent).not.toMatch(/[\u3400-\u9fff]/);
       expect(fun.textContent).toContain("28 questions");
-      expect(fun.textContent).toContain("12 questions · ~2 min · 2-player co-op");
+      expect(fun.textContent).toContain("120 questions · Free");
     }
   });
   it("localizes recommendation stars and IQ card facts on the English homepage", async () => {

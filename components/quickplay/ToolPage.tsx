@@ -1,3 +1,4 @@
+import { JsonLd } from "@/components/seo/JsonLd";
 import { Reading } from "../rounds/Guide";
 import { Fragment } from "react";
 import { GuideAd } from "./GuideAd";
@@ -117,6 +118,14 @@ export function ToolPage({ locale, tool: i, adSlot }: { locale: string; tool: To
   ][i];
   const deck =
     i === 2 ? cards.map((x) => ({ id: x.id, group: x.group, pair: x[l] })) : [];
+  const home = site + "/" + l;
+  const url = home + "/tests/explore/" + tools[i];
+  const inLanguage = l === "zh" ? "zh-CN" : l;
+  const breadcrumbs = [
+    [t("Home", "首页", "首頁"), home],
+    [t("Tests", "测试", "測驗"), home + "/tests"],
+    [c.title[i], url],
+  ];
   const questions = i === 2 && <List l={l} deck={deck} />;
   return (
     <main className={styles.page}>
@@ -161,6 +170,29 @@ export function ToolPage({ locale, tool: i, adSlot }: { locale: string; tool: To
         →
       </Transfer>
       <Reading l={l} product={tools[i]} />
+      <JsonLd id={`quick-${tools[i]}-${l}`} data={{
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            itemListElement: breadcrumbs.map(([name, item], index) => ({
+              "@type": "ListItem", position: index + 1, name, item,
+            })),
+          },
+          {
+            "@type": "WebApplication",
+            url, name: c.title[i], description: c.description[i], inLanguage,
+            applicationCategory: "EntertainmentApplication", operatingSystem: "Web", isAccessibleForFree: true,
+          },
+          {
+            "@type": "FAQPage",
+            inLanguage,
+            mainEntity: faq.map(([name, text]) => ({
+              "@type": "Question", name, acceptedAnswer: { "@type": "Answer", text },
+            })),
+          },
+        ],
+      }} />
     </main>
   );
 }

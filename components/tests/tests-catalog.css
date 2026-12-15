@@ -133,7 +133,7 @@ html[lang="zh-TW"] .catalog-workspace .assessment-art svg {
   flex-wrap: wrap;
   gap: 6px;
 }
-.catalog-category-bar nav button {
+.catalog-category-bar nav :is(button, a) {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -149,19 +149,19 @@ html[lang="zh-TW"] .catalog-workspace .assessment-art svg {
     color 0.15s;
   color: #65656f;
 }
-.catalog-category-bar nav button small {
+.catalog-category-bar nav :is(button, a) small {
   font-size: 10px;
   color: #73737e;
 }
-.catalog-category-bar nav button[aria-pressed="true"] {
+.catalog-category-bar nav :is(button, a)[aria-pressed="true"] {
   background: #eeecfc;
   color: #5145c9;
   font-weight: 600;
 }
-.catalog-category-bar nav button[aria-pressed="true"] small {
+.catalog-category-bar nav :is(button, a)[aria-pressed="true"] small {
   color: #7167c2;
 }
-.catalog-category-bar nav button:hover:not([aria-pressed="true"]) {
+.catalog-category-bar nav :is(button, a):hover:not([aria-pressed="true"]) {
   background: #f6f6f8;
   color: #25252c;
 }
@@ -385,18 +385,18 @@ html[lang="zh-TW"] .catalog-workspace .assessment-art svg {
   flex-direction: column;
   padding: 18px 20px 20px;
 }
-.catalog-item-body h4 {
+.catalog-item-body :is(h3, h4) {
   font-size: 18px;
   font-weight: 650;
   line-height: 1.5;
   letter-spacing: -0.025em;
   min-height: 27px;
 }
-.catalog-item-body h4 a {
+.catalog-item-body :is(h3, h4) a {
   color: #24232d;
   overflow-wrap: anywhere;
 }
-.catalog-item-body h4 a:hover {
+.catalog-item-body :is(h3, h4) a:hover {
   color: var(--cat-accent);
 }
 .catalog-item-fantasy {
@@ -651,7 +651,7 @@ html[lang="zh-TW"] .catalog-workspace .assessment-art svg {
     gap: 6px;
     scrollbar-width: thin;
   }
-  .catalog-category-bar nav button {
+  .catalog-category-bar nav :is(button, a) {
     white-space: nowrap;
     min-height: 40px;
     padding: 9px 12px;
@@ -659,7 +659,7 @@ html[lang="zh-TW"] .catalog-workspace .assessment-art svg {
     gap: 8px;
     flex-shrink: 0;
   }
-  .catalog-category-bar nav button small {
+  .catalog-category-bar nav :is(button, a) small {
     font-size: 9px;
   }
   .catalog-core > header {
@@ -790,7 +790,7 @@ html[lang="zh-TW"] .catalog-workspace .assessment-art svg {
   .catalog-item-body {
     padding: 16px 18px 18px;
   }
-  .catalog-item-body h4 {
+  .catalog-item-body :is(h3, h4) {
     min-height: 0;
     font-size: 20px;
   }

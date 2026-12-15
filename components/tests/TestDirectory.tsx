@@ -212,12 +212,14 @@ export function resolveTaiwanCoreCardLanguage(href: string): {
 
 export function TestDirectory({
   items,
+  popular = [],
   categories,
   locale,
   coreTests = [],
   heroTitle,
 }: {
   items: Item[];
+  popular?: Item[];
   categories: Record<string, { en: string; zh: string; "zh-TW"?: string }>;
   locale: DisplayLocale;
   coreTests?: HubTestCardItem[];
@@ -247,6 +249,14 @@ export function TestDirectory({
         `${item.title} ${item.description} ${item.slug} ${discoveryCardEditorial(item.slug)?.subtitle[taiwan ? "zh" : locale] ?? ""}`,
       ).includes(deferred),
   );
+  const popularTitle = taiwan ? "熱門娛樂測驗" : zh ? "热门娱乐测试" : "Popular Fun Quizzes";
+  const jumpToPopular = useRef(false);
+  const showPopular = popular.length > 0 && !category && !deferred;
+  useEffect(() => {
+    if (!showPopular || !jumpToPopular.current) return;
+    jumpToPopular.current = false;
+    scrollToPopular();
+  }, [showPopular]);
   const total = filtered.length + filteredCore.length;
   useEffect(() => {
     const handle = (event: KeyboardEvent) => {
@@ -301,6 +311,21 @@ export function TestDirectory({
                 <span>{taiwan ? "主要測評" : zh ? "主要测评" : "Core assessments"}</span>
                 <small>{coreTests.length}</small>
               </button>
+            )}
+            {popular.length > 0 && (
+              <a href="#popular-tests" onClick={(event) => {
+                if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                if (showPopular) scrollToPopular();
+                else {
+                  jumpToPopular.current = true;
+                  setCategory("");
+                  setQuery("");
+                }
+              }}>
+                <span>{popularTitle}</span>
+                <small>{popular.length}</small>
+              </a>
             )}
             {groups.map(([key, label]) => (
               <button
@@ -445,6 +470,19 @@ export function TestDirectory({
                 </div>
               </section>
             )}
+            {showPopular && (
+              <section id="popular-tests" className="catalog-more" aria-labelledby="popular-tests-title" tabIndex={-1}>
+                <header className="catalog-more-heading">
+                  <div>
+                    <h2 id="popular-tests-title">{popularTitle}</h2>
+                    <p>{taiwan ? "挑戰反應速度、探索動物原型，或找朋友一起玩。免註冊，直接開始。"
+                      : zh ? "挑战反应速度、探索动物原型，或和朋友一起玩。免注册即测。"
+                      : "Test your reflexes, discover your animal archetype or play with friends. No signup needed."}</p>
+                  </div>
+                </header>
+                <QuizGrid entries={popular} locale={locale} featured />
+              </section>
+            )}
             <section
               id="more-tests"
               className="catalog-more"
@@ -499,48 +537,14 @@ export function TestDirectory({
                       <h3 id={`fun-heading-${key}`}>{label[locale] ?? label.zh}</h3>
                       <span>{entries.length}</span>
                     </div>
-                    <div className="catalog-item-grid">
-                      {entries.map((item) => (
-                        <article
-                          key={item.slug}
-                          className={`catalog-item catalog-item-${key}`}
-                        >
-                          <DirectoryCover slug={item.slug}>
-                            <DiscoveryCardArt slug={item.slug} category={key} />
-                          </DirectoryCover>
-                          <div className="catalog-item-body">
-                            <h4>
-                              <a href={item.href} hrefLang={item.hrefLang}>{item.title}</a>
-                            </h4>
-                            <p>{item.description}</p>
-
-                            <span className="catalog-item-meta">
-                              {item.meta}
-                            </span>
-                            <a
-                              className="catalog-item-start"
-                              href={item.href}
-                              hrefLang={item.hrefLang}
-                              aria-label={`${taiwan ? (item.kind === "tool" ? "開啟工具" : "開始測驗") : zh ? (item.kind === "tool" ? "打开工具" : "开始测试") : item.kind === "tool" ? "Open tool" : "Start test"} · ${item.title}${taiwan && item.hrefLang === "zh-CN" ? "（簡體中文）" : ""}`}
-                            >
-                              <span>
-                                {taiwan ? item.kind === "tool"
-                                    ? "開啟工具"
-                                    : "開始測驗" : zh
-                                  ? item.kind === "tool"
-                                    ? "打开工具"
-                                    : "开始测试"
-                                  : item.kind === "tool"
-                                    ? "Open tool"
-                                    : "Start test"}
-                                {taiwan && item.hrefLang === "zh-CN" ? "（簡體中文）" : ""}
-                              </span>
-                              <ArrowRight size={16} aria-hidden="true" />
-                            </a>
-                          </div>
-                        </article>
-                      ))}
-                    </div>
+                    <QuizGrid entries={entries} locale={locale} />
+                    {key === "fantasy" && !deferred && (
+                      <a className="mt-3 inline-flex min-h-11 items-center gap-2 underline underline-offset-4"
+                        href={`/${locale}/tests/explore/gta-6-character-quiz`}>
+                        {taiwan ? "GTA 6 角色測驗" : zh ? "GTA 6 角色测试" : "GTA 6 Character Quiz"}
+                        <ArrowRight size={16} aria-hidden="true" />
+                      </a>
+                    )}
                   </section>
                 ) : null;
               })}
@@ -549,5 +553,42 @@ export function TestDirectory({
         </div>
       </div>
     </section>
+  );
+}
+
+function scrollToPopular() {
+  const section = document.getElementById("popular-tests");
+  section?.focus({ preventScroll: true });
+  section?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+}
+
+function QuizGrid({ entries, locale, featured = false }: { entries: Item[]; locale: DisplayLocale; featured?: boolean }) {
+  const Title = featured ? "h3" : "h4";
+  const tool = locale === "zh-TW" ? "開啟工具" : locale === "zh" ? "打开工具" : "Open tool";
+  const test = locale === "zh-TW" ? "開始測驗" : locale === "zh" ? "开始测试" : "Start test";
+  return (
+    <div className="catalog-item-grid">
+      {entries.map(item => {
+        const action = item.kind === "tool" ? tool : test;
+        const fallback = locale === "zh-TW" && item.hrefLang === "zh-CN" ? "（簡體中文）" : "";
+        return (
+          <article key={item.slug} className={`catalog-item catalog-item-${item.category}`}>
+            <DirectoryCover slug={item.slug}>
+              <DiscoveryCardArt slug={item.slug} category={item.category} />
+            </DirectoryCover>
+            <div className="catalog-item-body">
+              <Title><a href={item.href} hrefLang={item.hrefLang}>{item.title}</a></Title>
+              <p>{item.description}</p>
+              <span className="catalog-item-meta">{item.meta}</span>
+              <a className="catalog-item-start" href={item.href} hrefLang={item.hrefLang}
+                aria-label={`${action} · ${item.title}${fallback}`}>
+                <span>{action}{fallback}</span>
+                <ArrowRight size={16} aria-hidden="true" />
+              </a>
+            </div>
+          </article>
+        );
+      })}
+    </div>
   );
 }

@@ -1,8 +1,9 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
+import quickTools from "@/lib/entertainment/quickTools.json";
 import coverSlugs from "./directory-cover-slugs.json";
 
-const illustratedTests = new Set(coverSlugs);
+const illustratedTests = new Set([...coverSlugs, ...quickTools]);
 
 export function DirectoryCover({
   slug,

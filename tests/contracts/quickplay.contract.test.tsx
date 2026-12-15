@@ -111,6 +111,19 @@ describe("quick games", () => {
         expect(Object.keys(meta.alternates?.languages || {})).toHaveLength(4);
         const page = renderToStaticMarkup(<ToolPage locale={l} tool={i} />);
         expect(page.match(/<h1/g)).toHaveLength(1);
+        const doc = new DOMParser().parseFromString(page, "text/html");
+        const scripts = doc.querySelectorAll('script[type="application/ld+json"]');
+        expect(scripts).toHaveLength(1);
+        const graph = JSON.parse(scripts[0].textContent!)["@graph"];
+        expect(graph.map((node: Record<string, string>) => node["@type"])).toEqual(["BreadcrumbList", "WebApplication", "FAQPage"]);
+        expect(graph[0].itemListElement[2].item).toBe(meta.alternates?.canonical);
+        expect(graph[1].url).toBe(meta.alternates?.canonical);
+        const questions = Array.from(doc.querySelectorAll("main > section > article")).map(article => ({
+          "@type": "Question", name: article.querySelector("h3")?.textContent,
+          acceptedAnswer: { "@type": "Answer", text: article.querySelector("p")?.textContent },
+        })).filter(q => q.acceptedAnswer.text);
+        expect(questions).toHaveLength(2);
+        expect(graph[2].mainEntity).toEqual(questions);
         if (i === 2) expect(page.match(/<li>/g)).toHaveLength(120);
       });
   }
