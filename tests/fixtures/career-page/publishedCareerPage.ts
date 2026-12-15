@@ -46,7 +46,9 @@ export async function publishedCareerPage(locale: 'zh' | 'zh-TW' | 'en', slug = 
   url.searchParams.set('locale', locale === 'zh' ? 'zh-CN' : locale);
   url.searchParams.set('projection_contract', 'career.detail.page.v1');
   const bundle = await readPublishedBundle(url).catch((error: unknown) => {
-    if (!(error instanceof Error) || error.message !== TIMEOUT) throw error;
+    // Retry this idempotent GET once on a transport reset, never on an HTTP or payload error.
+    const reset = typeof error === 'object' && error !== null && 'code' in error && error.code === 'ECONNRESET';
+    if (!reset && !(error instanceof Error && error.message === TIMEOUT)) throw error;
     return readPublishedBundle(url);
   });
   if (!bundle.career_page) throw new Error('CAREER_CONTRACT_PAGE_MISSING');
