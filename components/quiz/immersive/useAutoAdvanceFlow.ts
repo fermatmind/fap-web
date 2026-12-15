@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 
 type TransitionDirection = "forward" | "backward" | "none";
 export type LastSelectionContext = {
@@ -33,7 +33,8 @@ export function useAutoAdvanceFlow({
   const settleTimerRef = useRef<number | null>(null);
   const transitionLockRef = useRef(false);
 
-  useEffect(() => {
+  // A restored question can receive navigation before passive effects run.
+  useLayoutEffect(() => {
     indexRef.current = currentIndex;
   }, [currentIndex]);
 
