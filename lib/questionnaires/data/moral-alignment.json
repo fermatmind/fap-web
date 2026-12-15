@@ -36,7 +36,7 @@
     "itemBankVersion": "1.0.0",
     "scoringVersion": "1.0.0",
     "resultContentVersion": "1.0.0",
-    "itemBankSha256": "f92f2775f8432cc9fcf81abb16664c534bdaad94c3abb0ff31dc2647aa9902e6",
+    "itemBankSha256": "21d37e84c72c8d939d4c1e789472d2559bb3c1db27f5bd921483fbd5f825eae5",
     "resultContentSha256": "a96c2c24b9250ed16663f44ffb1418b5a5250b8586b8d9e725a534c02d514488",
     "psychometricValidationCompleted": false
   },
@@ -153,23 +153,23 @@
     {
       "id": "ALIGN_04",
       "prompt": {
-        "zh": "一项资源原本留给所有参与者，你有机会多拿一份而不易被发现。你更可能？",
-        "en": "A resource is meant for all participants. You could take an extra share without it being noticed easily. What would you be more likely to consider?"
+        "zh": "你和队友都要赶车。你可以先用唯一的快充，另一人就得在车站付费充电。你会怎么选？",
+        "en": "You and a teammate both have trains to catch. You have first use of the only fast charger. Whoever goes second will have to pay to charge at the station. What do you do?"
       },
       "options": [
         {
           "id": "A",
           "label": {
-            "zh": "先多拿一份满足自己，即使这可能让后来的人分不到。",
-            "en": "Take another share for myself, even if someone arriving later may go without."
+            "zh": "自己先充，省下这笔钱，队友到车站再付费充。",
+            "en": "Go first to save the fee, leaving my teammate to pay at the station."
           },
           "directionId": "evil"
         },
         {
           "id": "B",
           "label": {
-            "zh": "按原本的份额领取，把别人也需要的部分留在原处。",
-            "en": "Take the agreed share and leave what other participants may need."
+            "zh": "让队友先充，自己到车站付费。",
+            "en": "Let my teammate go first and pay the fee myself."
           },
           "directionId": "good"
         }
@@ -203,23 +203,23 @@
     {
       "id": "ALIGN_06",
       "prompt": {
-        "zh": "你的一次疏忽让同伴多花了时间，而对方还不知道原因。你更可能？",
-        "en": "An oversight of yours has cost a companion time, and they do not know why yet. What would you be more likely to consider?"
+        "zh": "你开车接朋友，临时改了行程，原本顺路的朋友要多走二十分钟。两条路线都来得及，你会怎么走？",
+        "en": "A change in your plans means the friend you’re driving with faces a 20-minute walk. Either route gets you there on time. Which do you take?"
       },
       "options": [
         {
           "id": "A",
           "label": {
-            "zh": "说明自己的疏忽，商量怎样补上应由自己承担的部分。",
-            "en": "Explain the oversight and discuss how to make good my part."
+            "zh": "多开二十分钟，送同伴到原定地点。",
+            "en": "Drive an extra 20 minutes to drop my friend at the original stop."
           },
           "directionId": "good"
         },
         {
           "id": "B",
           "label": {
-            "zh": "只要不会继续影响自己，就先不提原因，让对方处理眼前的麻烦。",
-            "en": "Leave the cause unmentioned if it will not affect me further and let them handle the inconvenience."
+            "zh": "走直达路线，留点时间休息，同伴走完最后一段。",
+            "en": "Take the direct route so I can rest, leaving my friend to walk the last stretch."
           },
           "directionId": "evil"
         }
@@ -303,23 +303,23 @@
     {
       "id": "ALIGN_10",
       "prompt": {
-        "zh": "合作出现小问题时，把责任推给一个没在场的人会让你轻松一些。你更可能？",
-        "en": "A small problem in a collaboration would be easier for you if responsibility fell on someone absent. What would you be more likely to consider?"
+        "zh": "你和搭档共同负责的展板要重做。你们都能修好，你有权决定谁留下半小时。你会怎么安排？",
+        "en": "A display you and a partner made needs redoing. Either of you can fix it. You get to decide who stays an extra half hour. What do you choose?"
       },
       "options": [
         {
           "id": "A",
           "label": {
-            "zh": "只说明已经核实的事实，不让对方替自己承担不属于他们的责任。",
-            "en": "State only what is established and avoid passing my responsibility to them."
+            "zh": "自己留下，让搭档按时去赴约。",
+            "en": "Stay so my partner can keep their plans."
           },
           "directionId": "good"
         },
         {
           "id": "B",
           "label": {
-            "zh": "如果没人追问，就接受对自己较有利的说法，即使那个人会因此被误解。",
-            "en": "Accept the more favourable account if nobody asks further, even if it misrepresents that person."
+            "zh": "让搭档留下，保住自己晚上的安排。",
+            "en": "Have my partner stay so I can keep my evening plans."
           },
           "directionId": "evil"
         }
@@ -353,23 +353,23 @@
     {
       "id": "ALIGN_12",
       "prompt": {
-        "zh": "你可以把一项原本由自己承担的麻烦转给不知情的同伴。你更可能？",
-        "en": "You could pass an inconvenience that belongs to you to an uninformed companion. What would you be more likely to consider?"
+        "zh": "你有一次优先排班权。你和同事都想周六晚上休息，但必须有一人值班。你会怎么排？",
+        "en": "You have first choice of shifts this week. You and a coworker both want Saturday evening off, but one of you has to work. How do you choose?"
       },
       "options": [
         {
           "id": "A",
           "label": {
-            "zh": "只要对方暂时没察觉，就先让他们承担，以减轻自己的负担。",
-            "en": "Let them carry it while they remain unaware, reducing the burden on me."
+            "zh": "自己休息，照原计划和家人聚餐，同事值晚班。",
+            "en": "Take the evening off for my family dinner and leave the shift to my coworker."
           },
           "directionId": "evil"
         },
         {
           "id": "B",
           "label": {
-            "zh": "先说明情况并征求同意；对方不愿意就由自己处理。",
-            "en": "Explain and seek agreement, handling it myself if they decline."
+            "zh": "自己值晚班，改天再聚，让同事保留原来的安排。",
+            "en": "Work the shift and reschedule dinner so my coworker can keep their plans."
           },
           "directionId": "good"
         }
@@ -453,23 +453,23 @@
     {
       "id": "ALIGN_16",
       "prompt": {
-        "zh": "你知道一个简单说明能帮助别人避免本可预防的损失，但说了会少一点自己的优势。你更可能？",
-        "en": "A simple explanation could help someone avoid a preventable loss, but giving it would reduce your advantage. What would you be more likely to consider?"
+        "zh": "你和搭档用完设备，离开前得有一人花十分钟复位。搭档接着还有别的安排，你的车也快到了。你会怎么选？",
+        "en": "You and a teammate have finished using a machine. One of you needs to spend ten minutes resetting it. Your teammate has plans and your bus is almost here. What do you do?"
       },
       "options": [
         {
           "id": "A",
           "label": {
-            "zh": "保留优势，不因对方可能吃亏而主动提供说明。",
-            "en": "Keep the advantage rather than volunteer an explanation because they might lose out."
+            "zh": "赶这班车，让搭档留下复位，晚十分钟出发。",
+            "en": "Catch this bus and leave the reset to my teammate, who will get away ten minutes later."
           },
           "directionId": "evil"
         },
         {
           "id": "B",
           "label": {
-            "zh": "说明会造成损失的关键事实，让对方不必在不知情中吃亏。",
-            "en": "Explain the important fact so they do not bear the loss unknowingly."
+            "zh": "自己留下复位，让搭档按时走，我等下一班。",
+            "en": "Reset the machine so my teammate can leave on time and take the next bus myself."
           },
           "directionId": "good"
         }
@@ -653,23 +653,23 @@
     {
       "id": "ALIGN_24",
       "prompt": {
-        "zh": "结束一项共同任务时，你能悄悄少做一部分，让别人不得不补上。你更可能？",
-        "en": "At the end of a shared task, you could quietly leave part of your contribution for others to cover. What would you be more likely to consider?"
+        "zh": "露营结束，清理场地还要半小时。你可以现在搭便车，也可以留下帮忙再自己买票回去。你会怎么选？",
+        "en": "Packing up camp will take another half hour. You can take a free ride now or stay to help and pay your own fare home. What do you choose?"
       },
       "options": [
         {
           "id": "A",
           "label": {
-            "zh": "如果没有人马上发现，就先离开，把剩余的工作留给其他人。",
-            "en": "Leave while it goes unnoticed and let others cover the remaining work."
+            "zh": "搭便车回去，省下车费，其余人多收拾一会儿。",
+            "en": "Save the fare by taking the ride, leaving the others with more work."
           },
           "directionId": "evil"
         },
         {
           "id": "B",
           "label": {
-            "zh": "把自己同意的部分完成，做不到就先说明并重新商量。",
-            "en": "Finish the part I agreed to, or explain and renegotiate if I cannot."
+            "zh": "留下分担清理，让大家早点走，自己买票回家。",
+            "en": "Pay my own fare and help pack up so everyone can leave sooner."
           },
           "directionId": "good"
         }

@@ -4,9 +4,9 @@ import type { Questionnaire } from "@/lib/questionnaires/types";
 import { countSamplePresentation } from "./comparison-samples";
 
 const vocabulary = {
-  en: { examples: ["Both axes in the middle", "Rules and helping", "Two boundary counts"], axes: ["Lawful–chaotic", "Good–evil"] },
-  zh: { examples: ["两轴都在中段", "倾向规则与助人", "两轴都在区间边界"], axes: ["守序—混乱", "善良—邪恶"] },
-  "zh-TW": { examples: ["兩軸都落在中段", "傾向遵守規則、幫助他人", "兩軸都落在區間邊界"], axes: ["守序—混亂", "善良—邪惡"] },
+  en: { examples: ["Both axes in the middle", "One boundary", "Two boundary counts"], axes: ["Lawful–chaotic", "Good–evil"] },
+  zh: { examples: ["两轴都在中段", "一条轴在分界线", "两轴都在区间边界"], axes: ["守序—混乱", "善良—邪恶"] },
+  "zh-TW": { examples: ["兩軸都落在中段", "一軸落在分界線", "兩軸都落在區間邊界"], axes: ["守序—混亂", "善良—邪惡"] },
 };
 
 export const alignmentPresentation = countSamplePresentation(24, 7, {
@@ -23,7 +23,7 @@ const pairs = [["lawful", "chaotic"], ["good", "evil"]] as const;
 export const alignmentSampleIds = ["middle", "rules-and-help", "boundary"] as const;
 
 export function alignmentAnswers(quiz: Questionnaire, sample: number) {
-  const targets = [[6, 6], [12, 12], [4, 8]][sample];
+  const targets = [[6, 6], [8, 10], [4, 8]][sample];
   const seen = [0, 0];
   return quiz.questions.map(question => {
     const pairIndex = pairs.findIndex(pair => question.options.some(option => option.directionId === pair[0]));
@@ -38,7 +38,7 @@ export function alignmentSamples(quiz: Questionnaire, locale: DisplayLocale, key
     const options = alignmentAnswers(quiz, sample);
     const result = scoreAlignmentQuestionnaire(quiz, Object.fromEntries(quiz.questions.map((question, index) => [question.id, options[index]])));
     if (result.status !== "complete") throw new Error(`Invalid alignment sample ${id}`);
-    return { id, title: text.examples[sample], axes: pairs.map(([first, second], i) => ({
+    return { id, title: text.examples[sample], cells: quiz.profiles.map(p => ({ id: p.id, label: p.title[key], matched: result.alignmentIds.includes(p.id) })), axes: pairs.map(([first, second], i) => ({
       id: first, title: text.axes[i], value: result.counts[first], maximum: 12,
       score: `${result.counts[first]} : ${result.counts[second]}`,
     })), guideSummary: result.alignmentIds.map(profileId => quiz.profiles.find(profile => profile.id === profileId)!.title[key]).join(locale === "en" ? " · " : "、") };

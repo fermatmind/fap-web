@@ -15,7 +15,7 @@
     "lib/questionnaires/data/four-axes-test.json": "68c8dfc77407f1b273b307bf5f572cefee98d2377cf3573e5ec55d1a9228d88a",
     "lib/questionnaires/result-content/four-axes-test.json": "77ef5a89692a79681cefa3bb37059ac9291368bf22e6440e483c0ef2a6b058e0",
     "components/questionnaires/FourAxesLandingEditorial.ts": "9942dce0bce0d631352c2d0574f01e68974993661d56247d81c1eac6cb074e0b",
-    "lib/questionnaires/data/moral-alignment.json": "c67f17313dc7686d09ed49154f16414b67afbf0d56f6ff78f063bebccde175ca",
+    "lib/questionnaires/data/moral-alignment.json": "b611f3ca71c198750f02727872a919a7436e4944eabbe1314bb93e8752042501",
     "lib/questionnaires/result-content/moral-alignment.json": "b68ac98f0a4ad35aba2254a0fcfeabbd0a9d7d371c8e91db5e43e741d30a60c3",
     "components/questionnaires/MoralAlignmentLandingEditorial.ts": "db4bd177d0cdc20adfbdad0d80d0914ba270793e15a559a3934053fb4e3ed11b",
     "lib/questionnaires/data/arabic-personality-compass.json": "1f292a0ddc3eccff1f4b9d405b81479670cbb013e37642bf507a74829f645757",
@@ -6352,16 +6352,16 @@
       "text": "先找已有的原則或修改程式，讓這次決定也能被一致解釋。"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/3/prompt": {
-      "sourceHash": "fbe4a31a267520fdb4a3dd84cc18212945de735435f49874f857658ea66237e0",
-      "text": "一項資源原本留給所有參與者，你有機會多拿一份而不易被發現。你更可能？"
+      "sourceHash": "71a65a8b100ca074cdf0d10c49ffd0ba666072d5e9574263c49437da440f5a39",
+      "text": "你和隊友都要趕車。你可以先用唯一的快充，另一人就得在車站付費充電。你會怎麼選？"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/3/options/0/label": {
-      "sourceHash": "02af8ef272761e5b473fb773a7b6b5701c32572869c4fda6fa5d0a5b0988764c",
-      "text": "先多拿一份滿足自己，即使這可能讓後來的人分不到。"
+      "sourceHash": "f179fb6ba525742d308276206d3a5d22e149029ca4ce1b06ac00cb6c77ac817b",
+      "text": "自己先充，省下這筆錢，隊友到車站再付費充。"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/3/options/1/label": {
-      "sourceHash": "3d1fa871c90392ddd3d00bdb85a2716e4a22a6727d371fbad36861bf3b3c1ae9",
-      "text": "按原本的份額領取，把別人也需要的部分留在原處。"
+      "sourceHash": "0c007af17fd4b0de7693b0173d953746499737f5a3336a5de13bb00aa2f230ca",
+      "text": "讓隊友先充，自己到車站付費。"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/4/prompt": {
       "sourceHash": "fc3cfbe81ed7eaf06b4cb601c0e2863cca33d511c5754706d0abfeb5e7e7f715",
@@ -6376,16 +6376,16 @@
       "text": "以自己此刻的判斷處理，認為結果合適比照原方式更重要。"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/5/prompt": {
-      "sourceHash": "383ae017d9951e6e8ef5413d2fb63e4b6eadcfd81f59891b2edf610d61e67748",
-      "text": "你的一次疏忽讓同伴多花了時間，而對方還不知道原因。你更可能？"
+      "sourceHash": "c21e9453d1eeabbe135facee3323456a4d4c536c78430685aa4a31d30ecc8ba4",
+      "text": "你開車接朋友，臨時改了行程，原本順路的朋友得多走二十分鐘。兩條路線都來得及，你會怎麼走？"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/5/options/0/label": {
-      "sourceHash": "28598a5b28c5e1fc369e49302c2f8df864726ad0af8baa99c09a7c22d22539a6",
-      "text": "說明自己的疏忽，商量怎樣補上應由自己承擔的部分。"
+      "sourceHash": "e55b5de9fda7b6570889495f7fd69d40cf77e65fe34d6092e5cee0fdcd985ee3",
+      "text": "多開二十分鐘，送朋友到原定地點。"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/5/options/1/label": {
-      "sourceHash": "b993b5c05388ab6dc50c76731af2f0e51459ffbb230d8e99a19510a38bf27a27",
-      "text": "只要不會繼續影響自己，就先不提原因，讓對方處理眼前的麻煩。"
+      "sourceHash": "8230b603130213f0b4b8e414b5e485df5a99b3670043da43de18b6f22ff98abc",
+      "text": "直接開過去，留點時間休息，朋友走完最後一段。"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/6/prompt": {
       "sourceHash": "ecbdc2311212c4f3b4c93e6b20b7b19cfdb518f6640c7dfada49eb17ab4dd56d",
@@ -6424,16 +6424,16 @@
       "text": "按自己的想法作例外處理，不把之前同意過視作最後決定。"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/9/prompt": {
-      "sourceHash": "9d7ef40968183a84d1d604c53e79686fb775c5b6a903907fdc9718db43661a23",
-      "text": "合作出現小問題時，把責任推給一個沒在場的人會讓你輕鬆一些。你更可能？"
+      "sourceHash": "b007ed2cf92fdccafd9762b64e5bfbd8c4a355a776e881a7cde3a0324ff91058",
+      "text": "你和搭檔共同負責的展板要重做。你們都能修好，由你決定誰多留半小時。你會怎麼安排？"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/9/options/0/label": {
-      "sourceHash": "130b01ce473acb43f627fdd547fb2379ff24230e4a2cc4b078c35093072e55d5",
-      "text": "只說明已經核實的事實，不讓對方替自己承擔不屬於他們的責任。"
+      "sourceHash": "0a8f2785176894ec9f8a0f35303315f2c679f6601005e15dd99184441d25a0b7",
+      "text": "自己留下，讓搭檔準時赴約。"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/9/options/1/label": {
-      "sourceHash": "2b00d8ef3e28923a8b3b3803761cac8fee7b099660e983f977266be37a99b7bd",
-      "text": "如果沒人追問，就接受對自己較有利的說法，即使那個人會因此被誤解。"
+      "sourceHash": "cf420883c82497c688b604b68875e40ec7ce045a560de00639dfc2a0faf9ce7c",
+      "text": "請搭檔留下，保住自己晚上的安排。"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/10/prompt": {
       "sourceHash": "861ddf5b9c8b480a683f741603c97897003a5900915948113abd67bee0cbc802",
@@ -6448,16 +6448,16 @@
       "text": "儘量用同一條事先認可的原則處理，例外也說明依據。"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/11/prompt": {
-      "sourceHash": "f81b072f539579fbdadd5705ef91d2b195986bae5a3bae6e20ba57dedeafc084",
-      "text": "你可以把一項原本由自己承擔的麻煩轉給不知情的同伴。你更可能？"
+      "sourceHash": "efc66e4597c0015702c98d4b99d8a46f065beb370c419b31ad1be80035f72580",
+      "text": "你有一次優先排班權。你和同事都想週六晚上休息，但必須有一人值班。你會怎麼排？"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/11/options/0/label": {
-      "sourceHash": "e33dc74a1a1771abd8b544358c6fef29688821d9b2375de70d5e930bb4b9a871",
-      "text": "只要對方暫時沒察覺，就先讓他們承擔，以減輕自己的負擔。"
+      "sourceHash": "ef62c13ca36c228262a8a495bdc9eea5d6479e641e0b5f2117c61b6d10e3601f",
+      "text": "自己休假，照原定計畫和家人聚餐，同事上晚班。"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/11/options/1/label": {
-      "sourceHash": "6e93c7c69f6b3159d64bafe5a047a414b4177909a25874f0aa145465c7ef3fc8",
-      "text": "先說明情況並徵求同意；對方不願意就由自己處理。"
+      "sourceHash": "2944e1276bd5e3e511e753f7deaff818cb861d22ce4bb736ebccff5e55025271",
+      "text": "自己上晚班，改天再聚，讓同事保留原來的安排。"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/12/prompt": {
       "sourceHash": "b658a2c03bbb81e5b98746a3a517f30f271b9f8725df497eace753fe1a9f49b5",
@@ -6496,16 +6496,16 @@
       "text": "先明確一套共同認可的做法，之後的調整也有可溝通的依據。"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/15/prompt": {
-      "sourceHash": "5a95ab904edc40482b9a633ae5f7aa0b03a95e61f749570e0111c7b4b15b108c",
-      "text": "你知道一個簡單說明能幫助別人避免本可預防的損失，但說了會少一點自己的優勢。你更可能？"
+      "sourceHash": "d42f052bce7ff750ca874cc29604debdc750a288337b732f0ac630faf8b49b43",
+      "text": "你和搭檔用完設備，離開前得有一人花十分鐘把設定還原。搭檔等一下還有事，你的車也快到了。你會怎麼選？"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/15/options/0/label": {
-      "sourceHash": "8144201b3e1f3e40b95ff90f5742497a72cea78a06d7e54e713785216bbd1c9f",
-      "text": "保留優勢，不因對方可能吃虧而主動提供說明。"
+      "sourceHash": "d721491eac2aee81a675053c1fcd0c2fdaef3e303d35704284c65ba26f1d31f8",
+      "text": "趕上這班車，由搭檔留下來還原設定，晚十分鐘出發。"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/15/options/1/label": {
-      "sourceHash": "ba587e135b71a39c88d677490548bd6cbaed9afba1c02926a948fd0a1013d546",
-      "text": "說明會造成損失的關鍵事實，讓對方不必在不知情中吃虧。"
+      "sourceHash": "9056b49a2246cd793c55fbdf5a0f31682762a1a497d5a56f80a6dac9ba0fa122",
+      "text": "我留下來還原設定，讓搭檔準時走，我搭下一班車。"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/16/prompt": {
       "sourceHash": "e041151e6711b69a0746f468d560ed36c539cfba85eb6f6d90e6f30976bd5295",
@@ -6592,16 +6592,16 @@
       "text": "它怎樣符合自己認可的一貫原則，或為什麼需要明確修訂原則。"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/23/prompt": {
-      "sourceHash": "bdb1faf30b0405616a02596cb3bffe88fc07cce7b3aae2788f23bb3d2b9a1b4c",
-      "text": "結束一項共同任務時，你能悄悄少做一部分，讓別人不得不補上。你更可能？"
+      "sourceHash": "0e17e7f9f22a0cc3816175585f8926e71a18758ddcd4292c797a204906742342",
+      "text": "露營結束，整理場地還要半小時。你可以現在搭便車，也可以留下幫忙再自己買票回去。你會怎麼選？"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/23/options/0/label": {
-      "sourceHash": "3bee9f06b1783e845b02d302a25357a528a14ec84edc63dce83757d0d55181bf",
-      "text": "如果沒有人馬上發現，就先離開，把剩餘的工作留給其他人。"
+      "sourceHash": "56058f10a184302c6cbb22354cc134227bd0c9e7f3a1def68ea9a8d4c304b641",
+      "text": "搭便車回去，省下車資，其他人多整理一會兒。"
     },
     "lib/questionnaires/data/moral-alignment.json/questions/23/options/1/label": {
-      "sourceHash": "5915c93e01e5542dac2c93d41f4b92af9b9112b864739d810524aea9f27e1cf6",
-      "text": "把自己同意的部分完成，做不到就先說明並重新商量。"
+      "sourceHash": "3048406db5d0a0d51a032dd60382c60475bf168ef3c9ee3d1ceae4d66b4ebb0d",
+      "text": "留下分擔整理，讓大家早點走，自己買票回家。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/0/title": {
       "sourceHash": "51add30b35614011bc9cae167bdb1be6e96eac954638324ab03a67e0477841b1",

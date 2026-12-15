@@ -129,3 +129,21 @@
   .main[data-stable-take="quiz"] .engine :global([data-stage="answer"]) > h2 { margin-block: 10px; min-height: 64px; font-size: clamp(20px, 5.5vw, 24px); }
   .main[data-stable-take="quiz"] .progress { margin-block: 8px; }
 }
+
+.main:has([data-stage="answer"][data-questionnaire-slug="spirit-animal"]) { --play-ink:#14594f; --play-tint:#e2f6ef; }
+.main:has([data-stage="answer"][data-questionnaire-slug="aura-color"]) { --play-ink:#753a77; --play-tint:#f8e9fa; }
+.main:has([data-stage="answer"][data-questionnaire-slug="moral-alignment"]) { --play-ink:#23476b; --play-tint:#e6effb; }
+.main:has([data-stage="answer"]:is([data-questionnaire-slug="spirit-animal"], [data-questionnaire-slug="aura-color"], [data-questionnaire-slug="moral-alignment"])) {
+  background:linear-gradient(160deg,var(--play-tint),#fafafa 75%);
+  padding-block:clamp(12px,3vw,32px);
+  & .surface {border-top:5px solid var(--play-ink);box-shadow:0 16px 42px #17243b10}
+  & .engine [data-stage="answer"] > h2 {min-height:0;margin-block:20px;font-size:clamp(20px,2.2vw,30px);color:var(--play-ink);letter-spacing:-.015em}
+  & .engine progress::-webkit-progress-value {background:var(--play-ink)}
+  & .engine progress::-moz-progress-bar {background:var(--play-ink)}
+  & .options > label {background:white;border:1.5px solid #cdd4dd;border-radius:14px;padding:14px 46px 14px 14px;min-height:62px;line-height:1.55}
+  & .optionCode {background:var(--play-tint);color:var(--play-ink);border-radius:50%;text-align:center;line-height:22px;min-width:22px;font-weight:700}
+  & .options > label:has(input:checked) {border-color:var(--play-ink);background:var(--play-tint);box-shadow:inset 0 0 0 1px var(--play-ink)}
+  & .options > label:has(input:checked) .optionCode, & .actions button:last-child {background:var(--play-ink);color:white}
+  & .actions {margin-top:18px}
+  @media(hover:hover) { & .options > label:hover {border-color:var(--play-ink)} }
+}

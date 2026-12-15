@@ -592,7 +592,13 @@ export function PortfolioFlagshipLanding({ quiz, locale }: { quiz: Questionnaire
       const profile = profiles.find(item => item.id === id);
       if (!profile?.image) throw new Error(`Missing sample visual ${id} for ${quiz.slug}`);
       const range = quiz.slug === "aura-color" && locale === "en" ? profile.range.split(":")[0] : profile.range;
-      return { ...profile, range, image: profile.image };
+      const other = quiz.slug === "spirit-animal" && id === "wolf" ? "owl"
+        : quiz.slug === "aura-color" && id === "red" ? "violet" : undefined;
+      const image = other && profiles.find(item => item.id === other)?.image;
+      const caption = other === "owl"
+        ? { en: "Wolf and Owl share the lead with 4 picks each.", zh: "狼和猫头鹰各 4 票，并列第一。", "zh-TW": "狼和貓頭鷹各 4 票，並列第一。" }
+        : { en: "Red and violet tie for first at 5 picks each.", zh: "红色和紫色各 5 票，并列第一。", "zh-TW": "紅色和紫色各 5 票，並列第一。" };
+      return { ...profile, range, image: profile.image, tie: image ? { ...image, caption: caption[locale] } : undefined };
     })} />
     : config.slot === "B" && "paired" in config && config.paired === "love-type" ? <PortfolioAxisBarSamples label={text.sample} legend={config.presentation[locale].legend}
       samples={loveTypeSamples.map(({ id, answers, labels }) => {

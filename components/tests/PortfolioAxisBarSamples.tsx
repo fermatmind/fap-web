@@ -4,6 +4,7 @@ import styles from "./portfolio-landing-preview.module.css";
 export type AxisSample = {
   id: string;
   title: string;
+  cells?: readonly { id: string; label: string; matched: boolean }[];
   guideSummary?: string;
   axes: readonly { id: string; title: string; value: number; maximum: number; score: string }[];
 };
@@ -16,6 +17,9 @@ export function PortfolioAxisBarSamples({ label, legend, samples }: {
   return <ExploreLandingSamples label={label} names={samples.map(sample => sample.title)} tone="night">
     {samples.map(sample => <figure key={sample.id} data-ent-chart data-ent-sample-id={sample.id} className={styles.pairedSample}>
       <figcaption data-ent-chart-legend>{legend}</figcaption>
+      {sample.cells && <div data-alignment-grid>
+        {sample.cells.map(cell => <span key={cell.id} data-matched={cell.matched}>{cell.label}</span>)}
+      </div>}
       <div className={styles.pairedGrid}>
         <div data-ent-chart-plot className={styles.pairedPlot} aria-hidden="true">
           {sample.axes.map(axis => <div className={styles.pairedPlotRow} key={axis.id}>

@@ -321,7 +321,7 @@ export function Speed({ l, tool }: { l: L; tool: 0 | 1 }) {
       c.ms +
       (values.length > 1 ? " (" + (delta > 0 ? "+" : "") + delta + ")" : ""),
     run: String(n),
-    lock: t("Score locked…", "成绩锁定中…", "成績鎖定中…"),
+    lock: t("Time’s up · extra taps won’t count", "时间到，再点也不计数", "時間到，繼續點也不計次"),
     done: (cps ? info.rate.toFixed(2) : r?.median) + " " + unit,
   };
   const median = t("Median", "中位数", "中位數"),
@@ -416,7 +416,7 @@ export function Speed({ l, tool }: { l: L; tool: 0 | 1 }) {
     return (j * 1000) / end;
   });
   return (
-    <section className={`${s.box} google-anno-skip`}>
+    <section className={`${s.box} google-anno-skip`} data-playing={done ? undefined : cps ? "cps" : "reaction"}>
       {cps ? (
         <div className={s.row}>
           {[1, 5, 10, 15, 30, 60].map((v) => (
@@ -453,6 +453,9 @@ export function Speed({ l, tool }: { l: L; tool: 0 | 1 }) {
           </div>
         ))}
       </div>
+      {!done && !cps && <div className={s.rounds} aria-hidden>
+        {[0,1,2,3,4].map(i => <span key={i} data-complete={i < values.length} />)}
+      </div>}
       <button
         className={s.pad}
         data-state={state}
@@ -484,9 +487,9 @@ export function Speed({ l, tool }: { l: L; tool: 0 | 1 }) {
               ? (cps ? seconds + c.s : median) + " · " + c.input[input]
               : cps
                 ? t(
-                    "One pointer at a time",
-                    "一次只用一个指针",
-                    "每次只用一個指標",
+                    "Use one finger or one mouse button",
+                    "请用一根手指或鼠标左键",
+                    "請用一根手指或滑鼠左鍵",
                   )
                 : practice
                   ? t("Practice", "热身", "暖身")
