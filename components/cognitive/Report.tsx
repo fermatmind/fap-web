@@ -129,10 +129,8 @@ export function CognitiveReport({
       nodes.forEach((node, n) => {
         if (node && node.getBoundingClientRect().top <= top) pos = n;
       });
-      if (
-        nodes.at(-1) &&
-        nodes.at(-1)!.getBoundingClientRect().bottom < window.innerHeight
-      )
+      const last = nodes[nodes.length - 1];
+      if (last && last.getBoundingClientRect().bottom < window.innerHeight)
         pos = nodes.length - 1;
       activate(visible[pos]);
     };
