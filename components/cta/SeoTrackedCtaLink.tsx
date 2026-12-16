@@ -1,5 +1,6 @@
 "use client";
 
+import { cleanEditorialLink, publicContentId, rememberSeoClick, withoutSeoContext } from "@/lib/tracking/seoEntry";
 import type { ComponentProps } from "react";
 import { useMemo, type MouseEventHandler } from "react";
 import Link from "next/link";
@@ -110,7 +111,7 @@ function GenericSeoTrackedCtaLink({
   );
   const riasecPath = publicRiasecLandingPath(href, locale);
   const resolvedHref = useMemo(
-    () => riasecPath ?? buildSeoCtaNavigationHref({
+    () => buildSeoCtaNavigationHref({
       locale,
       sourceRouteFamily,
       sourceSlug,
@@ -132,7 +133,6 @@ function GenericSeoTrackedCtaLink({
       ctaId,
       href,
       locale,
-      riasecPath,
       sourcePathWithAttribution,
       sourceRouteFamily,
       sourceSlug,
@@ -169,6 +169,7 @@ function GenericSeoTrackedCtaLink({
     scaleCode,
     attributionPayload: liveAttributionPayload,
   });
+  const clean = cleanEditorialLink(sourcePath, href);
   const handleClick: MouseEventHandler<HTMLAnchorElement> = (event) => {
     const safeSearchParams = new URLSearchParams();
     for (const [key, value] of Object.entries(attributionParams)) {
@@ -183,14 +184,15 @@ function GenericSeoTrackedCtaLink({
       referrer: typeof document !== "undefined" ? document.referrer : undefined,
     });
     onClick?.(event);
+    if (clean) rememberSeoClick(event.nativeEvent, event.currentTarget, resolvedHref);
   };
 
   return (
     <TrackedEntryCtaLink
       {...props}
-      href={resolvedHref}
+      href={riasecPath ?? (clean ? withoutSeoContext(href) : resolvedHref)}
       eventName={sourceRouteFamily === "article_detail" ? "article_to_test_click" : riasecPath ? "continue_exploration" : "start_attempt"}
-      eventProperties={eventProperties}
+      eventProperties={{ ...eventProperties, ...publicContentId(sourcePath, href, contentId) }}
       onClick={handleClick}
     />
   );

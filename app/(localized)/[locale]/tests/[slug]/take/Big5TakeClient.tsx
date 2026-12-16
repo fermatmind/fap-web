@@ -1,5 +1,6 @@
 "use client";
 
+import { seoEntryParams, finishSeoEntry, seoStartMeta } from "@/lib/tracking/seoEntry";
 import { retryLabel, takeMessage } from "@/lib/tests/takeMessages";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
@@ -93,7 +94,10 @@ export default function Big5TakeClient({
   const dict = getDictSync(displayLocale);
   const router = useRouter();
   const searchParams = useSearchParams();
-  const publicArticleStartMeta = useMemo(() => buildPublicArticleStartMeta(searchParams, locale), [searchParams, locale]);
+  const publicArticleStartMeta = useMemo(() => {
+    const params = seoEntryParams(pathname, new URLSearchParams(searchParams));
+    return { ...buildPublicArticleStartMeta(params, locale), ...seoStartMeta(pathname, params) };
+  }, [searchParams, locale, pathname]);
   useConstrainQuizUrlTokens({ pathname, router, searchParams });
   const forceNewAttemptRequested = searchParams.get("force_new_attempt") === "1";
   const anonId = useMemo(() => getOrCreateAnonId(), []);
@@ -659,6 +663,7 @@ export default function Big5TakeClient({
               return null;
             }
 
+            if (response.attempt_id) finishSeoEntry(pathname);
             setAttemptMeta({
               attemptId: response.attempt_id,
               resumeToken: response.resume_token ?? null,
@@ -755,6 +760,7 @@ export default function Big5TakeClient({
     ensureAttemptPromiseRef.current = pending;
     return pending;
   }, [
+    pathname,
     anonId,
     authBlockError,
     inCooldown,

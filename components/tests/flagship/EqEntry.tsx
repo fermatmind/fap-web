@@ -1,4 +1,5 @@
 "use client";
+import { seoEntryParams, finishSeoEntry, seoStartMeta } from "@/lib/tracking/seoEntry";
 import { useEffect, useState, useRef } from "react";
 import {
   buildTrackingAttributionPayload,
@@ -183,13 +184,15 @@ export function EqFirstAnswer({ cta, locale: display = "zh" }: { cta: FlagshipPr
           consent.version &&
           !started(draft(anonId))
         ) {
-          const params = new URLSearchParams(window.location.search);
+          const params = seoEntryParams(location.pathname, new URLSearchParams(location.search));
+          const source = seoStartMeta(location.pathname, params);
           const attribution = toAttemptAttributionPayload({
             ...readStoredTrackingAttributionPayload(),
             ...buildTrackingAttributionPayload(extractAttributionParamsFromSearchParams(params)),
           });
           const attempt = await startAttempt({
             ...attribution,
+            ...(source.landing_path ? { landing_path: source.landing_path, entrypoint: source.entrypoint } : {}),
             share_id: params.get("share_id")?.trim() || undefined,
             share_click_id: params.get("share_click_id")?.trim() || undefined,
             compare_invite_id: params.get("compare_invite_id")?.trim() || undefined,
@@ -198,8 +201,9 @@ export function EqFirstAnswer({ cta, locale: display = "zh" }: { cta: FlagshipPr
             anonId,
             locale,
             consent: { accepted: true, version: consent.version, locale },
-            meta: { test_slug: slug, entry_surface: "test_detail", target_action: "start_test" },
+            meta: { test_slug: slug, entry_surface: "test_detail", target_action: "start_test", ...source },
           });
+          if (attempt.attempt_id) finishSeoEntry(location.pathname);
           const store = draft(anonId);
           if (active.current && attempt.attempt_id && getOrCreateAnonId() === anonId && !started(store)) {
             store.setAttemptMeta(attempt.attempt_id, scaleCode, null);

@@ -1,5 +1,6 @@
 "use client";
 
+import { seoEntryParams, finishSeoEntry } from "@/lib/tracking/seoEntry";
 import { retryLabel, takeMessage } from "@/lib/tests/takeMessages";
 import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
@@ -234,7 +235,7 @@ function EnneagramTakeInner({
   const search = searchParams.toString();
   const attributionContext = useMemo(
     () => buildSeoAttemptStartAttributionFromSearchParams({
-      searchParams: new URLSearchParams(search),
+      searchParams: seoEntryParams(pathname, new URLSearchParams(search)),
       currentPath: `${pathname}${search ? `?${search}` : ""}`,
       storedAttribution: readStoredTrackingAttributionPayload(pathname),
       fallbackTestSlug: slug,
@@ -461,6 +462,7 @@ function EnneagramTakeInner({
         if (!isFlowActive(runId)) {
           return null;
         }
+        if (response.attempt_id) finishSeoEntry(pathname);
         setAttemptMeta(response.attempt_id, ENNEAGRAM_SCALE_CODE, testKpiMetadata.formCode ?? resolvedFormCode);
         trackEvent("start_attempt", buildTestKpiTrackingPayload(testKpiMetadata, {
           slug,
@@ -496,6 +498,7 @@ function EnneagramTakeInner({
     ensureAttemptPromiseRef.current = pending;
     return pending;
   }, [
+    pathname,
     anonId,
     attributionContext,
     authBlockError,

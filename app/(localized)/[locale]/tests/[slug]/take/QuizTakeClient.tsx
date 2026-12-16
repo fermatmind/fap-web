@@ -1,9 +1,9 @@
 "use client";
 
+import { seoEntryParams, finishSeoEntry, seoStartMeta, protectedTest } from "@/lib/tracking/seoEntry";
 import { retryLabel, takeMessage } from "@/lib/tests/takeMessages";
 import { useCallback, useEffect, useMemo, useRef, useState, type Dispatch, type SetStateAction } from "react";
 import Link from "next/link";
-import type { ReadonlyURLSearchParams } from "next/navigation";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import takeStyles from "@/components/quiz/AssessmentTake.module.css";
 import { QuizTakeHeaderV2, QuizTakeProgress } from "@/components/quiz/QuizTakeHeaderV2";
@@ -276,12 +276,14 @@ function estimatePayloadBytes(payload: unknown): number | null {
 }
 
 function readTakeFlowAttribution(
-  searchParams: Pick<ReadonlyURLSearchParams, "get">,
+  pathname: string,
+  searchParams: URLSearchParams,
   scaleCode: string
 ): {
   attribution: AttemptAttributionPayload;
   compareIntent: boolean;
   entryContext: {
+    sourceMeta: Record<string, string>;
     entrySurface?: string;
     sourcePageType?: string;
     targetAction?: string;
@@ -349,6 +351,7 @@ function readTakeFlowAttribution(
     },
     compareIntent,
     entryContext: {
+      sourceMeta: seoStartMeta(pathname, searchParams),
       ...(entrySurface ? { entrySurface } : {}),
       ...(sourcePageType ? { sourcePageType } : {}),
       ...(targetAction ? { targetAction } : {}),
@@ -462,7 +465,8 @@ function QuizTakeInner({
   const { attribution, compareIntent, entryContext, trackingAttribution } = useMemo(
     () => {
       const params = hollandInline ? new URLSearchParams(inlineContinueHref?.split("?")[1]) : searchParams;
-      return readTakeFlowAttribution(traditionalHollandEntryParams(pathname, params), scaleCode);
+      const resolved = seoEntryParams(pathname, new URLSearchParams(params));
+      return readTakeFlowAttribution(pathname, traditionalHollandEntryParams(pathname, resolved), scaleCode);
     },
     [hollandInline, inlineContinueHref, pathname, scaleCode, searchParams]
   );
@@ -791,6 +795,7 @@ function QuizTakeInner({
               bank_id: testKpiMetadata.formCode ?? undefined,
               source: "take_page",
               meta: {
+                ...entryContext.sourceMeta,
                 ...(entryContext.entrySurface ? { entry_surface: entryContext.entrySurface } : {}),
                 ...(entryContext.sourcePageType ? { source_page_type: entryContext.sourcePageType } : {}),
                 ...(entryContext.targetAction ? { target_action: entryContext.targetAction } : {}),
@@ -813,6 +818,7 @@ function QuizTakeInner({
             if (!active) return;
 
             activeAttemptId = startResponse.attempt_id;
+            if (activeAttemptId) finishSeoEntry(pathname);
             ownerDeliveryAttemptIdRef.current = activeAttemptId;
             setAttemptMeta(activeAttemptId, testKpiMetadata.scaleCode, testKpiMetadata.formCode ?? null);
             if (typeof startResponse.question_count === "number" && startResponse.question_count > 0) {
@@ -955,6 +961,8 @@ function QuizTakeInner({
       active = false;
     };
   }, [
+    entryContext.sourceMeta,
+    pathname,
     scaleCode,
     anonId,
     attemptId,
@@ -1016,6 +1024,7 @@ function QuizTakeInner({
               bank_id: testKpiMetadata.formCode ?? undefined,
               source: "take_page",
               meta: {
+                ...entryContext.sourceMeta,
                 ...(entryContext.entrySurface ? { entry_surface: entryContext.entrySurface } : {}),
                 ...(entryContext.sourcePageType ? { source_page_type: entryContext.sourcePageType } : {}),
                 ...(entryContext.targetAction ? { target_action: entryContext.targetAction } : {}),
@@ -1038,6 +1047,7 @@ function QuizTakeInner({
                 anonId,
                 locale: testKpiMetadata.apiLocale,
                 meta: {
+                  ...entryContext.sourceMeta,
                   ...(entryContext.entrySurface ? { entry_surface: entryContext.entrySurface } : {}),
                   ...(entryContext.sourcePageType ? { source_page_type: entryContext.sourcePageType } : {}),
                   ...(entryContext.targetAction ? { target_action: entryContext.targetAction } : {}),
@@ -1054,6 +1064,7 @@ function QuizTakeInner({
         if (!isFlowActive(runId)) {
           return null;
         }
+        if (response.attempt_id && !protectedTest(pathname)) finishSeoEntry(pathname);
         setAttemptMeta(response.attempt_id, testKpiMetadata.scaleCode, testKpiMetadata.formCode ?? null);
         setRetryAfterSeconds(null);
         trackEvent("attempt_start_performance", buildTestKpiTrackingPayload(testKpiMetadata, {
@@ -1092,6 +1103,8 @@ function QuizTakeInner({
     ensureAttemptPromiseRef.current = pending;
     return pending;
   }, [
+    entryContext.sourceMeta,
+    pathname,
     anonId,
     attribution,
     authBlockError,
@@ -1183,6 +1196,7 @@ function QuizTakeInner({
       slug,
       test_slug: entryContext.testSlug ?? slug,
       target_test_slug: entryContext.testSlug ?? slug,
+      ...entryContext.sourceMeta,
       ...(entryContext.entrySurface ? { entry_surface: entryContext.entrySurface } : {}),
       ...(entryContext.sourcePageType ? { source_page_type: entryContext.sourcePageType } : {}),
       ...(entryContext.targetAction ? { target_action: entryContext.targetAction } : {}),
@@ -1216,7 +1230,7 @@ function QuizTakeInner({
     }
 
     trackEvent("start_attempt", eventPayload);
-  }, [attemptId, entryContext.entrySurface, entryContext.landingPath, entryContext.sourcePageType, entryContext.targetAction, entryContext.testSlug, hollandInline, isRiasecScale, locale, normalizedScaleCode, slug, testKpiMetadata, trackingAttribution]);
+  }, [entryContext.sourceMeta, attemptId, entryContext.entrySurface, entryContext.landingPath, entryContext.sourcePageType, entryContext.targetAction, entryContext.testSlug, hollandInline, isRiasecScale, locale, normalizedScaleCode, slug, testKpiMetadata, trackingAttribution]);
 
   useEffect(() => {
     const takeFlow = takeFlowRef.current;
@@ -1416,6 +1430,7 @@ function QuizTakeInner({
       slug,
       test_slug: entryContext.testSlug ?? slug,
       target_test_slug: entryContext.testSlug ?? slug,
+      ...entryContext.sourceMeta,
       ...(entryContext.entrySurface ? { entry_surface: entryContext.entrySurface } : {}),
       ...(entryContext.sourcePageType ? { source_page_type: entryContext.sourcePageType } : {}),
       ...(entryContext.targetAction ? { target_action: entryContext.targetAction } : {}),
@@ -1447,7 +1462,7 @@ function QuizTakeInner({
       trackEvent("submit_attempt", eventPayload);
     }
     return resultAttemptId;
-  }, [anonId, attribution, entryContext.entrySurface, entryContext.landingPath, entryContext.sourcePageType, entryContext.targetAction, entryContext.testSlug, isFlowActive, iqElapsedMs, isIqScale, isMixed52Iq, isRiasecScale, locale, normalizedScaleCode, questions, runWithAuthRetry, slug, startedAt, testKpiMetadata, trackingAttribution]);
+  }, [entryContext.sourceMeta, anonId, attribution, entryContext.entrySurface, entryContext.landingPath, entryContext.sourcePageType, entryContext.targetAction, entryContext.testSlug, isFlowActive, iqElapsedMs, isIqScale, isMixed52Iq, isRiasecScale, locale, normalizedScaleCode, questions, runWithAuthRetry, slug, startedAt, testKpiMetadata, trackingAttribution]);
 
   const handleSubmit = async (pendingSelection?: LastSelectionContext, runId?: number): Promise<string | null> => {
     if (submitInFlightRef.current || staleDraftError) {
