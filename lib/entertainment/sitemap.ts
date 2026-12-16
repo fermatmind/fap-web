@@ -1,3 +1,4 @@
+import { ALL_AI_SUITE_SLUGS, buildToolPath } from "@/lib/ai-suite/registry/tools";
 import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { traditionalSearchEquivalent } from "@/lib/seo/traditionalSearchMetadata";
 import { TRADITIONAL_PUBLIC_PATHS } from "@/lib/i18n/traditionalRoutes";
@@ -7,6 +8,12 @@ import type { PublicSitemapEntry } from "@/lib/seo/publicSitemap";
 
 export function appendFunSitemapEntries(entries: PublicSitemapEntry[]): PublicSitemapEntry[] {
   const result = new Map(entries.map(entry => [entry.loc, entry]));
+  for (const locale of ["en","zh","zh-TW"] as const) {
+    for (const slug of ALL_AI_SUITE_SLUGS) {
+      const loc = CANONICAL_SITE_URL + buildToolPath(locale, slug);
+      result.set(loc, { loc });
+    }
+  }
   for (const { path, lastmod } of entertainmentSearchEntries()) {
     for (const locale of ["en", "zh"]) {
       if (isExcludedResult(`/${locale}${path}`)) continue;

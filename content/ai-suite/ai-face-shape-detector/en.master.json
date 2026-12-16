@@ -1,0 +1,96 @@
+{
+  "slug": "ai-face-shape-detector",
+  "locale": "en",
+  "seo": {
+    "title": "AI Face Shape Detector – Find Your Face Shape From a Photo | FermatMind",
+    "description": "Find your closest face shapes using forehead, cheek, jaw and length measurements. Compare six outlines and try haircut and glasses ideas. No upload.",
+    "keywords": [
+      "ai face shape detector",
+      "face shape analyzer",
+      "what is my face shape",
+      "glasses for face shape"
+    ]
+  },
+  "hero": {
+    "eyebrow": "FermatMind AI Vision Lab · Contour Geometry",
+    "h1": "Free AI face shape detector",
+    "subtitle": "Compare two possible face shapes and explore frame styles that complement your contours.",
+    "primaryCta": "Choose a photo",
+    "secondaryCta": "Try a sample",
+    "privacyShort": "Runs 100% in your current browser memory. Zero photo upload or storage.",
+    "inputRequirements": [
+      "Pull hair back from cheeks and jaw so contour edges are visible",
+      "Look straight ahead with camera near eye level",
+      "Avoid wide-angle close-up distortion (hold phone at arm's length)"
+    ]
+  },
+  "samplePreview": {
+    "heading": "What Your Face Shape Breakdown Includes",
+    "caption": "Example contour readout (actual classification is computed live from your photo):",
+    "highlights": [
+      {
+        "label": "Primary & Secondary Match",
+        "value": "Oval (88) · Soft Heart tendency (76)"
+      },
+      {
+        "label": "Measured Ratios",
+        "value": "Length/Cheek 1.36 · Jaw/Cheek 0.78"
+      },
+      {
+        "label": "Boundary Clarity",
+        "value": "Highlights blended shapes when margin ≤ 8"
+      },
+      {
+        "label": "Styling Matrix",
+        "value": "Hairstyles, eyewear frames, necklines & earrings"
+      }
+    ]
+  },
+  "methodology": {
+    "heading": "How Face Shape Classification Works",
+    "summary": "Using MediaPipe's 478-point contour landmarks, we measure normalized forehead width, bizygomatic cheekbone width, bigonial jaw width, face length, and jaw taper angle, then score geometric match degrees across Oval, Heart, Square, Round, Oblong, and Diamond profiles.",
+    "steps": [
+      {
+        "title": "1. Four Contour Lines",
+        "detail": "Draws forehead, cheekbone, jaw, and vertical length reference lines directly over your portrait."
+      },
+      {
+        "title": "2. Blended Trait Transparency",
+        "detail": "Many real faces sit near a boundary between two shapes; we show both primary and secondary traits plus a boundary-closeness alert."
+      },
+      {
+        "title": "3. Actionable Styling Map",
+        "detail": "Translates your contour geometry into balanced hairstyles, eyeglass frames, necklines, and earrings."
+      }
+    ],
+    "limitationsHeading": "Method Boundaries & Disclaimers",
+    "limitations": [
+      "Match degrees (0–100) reflect geometric rule closeness, not calibrated statistical probabilities.",
+      "Hair covering the temples or jawline, beards, or downward camera angles can shift width ratios.",
+      "Never runs attractiveness scoring or age estimation unless you explicitly switch to those tabs."
+    ]
+  },
+  "faqHeading": "Frequently Asked Questions",
+  "faqs": [
+    {
+      "id": "faq-shapes",
+      "q": "Which face shapes does the detector cover?",
+      "a": "It evaluates all six standard styling shapes: Oval, Heart, Square, Round, Oblong, and Diamond, and displays your top primary and secondary match degrees."
+    },
+    {
+      "id": "faq-blend",
+      "q": "What if I am between two face shapes?",
+      "a": "That is very common. When the gap between your top two match degrees is 8 points or less, we flag a close boundary so you can borrow styling tips from both."
+    },
+    {
+      "id": "faq-no-score",
+      "q": "Will this page secretly calculate an attractiveness score?",
+      "a": "Never. Entering via Face Shape Detector calculates only contour geometry. Other modules stay dormant unless you explicitly click them."
+    }
+  ],
+  "relatedHeading": "Explore Other AI Tools",
+  "relatedNote": "Opening another tool page loads a separate URL and requires selecting your photo again.",
+  "toolSpecific": {
+    "entryTab": "face-shape"
+  }
+}

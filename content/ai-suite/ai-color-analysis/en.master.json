@@ -1,0 +1,96 @@
+{
+  "slug": "ai-color-analysis",
+  "locale": "en",
+  "seo": {
+    "title": "Free AI Color Analysis From a Photo – 12 Seasons | FermatMind",
+    "description": "Try a selfie in natural light. Compare 12 seasonal palettes, adjust your samples and save swatches. Your photo stays on your device.",
+    "keywords": [
+      "ai color analysis",
+      "seasonal color analysis",
+      "personal color test",
+      "12 season color palette"
+    ]
+  },
+  "hero": {
+    "eyebrow": "FermatMind AI Vision Lab · LAB / HSV Color Studio",
+    "h1": "Free AI color analysis from a photo",
+    "subtitle": "Try different colors beside your face in natural light. Save a personal palette to take shopping.",
+    "primaryCta": "Choose a photo",
+    "secondaryCta": "Try a sample",
+    "privacyShort": "Color sampling runs locally in your browser. Zero photo upload; never runs attractiveness scoring.",
+    "inputRequirements": [
+      "Stand facing indirect natural window daylight (avoid warm lamps)",
+      "Minimal or neutral makeup and untinted camera filters",
+      "Include visible cheek area, eyes, and natural hair if possible"
+    ]
+  },
+  "samplePreview": {
+    "heading": "What Your Personal Color Studio Provides",
+    "caption": "Example seasonal readout (live sampling adapts immediately to your photo & manual picks):",
+    "highlights": [
+      {
+        "label": "3 Separated Axes",
+        "value": "Undertone (Warm/Cool) · Value (Light/Deep) · Chroma (Clear/Muted)"
+      },
+      {
+        "label": "Lighting Calibration",
+        "value": "Ambient cast check + instant Before/After white balance"
+      },
+      {
+        "label": "4-Season + 12-Season Draping",
+        "value": "Primary family + 2 adjacent candidates for live comparison"
+      },
+      {
+        "label": "Downloadable Palette",
+        "value": "Primary, neutral, accent & caution swatches on your card"
+      }
+    ]
+  },
+  "methodology": {
+    "heading": "How Our Browser Color Calibration Works",
+    "summary": "We sample both cheeks using outlier trimming to ignore shiny specular highlights, inspect background pixels for ambient color cast, convert swatches into CIE LAB and HSV space, and separate Undertone, Value, and Chroma before proposing a 4-season family and adjacent 12-season drapes.",
+    "steps": [
+      {
+        "title": "1. Multi-Point Cheek Sampling",
+        "detail": "Trims the brightest 20% highlights and darkest 15% shadows to read truer mid-tone skin color."
+      },
+      {
+        "title": "2. Ambient Cast & Manual Eyedropper",
+        "detail": "Toggle white-balance correction on/off and click directly on skin, iris, or hair to override any auto point (especially helpful for dyed or tied-back hair)."
+      },
+      {
+        "title": "3. Candidate Draping Over Hard Labels",
+        "detail": "Compare your recommended 12-season palette against two adjacent candidates right beside your portrait."
+      }
+    ],
+    "limitationsHeading": "Method Boundaries & Disclaimers",
+    "limitations": [
+      "Indoor tungsten bulbs, colored walls, or auto-HDR phone processing can shift digital skin undertone — when lighting confidence is low, we prompt a daylight retest.",
+      "Facial landmarks cannot guarantee hair location; hair sampling starts heuristically above the forehead and supports one-tap manual selection.",
+      "Entering via Personal Color never computes attractiveness scores or visual age."
+    ]
+  },
+  "faqHeading": "Frequently Asked Questions",
+  "faqs": [
+    {
+      "id": "faq-lighting",
+      "q": "Why does lighting matter so much in AI color analysis?",
+      "a": "Warm yellow indoor lamps add yellow to skin pixels, making cool undertones look warm. Our studio detects ambient cast, lets you toggle white-balance correction, and warns when daylight retesting is recommended."
+    },
+    {
+      "id": "faq-hair",
+      "q": "What if my hair is dyed, covered, or cropped out?",
+      "a": "Face landmarks cannot reliably locate hair. Tap the Hair eyedropper button to pick your natural hair area manually, or test adjacent seasonal drapes visually."
+    },
+    {
+      "id": "faq-privacy",
+      "q": "Are my swatches or portrait saved anywhere?",
+      "a": "No. Everything stays in page memory and is cleared immediately when you reset or close the tab."
+    }
+  ],
+  "relatedHeading": "Explore Other AI Tools",
+  "relatedNote": "Opening another tool page loads a separate URL and requires selecting your photo again.",
+  "toolSpecific": {
+    "entryTab": "color"
+  }
+}

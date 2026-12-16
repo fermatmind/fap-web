@@ -1,3 +1,4 @@
+import { isVisionToolSlug } from "../ai-suite/registry/tools";
 import { roundGuide } from "@/lib/entertainment/roundGuides";
 import quickTools from "@/lib/entertainment/quickTools.json";
 import { entertainmentReaderPath } from "./playRoutes.mjs";
@@ -35,6 +36,7 @@ export function isMissingFunRoute(publicPath: string): boolean {
   if (/^\/(?:en|zh)\/tests\/explore(?:\/|$)/.test(pathname)) {
     const match = pathname.match(/^\/(?:en|zh)\/tests\/explore\/([a-z0-9]+(?:-[a-z0-9]+)*)(?:\/results\/([a-z0-9]+(?:-[a-z0-9]+)*))?\/?$/);
     if (!match) return true;
+    if (isVisionToolSlug(match[1])) return Boolean(match[2]);
     if (match[1] === gta6Slug) return Boolean(match[2] && !gta6Profile(match[2]));
     const profiles = questionnaireIds.get(`explore/${match[1]}`);
     return !profiles || Boolean(match[2] && !profiles.includes(match[2]));

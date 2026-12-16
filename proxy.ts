@@ -208,7 +208,7 @@ function resolveTestDetailBoundary(pathname: string): {
   try {
     const requestedSlug = decodeURIComponent(match[2] ?? "").trim().toLowerCase();
     const entryPath = `/tests/${requestedSlug}`;
-    const canonicalSlug = entryPath === CAREER_ASSESSMENT_LANDING_PATH || entryPath === DISC_LANDING_PATH
+    const canonicalSlug = entryPath === CAREER_ASSESSMENT_LANDING_PATH || entryPath === DISC_LANDING_PATH || entryPath === "/tests/will-ai-replace-my-job"
       ? requestedSlug
       : isKnownTestSlug(requestedSlug) ? resolveCanonicalSlug(requestedSlug) : null;
     return {

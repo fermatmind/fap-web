@@ -1,0 +1,96 @@
+{
+  "slug": "ai-age-guesser",
+  "locale": "zh",
+  "seo": {
+    "title": "AI 猜年龄测试｜照片里的我看起来几岁？｜费马测试",
+    "description": "这张照片里的你看起来几岁？选一张单人照，浏览器会在本机给出视觉年龄区间。可以先让朋友猜，再揭晓答案。真实年龄可选填，不填也能免费查看区间和保存结果卡。",
+    "keywords": [
+      "AI 猜年龄",
+      "测视觉年龄",
+      "我看起来几岁",
+      "AI 年龄测试"
+    ]
+  },
+  "hero": {
+    "eyebrow": "费马测试 · 视觉年龄",
+    "h1": "免费 AI 猜年龄测试",
+    "subtitle": "看一张照片给人的年龄印象。还可以藏起结果，让朋友先猜，再揭晓你的视觉年龄区间。",
+    "primaryCta": "选择照片",
+    "secondaryCta": "用示例体验",
+    "privacyShort": "照片与可选实际年龄仅存于当前浏览器内存，零上传，绝不用于年龄验证。",
+    "inputRequirements": [
+      "光线均匀自然的正面清晰人像",
+      "尽量避免重度美颜滤镜或强逆光阴影",
+      "画面中仅包含单人正面人脸"
+    ]
+  },
+  "samplePreview": {
+    "heading": "视觉年龄报告包含哪些内容",
+    "caption": "示例输出结构（实际结果由本地 ONNX WebAssembly 实时推理生成）：",
+    "highlights": [
+      {
+        "label": "视觉年龄区间",
+        "value": "25–32 岁（未校准娱乐区间）"
+      },
+      {
+        "label": "中心估值与差值",
+        "value": "28 岁 · 实际年龄选填，仅本地比对"
+      },
+      {
+        "label": "严格纯年龄模型",
+        "value": "ONNX Model Zoo GoogLeNet（Apache-2.0，无性别输出）"
+      },
+      {
+        "label": "按需延迟加载",
+        "value": "仅在你主动发起估龄时才下载年龄模型权重"
+      }
+    ]
+  },
+  "methodology": {
+    "heading": "本地视觉年龄估算原理",
+    "summary": "先由 MediaPipe 定位人脸裁剪区域，再按需在 Web Worker 中加载 Apache-2.0 许可的 ONNX Model Zoo 纯年龄 GoogLeNet 模型（age_googlenet.onnx），通过 ONNX Runtime WebAssembly 输出 8 个 Adience 年龄档位分布。",
+    "steps": [
+      {
+        "title": "1. 本地人脸裁剪",
+        "detail": "按人脸框在内存中裁剪并缩放为 224×224 BGR 张量，全程不离机。"
+      },
+      {
+        "title": "2. 严格纯年龄推理",
+        "detail": "仅加载独立的纯年龄网络，输出 8 个年龄区间分布，不含任何性别分类分支。"
+      },
+      {
+        "title": "3. 可选本地年龄对比",
+        "detail": "你可自行选填实际年龄查看视觉差值，刷新或清除后即销毁。"
+      }
+    ],
+    "limitationsHeading": "适用边界与说明",
+    "limitations": [
+      "输出的视觉年龄区间未经统计学置信度校准，不可称为统计置信区间。",
+      "严禁用于年龄验证、身份核验或任何合规门槛判断。",
+      "光线方向、表情、妆容与镜头清晰度都会明显影响视觉判断。"
+    ]
+  },
+  "faqHeading": "常见问题",
+  "faqs": [
+    {
+      "id": "faq-real-model",
+      "q": "这是真实模型推理还是随机数？",
+      "a": "这是浏览器本地运行的真实 ONNX 神经网络（age_googlenet.onnx，Apache-2.0），通过 WebAssembly 实时推理，绝非随机数或固定预设值。"
+    },
+    {
+      "id": "faq-gender",
+      "q": "这个模型会同时预测性别吗？",
+      "a": "不会。我们仅接入独立的纯年龄权重文件，网络结构只输出 8 个年龄档位，不存在性别分类输出头。"
+    },
+    {
+      "id": "faq-verify",
+      "q": "视觉年龄区间能当作年龄验证或统计置信区间吗？",
+      "a": "不能。它只是受光线和拍摄条件影响的娱乐性视觉参考。"
+    }
+  ],
+  "relatedHeading": "探索其他 AI 工具",
+  "relatedNote": "打开新工具页面会进入独立网址，需要重新选择照片。",
+  "toolSpecific": {
+    "entryTab": "age"
+  }
+}
