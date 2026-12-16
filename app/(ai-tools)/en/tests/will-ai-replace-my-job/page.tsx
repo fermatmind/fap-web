@@ -1,4 +1,7 @@
+import { JobPage } from "@/components/ai-suite/job45/JobPage";
 import { aiRoute } from "@/components/ai-suite/route";
-const { generateMetadata, Page } = aiRoute("en","will-ai-replace-my-job");
+const { generateMetadata } = aiRoute("en", "will-ai-replace-my-job");
 export { generateMetadata };
-export default Page;
+export default function Page() {
+  return <JobPage locale="en" />;
+}

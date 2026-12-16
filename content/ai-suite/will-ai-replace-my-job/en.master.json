@@ -2,8 +2,8 @@
   "slug": "will-ai-replace-my-job",
   "locale": "en",
   "seo": {
-    "title": "Will AI Replace My Job? Free 12-Question Task Test | FermatMind",
-    "description": "Look up your job or answer 12 questions about your last five working days. See what AI could draft, what needs review and which decisions stay with you.",
+    "title": "Will AI Replace My Job? Free AI Job Test | FermatMind",
+    "description": "Choose from 1,046 occupations, estimate your time by task and answer up to 16 questions. See where AI can help and which decisions still depend on you.",
     "keywords": [
       "will ai take my job calculator",
       "will ai replace my job",
@@ -14,58 +14,58 @@
   "hero": {
     "eyebrow": "FermatMind Career Intelligence · Pure Task-Level Assessment",
     "h1": "Will AI replace my job?",
-    "subtitle": "Look up your job or answer 12 questions about your last five working days. See what AI could draft, what needs review and which decisions stay with you.",
-    "primaryCta": "Start 12 questions",
+    "subtitle": "Choose from 1,046 occupations, estimate your time by task and answer up to 16 questions. See where AI can help and which decisions still depend on you.",
+    "primaryCta": "Start for free",
     "secondaryCta": "Find my job",
     "privacyShort": "100% browser-side questionnaire. No company name, salary, or account required. Zero vision models loaded.",
     "inputRequirements": [
-      "12 quick scenario questions (takes ~2 minutes)",
-      "Optional occupation category for tailored context",
-      "Edit any answer or restart anytime"
+      "Select tasks and estimate time",
+      "Answer up to 16 questions and edit your answers",
+      "See your task breakdown and a next step"
     ]
   },
   "samplePreview": {
     "heading": "What Your Task-Level Profile Shows",
-    "caption": "Example group averages of 1, 2 and 1 give 25%, 50% and 25%.",
+    "caption": "Example time estimates for an accountant.",
     "highlights": [
       {
-        "label": "AI-assisted drafts",
-        "value": "25%"
+        "label": "Organizing and drafting",
+        "value": "90%"
       },
       {
-        "label": "Human review",
-        "value": "50%"
+        "label": "Analysis and review",
+        "value": "0%"
       },
       {
-        "label": "Human ownership",
-        "value": "25%"
+        "label": "Communication, hands-on work and decisions",
+        "value": "10%"
       },
       {
-        "label": "Actionable Playbook",
-        "value": "3+ concrete next steps tied directly to your answers"
+        "label": "This week",
+        "value": "Review a resolved discrepancy"
       }
     ]
   },
   "methodology": {
     "heading": "Transparent Task-Weighted Scoring",
-    "summary": "Score each item by days, capped at four. Average items 1–4 for drafts, 5–6 for review and 7–12 for ownership. Divide each average by the sum of all three and round by largest remainder. Each two-item dimension has eight possible points. No percentages are shown for all-zero answers.",
+    "summary": "Your tasks, time estimates and working conditions inform two scores for AI support and human input.",
     "steps": [
       {
-        "title": "1. Six Task Dimensions",
-        "detail": "Separates routine drafting from high-cost verification, live human alignment, physical presence, and formal decision liability."
+        "title": "1. Select tasks",
+        "detail": "Identify the main activity for each task."
       },
       {
-        "title": "2. Exact 100% Normalization",
-        "detail": "Normalize the three group means and round to 100% when at least one task occurred."
+        "title": "2. Estimate time",
+        "detail": "The three levels use adjustable weights of 3:2:1."
       },
       {
-        "title": "3. Answer-Driven Action Plan",
-        "detail": "Generates at least three concrete workflow adjustments mapped directly to your highest-scoring dimensions."
+        "title": "3. Review your next step",
+        "detail": "Get one suggestion based on permissions, responsibility and review experience."
       }
     ],
     "limitationsHeading": "Method Boundaries & Disclaimers",
     "limitations": [
-      "Percentages represent a weighted task-profile distribution from your self-report — NOT actual logged weekly clock hours.",
+      "Percentages reflect your own time estimates. They cannot predict time saved.",
       "Does not predict personal layoff probability, macroeconomic labor forecasts, or a specific year of automation.",
       "Desensitized share cards never include company names, salary figures, or individual question answers."
     ]
@@ -79,8 +79,8 @@
     },
     {
       "id": "faq-hours",
-      "q": "Do the three percentages represent my real weekly work hours?",
-      "a": "No. Unless you log actual timesheets, these numbers reflect the relative weight of your scenario responses across the three collaboration modes."
+      "q": "Are the percentages measured hours?",
+      "a": "Percentages reflect your own time estimates. They cannot predict time saved."
     },
     {
       "id": "faq-privacy",
@@ -90,17 +90,17 @@
     {
       "id": "job-name",
       "q": "Does the job title change the score?",
-      "a": "Job selection supplies context only. It never changes the score."
+      "a": "Your occupation suggests tasks. Your confirmed tasks, time estimates and answers determine your scores."
     },
     {
       "id": "job-week",
       "q": "Which days count?",
-      "a": "Use the last five days you actually worked in one role. Skip days off."
+      "a": "Use the past four weeks or your most recent full work cycle."
     },
     {
       "id": "job-next",
-      "q": "Will AI take my job if my drafting score is high?",
-      "a": "No. Start with a low-risk trial and compare total time including review."
+      "q": "Does spending more time drafting mean AI will take my job?",
+      "a": "Your time breakdown cannot predict job loss. If permitted, compare total drafting and review time with and without AI."
     }
   ],
   "relatedHeading": "Considering a career change?",
