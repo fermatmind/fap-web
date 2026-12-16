@@ -2,7 +2,7 @@ import { traditionalCollectionAlternates } from "@/lib/cms/traditional-index-alt
 import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { displayNavigationPath } from "@/lib/i18n/traditionalRoutes";
+import { traditionalTopicLinks } from "@/components/topics/traditionalTopicLinks";
 import { loadTraditionalAssessmentText } from "@/lib/tests/traditionalAssessmentDisplay";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { TrackedEntryCtaLink } from "@/components/analytics/TrackedEntryCtaLink";
@@ -12,7 +12,7 @@ import { SelfUnderstandingResources } from "@/components/topics/SelfUnderstandin
 import { Container } from "@/components/layout/Container";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { AnalyticsPageViewTracker } from "@/hooks/useAnalytics";
-import { getCmsArticlesWithLastKnownGood, type CmsArticle } from "@/lib/cms/articles";
+import { getCmsArticles, getCmsArticlesWithLastKnownGood, type CmsArticle } from "@/lib/cms/articles";
 import { getRelationshipReadingLinks, getSelfUnderstandingResources } from "@/lib/navigation/selfUnderstandingResources";
 import { resolveLocale } from "@/lib/i18n/getDict";
 import { localizedPath, type Locale, type DisplayLocale } from "@/lib/i18n/locales";
@@ -215,13 +215,12 @@ export default async function TopicsPage({ params, traditionalDirectory }: { par
     traditional ? loadTraditionalAssessmentText() : undefined,
   ]);
   const articles = articleResult?.value.items ?? [];
-  const traditionalArticles = traditional ? new Set(articles.map((article) => article.slug)) : undefined;
+  const readingLinks = traditional
+    ? await traditionalTopicLinks(articleResult?.value, (page) =>
+        getCmsArticles({ locale: "zh-TW", page, perPage: 100, allowLocalFallback: false, usePublicCache: true }))
+    : undefined;
   const text = traditionalCopy ?? ((value: string) => value);
-  const withLocale = (pathname: string) => {
-    if (!traditional) return localizedPath(pathname, locale);
-    const article = /^\/articles\/([^/?#]+)/u.exec(pathname)?.[1];
-    return displayNavigationPath(pathname, article && !traditionalArticles?.has(article) ? "zh" : displayLocale);
-  };
+  const withLocale = (pathname: string) => readingLinks?.href(pathname) ?? localizedPath(pathname, locale);
   const canonicalPath = traditional ? "/zh-TW/topics" : isZh ? "/zh/topics" : "/en/topics";
   const heroTitle = isZh ? "认识自己，从好问题开始。" : "Understand yourself. Start with a good question.";
   const articleLandingItems = articleResult?.value.landingSurface?.discoverabilityItems ?? [];
@@ -285,7 +284,7 @@ export default async function TopicsPage({ params, traditionalDirectory }: { par
         <Breadcrumb items={[{ label: text(isZh ? "首页" : "Home"), href: withLocale("/") }, { label: text(isZh ? "认识自己" : "Understand yourself") }]} />
       </div>
 
-      <SelfUnderstandingResources locale={displayLocale} traditionalCopy={traditionalCopy} traditionalArticles={traditionalArticles} />
+      <SelfUnderstandingResources locale={displayLocale} traditionalCopy={traditionalCopy} readingLinks={readingLinks} />
 
       <section id="topics-question-paths-section" className="scroll-mt-24 border-t border-[var(--fm-border-subtle)] py-8" aria-labelledby="question-paths-title">
         <h2 id="question-paths-title" className="mb-4 mt-0 font-serif text-2xl font-semibold">{text(isZh ? "按问题找答案" : "Find an answer to your question")}</h2>
@@ -301,7 +300,7 @@ export default async function TopicsPage({ params, traditionalDirectory }: { par
                   <summary className="cursor-pointer rounded-sm py-4 text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fm-focus)]">{text(item.title)}</summary>
                   <p className="mb-2 mt-0 text-xs leading-6 text-[var(--fm-text-muted)]">{text(isResults ? (isZh ? "选择你做过的测评，直接阅读结果说明。" : "Choose your assessment to read its result guide.") : (isZh ? "从具体互动入手，选择一种阅读角度。" : "Start with an interaction and choose a reading perspective."))}</p>
                   <ul className={`m-0 grid list-none gap-x-4 p-0 pb-3 ${isResults ? "sm:grid-cols-2" : ""}`}>
-                    {links.map((link) => <li key={link.href}><TrackedEntryCtaLink href={withLocale(link.href)} eventName="continue_exploration" eventProperties={{ action_category: "choose_question_path", entry_surface: `topics_question_${item.key}`, source_page_type: "topics_index", locale }} className="flex min-h-11 items-center justify-between gap-2 rounded-sm py-2 text-sm underline decoration-[var(--fm-border-subtle)] underline-offset-4 hover:text-[#526223] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fm-focus)]"><span>{text(link.label)}</span><ArrowUpRight aria-hidden="true" className="h-4 w-4 shrink-0" /></TrackedEntryCtaLink></li>)}
+                    {links.map((link) => readingLinks?.unresolved(link.href) ? <li key={link.href}>{text(link.label)}</li> : <li key={link.href}><TrackedEntryCtaLink href={withLocale(link.href)} eventName="continue_exploration" eventProperties={{ action_category: "choose_question_path", entry_surface: `topics_question_${item.key}`, source_page_type: "topics_index", locale }} className="flex min-h-11 items-center justify-between gap-2 rounded-sm py-2 text-sm underline decoration-[var(--fm-border-subtle)] underline-offset-4 hover:text-[#526223] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fm-focus)]"><span>{text(link.label)}</span><ArrowUpRight aria-hidden="true" className="h-4 w-4 shrink-0" /></TrackedEntryCtaLink></li>)}
                   </ul>
                 </details>
               );
