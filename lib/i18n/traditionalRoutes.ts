@@ -43,7 +43,7 @@ export const TRADITIONAL_CMS_READER_PATHS = ["/about", "/brand", "/charter", "/c
 // Expanded only after the corresponding native CMS variants are published.
 // Reader deployment and published navigation remain separate inventories.
 export const TRADITIONAL_CMS_PUBLISHED_PATHS = ["/about", "/brand", "/charter", "/careers", "/privacy", "/terms", "/method-boundaries", "/science", "/support/contact", "/foundation", "/policies", "/support/faq", "/support/about", "/support/team", "/support/used-and-mentioned", "/support/for-business-and-research", "/common-misconceptions", "/data-privacy", "/support/data-deletion", "/support/payment-refund", "/support/privacy-data", "/support/result-recovery", "/support/unlock-failure", "/item-design-notes", "/reliability-validity"] as const;
-export const TRADITIONAL_PUBLIC_PATHS = ["", "/tests", TRADITIONAL_QUIZ_PATH, ...TRADITIONAL_PROFILE_IDS.map(id => `${TRADITIONAL_QUIZ_PATH}/results/${id}`), TRADITIONAL_SEVEN_SINS_PATH, ...TRADITIONAL_SEVEN_SINS_PROFILE_IDS.map(id => `${TRADITIONAL_SEVEN_SINS_PATH}/results/${id}`)];
+export const TRADITIONAL_PUBLIC_PATHS = ["", "/tests", ...ALL_AI_SUITE_SLUGS.map(slug => buildToolPath("zh-TW", slug).slice("/zh-TW".length)), TRADITIONAL_QUIZ_PATH, ...TRADITIONAL_PROFILE_IDS.map(id => `${TRADITIONAL_QUIZ_PATH}/results/${id}`), TRADITIONAL_SEVEN_SINS_PATH, ...TRADITIONAL_SEVEN_SINS_PROFILE_IDS.map(id => `${TRADITIONAL_SEVEN_SINS_PATH}/results/${id}`)];
 
 export function traditionalPath(pathname: string): string | null {
   if (pathname === "/") return "/zh-TW";
@@ -54,7 +54,6 @@ export function traditionalPath(pathname: string): string | null {
   if (/^\/reports\/samples\/(?:mbti|big5|enneagram|iq52|eq|archetypes|cognitive|disc|career94)$/u.test(path)) return `/zh-TW${path}`;
   if (process.env.NODE_ENV === "development" && prefix === "zh-TW"
     && (path === "/tests/holland-career-interest-test-riasec/preview" || path === "/career/assessment/preview-v2" || path === "/career/assessment/preview-v2/report.pdf" || path === "/dev/mainstream-unlock")) return `/zh-TW${path}`;
-  if (ALL_AI_SUITE_SLUGS.some(slug => buildToolPath("zh-TW", slug) === "/zh-TW" + path)) return "/zh-TW" + path;
   if (cognitiveDetail(path)) return `/zh-TW${path}`;
   if (path === "/career/assessment/take" || isSavedCareerAssessmentPath(path)) return `/zh-TW${path}`;
   if (ACCOUNT_DISPLAY_PATHS.some(entry => entry === path) || HISTORY_DISPLAY_PATHS.some(entry => entry === path)) return `/zh-TW${path}`;

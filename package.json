@@ -9,7 +9,7 @@
   "browserslist": ["chrome >= 100", "edge >= 100", "firefox >= 102", "safari >= 15.4", "ios_saf >= 15.4"],
   "scripts": {
     "preinstall": "node ./scripts/check-runtime.mjs",
-    "predev": "node scripts/build-ai-suite.mjs && node ./scripts/check-cms-api-health.mjs",
+    "predev": "node ./scripts/check-cms-api-health.mjs",
     "check:browser-apis": "node scripts/testing/check-browser-apis.mjs",
     "check:runtime": "node ./scripts/check-runtime.mjs",
     "check:cms-api": "node ./scripts/check-cms-api-health.mjs",
@@ -17,7 +17,7 @@
     "cms:baseline:staging": "node ./scripts/validate-staging-cms-baseline.mjs --dry-run",
     "cms:baseline:staging:smoke": "bash scripts/staging_cms_baseline_smoke.sh",
     "cms:content-release:smoke": "bash scripts/content_release_revalidate_smoke.sh",
-    "dev": "next dev",
+    "dev": "node scripts/build-ai-suite.mjs && next dev",
     "analytics:runtime-smoke": "node scripts/analytics/runtime-smoke.mjs",
     "deploy:test-landing-smoke": "node scripts/deploy/test-landing-runtime-smoke.mjs",
     "analytics:runtime-monitor": "node scripts/analytics/monitor-runtime.mjs",
