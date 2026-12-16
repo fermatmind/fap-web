@@ -217,7 +217,12 @@ describe("original entertainment catalog", () => {
     ]);
     expect(entries).toContainEqual(base[0]);
     expect(appendFunSitemapEntries(entries)).toEqual(entries);
-    const expectedEntries = [...base];
+    const expectedEntries: {loc: string; lastmod?: string}[] = [...base];
+    for (const locale of ["en", "zh"]) {
+      for (const path of ["explore/ai-attractiveness-test", "explore/ai-color-analysis", "explore/ai-face-shape-detector", "explore/ai-age-guesser", "will-ai-replace-my-job"]) {
+        expectedEntries.push({loc: `https://fermatmind.com/${locale}/tests/${path}`});
+      }
+    }
     for (const card of catalog.filter(card => !questionnaires.some(native => native.slug === card.slug))) for (const locale of ["en", "zh"]) {
       expectedEntries.push({ loc: `https://fermatmind.com/${locale}/tests/explore/${card.slug}`, lastmod: `${card.updated}T00:00:00.000Z` });
       for (const slug of card.resultSlugs) expectedEntries.push({ loc: `https://fermatmind.com/${locale}/tests/explore/${card.slug}/results/${slug}`, lastmod: `${card.updated}T00:00:00.000Z` });

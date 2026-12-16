@@ -8,7 +8,7 @@ import type { PublicSitemapEntry } from "@/lib/seo/publicSitemap";
 
 export function appendFunSitemapEntries(entries: PublicSitemapEntry[]): PublicSitemapEntry[] {
   const result = new Map(entries.map(entry => [entry.loc, entry]));
-  for (const locale of ["en","zh","zh-TW"] as const) {
+  for (const locale of ["en", "zh"] as const) {
     for (const slug of ALL_AI_SUITE_SLUGS) {
       const loc = CANONICAL_SITE_URL + buildToolPath(locale, slug);
       result.set(loc, { loc });
