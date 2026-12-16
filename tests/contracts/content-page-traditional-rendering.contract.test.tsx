@@ -48,8 +48,8 @@ describe("Traditional CMS About complete rendering", () => {
     const document = new DOMParser().parseFromString(html, "text/html");
     for (const [href, text] of [
       ["/zh-TW/science", "測評科學"], ["/zh-TW/method-boundaries", "方法邊界"], ["/zh-TW/item-design-notes", "題目設計說明"], ["/zh-TW/reliability-validity", "信度與效度"],
-      ["/zh/tests/mbti-personality-test-16-personality-types", "MBTI免費測試"],
-      ["/zh/tests/big-five-personality-test-ocean-model", "大五人格免費測試"], ["/zh/tests/holland-career-interest-test-riasec", "霍蘭德職業興趣免費測試"],
+      ["/zh-TW/tests/mbti-personality-test-16-personality-types", "MBTI免費測試"],
+      ["/zh-TW/tests/big-five-personality-test-ocean-model", "大五人格免費測試"], ["/zh-TW/tests/holland-career-interest-test-riasec", "霍蘭德職業興趣免費測試"],
     ]) {
       expect(document.querySelector(`a[href="${href}"]`)?.textContent).toBe(href.startsWith("/zh-TW/") ? text : `${text}（簡體中文）`);
       expect(document.querySelector(`a[href="${href}"]`)?.getAttribute("hreflang")).toBe(href.startsWith("/zh-TW/") ? null : "zh-CN");
@@ -66,10 +66,18 @@ describe("Traditional CMS About complete rendering", () => {
   it("renders reviewed Terms links as actual anchors without changing explicit language, query or mail targets", () => {
     const html = renderToStaticMarkup(<ContentPageTemplate page={{ ...page, slug: "terms", contentMd: "[價格與報告內容](/zh/pricing)、[支援中心](/zh/support)、[support@fermatmind.com](mailto:support@fermatmind.com)、[軟體說明](/关于?地区=中国#说明)。" }} locale="zh-TW" />);
     const document = new DOMParser().parseFromString(html, "text/html");
-    for (const [href, text] of [["/zh/pricing", "價格與報告內容"], ["/zh/support", "支援中心"], ["mailto:support@fermatmind.com", "support@fermatmind.com"], ["/关于?地区=中国#说明", "軟體說明"]]) {
+    for (const [href, text] of [["/zh-TW/pricing", "價格與報告內容"], ["/zh-TW/support", "支援中心"], ["mailto:support@fermatmind.com", "support@fermatmind.com"], ["/关于?地区=中国#说明", "軟體說明"]]) {
       expect(document.querySelector(`a[href="${href}"]`)?.textContent).toBe(text);
     }
     expect(document.body.textContent).not.toContain("](");
+  });
+
+  it("leaves language choices, external links, functional parameters and unknown targets intact", () => {
+    const contentMd = "[簡體中文](/zh/support)、[資訊](/zh/privacy#info)、[查詢](/zh/support?form=93)、[訂單](/zh/orders/lookup)、[來源](https://example.org/zh/support)";
+    const html = renderToStaticMarkup(<ContentPageTemplate page={{ ...page, slug: "terms", contentMd }} locale="zh-TW" />);
+    for (const href of ["/zh/support", "/zh/privacy#info", "/zh/support?form=93", "/zh/orders/lookup", "https://example.org/zh/support"]) {
+      expect(html).toContain(`href="${href}"`);
+    }
   });
 
   it.each(["![圖片](/image.png)", "[說明](/broken", "[說明](//example.com)", "[說明](data:text/plain,hello)"])("rejects unsupported inline formats: %s", contentMd => {

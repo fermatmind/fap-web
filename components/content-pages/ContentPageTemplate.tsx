@@ -2,7 +2,8 @@ import { brandVisionCopy } from "@/lib/brand/visionCopy";
 import Link from "next/link";
 import { isKnownTestSlug, resolveCanonicalSlug } from "@/lib/assessmentSlugMap";
 import { splitInternalLinkText } from "@/lib/content/internalLinkText";
-import type { ReactNode } from "react";
+import { cloneElement, isValidElement, type ReactNode } from "react";
+import { scienceReaderHref, traditionalReaderHref } from "@/lib/cms/readerDestinations";
 import { Breadcrumb } from "@/components/breadcrumb/Breadcrumb";
 import { AboutTeamSection } from "@/components/content-pages/AboutTeamSection";
 import { SanitizedCmsHtml } from "@/components/content/SanitizedCmsHtml";
@@ -216,7 +217,12 @@ function parseMarkdown(markdown: string): MarkdownBlock[] {
   return blocks;
 }
 
-function renderInline(text: string, keyPrefix: string, locale: DisplayLocale): ReactNode[] {
+const localizedReaders = new Set([
+  "common-misconceptions", "foundation", "item-design-notes", "policies", "reliability-validity",
+  "support", "help", "terms", "help-contact", "help-faq", "help-payment-refund", "data-privacy",
+]);
+
+function renderInline(text: string, keyPrefix: string, locale: DisplayLocale, slug: string): ReactNode[] {
   if (locale === "zh-TW") {
     // Inline links use the existing sanitized renderer; plain segments retain
     // the Traditional reader's published-variant and source-language handling.
@@ -227,11 +233,12 @@ function renderInline(text: string, keyPrefix: string, locale: DisplayLocale): R
         const link = /^\[([^\[\]\n]+)\]\(([^()\s]+)\)$/.exec(chunk);
         if (!link) {
           if (/[\[\]]/.test(chunk) || (chunk.endsWith("!") && index < chunks.length - 1)) throw new Error("Traditional CMS inline format unavailable");
-          return renderInline(chunk, `${keyPrefix}-plain-${index}`, locale);
+          return renderInline(chunk, `${keyPrefix}-plain-${index}`, locale, slug);
         }
         const href = link[2];
         if (!/^(?:\/(?!\/)|#|https?:\/\/|mailto:|tel:)/i.test(href) || /[\\\u0000-\u001f\u007f]/.test(href)) throw new Error("Traditional CMS inline format unavailable");
-        return renderCmsInlineMarkdown(chunk, `${keyPrefix}-link-${index}`);
+        const destination = localizedReaders.has(slug) ? traditionalReaderHref(href, link[1]) : href;
+        return renderCmsInlineMarkdown(`[${link[1]}](${destination})`, `${keyPrefix}-link-${index}`);
       });
     }
     const linkLabels = {
@@ -245,7 +252,13 @@ function renderInline(text: string, keyPrefix: string, locale: DisplayLocale): R
     };
     return splitInternalLinkText(stripMarkdownEmphasisMarkers(text), linkLabels, "zh").map((part, index) => {
       if (part.type === "text") return <span key={`${keyPrefix}-${index}`}>{part.text}</span>;
-      // Bare assessment links keep the source language and canonical identity;
+      if (slug === "science") {
+        const destination = scienceReaderHref(part.href, locale);
+        if (destination !== part.href) {
+          return <Link key={`${keyPrefix}-${index}`} href={destination} className="text-[var(--fm-accent)] underline-offset-2 hover:underline">{part.label}</Link>;
+        }
+      }
+      // Other bare assessment links keep the source language and canonical identity;
       // explicit language links stay explicit. Only published variants gain TW.
       const test = /^\/tests\/([^/?#]+)([?#].*)?$/.exec(part.href);
       const testSlug = test?.[1] ?? "";
@@ -262,7 +275,12 @@ function renderInline(text: string, keyPrefix: string, locale: DisplayLocale): R
       return <Link key={`${keyPrefix}-${index}`} href={href} hrefLang={sourceLanguage} className="text-[var(--fm-accent)] underline-offset-2 hover:underline">{readerLabel}</Link>;
     });
   }
-  return renderCmsInlineMarkdown(text, keyPrefix, { locale });
+  const nodes = renderCmsInlineMarkdown(text, keyPrefix, { locale });
+  if (slug !== "science") return nodes;
+  return nodes.map(node => {
+    if (!isValidElement<{ href: string }>(node) || node.type !== "a") return node;
+    return cloneElement(node, { href: scienceReaderHref(node.props.href, locale) });
+  });
 }
 
 function plainInlineText(text: string): string {
@@ -290,7 +308,7 @@ function ContentPageBody({ page, blocks, locale }: { page: ContentPageReaderView
                 block.level === 2 ? "pt-7 text-2xl md:text-3xl" : "pt-3 text-xl md:text-2xl"
               )}
             >
-              {renderInline(block.text, `heading-${index}`, locale)}
+              {renderInline(block.text, `heading-${index}`, locale, page.slug)}
             </Heading>
           );
         }
@@ -298,7 +316,7 @@ function ContentPageBody({ page, blocks, locale }: { page: ContentPageReaderView
         if (block.type === "paragraph") {
           return (
             <p key={`paragraph-${index}`} className="m-0 text-base leading-8 text-[var(--fm-text-muted)]">
-              {renderInline(block.text, `paragraph-${index}`, locale)}
+              {renderInline(block.text, `paragraph-${index}`, locale, page.slug)}
             </p>
           );
         }
@@ -307,7 +325,7 @@ function ContentPageBody({ page, blocks, locale }: { page: ContentPageReaderView
           return (
             <ul key={`ul-${index}`} className="m-0 list-disc space-y-2 pl-5 text-base leading-8 text-[var(--fm-text-muted)]">
               {block.items.map((item, itemIndex) => (
-                <li key={`ul-${index}-${itemIndex}`}>{renderInline(item, `ul-${index}-${itemIndex}`, locale)}</li>
+                <li key={`ul-${index}-${itemIndex}`}>{renderInline(item, `ul-${index}-${itemIndex}`, locale, page.slug)}</li>
               ))}
             </ul>
           );
@@ -316,7 +334,7 @@ function ContentPageBody({ page, blocks, locale }: { page: ContentPageReaderView
         return (
           <ol key={`ol-${index}`} className="m-0 list-decimal space-y-2 pl-5 text-base leading-8 text-[var(--fm-text-muted)]">
             {block.items.map((item, itemIndex) => (
-              <li key={`ol-${index}-${itemIndex}`}>{renderInline(item, `ol-${index}-${itemIndex}`, locale)}</li>
+              <li key={`ol-${index}-${itemIndex}`}>{renderInline(item, `ol-${index}-${itemIndex}`, locale, page.slug)}</li>
             ))}
           </ol>
         );
@@ -521,7 +539,7 @@ export function ContentPageTemplate({ page, locale, children }: {
                       href={`#${item.id}`}
                       className="text-sm leading-6 text-[var(--fm-text-muted)] hover:text-[var(--fm-accent)]"
                     >
-                      {renderInline(item.text, `toc-${item.id}`, locale)}
+                      {renderInline(item.text, `toc-${item.id}`, locale, page.slug)}
                     </a>
                   ))}
                 </div>

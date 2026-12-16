@@ -401,7 +401,7 @@ describe("CMS rich content sanitization contract", () => {
 
     expect(Array.from(body?.querySelectorAll("a") ?? [], (node) => node.getAttribute("href"))).toEqual([
       `/${locale}/method-boundaries`, `/${locale}/item-design-notes`, `/${locale}/reliability-validity`,
-      "/tests/mbti-personality-test-16-personality-types",
+      `/${locale}/tests/mbti-personality-test-16-personality-types`,
     ]);
     expect(body?.textContent).toBe(locale === "en"
       ? "Related pages include Method boundaries, Item design notes, and Reliability and validity. Related assessments include MBTI personality test."
