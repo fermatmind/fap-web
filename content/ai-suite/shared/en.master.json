@@ -29,8 +29,14 @@
     "cameraCaptureBtn": "Capture Frame",
     "cameraCancelBtn": "Close Camera",
     "cameraNote": "Camera stream stops immediately after capture or cancel.",
-    "analyzingLandmarks": "Loading local landmark model & measuring facial geometry…",
-    "analyzingAge": "Loading local age-only ONNX model & estimating visual age range…",
+    "prepareAge": "Prepare age model in advance (about 24 MB)",
+    "cancelPrep": "Cancel preparation",
+    "modelReady": "Age model ready",
+    "retryPrep": "Retry age model download",
+    "download": "Downloading model weights",
+    "modelPrivacy": "Only public model files are cached. Your photo stays on this device.",
+    "analyzingLandmarks": "Preparing face analysis and measuring proportions…",
+    "analyzingAge": "Preparing age model and estimating the age range…",
     "readyBadge": "Processed locally in browser memory"
   },
   "sensitiveGate": {

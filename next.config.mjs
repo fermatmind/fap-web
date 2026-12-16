@@ -232,6 +232,10 @@ const nextConfig = {
     const value = "noindex, nofollow, noarchive";
     return [
       {
+        source: "/models/ai-suite/v/:digest([a-f0-9]{64})/:asset*",
+        headers: [{key: "Cache-Control", value: "public, max-age=31536000, immutable"}],
+      },
+      {
         source: "/:path*",
         has: [{ type: "host", value: "staging.fermatmind.com" }],
         headers: [{ key: "X-Robots-Tag", value }],

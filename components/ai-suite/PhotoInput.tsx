@@ -251,7 +251,7 @@ export function PhotoInput({
                 >
                   <picture>
                     <img
-                      src={s.url}
+                      src={s.url.replace(".jpg", ".webp")}
                       alt={t[s.labelKey]}
                       width={44}
                       height={44}
@@ -266,7 +266,7 @@ export function PhotoInput({
         </div>
       ) : (
         <div className="fm-ai-toolbar-loaded">
-          <span className="fm-badge-ok">{t.readyBadge}</span>
+          {!isBusy && <span className="fm-badge-ok">{t.readyBadge}</span>}
           <div className="fm-ai-toolbar-actions">
             <button
               type="button"

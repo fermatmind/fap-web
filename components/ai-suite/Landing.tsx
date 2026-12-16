@@ -196,7 +196,7 @@ export function Demo({ tool, shared: s }: Props) {
           <picture>
             <img
               alt={u.sample}
-              src="/ai-suite/samples/sample-portrait-warm.jpg"
+              src="/ai-suite/samples/sample-portrait-warm.webp"
             />
           </picture>
           {k === "balance" && (

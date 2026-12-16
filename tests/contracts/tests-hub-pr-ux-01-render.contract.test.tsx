@@ -51,7 +51,7 @@ describe("tests hub PR-UX-01 render contract", () => {
     );
   });
 
-  it.each(["en", "zh", "zh-TW"] as const)("features twelve quizzes without changing the %s catalog", async locale => {
+  it.each(["en", "zh", "zh-TW"] as const)("features four photo tools and twelve quizzes without changing the %s catalog", async locale => {
     const content = await getTestsHubContent(locale === "en" ? "en" : "zh");
     const { container } = render(<TestsHubExperience locale={locale} content={content} />);
     const prefix = `/${locale}/tests/explore/`;
@@ -60,10 +60,13 @@ describe("tests hub PR-UX-01 render contract", () => {
       "would-you-rather", "friendship-quiz", "spirit-animal", "mental-age",
       "political-coordinates", "moral-alignment", "aura-color", "8-values-political",
     ];
+    const photos = ["ai-attractiveness-test", "ai-face-shape-detector", "ai-color-analysis", "ai-age-guesser"];
     const section = container.querySelector("#core-tests + #popular-tests:has(+ #more-tests)");
-    expect(container.querySelector('nav button:first-child + a[href="#popular-tests"] small')).toHaveTextContent("12");
+    expect(container.querySelector('nav button:first-child + a[href="#popular-tests"] small')).toHaveTextContent("16");
     expect(Array.from(section!.querySelectorAll(".catalog-item-start"), link => link.getAttribute("href")))
-      .toEqual(expected.map(slug => prefix + slug));
+      .toEqual([...photos, ...expected].map(slug => prefix + slug));
+    expect(section!.querySelectorAll("[data-vision-cover]")).toHaveLength(4);
+    expect(section!.querySelector('a[href*="will-ai-replace"]')).toBeNull();
     expect(container.querySelector(`a[href="${prefix}global-history-quiz"]`)).not.toBeNull();
     expect(container.querySelector(`#fun-fantasy a[href="${prefix}gta-6-character-quiz"]`)).not.toBeNull();
     for (const slug of ["chiikawa", "cyberpunk-edgerunners", ...expected.slice(0, 2), ...expected.slice(5)]) {

@@ -36,7 +36,7 @@ import {
   prepareImageFromBlob,
   type PreparedImage,
 } from "../../lib/ai-suite/vision/imagePipeline";
-import { VisionWorkerClient } from "../../lib/ai-suite/vision/workerClient";
+import { VisionWorkerClient, type ModelProgress } from "../../lib/ai-suite/vision/workerClient";
 import { AgeResult } from "./AgeResult";
 import { ColorStudio } from "./ColorStudio";
 import { FaceOverlay } from "./FaceOverlay";
@@ -111,9 +111,12 @@ export function VisionLabShell({
   // Performance telemetry hook (in-memory only, zero network)
   const lastPerfRef = useRef<Record<string, number>>({});
 
+  const [progress, setProgress] = useState<ModelProgress | null>(null);
+  const [preparation, setPreparation] = useState<"idle"|"pending"|"ready"|"failed">("idle");
   const ensureWorker = () => {
     if (!workerRef.current) {
-      workerRef.current = new VisionWorkerClient("/ai-suite/vision.worker.js");
+      workerRef.current = new VisionWorkerClient("/ai-suite/vision.worker.js", setProgress,
+        ok => setPreparation(ok ? "ready" : "failed"));
     }
     return workerRef.current;
   };
@@ -150,7 +153,9 @@ export function VisionLabShell({
       setShareOpen(false);
       setFocusedTabIdx(VISION_TAB_ORDER.indexOf(entryTab));
       setActiveTab(entryTab);
+      setProgress(null);
       if (terminateWorker && workerRef.current) {
+        setPreparation("idle");
         workerRef.current.terminate();
         workerRef.current = null;
       }
@@ -267,6 +272,7 @@ export function VisionLabShell({
       const id = revision.current;
       setLoadingStage("landmarks");
       try {
+        ensureWorker().prepare("face");
         const prepared = await prepareImageFromBlob(blob);
         if (id !== revision.current) {
           prepared.dispose();
@@ -329,12 +335,17 @@ export function VisionLabShell({
   const handleSelectSample = async (sampleUrl: string) => {
     const id = ++revision.current;
     try {
+      setLoadingStage("landmarks");
+      ensureWorker().prepare("face");
       const resp = await fetch(sampleUrl);
       if (!resp.ok) throw new Error("SAMPLE_FETCH_FAILED");
       const blob = await resp.blob();
       if (id === revision.current) await processBlob(blob);
     } catch {
-      if (id === revision.current) setBlockingError("corrupt_image");
+      if (id === revision.current) {
+        setLoadingStage("idle");
+        setBlockingError("corrupt_image");
+      }
     }
   };
 
@@ -510,6 +521,9 @@ export function VisionLabShell({
         : activeTab === "color"
           ? u.colorTip
           : u.ageTip;
+  const ageBusy = loadingStage === "age" || (loadingStage === "idle" && preparation === "pending");
+  const current = progress?.stage === (ageBusy ? "age" : "face") ? progress : null;
+  const wording = sharedPack.photoInput;
   return (
     <section
       className="fm-vision-shell"
@@ -531,8 +545,19 @@ export function VisionLabShell({
         onCameraError={(code) => setBlockingError(code)}
       />
 
-      {/* Loading Indicator */}
-      {loadingStage !== "idle" && (
+      {entryTab === "age" && !photoUrl && loadingStage === "idle" && (
+        <div className="flex justify-center py-2">
+          {preparation === "pending" ?
+            <button type="button" className="fm-btn fm-btn-ghost fm-btn-sm" onClick={() => resetAllData(true)}>{wording.cancelPrep}</button>
+            : preparation === "ready" ? <span role="status">{wording.modelReady}</span>
+            : <button type="button" data-testid="prepare-age" className="fm-btn fm-btn-ghost fm-btn-sm" onClick={() => {
+              setProgress(null);
+              setPreparation("pending");
+              try { ensureWorker().prepare("age"); } catch { setPreparation("failed"); }
+            }}>{preparation === "failed" ? wording.retryPrep : wording.prepareAge}</button>}
+        </div>
+      )}
+      {(loadingStage !== "idle" || (!photoUrl && preparation === "pending")) && (
         <div
           className="fm-loading-card"
           role="status"
@@ -540,11 +565,15 @@ export function VisionLabShell({
           data-testid="vision-loading"
         >
           <div className="fm-spinner" />
-          <span>
-            {loadingStage === "age"
-              ? sharedPack.photoInput.analyzingAge
-              : sharedPack.photoInput.analyzingLandmarks}
-          </span>
+          <div>
+            {current && current.loaded < current.size ? (
+              <>
+                <span>{wording.download} · {(current.loaded / 1e6).toFixed(1)} / {(current.size / 1e6).toFixed(1)} MB</span>
+                <progress className="block w-full" aria-label={wording.download} max={current.size} value={current.loaded} />
+              </>
+            ) : ageBusy ? wording.analyzingAge : wording.analyzingLandmarks}
+            <small className="block">{wording.modelPrivacy}</small>
+          </div>
         </div>
       )}
 

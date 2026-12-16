@@ -33,6 +33,7 @@ export interface WorkerErrorResponse {
   message: string;
 }
 
+export type ModelProgress = {type:"progress"; stage:"face"|"age"; loaded:number; size:number};
 type WorkerOutMsg = LandmarkWorkerResponse | AgeWorkerResponse | WorkerErrorResponse;
 
 /**
@@ -53,8 +54,14 @@ export class VisionWorkerClient {
   >();
   private readonly workerUrl: string;
 
-  constructor(workerUrl = "/ai-suite/vision.worker.js") {
+  constructor(workerUrl = "/ai-suite/vision.worker.js",
+    private onProgress?: (progress: ModelProgress) => void,
+    private onPrepared?: (ok: boolean) => void) {
     this.workerUrl = workerUrl;
+  }
+
+  prepare(stage: "face" | "age") {
+    this.ensureWorker().postMessage({type:"prepare", stage});
   }
 
   private ensureWorker(): Worker {
@@ -63,8 +70,10 @@ export class VisionWorkerClient {
         throw new Error("WEB_WORKER_UNSUPPORTED");
       }
       this.worker = new Worker(this.workerUrl);
-      this.worker.onmessage = (ev: MessageEvent<WorkerOutMsg>) => {
+      this.worker.onmessage = (ev: MessageEvent<WorkerOutMsg | ModelProgress | {type:"prepared";ok:boolean}>) => {
         const msg = ev.data;
+        if (msg.type === "progress") return this.onProgress?.(msg);
+        if (msg.type === "prepared") return this.onPrepared?.(msg.ok);
         const entry = this.pending.get(msg.requestId);
         if (!entry) return;
         this.pending.delete(msg.requestId);
@@ -76,6 +85,9 @@ export class VisionWorkerClient {
           entry.reject(err);
         }
         this.pending.clear();
+        this.worker?.terminate();
+        this.worker = null;
+        this.onPrepared?.(false);
       };
     }
     return this.worker;

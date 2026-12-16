@@ -1,4 +1,5 @@
 /// <reference lib="webworker" />
+import { ageWeights, faceWeights, modelRoot } from "./modelAssets";
 import { extractFaceMetrics } from "../../../lib/ai-suite/vision/faceMetrics";
 import {
   createUnavailableAgeResult,
@@ -42,17 +43,24 @@ async function ensureFaceLandmarker(): Promise<{ modelLoadMs: number; wasCold: b
     return { modelLoadMs: 0, wasCold: false };
   }
   const t0 = performance.now();
-  const origin = self.location.origin;
-  const visionUrl = `${origin}/models/ai-suite/mediapipe/vision_bundle.mjs`;
+
+  const weights = faceWeights();
+  void weights.catch(() => {});
+  const visionUrl = `${modelRoot}/mediapipe/vision_bundle.mjs`;
   const vision = await import(/* @vite-ignore */ visionUrl);
   const filesetResolver = await vision.FilesetResolver.forVisionTasks(
-    `${origin}/models/ai-suite/mediapipe`
+    `${modelRoot}/mediapipe`
   );
   // Use pure WASM SIMD CPU delegate inside the Web Worker for deterministic,
   // cross-browser stability (avoids WebGL OffscreenCanvas context crashes in WebKit/headless).
   faceLandmarker = await vision.FaceLandmarker.createFromOptions(filesetResolver, {
     baseOptions: {
-      modelAssetPath: `${origin}/models/ai-suite/mediapipe/face_landmarker.task`,
+      modelAssetBuffer: new ReadableStream<Uint8Array>({
+        async start(controller) {
+          controller.enqueue(await weights);
+          controller.close();
+        },
+      }).getReader(),
       delegate: "CPU",
     },
     runningMode: "IMAGE",
@@ -69,26 +77,50 @@ async function ensureAgeSession(): Promise<{ modelLoadMs: number; wasCold: boole
     return { modelLoadMs: 0, wasCold: false };
   }
   const t0 = performance.now();
-  const origin = self.location.origin;
-  ortModule = await import(/* @vite-ignore */ `${origin}/models/ai-suite/age/ort.wasm.min.mjs`);
+
+  const weights = ageWeights();
+  const wasm = fetch(modelRoot + "/age/ort-wasm-simd-threaded.wasm", {mode:"same-origin", redirect:"error"}).then(r => {
+    if (!r.ok) throw Error("WASM_HTTP");
+    return r.arrayBuffer();
+  });
+  void weights.catch(() => {});
+  void wasm.catch(() => {});
+  ortModule = await import(/* @vite-ignore */ `${modelRoot}/age/ort.wasm.min.mjs`);
   ortModule.env.wasm.numThreads = 1;
-  ortModule.env.wasm.wasmPaths = `${origin}/models/ai-suite/age/`;
+  ortModule.env.wasm.wasmPaths = `${modelRoot}/age/`;
+  const [binary, model] = await Promise.all([wasm, weights]);
+  ortModule.env.wasm.wasmBinary = binary;
   ageSession = await ortModule.InferenceSession.create(
-    `${origin}/models/ai-suite/age/age_googlenet.onnx`,
+    model,
     { executionProviders: ["wasm"] }
   );
   return { modelLoadMs: Math.round(performance.now() - t0), wasCold: true };
 }
 
-self.onmessage = async (ev: MessageEvent<WorkerInMsg>) => {
+let facePending: ReturnType<typeof ensureFaceLandmarker> | undefined;
+let agePending: ReturnType<typeof ensureAgeSession> | undefined;
+function loadFace() {
+  return facePending ??= ensureFaceLandmarker().finally(() => { facePending = undefined; });
+}
+function loadAge() {
+  return agePending ??= ensureAgeSession().finally(() => { agePending = undefined; });
+}
+
+self.onmessage = async (ev: MessageEvent<WorkerInMsg | {type:"prepare"; stage:"face"|"age"}>) => {
   const msg = ev.data;
+  if (msg.type === "prepare") {
+    if (msg.stage === "age") {
+      void loadAge().then(() => self.postMessage({type:"prepared", ok:true}), () => self.postMessage({type:"prepared", ok:false}));
+    } else void loadFace().catch(() => {});
+    return;
+  }
 
   if (msg.type === "analyze-landmarks") {
     try {
       if (msg.simulateModelFailure) {
         throw new Error("SIMULATED_LANDMARK_MODEL_FAILURE");
       }
-      const { modelLoadMs, wasCold } = await ensureFaceLandmarker();
+      const { modelLoadMs, wasCold } = await loadFace();
       const tInf = performance.now();
       const imgData = new ImageData(new Uint8ClampedArray(msg.rgba), msg.width, msg.height);
       const detection = faceLandmarker.detect(imgData);
@@ -133,7 +165,7 @@ self.onmessage = async (ev: MessageEvent<WorkerInMsg>) => {
       if (msg.simulateAgeFailure) {
         throw new Error("SIMULATED_AGE_MODEL_FAILURE");
       }
-      const { modelLoadMs, wasCold } = await ensureAgeSession();
+      const { modelLoadMs, wasCold } = await loadAge();
       const tInf = performance.now();
       const inputData = preprocessFaceForAgeGooglenet(
         msg.rgba,
