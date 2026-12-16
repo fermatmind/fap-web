@@ -62,6 +62,9 @@ export function changedTestPlan(changes, {vitest=false,root=process.cwd()}={}) {
  for(const {status,path} of changes){
   // Assessment routes, components, and helpers are product code; named/nested tests remain fail-closed.
   const productRoot=[
+   'app/(ai-tools)/en/tests/',
+   'app/(ai-tools)/zh/tests/',
+   'app/(ai-tools)/zh-TW/tests/',
    'app/(localized)/[locale]/tests/',
    'app/(traditional)/zh-TW/tests/',
    'app/(ad-pilot)/[locale]/tests/',

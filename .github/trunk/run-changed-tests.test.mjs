@@ -201,3 +201,14 @@ test('browser jobs consume the same SHA-bound paths as classification', () => {
  assert.throws(()=>releaseTestChanges(classification,head,head),/BINDING/);
  assert.throws(()=>releaseTestChanges({...classification,validation_paths:['foo']},head),/BINDING/);
 });
+test('AI assessment pages are routes but named and nested tests still require validation',()=>{
+ for(const locale of ['en','zh','zh-TW']){
+  const root='app/(ai-tools)/'+locale+'/tests/';
+  const native=root+'reader.test.mjs';
+  const changes=[root+'explore/ai-color-analysis/page.tsx',root+'will-ai-replace-my-job/page.tsx',native].map(path=>({status:'A',path}));
+  assert.deepEqual(changedTestPlan(changes,{vitest:true}).node,[native]);
+  for(const suffix of ['tests/reader.tsx','__tests__/reader.tsx','reader.test.tsx','reader.rs']){
+   assert.throws(()=>changedTestPlan([{status:'A',path:root+suffix}],{vitest:true}),/Unsupported/);
+  }
+ }
+});
