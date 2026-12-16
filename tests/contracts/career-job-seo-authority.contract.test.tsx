@@ -311,6 +311,7 @@ describe("career job seo.surface.v1 authority contract", () => {
       expect(metadata.alternates?.languages).toMatchObject({
         en: "https://fermatmind.com/en/career/jobs/accountants-and-auditors",
         "zh-CN": CANONICAL,
+        "x-default": "https://fermatmind.com/en/career/jobs/accountants-and-auditors",
       });
     } else {
       expect(metadata.alternates?.languages).toBeUndefined();
