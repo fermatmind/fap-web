@@ -166,7 +166,7 @@ export async function generateMetadata({params}: {params: Promise<Params>}): Pro
     noindex: !allowsIndex,
     noindexFollow: bodyPendingFollow,
     omitLanguageAlternates: !hasEquivalentAlternate,
-    alternatesByLocale: {en: buildCareerJobFrontendUrl('en', job.slug), zh: buildCareerJobFrontendUrl('zh', job.slug), xDefault: '/'},
+    alternatesByLocale: {en: buildCareerJobFrontendUrl('en', job.slug), zh: buildCareerJobFrontendUrl('zh', job.slug), xDefault: buildCareerJobFrontendUrl('en', job.slug)},
   });
   return locale === 'zh' ? {...metadata, title: resolveCareerGuideMetadataTitle(title)} : metadata;
 }
