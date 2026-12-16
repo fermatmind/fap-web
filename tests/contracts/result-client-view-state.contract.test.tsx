@@ -385,6 +385,9 @@ vi.mock("@/lib/observability/sentry", () => ({
 describe("ResultClient view-state contract", () => {
   beforeEach(() => {
     vi.clearAllMocks();
+    // A pending one-shot response must not carry over to the next attempt scenario.
+    hoisted.fetchAttemptReport.mockReset();
+    hoisted.fetchAttemptReportAccess.mockReset();
     hoisted.search = "";
     hoisted.pathname = "/en/result/attempt-123";
     hoisted.pendingAnonLinkAttempts = [];
@@ -542,8 +545,18 @@ describe("ResultClient view-state contract", () => {
     hoisted.fetchAttemptReport.mockResolvedValueOnce(lockedReport("attempt-123"))
       .mockReturnValueOnce(oldReport).mockResolvedValue(lockedReport(secondAttempt));
 
+    // The boundary can paint before the passive effect subscribes to tab returns.
+    const subscribe = vi.spyOn(window, "addEventListener");
     const { rerender } = render(<ResultClient attemptId="attempt-123" rolloutEnv={{} as never} />);
-    expect(await screen.findByTestId("mainstream-payment-boundary")).toBeVisible();
+    try {
+      expect(await screen.findByTestId("mainstream-payment-boundary")).toBeVisible();
+      await waitFor(() => {
+        expect(subscribe).toHaveBeenCalledWith("blur", expect.any(Function));
+        expect(subscribe).toHaveBeenCalledWith("focus", expect.any(Function));
+      });
+    } finally {
+      subscribe.mockRestore();
+    }
     await act(async () => {
       fireEvent.blur(window);
       fireEvent.focus(window);
