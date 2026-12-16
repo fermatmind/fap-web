@@ -1,5 +1,6 @@
 "use client";
 
+import { seoEntryParams, finishSeoEntry, seoStartMeta } from "@/lib/tracking/seoEntry";
 import {copy,type Big5Locale} from "@/content/tests/flagship/big5/interactive";
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
@@ -65,11 +66,13 @@ const options = [words.stronglyDisagree,words.disagree,words.neutral,words.agree
         options.some(o => o.code === code)) {
         store.getState().setSessionContext({ anonId, formCode:"big5_90" });
         if (!hasProgress()) {
-          const source = buildPublicArticleStartMeta(new URL(cta.href,location.origin).searchParams,locale==="en"?"en":"zh");
+          const params = seoEntryParams(location.pathname, new URLSearchParams(location.search));
+          const source = { ...buildPublicArticleStartMeta(params,locale==="en"?"en":"zh"), ...seoStartMeta(location.pathname, params) };
           const attempt = await startBig5Attempt({
             anonId, locale:formLocale, region:"GLOBAL", formCode:"big5_90", clientVersion:"fe-big5-3",
             meta:{slug,...source},
           });
+          if (attempt.attempt_id) finishSeoEntry(location.pathname);
           await store.persist?.rehydrate();
           if (!active.current || anonId !== getOrCreateAnonId()) return;
           if (hasProgress()) { setWaiting(false); setResume(true); return; }

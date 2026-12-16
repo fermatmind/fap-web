@@ -1,4 +1,5 @@
 // Resolve the editorial base before any page-specific flagship overrides.
+import { withoutSeoContext, protectedTest } from "@/lib/tracking/seoEntry";
 import "@/components/tests/career94-rebuild.module.css";
 import "@/components/tests/trio/iq-an-landing.module.css";
 import { IqAnLanding } from "@/components/tests/trio/IqAnLanding";
@@ -58,6 +59,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { RiasecLandingSurfaceSections } from "@/components/tests/RiasecLandingSurfaceSections";
 import { buttonVariants } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { SeoLandingEntry } from "@/components/cta/SeoLandingEntry";
 import { AnalyticsPageViewTracker } from "@/hooks/useAnalytics";
 import { SCALE_CANONICAL_SLUG_MAP, resolveCanonicalSlug } from "@/lib/assessmentSlugMap";
 import { computeManifestHash } from "@/lib/big5/manifest";
@@ -920,15 +922,16 @@ export default async function TestLandingPage({
   const landingSeoCtaContextParams = extractSeoCtaContextParamsFromRecord(query);
   const landingBasePath = withLocale(`/tests/${test.slug}`);
   const landingPath = appendAttributionParamsToHref(landingBasePath, landingAttributionParams);
+  const entryBridge = protectedTest(landingBasePath) ? null : <SeoLandingEntry />;
   const landingAttributionPayload = buildTrackingAttributionPayload(landingAttributionParams, {
     landingPath,
     currentPath: landingPath,
   });
   const withAttribution = (href: string) =>
-    appendSeoCtaContextParamsToHref(
+    withoutSeoContext(appendSeoCtaContextParamsToHref(
       appendAttributionParamsToHref(href, landingAttributionParams),
       landingSeoCtaContextParams
-    );
+    ));
   const buildStartClickTrackingProps = ({
     formCode,
     targetAction,
@@ -1568,6 +1571,7 @@ export default async function TestLandingPage({
   if (useIqAnLanding) {
     const start = !testDisabled && canRenderStartCta ? displayChoices(iqBankChoices)[0] : undefined;
     return <main data-test-landing-read-source={landingData.source}>
+      {entryBridge}
       <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
       <JsonLd id={`test-faq-${test.slug}`} data={trioFaqJsonLd} />
       {iqQuizJsonLd && <JsonLd id="iq-an-quiz" data={iqQuizJsonLd} />}
@@ -1593,6 +1597,7 @@ export default async function TestLandingPage({
           <FlagshipFaqSchema id={`test-faq-${test.slug}`} faq={faq} />
         </>}
       </>}
+      {entryBridge}
       <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
       {/* The flagship chapters already cover the published supplement. */}
       <HollandFlagshipLanding start={start} copy={hollandLandingContent[displayLocale]} />
@@ -1614,6 +1619,7 @@ export default async function TestLandingPage({
         {indexable && <LocalizedAssessmentSchema kind="eq" locale={displayLocale}
           profile={{ ...profile, faq: faq.map(({ question, answer }) => [question, answer] as const) }}
           hasEntry={Boolean(start?.href)} />}
+        {entryBridge}
         <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
         <EqFlagshipLanding locale={displayLocale} faqAllowed={false} primaryCta={{
           href: start?.href ?? null, label: displayLocale === "en" ? "Start free EQ test" : "免費開始 60 題測驗",
@@ -1626,6 +1632,7 @@ export default async function TestLandingPage({
       const LocalBig5 = big5Localized[displayLocale];
       const start = entries.find(choice => choice.key === DEFAULT_BIG5_FORM_CODE);
       return <main data-test-landing-read-source={landingData.source} data-test-landing-cms-source={landingData.cmsSource}>
+        {entryBridge}
         <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
         <LocalBig5 faqAllowed={test.is_public !== false && test.is_active !== false && lookup?.is_indexable !== false
           && !testDetailAuthority.shouldNoindexMissingMetadataAuthority} primaryCta={{
@@ -1640,6 +1647,7 @@ export default async function TestLandingPage({
       const indexable = test.is_public !== false && test.is_active !== false && lookup?.is_indexable !== false
         && !testDetailAuthority.shouldNoindexMissingMetadataAuthority;
       return <main data-test-landing-read-source={landingData.source} data-test-landing-cms-source={landingData.cmsSource}>
+        {entryBridge}
         <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
         {indexable && <LocalizedAssessmentSchema kind="enneagram" locale={displayLocale}
           profile={{ ...profile, faq: faq.map(({ question, answer }) => [question, answer] as const) }}
@@ -1661,6 +1669,7 @@ export default async function TestLandingPage({
       ? {...profile, intro: profile.intro + mbtiFullReportNote}
       : profile;
     return <main data-test-landing-read-source={landingData.source} data-test-landing-cms-source={landingData.cmsSource}>
+      {entryBridge}
       <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
       <LocalizedAssessmentLanding kind={localizedKind} locale={displayLocale} entries={entries} profile={visibleProfile}
         indexable={test.is_public !== false && test.is_active !== false && lookup?.is_indexable !== false
@@ -1684,6 +1693,7 @@ export default async function TestLandingPage({
         <CoreAssessmentSchema hub="mbti" locale={displayLocale} name={mbtiLandingTitle} description={heroDescription || heroCopy} />
         <JsonLd id={`test-faq-${test.slug}`} data={buildFAQPageJsonLd(faq)} />
       </> : null}
+      {entryBridge}
       <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
       <AssessmentEditorialLanding profile="mbti" choices={choices} faq={faq} fullMbtiReport={hasFreeFullReportAuthority}
         mbtiSample={await loadMbtiLandingPublicSample()} />
@@ -1711,6 +1721,7 @@ export default async function TestLandingPage({
       {!traditional && softwareApplicationJsonLd ? (
         <JsonLd id={`test-software-application-${test.slug}`} data={softwareApplicationJsonLd} />
       ) : null}
+      {entryBridge}
       <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
 
       {trioKind === "eq" ? <EqFlagshipLanding faqAllowed={Boolean(trioFaqJsonLd)} primaryCta={{

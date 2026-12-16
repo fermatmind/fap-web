@@ -446,7 +446,7 @@ const EVENT_FIELD_WHITELIST: Record<TrackingEventName, readonly string[]> = {
   view_landing: ["locale"],
   view_test: ["slug", "locale"],
   view_test_landing: ["slug", "locale"],
-  article_to_test_click: [...COMMON_ARTICLE_TO_TEST_CLICK_FIELDS],
+  article_to_test_click: [...COMMON_ARTICLE_TO_TEST_CLICK_FIELDS, "content_id"],
   start_test: [...COMMON_COMMERCIAL_EVENT_FIELDS],
   start_attempt: ["slug", "test_slug", "scaleCode", "scale_code", "attemptIdMasked", "attempt_id", "form_code", "entry_surface", "source_page_type", "target_action", "landing_path", "locale", ...COMMON_BIG5_FIELDS, ...COMMON_SEO_CTA_ATTRIBUTION_FIELDS, ...COMMON_CONVERSION_FIELDS],
   complete_test: [...COMMON_COMMERCIAL_EVENT_FIELDS],
@@ -696,6 +696,8 @@ export function filterTrackingPayload(
       ];
 
   return allowed.reduce<Record<string, string | number | boolean | null>>((acc, key) => {
+    if (eventName === TRACKING_EVENTS.ARTICLE_TO_TEST_CLICK && key === "content_id" &&
+        !/^[1-9]\d{0,14}$/.test(String(payload[key]))) return acc;
     const normalizedKey = key.toLowerCase();
     const isSafeSeoSessionId =
       normalizedKey === "session_id" &&

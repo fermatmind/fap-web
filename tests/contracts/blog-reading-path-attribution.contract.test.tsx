@@ -22,14 +22,17 @@ describe("Blog public reading and assessment source paths", () => {
     view.rerender(wrapper(true));
     for (const name of ["Career", "Topic"]) {
       const link = screen.getByRole("link", { name });
-      await waitFor(() => expect(link.getAttribute("href")).toContain("source_slug=source"));
-      const url = new URL(link.getAttribute("href")!, "https://fermatmind.com");
-      expect(url.pathname.startsWith(`/${locale}/`)).toBe(true);
-      expect(url.searchParams.get("content_id")).toBe("40");
-      expect(url.searchParams.get("landing_path")).toBe(`/${locale}/articles/source?utm_source=controlled_qa`);
-      expect(url.searchParams.get("utm_source")).toBe("controlled_qa");
-      expect(url.searchParams.has("email")).toBe(false);
-      expect(url.searchParams.has("test_slug")).toBe(false);
+      await waitFor(() => expect(link).toHaveAttribute("data-seo-cta-attributed", "true"));
+      expect(link.getAttribute("href")).toBe(`/${locale}/${name === "Career" ? "career/guides/choose-career" : "topics/learning"}`);
+      // Prevent jsdom navigation after the delegated listener has run.
+      document.addEventListener("click", e => e.preventDefault(), { once: true });
+      fireEvent.click(link);
+      expect(trackEvent).toHaveBeenCalledExactlyOnceWith("continue_exploration", expect.objectContaining({
+        source_slug: "source", content_id: 40, landing_path: `/${locale}/articles/source`,
+        cta_id: "cms_content_reading_link", target_path: link.getAttribute("href"),
+      }));
+      expect(JSON.stringify(vi.mocked(trackEvent).mock.calls)).not.toContain("private");
+      vi.mocked(trackEvent).mockClear();
     }
     const assessment = screen.getByRole("link", { name: "Assessment" });
     assessment.addEventListener("click", (event) => event.preventDefault(), { once: true });
@@ -61,4 +64,23 @@ describe("Blog public reading and assessment source paths", () => {
     fireEvent.click(topic);
     expect(trackEvent).not.toHaveBeenCalled();
   });
+});
+
+it("cleans only eligible anchors on the same page, including stored CMS URLs in SSR", async () => {
+  const { AttributedSanitizedCmsHtml } = await import("@/components/content/AttributedSanitizedCmsHtml");
+  const { renderToStaticMarkup } = await import("react-dom/server");
+  const target = "/en/tests/big-five-personality-test-ocean-model";
+  const display = <AttributedSanitizedCmsHtml locale="en" sourceRouteFamily="article_detail"
+    sourceSlug="source" sourcePath="/en/articles/source" contentId={40}
+    html={`<a href="${target}?entry_surface=article_detail_seo_cta&amp;form=long#intro">Big Five</a>
+      <a href="/en/tests/mbti-personality-test-16-personality-types">Protected MBTI</a>
+      <a href="/en/tests/jung-test">Protected archetype</a>`} />;
+  const ssr = renderToStaticMarkup(display);
+  expect(ssr).toContain(`href="${target}?form=long#intro"`);
+  expect(ssr).not.toContain("entry_surface=");
+  render(display);
+  expect(screen.getByText("Big Five")).toHaveAttribute("href", target + "?form=long#intro");
+  for (const label of ["Protected MBTI","Protected archetype"]) {
+    await waitFor(() => expect(screen.getByText(label).getAttribute("href")).toContain("entry_surface=article_detail_seo_cta"));
+  }
 });

@@ -1,5 +1,6 @@
 "use client";
 
+import { cleanEditorialLink, publicContentId, rememberSeoClick, withoutSeoContext } from "@/lib/tracking/seoEntry";
 import type { ReactNode } from "react";
 import { useEffect, useRef } from "react";
 import { trackEvent } from "@/lib/analytics";
@@ -128,6 +129,11 @@ export function AttributedCmsLinkHydrator({
         const targetTestSlug = extractTargetTestSlugFromHref(originalHref.pathname);
         anchor.dataset.seoOriginalHref = originalHref.href;
         anchor.dataset.seoCtaAttributed = "true";
+        if (cleanEditorialLink(sourcePath, originalHref.href)) {
+          const clean = publicRiasecLandingPath(originalHref.href, locale) ?? withoutSeoContext(originalHref.href);
+          if (href !== clean) anchor.setAttribute("href", clean);
+          continue;
+        }
         anchor.setAttribute(
           "href",
           publicRiasecLandingPath(originalHref.href, locale) ?? buildSeoCtaNavigationHref({
@@ -150,11 +156,12 @@ export function AttributedCmsLinkHydrator({
     const observer = new MutationObserver(hydrate);
     observer.observe(root, { childList: true, subtree: true });
     const onClick = (event: MouseEvent) => {
-      if (sourceRouteFamily !== "article_detail" || !(event.target instanceof Element)) return;
+      if (!(event.target instanceof Element)) return;
       const anchor = event.target.closest<HTMLAnchorElement>("a[href]");
       if (!anchor || !root.contains(anchor)) return;
       const href = anchor.getAttribute("href") ?? "";
       if (career94PublicEntryHref(href, locale)) {
+        if (sourceRouteFamily !== "article_detail") return;
         if (!anchor.hasAttribute("data-career94-entry-link")) {
           trackCareer94Entry(event, anchor, {
             locale, sourceRouteFamily, sourceSlug, sourcePath, contentId, href, ctaId: `cms_content_${CAREER94_TEST_SLUG}`,
@@ -165,13 +172,34 @@ export function AttributedCmsLinkHydrator({
       if (career94Only) return;
       const safeHref = resolveTrackableCmsHref(anchor, locale);
       const targetTestSlug = safeHref ? extractTargetTestSlugFromHref(safeHref.pathname) : null;
-      if (!safeHref || !targetTestSlug) return;
+      if (!safeHref) return;
+      if (!targetTestSlug) {
+        if (!event.defaultPrevented && cleanEditorialLink(sourcePath, safeHref.href)) {
+          trackEvent("continue_exploration", {
+            locale, source_slug: sourceSlug, source_page_type: sourceRouteFamily, content_id: contentId,
+            entry_surface: sourceRouteFamily + "_seo_cta",
+            action_category: "read_related_content", cta_id: "cms_content_reading_link",
+            landing_path: sourcePath.split("?")[0], target_path: safeHref.pathname,
+          });
+        }
+        return;
+      }
       const attributionParams = readGenericAttribution();
-      trackEvent("article_to_test_click", buildSeoCtaTrackingPayload({
-        locale, sourceRouteFamily, sourceSlug, sourcePath: appendAttributionParamsToHref(sourcePath, attributionParams), contentId,
-        href: safeHref.pathname, targetTestSlug, ctaId: `cms_content_${targetTestSlug}`,
-        attributionPayload: buildTrackingAttributionPayload(attributionParams, { landingPath: sourcePath, currentPath }),
-      }));
+      if (cleanEditorialLink(sourcePath, safeHref.href)) {
+        rememberSeoClick(event, anchor, buildSeoCtaNavigationHref({
+          locale, sourceRouteFamily, sourceSlug, sourcePath, contentId, href: safeHref.href,
+          targetTestSlug, ctaId: `cms_content_${targetTestSlug}`, attributionParams,
+        }));
+      }
+      if (sourceRouteFamily !== "article_detail") return;
+      trackEvent("article_to_test_click", {
+        ...publicContentId(sourcePath, safeHref.href, contentId),
+        ...buildSeoCtaTrackingPayload({
+          locale, sourceRouteFamily, sourceSlug, sourcePath: appendAttributionParamsToHref(sourcePath, attributionParams), contentId,
+          href: safeHref.pathname, targetTestSlug, ctaId: `cms_content_${targetTestSlug}`,
+          attributionPayload: buildTrackingAttributionPayload(attributionParams, { landingPath: sourcePath, currentPath }),
+        }),
+      });
     };
     root.addEventListener("click", onClick);
     return () => {

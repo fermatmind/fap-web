@@ -1,5 +1,6 @@
 "use client";
 
+import { cleanEditorialLink, withoutSeoContext } from "@/lib/tracking/seoEntry";
 import { cleanCareer94AnchorsInSanitizedHtml } from "@/lib/career/entryAttribution";
 import { useMemo } from "react";
 import { prepareArticleHtml, sanitizeCmsHtml, type CmsHtmlSanitizeOptions } from "@/lib/cms/sanitizeCmsRichText";
@@ -37,9 +38,18 @@ export function AttributedSanitizedCmsHtml({
       const sanitized = editorialHeadingAnchors
         ? prepareArticleHtml(html, locale).html
         : sanitizeCmsHtml(html, { internalLinkLabels, locale, minimumHeadingLevel });
-      return sourceRouteFamily === "article_detail" ? cleanCareer94AnchorsInSanitizedHtml(sanitized, locale) : sanitized;
+      const markup = sourceRouteFamily === "article_detail" ? cleanCareer94AnchorsInSanitizedHtml(sanitized, locale) : sanitized;
+      // Work only on already-sanitized attributes. Keep functional queries and anchors.
+      return markup.replace(/<a(?=\s|>)(?:[^"'<>]|"[^"]*"|'[^']*')*>/giu, tag =>
+        tag.replace(/(\s[\w:.-]+)="([^"]*)"/gu, (attribute, name: string, value: string) => {
+          if (name !== " href" || !value.includes("entry_surface=")) return attribute;
+          const href = value.replaceAll("&amp;", "&");
+          if (!cleanEditorialLink(sourcePath, href)) return attribute;
+          return name + '="' + withoutSeoContext(href).replaceAll("&", "&amp;").replaceAll('"', "&quot;") + '"';
+        }),
+      );
     },
-    [html, internalLinkLabels, locale, minimumHeadingLevel, editorialHeadingAnchors, sourceRouteFamily]
+    [html, internalLinkLabels, locale, minimumHeadingLevel, editorialHeadingAnchors, sourceRouteFamily, sourcePath]
   );
 
   return (
