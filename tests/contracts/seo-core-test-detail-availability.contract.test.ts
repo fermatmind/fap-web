@@ -1,3 +1,5 @@
+import { bindSeoLanding, finishSeoEntry, seoEntryParams } from "@/lib/tracking/seoEntry";
+import { getConsent, setAnalyticsConsent } from "@/lib/consent/store";
 import fs from "node:fs";
 import { renderToReadableStream, renderToStaticMarkup } from "react-dom/server";
 import path from "node:path";
@@ -351,7 +353,7 @@ describe("SEO core test detail availability", () => {
     await expect(generateStaticParams()).resolves.toHaveLength(12);
   });
 
-  it.each(["en", "zh"] as const)("preserves bounded attribution on the active Enneagram form link (%s)", async (locale) => {
+  it.each(["en", "zh"] as const)("hands off bounded attribution without exposing SEO context on the active Enneagram form link (%s)", async (locale) => {
     const query = {
       utm_source: "article",
       utm_medium: "content",
@@ -384,11 +386,28 @@ describe("SEO core test detail availability", () => {
     for (const link of links) {
       const href = new URL(link.getAttribute("href")!, "https://fermatmind.com");
       expect(href.pathname).toBe(`/${locale}/tests/${SCALE_CANONICAL_SLUG_MAP.ENNEAGRAM}/take`);
-      for (const key of ["utm_source", "utm_medium", "utm_campaign", "source_slug", "source_page_type", "source_route_family", "entry_surface", "content_id", "topic_id", "target_action", "test_slug", "cta_id", "target_test_slug", "landing_path", "entrypoint"] as const) {
+      for (const key of ["utm_source", "utm_medium", "utm_campaign"] as const) {
         expect(href.searchParams.get(key)).toBe(query[key]);
       }
-      for (const key of ["subject_kind", "subject_key", "token"]) {
+      const fields = ["source_slug", "source_page_type", "entry_surface", "content_id", "topic_id", "target_action", "test_slug", "cta_id", "target_test_slug", "landing_path", "entrypoint"] as const;
+      for (const key of [...fields, "source_route_family", "subject_kind", "subject_key", "token"]) {
         expect(href.searchParams.has(key)).toBe(false);
+      }
+      const previous = location.href;
+      const consent = getConsent().analytics;
+      try {
+        setAnalyticsConsent("granted");
+        history.replaceState({}, "", `/${locale}/tests/${query.test_slug}?${new URLSearchParams(query)}`);
+        bindSeoLanding();
+        history.replaceState({}, "", href.pathname + href.search);
+        const received = seoEntryParams(href.pathname, new URLSearchParams(href.search));
+        for (const key of fields) expect(received.get(key)).toBe(query[key]);
+        for (const key of ["subject_kind", "subject_key", "token"]) expect(received.has(key)).toBe(false);
+        expect(received.get("form")).toBe("enneagram_likert_105");
+      } finally {
+        finishSeoEntry(href.pathname);
+        history.replaceState({}, "", previous);
+        setAnalyticsConsent(consent);
       }
       forms.push(href.searchParams.get("form")!);
     }
