@@ -13,6 +13,20 @@ export const homeQuizzes = [
   "political-coordinates",
 ] as const;
 
+import directory from "@/content/ai-suite/directory.json";
+import { buildToolPath, isVisionToolSlug } from "@/lib/ai-suite/registry/tools";
+
+export function photoCards(locale: L) {
+  const t = language(locale);
+  return directory[locale].entries.flatMap(([slug, title, description]) =>
+    isVisionToolSlug(slug) ? [{
+      slug, title, description, category: "everyday",
+      href: buildToolPath(locale, slug),
+      meta: t("1 photo · On device · Free", "1 张照片 · 本机分析 · 免费", "1 張照片 · 本機分析 · 免費"),
+    }] : [],
+  );
+}
+
 export const popularQuizzes = [
   ...homeQuizzes,
   "moral-alignment",

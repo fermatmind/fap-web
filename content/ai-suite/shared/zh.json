@@ -29,8 +29,14 @@
     "cameraCaptureBtn": "拍摄当前画面",
     "cameraCancelBtn": "关闭摄像头",
     "cameraNote": "拍照完成或取消后将立即停止所有摄像头轨道。",
-    "analyzingLandmarks": "正在加载本地关键点模型并测量面部几何结构…",
-    "analyzingAge": "正在加载本地纯年龄 ONNX 模型并估算视觉年龄区间…",
+    "prepareAge": "提前准备估龄模型（约 24 MB）",
+    "cancelPrep": "取消准备",
+    "modelReady": "估龄模型已就绪",
+    "retryPrep": "重新准备估龄模型",
+    "download": "正在下载模型权重",
+    "modelPrivacy": "仅缓存公共模型文件。照片只在本机分析。",
+    "analyzingLandmarks": "正在准备人脸分析并测量比例…",
+    "analyzingAge": "正在准备估龄模型并计算年龄区间…",
     "readyBadge": "已在本机浏览器内存完成处理"
   },
   "sensitiveGate": {

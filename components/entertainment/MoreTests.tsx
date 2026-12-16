@@ -1,4 +1,4 @@
-import { popularQuizzes, quickCards } from "./popularQuizzes";
+import { photoCards, popularQuizzes, quickCards } from "./popularQuizzes";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { buildItemListJsonLd } from "@/lib/seo/generateSchema";
 import { TestDirectory } from "@/components/tests/TestDirectory";
@@ -139,11 +139,11 @@ export function MoreTests({
     };
   });
   const available = [...items, ...quickCards(locale)];
-  const popular = coreTests.length ? popularQuizzes.map(slug => {
+  const popular = coreTests.length ? [...photoCards(locale), ...popularQuizzes.map(slug => {
     const card = available.find(item => item.slug === slug);
     if (!card) throw new Error(`Missing popular quiz: ${slug}`);
     return card;
-  }) : [];
+  })] : [];
   const indexedItems = items.filter((item) => !isArchivedEntertainmentPath(item.href));
 
   return (

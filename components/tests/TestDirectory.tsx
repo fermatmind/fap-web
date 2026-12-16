@@ -11,6 +11,8 @@ import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import { IQ_PUBLIC_SLUG } from "@/lib/iq/constants";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import { DiscoveryCardArt, discoveryCardEditorial } from "./DiscoveryCardArt";
+import { isVisionToolSlug } from "@/lib/ai-suite/registry/tools";
+import { VisionCover } from "@/components/ai-suite/VisionCover";
 import { DirectoryCover } from "./DirectoryCover";
 import { AssessmentStructureArt } from "./AssessmentStructureArt";
 import "./tests-catalog.css";
@@ -242,7 +244,10 @@ export function TestDirectory({
         `${item.title} ${item.description} ${item.key} ${item.href} ${coreIdentity(item).purpose[locale]} ${coreIdentity(item).code} ${coreIdentity(item).label[locale]} ${coreIdentity(item).description[locale]}`,
       ).includes(deferred),
   );
-  const filtered = items.filter(
+  // Photo tools live in a separate directory, like the inline games. Include
+  // them in a search without double-counting them in the default categories.
+  const searchable = deferred ? [...popular.filter(item => isVisionToolSlug(item.slug)), ...items] : items;
+  const filtered = searchable.filter(
     (item) =>
       (!category || item.category === category) &&
       normalizeSearch(
@@ -574,7 +579,9 @@ function QuizGrid({ entries, locale, featured = false }: { entries: Item[]; loca
         return (
           <article key={item.slug} className={`catalog-item catalog-item-${item.category}`}>
             <DirectoryCover slug={item.slug}>
-              <DiscoveryCardArt slug={item.slug} category={item.category} />
+              {isVisionToolSlug(item.slug)
+                ? <VisionCover slug={item.slug} />
+                : <DiscoveryCardArt slug={item.slug} category={item.category} />}
             </DirectoryCover>
             <div className="catalog-item-body">
               <Title><a href={item.href} hrefLang={item.hrefLang}>{item.title}</a></Title>
