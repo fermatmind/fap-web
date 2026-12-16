@@ -1,3 +1,4 @@
+import type { traditionalTopicLinks } from "./traditionalTopicLinks";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { type DisplayLocale } from "@/lib/i18n/locales";
@@ -6,19 +7,16 @@ import { getSelfUnderstandingResources } from "@/lib/navigation/selfUnderstandin
 
 const linkFocus = "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fm-focus)] focus-visible:ring-offset-4";
 
-export function SelfUnderstandingResources({ locale, traditionalCopy, traditionalArticles }: {
+export function SelfUnderstandingResources({ locale, traditionalCopy, readingLinks }: {
   locale: DisplayLocale;
   traditionalCopy?: (text: string) => string;
-  traditionalArticles?: ReadonlySet<string>;
+  readingLinks?: Awaited<ReturnType<typeof traditionalTopicLinks>>;
 }) {
   const taiwan = locale === "zh-TW";
   const zh = locale === "zh";
   const resources = getSelfUnderstandingResources(taiwan ? "zh" : locale);
   const copy = (text: string) => traditionalCopy?.(text) ?? text;
-  const withLocale = (path: string) => {
-    const article = /^\/articles\/([^/?#]+)/u.exec(path)?.[1];
-    return displayNavigationPath(path, taiwan && article && !traditionalArticles?.has(article) ? "zh" : locale);
-  };
+  const withLocale = (path: string) => readingLinks?.href(path) ?? displayNavigationPath(path, locale);
   const questions = taiwan ? ["了解概念", "讀懂結果", "實際應用"] : zh ? ["了解概念", "读懂结果", "实际应用"] : ["The concept", "Your result", "In practice"];
 
   return (
@@ -35,7 +33,9 @@ export function SelfUnderstandingResources({ locale, traditionalCopy, traditiona
               <h2 id={`${item.id}-title`} className="m-0 font-serif text-xl font-semibold text-[var(--fm-text-main)] md:text-2xl">{copy(item.title)}</h2>
             </div>
             <ol className="m-0 mt-3 list-none p-0">
-              {item.paths.map((path, step) => (
+              {item.paths.map((path, step) => readingLinks?.unresolved(path.href) ? (
+                <li key={step} className="py-2">{copy(path.label)}</li>
+              ) : (
                 <li key={step}>
                   <Link href={withLocale(path.href)} prefetch={false} className={`group flex min-h-11 items-center gap-3 rounded-sm py-2 text-sm text-[var(--fm-text-main)] transition-colors hover:text-[#526223] ${linkFocus}`}>
                     <span className="w-16 shrink-0 text-xs text-[var(--fm-text-muted)]">{questions[step]}</span>
