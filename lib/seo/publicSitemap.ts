@@ -26,6 +26,8 @@ export type BackendPublicSitemapItem = {
 
 export type BackendPublicSitemapPayload = {
   ok?: unknown;
+  source?: unknown;
+  count?: unknown;
   items?: BackendPublicSitemapItem[];
 };
 
@@ -313,7 +315,18 @@ export async function fetchBackendPublicSitemapSource(signal?: AbortSignal): Pro
     }
 
     const payload = (await response.json()) as BackendPublicSitemapPayload;
-    if (!active().length || !Array.isArray(payload.items)) return payload;
+    // Validate the raw envelope before locale filtering or local additions can mask a degraded source.
+    if (
+      response.headers.get("X-Fermat-Cache") === "fallback" ||
+      (payload.source !== undefined && payload.source !== "backend_sitemap_generator") ||
+      (payload.ok !== undefined && payload.ok !== true) ||
+      !Array.isArray(payload.items) ||
+      payload.items.length === 0 ||
+      (payload.count !== undefined && payload.count !== payload.items.length)
+    ) {
+      throw new Error("Invalid backend sitemap authority.");
+    }
+    if (!active().length) return payload;
     const { liveArticles } = await import("@/lib/sevenSinsLocal/article");
     const live = await liveArticles();
     return { ...payload, items: payload.items.filter(item => {

@@ -405,6 +405,30 @@ describe("public sitemap route", () => {
     expect(fetchMock).not.toHaveBeenCalled();
   });
 
+  it.each([
+    { source: "backend_sitemap_generator_fallback" },
+    { source: "unknown" },
+    { count: 2 },
+    { ok: false },
+    { items: [] },
+    { items: null },
+    { cache: "fallback" },
+  ])("rejects degraded HTTP 200 authority %j before appending local URLs", async (change) => {
+    const payload = { ok: true, source: "backend_sitemap_generator", count: 1, items: [{ loc: ARTICLE_URL }], ...change };
+    vi.stubGlobal("fetch", vi.fn(async () => Response.json(payload, {
+      headers: { "X-Fermat-Cache": change.cache ?? "hit" },
+    })));
+    const root = await getRootSitemap(new Request("https://fermatmind.com/sitemap.xml"));
+    const child = await getFamilySitemap(new Request("https://fermatmind.com/sitemaps/articles.xml"), {
+      params: Promise.resolve({ family: "articles.xml" }),
+    });
+    for (const result of [root, child]) {
+      expect(result.status).toBe(503);
+      expect(result.headers.get("Cache-Control")).not.toContain("stale-while-revalidate");
+      expect(await result.text()).not.toContain("<urlset");
+    }
+  });
+
   it("fails closed when backend sitemap authority is unavailable", async () => {
     vi.stubGlobal(
       "fetch",
