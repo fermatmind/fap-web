@@ -1,4 +1,10 @@
 import { expect, test } from "@playwright/test";
+import { startPublicContentApiFixture } from "./helpers/public-content-api-fixture";
+
+// The take route resolves the scale catalog on the server before emitting metadata.
+let stopPublicApiFixture: (() => Promise<void>) | undefined;
+test.beforeAll(async () => { stopPublicApiFixture = await startPublicContentApiFixture(); });
+test.afterAll(async () => { await stopPublicApiFixture?.(); });
 
 const iq = "/zh-TW/tests/iq-test-intelligence-quotient-assessment";
 const n4 = ["noindex", "nofollow", "noarchive", "nocache"].sort();
