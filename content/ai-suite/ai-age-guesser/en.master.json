@@ -1,0 +1,96 @@
+{
+  "slug": "ai-age-guesser",
+  "locale": "en",
+  "seo": {
+    "title": "AI Age Guesser – How Old Do I Look in This Photo? | FermatMind",
+    "description": "How old do you look? Get a free age range from a selfie, compare it with your age or hide the answer and let friends guess. No sign-up.",
+    "keywords": [
+      "ai age guesser",
+      "how old do i look ai",
+      "visual age estimator",
+      "browser age detector"
+    ]
+  },
+  "hero": {
+    "eyebrow": "FermatMind · Visual age",
+    "h1": "AI age guesser",
+    "subtitle": "Get a playful age range from a single photo. Hide the answer on your card and let friends guess first.",
+    "primaryCta": "Choose a photo",
+    "secondaryCta": "Try a sample",
+    "privacyShort": "Processed strictly in browser memory. Uses a local age-only model with zero photo upload.",
+    "inputRequirements": [
+      "Clear frontal portrait with natural daylight",
+      "Avoid heavy beauty filters or extreme backlighting",
+      "Single-person face centered in frame"
+    ]
+  },
+  "samplePreview": {
+    "heading": "What Your Visual Age Result Shows",
+    "caption": "Example visual age readout (real inference runs live via local ONNX WebAssembly):",
+    "highlights": [
+      {
+        "label": "Visual Age Range",
+        "value": "25–32 years (Un-calibrated visual bracket)"
+      },
+      {
+        "label": "Model Center Value",
+        "value": "28 years · Optional comparison with real age"
+      },
+      {
+        "label": "Strict Age-Only Model",
+        "value": "ONNX Model Zoo GoogLeNet (Apache-2.0, zero gender head)"
+      },
+      {
+        "label": "On-Demand Loading",
+        "value": "Age weights download only after you initiate estimation"
+      }
+    ]
+  },
+  "methodology": {
+    "heading": "How Local Visual Age Estimation Works",
+    "summary": "After MediaPipe locates your face crop, a separate Web Worker step lazily loads the Apache-2.0 ONNX Model Zoo age-only GoogLeNet classifier (`age_googlenet.onnx`) via ONNX Runtime WebAssembly to output probabilities across eight Adience age brackets.",
+    "steps": [
+      {
+        "title": "1. Face Alignment & Crop",
+        "detail": "Crops the detected face region and resizes to 224×224 BGR locally in memory."
+      },
+      {
+        "title": "2. Strictly Age-Only Inference",
+        "detail": "Runs an age-only network with 8 age bracket outputs — never invokes any gender or demographic classifier."
+      },
+      {
+        "title": "3. Optional Local Comparison",
+        "detail": "You may optionally type your actual age to view the visual gap locally; nothing is stored or transmitted."
+      }
+    ],
+    "limitationsHeading": "Method Boundaries & Disclaimers",
+    "limitations": [
+      "Visual age ranges are recreational model outputs, NOT calibrated statistical confidence intervals.",
+      "Must never be used for age verification, access control, or identity checks.",
+      "Lighting, facial expression, skincare/makeup, and camera sharpness strongly influence apparent age."
+    ]
+  },
+  "faqHeading": "Frequently Asked Questions",
+  "faqs": [
+    {
+      "id": "faq-real-model",
+      "q": "Does this use a real neural network or random guesses?",
+      "a": "It runs a real local ONNX neural network (`age_googlenet.onnx`, Apache-2.0) directly in your browser via WebAssembly — never random numbers or wrinkle heuristics."
+    },
+    {
+      "id": "faq-gender",
+      "q": "Does the age model also classify gender?",
+      "a": "No. We exclusively deploy the standalone age-only GoogLeNet weight file, which outputs only 8 age brackets and has no gender classification head."
+    },
+    {
+      "id": "faq-verify",
+      "q": "Can this range be treated as a statistical confidence interval or age verification?",
+      "a": "No. It is an uncalibrated recreational estimate sensitive to lighting and lens effects."
+    }
+  ],
+  "relatedHeading": "Explore Other AI Tools",
+  "relatedNote": "Opening another tool page loads a separate URL and requires selecting your photo again.",
+  "toolSpecific": {
+    "entryTab": "age"
+  }
+}

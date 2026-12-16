@@ -47,3 +47,10 @@ fap-web-latest.tar.gz
 test-results/
 .playwright-cli/
 .playwright-mcp/
+
+# Rebuilt from the AI tools worker and existing career summaries
+/public/ai-suite/vision.worker.js
+/public/ai-suite/job-briefs/
+/public/models/ai-suite/*/*.js
+/public/models/ai-suite/*/*.mjs
+/public/models/ai-suite/*/*.wasm

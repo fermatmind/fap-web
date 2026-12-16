@@ -1,0 +1,675 @@
+{
+  "shared": {
+    "nav": "Free results / Try it / Read your result / How it works / Compare / FAQ",
+    "example": "Worked example",
+    "method": "How to take the test",
+    "compare": "Which test fits your question?",
+    "compareHead": [
+      "Tool",
+      "Your question",
+      "Free result",
+      "When to use it"
+    ],
+    "careerRows": [
+      [
+        "AI job test",
+        "Where could AI help?",
+        "Three task weights and six dimensions",
+        "Reviewing a current role"
+      ],
+      [
+        "Holland RIASEC",
+        "What do I like doing?",
+        "Six interests and top three codes",
+        "Exploring interests"
+      ],
+      [
+        "94-question career test",
+        "How do I like to work?",
+        "Interests and working preferences",
+        "Considering a career change"
+      ]
+    ],
+    "current": "You are here",
+    "jobTitle": "What could AI do in these six jobs?",
+    "jobLead": "Follow one deliverable from draft to decision. Open a job to read its profile.",
+    "jobHead": [
+      "Job",
+      "Possible first draft",
+      "Human review",
+      "Final decision"
+    ],
+    "detail": "Scoring and limitations",
+    "jobPrivacy": "Answers stay on this page. Save a result card before you leave if you want to compare later.",
+    "next": "Try it",
+    "compareRows": [
+      [
+        "Facial harmony",
+        "How do my features line up?",
+        "Five measurements and a score",
+        "Choosing a profile picture"
+      ],
+      [
+        "Face shape",
+        "Which outline fits me?",
+        "Two closest shapes and styling tips",
+        "Trying glasses or a haircut"
+      ],
+      [
+        "Personal color",
+        "Which shades work near my face?",
+        "Palette and virtual drapes",
+        "Comparing clothes"
+      ],
+      [
+        "Visual age",
+        "How old do I look in this photo?",
+        "Age range and optional comparison",
+        "Playing a guessing game"
+      ]
+    ],
+    "ageTitle": "How old do you feel?",
+    "ageBody": "Answer 30 everyday questions to see your mental age and animal match. No photo needed.",
+    "ageLink": "Take the mental age test",
+    "privacy": "Your photo stays in this tab. Switch result tabs to reuse it. A new page needs a fresh photo. You control any image you save.",
+    "caution": "Contrast",
+    "guide": "Styling tip",
+    "hint": "Photo tip",
+    "jobHint": "Try this",
+    "tableNote": "Opening a different test page leaves your photo behind.",
+    "colorLink": "Try the color quiz without a photo"
+  },
+  "pages": {
+    "will-ai-replace-my-job": {
+      "summary": "A job title describes a role. Your answers describe your own tasks. Two programmers may spend their days on very different work. One prepares data, the other handles incidents. Below is an example.",
+      "summaryCards": [
+        [
+          "AI-assisted drafts",
+          "25% · Outline"
+        ],
+        [
+          "Human review",
+          "50% · Check sources"
+        ],
+        [
+          "Human ownership",
+          "25% · Decide"
+        ],
+        [
+          "Next week",
+          "Three actions based on your answers"
+        ]
+      ],
+      "title": "Which parts of my job could AI take over?",
+      "lead": "A report involves more than writing. Formatting, verification and approval each need a different kind of oversight.",
+      "grid": [
+        [
+          "Routine work",
+          "Is there a template?",
+          "Converting a weekly file to a standard format is easier to specify than handling exceptions.",
+          "Try one approved sample and one exception."
+        ],
+        [
+          "Drafting",
+          "What needs a first pass?",
+          "A meeting outline or digest can start from a draft.",
+          "Ask for source references beside each point."
+        ],
+        [
+          "Verification",
+          "How hard is it to catch mistakes?",
+          "A convincing reference can still require a detailed check.",
+          "Include review time when comparing effort."
+        ],
+        [
+          "Negotiation",
+          "Who can make commitments?",
+          "Summarizing a discussion differs from winning agreement.",
+          "Confirm dates and trade-offs with the people involved."
+        ],
+        [
+          "Field work",
+          "Do you need to be there?",
+          "Writing an inspection list differs from inspecting equipment.",
+          "Separate preparation from the physical check."
+        ],
+        [
+          "Accountability",
+          "Who signs off?",
+          "Final approvals need an accountable person.",
+          "Mark the last step requiring your decision."
+        ]
+      ],
+      "example": [
+        "Does 50% review mean half my working hours?",
+        "Example group averages of 1, 2 and 1 give 25%, 50% and 25%.",
+        "No. Time your next report from the first draft through checking and corrections to see what you actually save."
+      ],
+      "steps": [
+        [
+          "Choose one role",
+          "Recall your last five working days, skipping days off."
+        ],
+        [
+          "Count days",
+          "Count each activity once per day even if it occurred several times."
+        ],
+        [
+          "Try one change",
+          "Use an approved low-risk sample and define who reviews the result."
+        ]
+      ],
+      "faq": [
+        [
+          "Why does this calculator focus on tasks instead of predicting if my job will disappear?",
+          "Two people with the same job title often do very different daily work. Evaluating task structure gives far more practical guidance than a headline automation percentage."
+        ],
+        [
+          "Do the three percentages represent my real weekly work hours?",
+          "No. Unless you log actual timesheets, these numbers reflect the relative weight of your scenario responses across the three collaboration modes."
+        ],
+        [
+          "Are my answers saved or shared?",
+          "No. Everything runs locally in your browser with zero account requirement, and exported summary cards omit raw answers."
+        ],
+        [
+          "Does the job title change the score?",
+          "Job selection supplies context only. It never changes the score."
+        ],
+        [
+          "Which days count?",
+          "Use the last five days you actually worked in one role. Skip days off."
+        ],
+        [
+          "Will AI take my job if my drafting score is high?",
+          "No. Start with a low-risk trial and compare total time including review."
+        ]
+      ],
+      "notes": "Score each item by days, capped at four. Average items 1–4 for drafts, 5–6 for review and 7–12 for ownership. Divide each average by the sum of all three and round by largest remainder. Each two-item dimension has eight possible points. No percentages are shown for all-zero answers.",
+      "jobs": [
+        [
+          "Programmer",
+          "Outline test cases",
+          "Reproduce exceptions",
+          "Approve a release",
+          "computer-programmers"
+        ],
+        [
+          "Lawyer",
+          "Organize public records",
+          "Verify original wording",
+          "Choose a strategy",
+          "lawyers"
+        ],
+        [
+          "Accountant",
+          "Sort sample receipts",
+          "Reconcile discrepancies",
+          "Approve adjustments",
+          "accountants-and-auditors"
+        ],
+        [
+          "Graphic designer",
+          "Sketch layouts",
+          "Check fonts and licensing",
+          "Sign off proofs",
+          "graphic-designers"
+        ],
+        [
+          "High school teacher",
+          "Draft practice questions",
+          "Check answers",
+          "Adjust to class needs",
+          "high-school-teachers"
+        ],
+        [
+          "Marketing manager",
+          "Propose headlines",
+          "Check source data",
+          "Allocate budget",
+          "advertising-promotions-and-marketing-managers"
+        ]
+      ]
+    },
+    "ai-attractiveness-test": {
+      "summary": "Use one front-facing photo to get a 0–100 harmony score and five measurements. Check the overlay before comparing scores. A slight turn or hidden hairline can change the geometry.",
+      "title": "What goes into the score?",
+      "lead": "These weights describe our own geometry game. They say nothing about your worth or how attractive someone finds you.",
+      "grid": [
+        [
+          "Left–right symmetry",
+          "28%",
+          "Paired landmarks are compared with the midline.",
+          "A turn can narrow one side. Check whether both ears are equally visible."
+        ],
+        [
+          "Eye spacing",
+          "22%",
+          "The space between your eyes is compared with eye width.",
+          "Look straight ahead and avoid squinting."
+        ],
+        [
+          "Facial thirds",
+          "20%",
+          "The hairline, brow, nose and chin divide the face into three parts.",
+          "Adjust the top guide if it falls on your fringe."
+        ],
+        [
+          "Length vs. width",
+          "16%",
+          "Face length is compared with cheekbone width.",
+          "Keep the camera at eye level."
+        ],
+        [
+          "Jaw vs. cheeks",
+          "14%",
+          "Jaw width is compared with the widest cheek measurement.",
+          "Relax your jaw and move hair off the sides."
+        ]
+      ],
+      "example": [
+        "Why did my score change?",
+        "A ten-point shift in symmetry alone changes the unrounded score by 2.8 points. If both length and thirds change, check the hairline used by both measurements.",
+        "For a profile photo, compare expression and light as well as the overlay."
+      ],
+      "steps": [
+        [
+          "Frame the face",
+          "Step back so the whole forehead and chin fit."
+        ],
+        [
+          "Check the guides",
+          "The vertical guide should pass near the middle of your nose."
+        ],
+        [
+          "Compare one change",
+          "Retake with the same light and change only the angle."
+        ]
+      ],
+      "faq": [
+        [
+          "Is this a beauty rating?",
+          "The score measures closeness to our geometric references. Expression and individual preferences are outside its scope."
+        ],
+        [
+          "Do you rank me against others?",
+          "No. There is no population percentile."
+        ],
+        [
+          "Is a higher score always better?",
+          "No. Choose the photo that suits your purpose."
+        ],
+        [
+          "Can I test the golden ratio?",
+          "This tool compares five proportions. It does not apply one universal golden ratio."
+        ],
+        [
+          "Can I use glasses?",
+          "Remove frames if they hide the eye corners."
+        ],
+        [
+          "Can I share without my photo?",
+          "Yes. The default card leaves out your portrait."
+        ]
+      ],
+      "notes": "MediaPipe locates 478 facial landmarks. The five weighted scores are combined and rounded for display. Pose, lens distance and the estimated hairline can change the result.",
+      "summaryCards": [
+        [
+          "Harmony score",
+          "0–100 on our scale"
+        ],
+        [
+          "Overlay",
+          "Check the landmarks"
+        ],
+        [
+          "Facial thirds",
+          "Adjust the upper guide"
+        ],
+        [
+          "Style ideas",
+          "Try another frame or fringe"
+        ]
+      ]
+    },
+    "ai-face-shape-detector": {
+      "summary": "Compare your forehead, cheeks, jaw and face length. The result keeps a second possibility so you can try styles for both outlines.",
+      "title": "Which of the six outlines looks closest?",
+      "lead": "Find the widest part first. Then follow the jaw from the ear to the chin.",
+      "grid": [
+        [
+          "Oval",
+          "Cheeks slightly wider, tapered jaw",
+          "Try rounded frames as wide as your cheeks.",
+          "Compare a side part with chin-length layers."
+        ],
+        [
+          "Heart",
+          "Broad forehead, narrow chin",
+          "Try light rims and volume below the ears.",
+          "Compare a scoop neck with a crew neck."
+        ],
+        [
+          "Square",
+          "Similar cheek and jaw widths",
+          "Try rounded corners or soft layers.",
+          "Check the frame width at the temples."
+        ],
+        [
+          "Round",
+          "Similar length and width, soft jaw",
+          "Try angular frames and a side part.",
+          "Compare two frame shapes in the same size."
+        ],
+        [
+          "Oblong",
+          "Longer outline, straighter sides",
+          "Try deeper lenses and volume at the sides.",
+          "Compare a fringe with an open forehead."
+        ],
+        [
+          "Diamond",
+          "Cheeks wider than forehead and jaw",
+          "Try a defined browline and light lower rims.",
+          "Check that the frames clear your cheeks when you smile."
+        ]
+      ],
+      "example": [
+        "Round or square?",
+        "Both can have similar width and length. A sharper turn below the ear points toward square. A continuous curve suggests round.",
+        "Compare frames of the same width with different corners."
+      ],
+      "steps": [
+        [
+          "Clear the outline",
+          "Tuck hair behind both ears."
+        ],
+        [
+          "Check the photo",
+          "Hold the lens at eye level and keep your chin level."
+        ],
+        [
+          "Test the suggestion",
+          "Change only one feature of your frames at a time."
+        ]
+      ],
+      "faq": [
+        [
+          "Can two shapes fit?",
+          "Yes. Real outlines often share features."
+        ],
+        [
+          "What separates heart from diamond?",
+          "Look at whether the forehead or cheekbones are wider."
+        ],
+        [
+          "Will a beard matter?",
+          "It may obscure the jaw. Treat that measurement with caution."
+        ],
+        [
+          "Does a selfie work?",
+          "Yes. Step back to reduce wide-angle distortion."
+        ],
+        [
+          "Can I order glasses from these numbers?",
+          "No. Ratios in a picture cannot provide frame dimensions."
+        ],
+        [
+          "Do I have to follow the style tips?",
+          "No. They are starting points for trying things on."
+        ]
+      ],
+      "notes": "The tool compares six sets of shape rules using landmark widths, length and jaw angle. A gap of eight points or less signals a close match, not a probability.",
+      "summaryCards": [
+        [
+          "Closest matches",
+          "Two outlines"
+        ],
+        [
+          "Ratios",
+          "Length, cheeks and jaw"
+        ],
+        [
+          "Shared traits",
+          "Check close results"
+        ],
+        [
+          "Style ideas",
+          "Haircuts, glasses and accessories"
+        ]
+      ]
+    },
+    "ai-color-analysis": {
+      "summary": "Start with one daylight photo. Compare a recommended palette with nearby seasons, try colors against your face and save swatches for shopping.",
+      "title": "Find your palette among 12 seasons",
+      "lead": "Choose a shade you already own. Compare it with a neighboring season at the same brightness before changing the depth.",
+      "grid": [
+        [
+          "light-spring",
+          "Light and warm",
+          "Try peach with cream and a mint scarf."
+        ],
+        [
+          "warm-spring",
+          "Golden warmth",
+          "Compare coral and warm ivory near your face."
+        ],
+        [
+          "bright-spring",
+          "Bright and warm",
+          "Pair poppy red with clear aqua."
+        ],
+        [
+          "light-summer",
+          "Light and cool",
+          "Try powder blue with a soft rose collar."
+        ],
+        [
+          "cool-summer",
+          "Cool and gentle",
+          "Compare raspberry with a blue-gray knit."
+        ],
+        [
+          "soft-summer",
+          "Muted and cool",
+          "Wear dusty mauve beside soft slate."
+        ],
+        [
+          "soft-autumn",
+          "Muted and warm",
+          "Try sage with oatmeal and a muted rust accent."
+        ],
+        [
+          "warm-autumn",
+          "Earthy warmth",
+          "Pair cinnamon with golden olive."
+        ],
+        [
+          "deep-autumn",
+          "Deep and warm",
+          "Try espresso with a dark teal scarf."
+        ],
+        [
+          "deep-winter",
+          "Deep and cool",
+          "Compare burgundy and cool midnight blue."
+        ],
+        [
+          "cool-winter",
+          "Clear and cool",
+          "Try cobalt with crisp white."
+        ],
+        [
+          "bright-winter",
+          "High contrast",
+          "Pair a bright pink accent with black and white."
+        ]
+      ],
+      "example": [
+        "Light Spring or Light Summer?",
+        "Compare pale peach and powder blue under the same window. Keep the brightness similar and turn off portrait filters.",
+        "Look for the shade that makes your face easier to see without drawing all the attention."
+      ],
+      "steps": [
+        [
+          "Use daylight",
+          "Avoid mixed yellow lamps and window light."
+        ],
+        [
+          "Check samples",
+          "Move the eyedroppers away from highlights, contact lenses and dyed hair."
+        ],
+        [
+          "Compare drapes",
+          "Change one color at a time and save your favorites."
+        ]
+      ],
+      "faq": [
+        [
+          "Is this a photo test?",
+          "Yes. You can also try a sample before choosing your own photo."
+        ],
+        [
+          "Why do my results change indoors?",
+          "A warm bulb changes the sampled colors. White balance can only partly compensate."
+        ],
+        [
+          "Can I correct a sample?",
+          "Yes. Move the skin, iris or hair point and compare the new palette."
+        ],
+        [
+          "Can I wear colors outside my season?",
+          "Yes. Try them in shoes, accessories or layers."
+        ],
+        [
+          "What do the hex codes mean?",
+          "They describe the digital swatches. Fabric and screen colors can differ."
+        ],
+        [
+          "Why compare two seasons?",
+          "The closest options can share brightness while differing in warmth or saturation."
+        ]
+      ],
+      "notes": "The tool uses CIE Lab and HSV color measurements to compare warmth, depth and chroma. The 12-season palettes are styling suggestions, sensitive to light and sampling.",
+      "summaryCards": [
+        [
+          "Season",
+          "A starting palette"
+        ],
+        [
+          "Nearby choices",
+          "Compare alternative drapes"
+        ],
+        [
+          "Swatches",
+          "Save color codes"
+        ],
+        [
+          "Manual sampling",
+          "Adjust skin, iris and hair"
+        ]
+      ]
+    },
+    "ai-age-guesser": {
+      "summary": "How old do I look in this photo? See a visual age range, optionally compare it with your age, or hide the answer and let a friend guess.",
+      "title": "Why can two photos look years apart?",
+      "lead": "Use the same camera and change one condition at a time. These are photo experiments, not separate model scores.",
+      "grid": [
+        [
+          "Light",
+          "Window vs. overhead",
+          "Overhead light can deepen shadows.",
+          "Face an evenly lit window."
+        ],
+        [
+          "Expression",
+          "Relaxed vs. smiling",
+          "A smile changes the contours around your eyes.",
+          "Compare photos taken seconds apart."
+        ],
+        [
+          "Distance",
+          "Close vs. farther away",
+          "A close lens changes apparent proportions.",
+          "Step back and crop later."
+        ],
+        [
+          "Angle",
+          "Tilted vs. eye level",
+          "A tilt changes the visible jawline.",
+          "Keep the phone level."
+        ],
+        [
+          "Filters",
+          "Original vs. edited",
+          "Smoothing can remove texture.",
+          "Try an unfiltered photo first."
+        ]
+      ],
+      "example": [
+        "What does 24–32 mean?",
+        "An estimated center of 28 gives a range of 24–32 if the most likely model band fits inside it. This is a display range, not a statistical confidence interval.",
+        "If you enter 30, the difference is 28 minus 30, or −2 years."
+      ],
+      "steps": [
+        [
+          "Pick a portrait",
+          "Use an evenly lit face with no filter."
+        ],
+        [
+          "Reveal the range",
+          "The age model loads when you ask for an estimate."
+        ],
+        [
+          "Play with friends",
+          "Hide the answer first and reveal it after everyone guesses."
+        ]
+      ],
+      "faq": [
+        [
+          "Does this find my actual age?",
+          "No. It estimates the age impression of one photo."
+        ],
+        [
+          "Why a range?",
+          "The model returns weights for eight age bands rather than an exact birthday."
+        ],
+        [
+          "Do I need to enter my age?",
+          "No. It is optional for the comparison."
+        ],
+        [
+          "Is visual age the same as mental age?",
+          "No. The mental age quiz asks about everyday choices."
+        ],
+        [
+          "Can I use this for age verification?",
+          "No. Never use this for access or identity decisions."
+        ],
+        [
+          "Does the card show my photo?",
+          "Only if you choose to include it. Get permission before sharing another person’s photo."
+        ]
+      ],
+      "notes": "An age-only GoogLeNet model weights eight age-band midpoints. The rounded center plus or minus four years is combined with the leading band, with display limits of 1 and 95. This game does not measure health.",
+      "summaryCards": [
+        [
+          "Example range",
+          "24–32 years"
+        ],
+        [
+          "Center",
+          "About 28"
+        ],
+        [
+          "Age difference",
+          "−2 if you enter 30"
+        ],
+        [
+          "Sharing",
+          "Choose whether to show your photo"
+        ]
+      ]
+    }
+  }
+}

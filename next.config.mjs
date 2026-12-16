@@ -241,6 +241,13 @@ const nextConfig = {
         headers: securityHeaders,
       },
       {
+        source: "/:locale(en|zh|zh-TW)/tests/explore/:tool(ai-attractiveness-test|ai-face-shape-detector|ai-color-analysis|ai-age-guesser)",
+        headers: [
+          { key: "Permissions-Policy", value: "camera=(self), microphone=(), geolocation=(), payment=(), usb=()" },
+          { key: "Content-Security-Policy", value: "connect-src 'self' blob:; img-src 'self' blob: data:; frame-src 'none'; worker-src 'self' blob:; form-action 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob:; font-src 'self' data:; base-uri 'self'" },
+        ],
+      },
+      {
         source: "/result/:path*",
         headers: privateNoindexHeaders,
       },

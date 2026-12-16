@@ -1,3 +1,4 @@
+import { AiDirectory } from "@/components/ai-suite/Directory";
 import {getAllTests} from "@/lib/content";
 import type {HubTestCardItem} from "@/lib/marketing/testsHubContent";
 import { ToolLinks } from "@/components/quickplay/ToolLinks";
@@ -72,7 +73,7 @@ export default async function TraditionalTestsDirectory() {
       </Link>)}
     </div>
   </section>;
-  if (!content) return <Container as="main" className="py-10"><TraditionalPilotTests />{cards.map(c=><Link className="block py-3 underline" key={c.key} href={c.href}>{c.title}</Link>)}<ToolLinks locale="zh-TW" />{practiceSection}</Container>;
+  if (!content) return <Container as="main" className="py-10"><TraditionalPilotTests />{cards.map(c=><Link className="block py-3 underline" key={c.key} href={c.href}>{c.title}</Link>)}<AiDirectory locale="zh-TW" /><ToolLinks locale="zh-TW" />{practiceSection}</Container>;
 
 
   return <main>
@@ -98,6 +99,6 @@ export default async function TraditionalTestsDirectory() {
         </div>
       </section>
     </Container>
-    <ToolLinks locale="zh-TW" />
+    <AiDirectory locale="zh-TW" /><ToolLinks locale="zh-TW" />
   </main>;
 }

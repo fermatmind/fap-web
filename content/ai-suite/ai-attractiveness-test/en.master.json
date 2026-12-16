@@ -1,0 +1,101 @@
+{
+  "slug": "ai-attractiveness-test",
+  "locale": "en",
+  "seo": {
+    "title": "Free AI Attractiveness Test – Facial Harmony Score | FermatMind",
+    "description": "Try a front-facing photo for a free 0–100 facial harmony score. Check symmetry, eye spacing and facial thirds. Your photo stays in your browser.",
+    "keywords": [
+      "ai attractiveness test",
+      "facial proportions test",
+      "facial symmetry analyzer",
+      "golden ratio face test"
+    ]
+  },
+  "hero": {
+    "eyebrow": "FermatMind AI Vision Lab · Local Browser Processing",
+    "h1": "Free AI attractiveness test",
+    "subtitle": "Try a front-facing photo to explore symmetry, eye spacing and facial proportions. Save your illustrated balance card for fun.",
+    "primaryCta": "Choose a photo",
+    "secondaryCta": "Try a sample",
+    "privacyShort": "Photos stay in your current browser memory. No upload, no storage, no account.",
+    "inputRequirements": [
+      "Straight-on frontal portrait facing the camera",
+      "Even, natural lighting without harsh glare or deep shadows",
+      "Neutral relaxed expression with forehead and jawline visible"
+    ]
+  },
+  "samplePreview": {
+    "heading": "What Your Facial Proportions Report Shows",
+    "caption": "Example geometric readout (real results are always computed live from your selected photo):",
+    "highlights": [
+      {
+        "label": "Geometric Coordination Index",
+        "value": "84 / 100 (Recreational)"
+      },
+      {
+        "label": "Bilateral Symmetry",
+        "value": "91 · Balanced midline alignment"
+      },
+      {
+        "label": "Facial Thirds",
+        "value": "32% / 35% / 33% (Adjustable hairline)"
+      },
+      {
+        "label": "Styling Focus",
+        "value": "Framing layers & versatile eyewear balance"
+      }
+    ]
+  },
+  "methodology": {
+    "heading": "How the Geometric Coordination Index Works",
+    "summary": "Our browser-side MediaPipe Face Landmarker maps 478 normalized coordinates to compute five transparent geometric ratios: bilateral landmark symmetry, five-eyes horizontal spacing, facial thirds (with manual hairline calibration), length-to-width ratio, and jaw-to-cheekbone balance.",
+    "steps": [
+      {
+        "title": "1. Local Landmark Detection",
+        "detail": "Runs inside an isolated browser Web Worker using same-origin MediaPipe WASM. Zero image bytes leave your device."
+      },
+      {
+        "title": "2. Transparent Ratio Formulas",
+        "detail": "Each sub-score compares your normalized facial distances against classical visual-balance ranges with clear reference intervals."
+      },
+      {
+        "title": "3. Hairline Calibration",
+        "detail": "Because face meshes stop at the upper forehead, upper-third readings are explicitly labeled approximate until you adjust the hairline slider."
+      }
+    ],
+    "limitationsHeading": "Method Boundaries & Disclaimers",
+    "limitations": [
+      "This 0–100 index is a recreational geometric coordination metric — not a measure of personal beauty, social value, or population percentile.",
+      "Camera lens focal length (especially close-up selfies), head tilt, and expression noticeably shift 2D landmark ratios.",
+      "Not a medical, orthodontic, or cosmetic surgery diagnostic tool."
+    ]
+  },
+  "faqHeading": "Frequently Asked Questions",
+  "faqs": [
+    {
+      "id": "faq-privacy",
+      "q": "Is my photo uploaded to a server during the AI attractiveness test?",
+      "a": "No. Both the 478-landmark model and geometric calculations execute strictly inside your browser's local memory. Clearing the photo or leaving the page discards it."
+    },
+    {
+      "id": "faq-score",
+      "q": "What does the 0–100 Geometric Coordination Index actually measure?",
+      "a": "It summarizes five measurable 2D proportions: left-right symmetry, five-eyes horizontal spacing, facial thirds balance, length-to-width ratio, and jaw-to-cheekbone contour balance."
+    },
+    {
+      "id": "faq-hairline",
+      "q": "Why is the upper facial third marked as approximate?",
+      "a": "Standard 478-point face meshes locate the upper forehead rather than the true hairline. You can drag the hairline calibration slider to align the guide with your actual hairline."
+    },
+    {
+      "id": "faq-tabs",
+      "q": "Can I also check my face shape or personal color without re-uploading?",
+      "a": "Yes. After analyzing your photo, use the tabs above the result panel to run Personal Color, Face Shape, or Visual Age on the same in-memory image — nothing runs until you click."
+    }
+  ],
+  "relatedHeading": "Explore Other AI Tools",
+  "relatedNote": "Opening another tool page loads a separate URL and requires selecting your photo again.",
+  "toolSpecific": {
+    "entryTab": "proportions"
+  }
+}

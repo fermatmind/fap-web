@@ -9,7 +9,7 @@
   "browserslist": ["chrome >= 100", "edge >= 100", "firefox >= 102", "safari >= 15.4", "ios_saf >= 15.4"],
   "scripts": {
     "preinstall": "node ./scripts/check-runtime.mjs",
-    "predev": "node ./scripts/check-cms-api-health.mjs",
+    "predev": "node scripts/build-ai-suite.mjs && node ./scripts/check-cms-api-health.mjs",
     "check:browser-apis": "node scripts/testing/check-browser-apis.mjs",
     "check:runtime": "node ./scripts/check-runtime.mjs",
     "check:cms-api": "node ./scripts/check-cms-api-health.mjs",
@@ -72,7 +72,7 @@
     "perf:audit:public": "node scripts/performance/audit-public-performance.mjs",
     "i18n:zh-TW": "node scripts/i18n/convert-zh-tw.mjs && node scripts/i18n/account-zh-tw.mjs && node scripts/i18n/legacy-story-zh-tw.mjs",
     "i18n:zh-TW:check": "node scripts/i18n/convert-zh-tw.mjs --check && node scripts/i18n/account-zh-tw.mjs --check && node scripts/i18n/legacy-story-zh-tw.mjs --check",
-    "prebuild": "pnpm i18n:zh-TW:check && pnpm seo:check-global-history-editorial --require-reviewed",
+    "prebuild": "node scripts/build-ai-suite.mjs && pnpm i18n:zh-TW:check && pnpm seo:check-global-history-editorial --require-reviewed",
     "seo:check-global-history-editorial": "node scripts/seo/check-global-history-editorial.mjs"
   },
   "dependencies": {
@@ -94,6 +94,8 @@
     "zustand": "^5.0.11"
   },
   "devDependencies": {
+    "@mediapipe/tasks-vision": "0.10.22-rc.20250304",
+    "onnxruntime-web": "1.21.0",
     "@playwright/test": "^1.55.0",
     "@tailwindcss/postcss": "^4",
     "@testing-library/jest-dom": "^6.9.1",
@@ -104,6 +106,7 @@
     "@types/qrcode": "^1.5.6",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "esbuild": "0.28.2",
     "eslint": "^9",
     "eslint-config-next": "16.3.8",
     "jest-axe": "^10.0.0",

@@ -1,0 +1,64 @@
+import type { Metadata } from "next";
+
+import { CANONICAL_SITE_URL, isConfiguredStagingSiteUrl } from "@/lib/site";
+import {
+  buildProductionSeoMetadata,
+  ALL_AI_SUITE_SLUGS,
+} from "@/lib/ai-suite/registry/tools";
+import type {
+  AiSuiteSlug,
+  ProductionLocale,
+} from "@/lib/ai-suite/schemas/types";
+import { ToolLandingPage } from "./ToolLandingPage";
+import type { ToolPageProps } from "./types";
+import directory from "@/content/ai-suite/job-index.json";
+import { packs } from "./packs";
+function read(locale: ProductionLocale, slug: AiSuiteSlug): ToolPageProps {
+  const source = packs[locale];
+  const page = source.guide.pages[slug];
+  return {
+    locale,
+    toolPack: source[slug] as unknown as ToolPageProps["toolPack"],
+    sharedPack: source.shared,
+    directory: slug === "will-ai-replace-my-job" ? directory : undefined,
+    guide: page
+      ? ({ page, shared: source.guide.shared } as ToolPageProps["guide"])
+      : undefined,
+    allToolTitles: Object.fromEntries(
+      ALL_AI_SUITE_SLUGS.map((s) => [s, source[s].hero.h1]),
+    ),
+  };
+}
+export function aiRoute(locale: ProductionLocale, slug: AiSuiteSlug) {
+  return {
+    generateMetadata(): Metadata {
+      const { title, description } = packs[locale][slug].seo;
+      const m = buildProductionSeoMetadata(locale, slug, title, description);
+      const image =
+        CANONICAL_SITE_URL + "/ai-suite/og/" + locale + "-" + slug + ".jpg";
+      const index = !isConfiguredStagingSiteUrl();
+      return {
+        title,
+        description,
+        robots: { index, follow: index },
+        alternates: { canonical: m.canonical, languages: m.alternates },
+        openGraph: {
+          title,
+          description,
+          url: m.canonical,
+          type: "website",
+          images: [{ url: image, width: 1200, height: 630, alt: title }],
+        },
+        twitter: {
+          card: "summary_large_image",
+          title,
+          description,
+          images: [image],
+        },
+      };
+    },
+    Page() {
+      return <ToolLandingPage {...read(locale, slug)} />;
+    },
+  };
+}

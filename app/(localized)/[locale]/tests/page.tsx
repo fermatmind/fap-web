@@ -1,3 +1,4 @@
+import { AiDirectory } from "@/components/ai-suite/Directory";
 import { ToolLinks } from "@/components/quickplay/ToolLinks";
 import { JUNG_TEST_SLUG, jungLandingCopy } from "@/lib/tests/freeAssessmentLanding";
 import { InteractiveStoryLibrary } from "@/components/entertainment/InteractiveStoryLibrary";
@@ -121,7 +122,7 @@ export default async function TestsPage({
         <TestsHubMinimalShell locale={locale} />
         <MoreTests locale={locale} coreTests={jungCards} />
         <InteractiveStoryLibrary locale={locale} />
-        <ToolLinks locale={locale} />
+        <AiDirectory locale={locale} /><ToolLinks locale={locale} />
       </>
     );
   }
@@ -136,7 +137,7 @@ export default async function TestsPage({
         data={jsonLd.collectionPage}
       />
       <TestsHubExperience content={content} locale={locale} additionalCoreTests={jungCards} />
-      <ToolLinks locale={locale} />
+      <AiDirectory locale={locale} /><ToolLinks locale={locale} />
     </main>
   );
 }

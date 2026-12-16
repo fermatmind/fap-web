@@ -1,0 +1,96 @@
+{
+  "slug": "ai-age-guesser",
+  "locale": "zh-TW",
+  "seo": {
+    "title": "AI 測年齡｜照片裡的我看起來幾歲？｜費馬測試",
+    "description": "這張照片裡的你看起來幾歲？選一張單人照，瀏覽器會在本機給出視覺年齡區間。可以先讓朋友猜，再揭曉答案。真實年齡可選填，不填也能免費檢視區間和儲存結果卡。",
+    "keywords": [
+      "AI 測年齡",
+      "視覺年齡測試",
+      "我看起來幾歲",
+      "AI 年齡推估"
+    ]
+  },
+  "hero": {
+    "eyebrow": "費馬測試 · 視覺年齡",
+    "h1": "免費 AI 測年齡",
+    "subtitle": "看看照片給人的年齡印象。還可以藏起結果，讓朋友先猜，再揭曉你的視覺年齡區間。",
+    "primaryCta": "選擇照片",
+    "secondaryCta": "試用範例",
+    "privacyShort": "照片與可選實際年齡僅存於目前瀏覽器記憶體，零上傳，絕不用於年齡驗證。",
+    "inputRequirements": [
+      "光線均勻自然的正面清晰人像",
+      "盡量避免重度美顏濾鏡或強逆光陰影",
+      "畫面中僅包含單人正面人臉"
+    ]
+  },
+  "samplePreview": {
+    "heading": "視覺年齡報告包含哪些內容",
+    "caption": "範例輸出結構（實際結果由本地 ONNX WebAssembly 即時推論產生）：",
+    "highlights": [
+      {
+        "label": "視覺年齡區間",
+        "value": "25–32 歲（未校準娛樂區間）"
+      },
+      {
+        "label": "中心估值與差值",
+        "value": "28 歲 · 實際年齡選填，僅本地比對"
+      },
+      {
+        "label": "嚴格純年齡模型",
+        "value": "ONNX Model Zoo GoogLeNet（Apache-2.0，無性別輸出）"
+      },
+      {
+        "label": "按需延遲載入",
+        "value": "僅在你主動發起估齡時才下載年齡模型權重"
+      }
+    ]
+  },
+  "methodology": {
+    "heading": "本地視覺年齡推估原理",
+    "summary": "先由 MediaPipe 定位人臉裁切區域，再按需於 Web Worker 載入 Apache-2.0 授權的 ONNX Model Zoo 純年齡 GoogLeNet 模型（age_googlenet.onnx），透過 ONNX Runtime WebAssembly 輸出 8 個 Adience 年齡檔位分佈。",
+    "steps": [
+      {
+        "title": "1. 本地人臉裁切",
+        "detail": "依人臉框在記憶體中裁切並縮放為 224×224 BGR 張量，全程不離機。"
+      },
+      {
+        "title": "2. 嚴格純年齡推論",
+        "detail": "僅載入獨立的純年齡網路，輸出 8 個年齡區間分佈，不含任何性別分類分支。"
+      },
+      {
+        "title": "3. 可選本地年齡對比",
+        "detail": "你可自行選填實際年齡查看視覺差值，重新整理或清除後即銷毀。"
+      }
+    ],
+    "limitationsHeading": "適用邊界與說明",
+    "limitations": [
+      "輸出的視覺年齡區間未經統計學信賴度校準，不可稱為統計信賴區間。",
+      "嚴禁用於年齡驗證、身分核驗或任何合規門檻判斷。",
+      "光線方向、表情、妝容與鏡頭清晰度都會明顯影響視覺判斷。"
+    ]
+  },
+  "faqHeading": "常見問題",
+  "faqs": [
+    {
+      "id": "faq-real-model",
+      "q": "這是真實模型推論還是隨機數？",
+      "a": "這是瀏覽器本地執行的真實 ONNX 神經網路（age_googlenet.onnx，Apache-2.0），透過 WebAssembly 即時推論，絕非隨機數或固定預設值。"
+    },
+    {
+      "id": "faq-gender",
+      "q": "這個模型會同時預測性別嗎？",
+      "a": "不會。我們僅接入獨立的純年齡權重檔案，網路結構只輸出 8 個年齡檔位，不存在性別分類輸出頭。"
+    },
+    {
+      "id": "faq-verify",
+      "q": "視覺年齡區間能當作年齡驗證或統計信賴區間嗎？",
+      "a": "不能。它只是受光線和拍攝條件影響的娛樂性視覺參考。"
+    }
+  ],
+  "relatedHeading": "探索其他 AI 工具",
+  "relatedNote": "開啟新工具頁面會進入獨立網址，需要重新選擇照片。",
+  "toolSpecific": {
+    "entryTab": "age"
+  }
+}
