@@ -1,3 +1,4 @@
+import { careerSectionHref } from "./careerSectionHref";
 import { CareerJobAssessmentLink } from "@/components/career/CareerJobAssessmentLink";
 import { CareerAiScoreInfoLink } from './CareerAiAssessmentMethod';
 import type { ReactNode } from "react";
@@ -689,7 +690,7 @@ function ReviewCard({ surface }: { surface: CareerDisplaySurfaceViewModel }) {
 }
 
 export function CareerProductionDisplaySurface({
-  surface,
+  surface: original,
   rendererRelease,
   visibleSections,
   breadcrumbItems,
@@ -697,6 +698,17 @@ export function CareerProductionDisplaySurface({
   aiImpactSlot,
   salarySlot,
 }: Props) {
+  // Scope localized citations to this dossier. Comparison pages share the evidence renderer.
+  const content = original.contentV3;
+  const surface = content ? {
+    ...original,
+    contentV3: {
+      ...content,
+      sources: content.sources.map(source => source.url
+        ? { ...source, url: careerSectionHref(source.url, content) }
+        : source),
+    },
+  } : original;
   const isZh = surface.locale === "zh";
   const publishedComponents = surface.publishedComponents;
   const restrictedIds = new Set<CareerDisplayComponentId>();

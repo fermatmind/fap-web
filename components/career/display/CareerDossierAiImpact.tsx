@@ -1,3 +1,4 @@
+import { careerSectionHref } from "./careerSectionHref";
 import { CareerAiAssessmentMethod } from './CareerAiAssessmentMethod';
 import visual from "@/components/career/display/CareerProductionVisual.module.css";
 import { CareerEvidenceLine } from "@/components/career/display/CareerEvidenceLine";
@@ -241,10 +242,10 @@ export function supportsCareerDossierAiImpact(value: CareerPublishedValue): bool
   return parseAiImpact(value) !== null;
 }
 
-function SourceLink({ href, children, field }: { href: string; children: string; field: string }) {
+function SourceLink({ href, children, field, content }: { content: CareerContentV3 | null; href: string; children: string; field: string }) {
   if (!safeSourceUrl(href)) return <span data-career-api-field={field}>{href || children}</span>;
   return (
-    <a href={href} target="_blank" rel="noopener noreferrer" data-career-api-field={field}>
+    <a href={careerSectionHref(href, content)} target="_blank" rel="noopener noreferrer" data-career-api-field={field}>
       {children}
     </a>
   );
@@ -314,7 +315,7 @@ export function CareerDossierAiImpact({ value, locale, contentV3 = null, interfa
             <article key={row["来源"]}>
               <div className={visual.aiImpactEvidenceHeading}>
                 <h4 data-career-api-field={`ai_impact_table.evidence_rows[${index}].来源`}>{row["来源"]}</h4>
-                <SourceLink href={row["链接"]} field={`ai_impact_table.evidence_rows[${index}].链接`}>{interfaceLabels?.["interface.ai_impact.evidence.source_link_label"] ?? (locale === "zh" ? "查看来源 ↗" : "View source ↗")}</SourceLink>
+                <SourceLink content={contentV3} href={row["链接"]} field={`ai_impact_table.evidence_rows[${index}].链接`}>{interfaceLabels?.["interface.ai_impact.evidence.source_link_label"] ?? (locale === "zh" ? "查看来源 ↗" : "View source ↗")}</SourceLink>
               </div>
               <dl>
                 <div><dt>{interfaceLabels?.["interface.ai_impact.evidence.study_scope_label"] ?? (locale === "zh" ? "研究对象" : "Subject")}</dt><dd data-career-api-field={`ai_impact_table.evidence_rows[${index}].研究对象`}>{row["研究对象"]}</dd></div>
@@ -394,7 +395,7 @@ export function CareerDossierAiImpact({ value, locale, contentV3 = null, interfa
               <p className={visual.aiImpactQuestionSource}>
                 {interfaceLabels?.["interface.ai_impact.questions.source_label"] ?? (locale === "zh" ? "来源：" : "Source: ")}<span data-career-api-field={`ai_impact_table.questions[${index}].来源`}>{item["来源"]}</span>
                 <span aria-hidden="true"> · </span>
-                <SourceLink href={item["链接"]} field={`ai_impact_table.questions[${index}].链接`}>{interfaceLabels?.["interface.ai_impact.questions.source_link_label"] ?? (locale === "zh" ? "原始资料 ↗" : "Original source ↗")}</SourceLink>
+                <SourceLink content={contentV3} href={item["链接"]} field={`ai_impact_table.questions[${index}].链接`}>{interfaceLabels?.["interface.ai_impact.questions.source_link_label"] ?? (locale === "zh" ? "原始资料 ↗" : "Original source ↗")}</SourceLink>
               </p>
               <CareerEvidenceLine content={contentV3} factRefs={item.fact_ref ? [item.fact_ref] : []} sourceRefs={item.source_ref ? [item.source_ref] : []} />
             </article>
@@ -407,7 +408,7 @@ export function CareerDossierAiImpact({ value, locale, contentV3 = null, interfa
         <ul data-career-api-list="ai_impact_table.authority_links">
           {content.authorityLinks.map((source, index) => (
             <li key={`${source["链接"]}:${index}`}>
-              <SourceLink href={source["链接"]} field={`ai_impact_table.authority_links[${index}].链接`}>{source["来源"]}</SourceLink>
+              <SourceLink content={contentV3} href={source["链接"]} field={`ai_impact_table.authority_links[${index}].链接`}>{source["来源"]}</SourceLink>
               <span data-career-api-field={`ai_impact_table.authority_links[${index}].类型`}>{source["类型"]}</span>
               <span data-career-api-field={`ai_impact_table.authority_links[${index}].适用范围`}>{source["适用范围"]}</span>
             </li>
