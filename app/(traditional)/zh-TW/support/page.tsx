@@ -1,3 +1,4 @@
+import { traditionalReaderHref } from "@/lib/cms/readerDestinations";
 import { supportDetailPath } from "@/lib/support/publicPaths";
 import type { Metadata } from "next";
 import { ArrowUpRight } from "lucide-react";
@@ -58,7 +59,11 @@ export default async function TraditionalSupportPage() {
   ]);
   if (!faqPage || !contactPage) notFound();
 
-  const questions = helpQuestionsFromCms(faqPage);
+  const questions = helpQuestionsFromCms(faqPage).map(question => ({
+    ...question,
+    answer: question.answer.replace(/\[([^\[\]\n]+)\]\((\/zh\/(?:help\/payment-refund|pricing))\)/g,
+      (_, label, href) => `[${label}](${traditionalReaderHref(href, label)})`),
+  }));
   if (!questions.length) notFound();
   const tools = gatewayTools.map(tool => {
     const { href, title } = displayLink(tool.href, tool.label);

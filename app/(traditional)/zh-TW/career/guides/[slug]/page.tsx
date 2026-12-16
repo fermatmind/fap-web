@@ -1,3 +1,4 @@
+import { traditionalReaderHref } from "@/lib/cms/readerDestinations";
 import { Container } from "@/components/layout/Container";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -67,6 +68,7 @@ export async function generateMetadata({ params }: RouteProps): Promise<Metadata
 export default async function TraditionalCareerGuidePage({ params }: RouteProps) {
   const { slug } = await params;
   const { guide, seo, normalized } = await loadGuide(slug);
+  const surface = withoutUnreviewedCareerJobSteps(guide.answerSurface);
   const zh = careerGuideAlternatePath(seo?.meta.alternates["zh-CN"], buildCareerGuideFrontendUrl("zh", slug));
   const en = careerGuideAlternatePath(seo?.meta.alternates.en, buildCareerGuideFrontendUrl("en", slug));
   return (
@@ -85,7 +87,12 @@ export default async function TraditionalCareerGuidePage({ params }: RouteProps)
       </article>
       <div className={guide.relatedArticles.length > 0 ? "grid gap-5 lg:grid-cols-2" : "grid gap-5"}>
         <AnswerSurfaceSection
-          surface={withoutUnreviewedCareerJobSteps(guide.answerSurface)}
+          surface={surface && {
+            ...surface,
+            nextStepBlocks: surface.nextStepBlocks.map(block => block.href
+              ? { ...block, href: traditionalReaderHref(block.href, block.title ?? "") }
+              : block),
+          }}
           locale="zh"
           testId="career-guide-answer-surface"
           pageFamily="career_guide"

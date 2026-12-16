@@ -1,3 +1,4 @@
+import { traditionalReaderHref } from "@/lib/cms/readerDestinations";
 import { SanitizedCmsHtml } from "@/components/content/SanitizedCmsHtml";
 import type { CareerGuideDetailViewModel } from "@/lib/cms/career-guides";
 import { renderSimpleMarkdown } from "@/lib/content/renderSimpleMarkdown";
@@ -14,7 +15,7 @@ export function CareerGuideBody({ guide, locale }: { guide: CareerGuideDetailVie
   if (bodyMd.trim()) {
     return renderSimpleMarkdown(bodyMd, {
       locale: contentLocale, headingIdPrefix: "career-guide-body", scrollableTables: true,
-      ...(locale === "zh-TW" ? { scrollableTableLabel: "可橫向捲動的表格" } : {}),
+      ...(locale === "zh-TW" ? { linkDestination: traditionalReaderHref, scrollableTableLabel: "可橫向捲動的表格" } : {}),
     });
   }
 
