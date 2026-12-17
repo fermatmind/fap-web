@@ -13,3 +13,13 @@
 .middle[data-sins-cta] > a:hover, .end[data-sins-cta] > p > a[href$="/seven-sins-virtues-test"]:hover { color: white; background: #283a50; }
 
 .end[data-sins-cta] > p > a + span { display: block; margin-top: .75rem; }
+
+.reading {
+  margin-block: 1rem;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.reading a {
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
