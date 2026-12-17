@@ -176,7 +176,7 @@ export function MoreTests({
       items={items}
       categories={FUN_CATEGORIES}
       locale={locale}
-      coreTests={[...coreTests, aiJobCard(locale)].map((item) => ({
+      coreTests={(coreTests.length ? [...coreTests, aiJobCard(locale)] : []).map((item) => ({
         ...item,
         primaryLabel: getFreeTestPrimaryLabel(item, locale),
       }))}
