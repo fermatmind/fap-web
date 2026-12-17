@@ -92,7 +92,7 @@ const traditional = {
 };
 
 const english = {
-  lead:"A career planning assessment turns “What job would suit me?” into questions you can check against real job postings. FermatMind’s 94 questions cover the tasks you enjoy, how you prefer to work, the conditions you value and the options open to you right now. Compare those answers with the job description to decide what to ask at an interview.",
+  lead:"A career personality test can help you describe how you like to work. Here, your six interest scores shape your first shortlist. Then consider your work values. If a predictable schedule matters to you, ask how often each role requires a last-minute change.",
   origin:[
     "Why don’t career interests tell the whole story?",
     "You’re about to work out why the numbers in a report don’t add up when the phone rings again. Is it the analysis that wears you out, or having to keep starting over? If you’re still intrigued by the numbers after work, it may be worth trying a team that protects time for analysis before changing careers.",
