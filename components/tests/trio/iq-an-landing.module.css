@@ -390,7 +390,7 @@
 @media (prefers-reduced-motion: reduce) { .cursor { animation:none; } }
 
 
-.page[data-iq-an-preview="en"] .hero h1 { font-size:clamp(2.3rem,5.6vw,4.75rem); letter-spacing:-.055em; }
+.page[data-iq-an-preview="en"] .hero h1 { font-size:calc(clamp(2.3rem,5.6vw,4.75rem) * var(--hero-copy-scale, 1)); letter-spacing:-.055em; }
 
 .scoringMethod {
   scroll-margin-top:5rem;
@@ -424,10 +424,26 @@
 .hero:has(.iqHeadline) nav { color:#626878; }
 .heroGrid:has(.iqHeadline) { grid-template-columns: .97fr 1.03fr; gap:clamp(2rem,4vw,4rem); padding-top:clamp(2rem,5vw,5rem); }
 .heroGrid:has(.iqHeadline) > div:first-child { container-type:inline-size; }
-.hero .iqHeadline { font:700 min(10.8cqi,4.45rem)/1.19 var(--serif); letter-spacing:-.055em; margin-bottom:1.6rem; }
+.hero .iqHeadline { font:700 calc(min(10.8cqi,4.45rem) * var(--hero-copy-scale, 1))/1.19 var(--serif); letter-spacing:-.055em; margin-bottom:1.6rem; }
 .hero .iqHeadline span { color:inherit; }
 .iqHeadline em { font-style:normal; color:#245aff; }
 .iqHeadline + .heroIntro { font-size:clamp(1rem,1.3vw,1.22rem); color:#5c6375; max-width:26em; line-height:1.82; text-wrap:balance; }
+/* Scale only the copy column. Each product keeps its own responsive type curve. */
+.heroGrid > div:first-child:has(> .heroIntro):is(:lang(zh), :lang(en)) {
+  --hero-copy-scale: .89;
+  & > .iqHeadline { margin-bottom: min(1.125rem, 4.5cqi); }
+  & > .iqHeadline + .heroIntro {
+    font-size: clamp(.9rem, 1.15vw, 1.0625rem);
+    line-height: 1.7;
+  }
+  & > .iqHeadline ~ .iqActions { margin-top: 1.5rem; }
+}
+.heroIntro:where(:not(.iqHeadline + p)) { font-size: calc(1rem * var(--hero-copy-scale, 1)); }
+/* Let the introduction use the copy column without changing headline wrapping. */
+.hero .heroGrid > div > h1 + .heroIntro:is(:lang(zh), :lang(en)) {
+  max-width: none;
+  text-wrap: wrap;
+}
 .iqHeadline + .heroIntro strong { font-weight:600; color:#161927; }
 .iqActions { display:flex; flex-wrap:wrap; gap:1.65rem; align-items:center; margin-top:2rem; }
 .iqActions .cta { border-radius:3rem; background:#161927; color:white; box-shadow:none; padding:.85rem 1.55rem; border:0; font-weight:600; }
@@ -445,7 +461,7 @@
 .iqFigure > svg { width:100%; display:block; overflow:visible; }
 @media(max-width:800px){
   .heroGrid:has(.iqHeadline) { grid-template-columns:minmax(0,1fr); gap:2.3rem; }
-  .hero .iqHeadline { font-size:min(10.8cqi,3.7rem); margin-bottom:1rem; }
+  .hero .iqHeadline { font-size:calc(min(10.8cqi,3.7rem) * var(--hero-copy-scale, 1)); margin-bottom:1rem; }
   .iqActions { gap:1.1rem; font-size:.93rem; margin-top:1.2rem; }
   .iqActions .cta { padding:.75rem 1rem; }
 }

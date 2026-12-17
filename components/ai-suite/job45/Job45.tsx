@@ -1,10 +1,10 @@
 "use client";
 import { createContext, useContext, useCallback, useEffect, useState, useRef } from "react";
 import {
-  ArrowLeft,
+  RotateCcw,
   ArrowRight,
   Check,
-  Search,
+  Search, X, Calculator, CodeXml, Zap, HeartPulse, Scale, ChartColumn,
   ChevronRight,
   ChartNoAxesCombined,
 } from "lucide-react";
@@ -24,10 +24,17 @@ import {
   type Form,
   type Answers,
 } from "./model";
+import { InlineTakeContext } from "@/components/quiz/AssessmentSiteFrame";
+import { taskLabel } from "./taskLabels";
 import { localizedPreset } from "./presets";
 import top from "./top.json";
 import { Report45 } from "./Report45";
 import "./style.css";
+import { ImmersiveTakeLayout } from "@/components/quiz/immersive/ImmersiveTakeLayout";
+import { QuizTakeProgress } from "@/components/quiz/QuizTakeHeaderV2";
+import take from "@/components/quiz/AssessmentTake.module.css";
+import { JobHero, jobLabels, type JobOpening } from "./JobHero";
+const hotIcons = [Calculator, CodeXml, Zap, HeartPulse, Scale, ChartColumn];
 const reviewed: Record<string, (string | string[])[]> = top;
 const options = (tr: ReturnType<typeof translator>) => [
   tr("按规则整理数据或核对记录"),
@@ -102,7 +109,7 @@ export function Job45({
   onStage,
 }: {
   locale: Language;
-  opening?: { action: string; intro: string; facts: string[]; sampleLabel?: string };
+  opening?: JobOpening;
   directory: DirectoryRow[];
   children?: React.ReactNode;
   onFocus?: (v: boolean) => void;
@@ -128,6 +135,12 @@ export function Job45({
   const ids = order(a),
     id = ids[step - 3],
     done = step === 30;
+  const setInlineTake = useContext(InlineTakeContext);
+  const taking = step > 0 && !done;
+  useEffect(() => {
+    setInlineTake(taking);
+    return () => setInlineTake(false);
+  }, [taking, setInlineTake]);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   useEffect(() => {
     onFocus?.(true);
@@ -286,7 +299,7 @@ export function Job45({
         disabled={selected.length === 5 && index < 0}
         onClick={() => toggle(t)}
       >
-        <i>{index >= 0 ? index + 1 : ""}</i>
+        <i aria-hidden="true">{index >= 0 && <Check size={17} />}</i>
         <span>
           {t.title}
           {t.preset && (
@@ -311,20 +324,7 @@ export function Job45({
     const text = tr(prompt),
       choices = raw.map(tr);
     return (
-      <div className="j45-sheet" key={id} data-question={id}>
-        <div className="j45-over">
-          {id <= 4
-            ? tr("工作条件")
-            : id <= 9
-              ? tr("判断与责任")
-              : id <= 13
-                ? tr("工作环境")
-                : tr("实战准备")}
-          <span>
-            {step - 2} / {ids.length}
-          </span>
-        </div>
-        <progress value={step - 2} max={ids.length} />
+      <div data-question={id}>
         <h2>{text}</h2>
         <p>
           {id === 4
@@ -374,9 +374,244 @@ export function Job45({
       </div>
     );
   };
+  if (taking) {
+    const setup = step <= 2;
+    const dutyCount = selected.filter(t => t.id.startsWith("d")).length;
+    const genericCount = selected.filter(t => t.id.startsWith("g")).length;
+    const current = setup ? step : step - 2;
+    const total = setup ? 2 : ids.length;
+    const answered = setup ? step - 1 : ids.filter(k => a[k] != null).length;
+    const progressText = setup
+      ? tr(step === 1 ? "工作安排　01 / 02" : "工作安排　02 / 02")
+      : (id <= 4 ? tr("工作条件") : id <= 9 ? tr("判断与责任") : id <= 13 ? tr("工作环境") : tr("实战准备")) + " · " + current + " / " + total;
+    const previous = editing && valid ? tr("返回结果") : tr("上一步");
+    return (
+      <section className="j45-take" lang={locale === "zh" ? "zh-CN" : locale}>
+        <ImmersiveTakeLayout
+          appearance="focused"
+          backHref={"/" + locale + "/tests/will-ai-replace-my-job"}
+          backLabel={tr("重新开始")}
+          current={current}
+          total={total}
+          answered={answered}
+          transitionKey={step}
+          transitionDirection="none"
+          previousLabel={previous}
+          onPrevious={() => go(editing && valid ? 30 : step - 1)}
+          headerSlot={
+            <header>
+              <div className={take.headerRow}>
+                <p className={take.testName}>{jobLabels(locale).title} · {name}</p>
+                <button className="j45-reset" onClick={reset}><RotateCcw size={14} />{tr("重新开始")}</button>
+              </div>
+              <QuizTakeProgress progressText={progressText} percent={Math.round(100 * answered / total)} />
+            </header>
+          }
+          footerSlot={setup && (
+            <>
+              <span className="j45-count" role="status">
+                {locale === "en" ? "Selected" : locale === "zh-TW" ? "已選" : "已选"} {selected.length} / 5
+              </span>
+              <div className="j45-take-action">
+                <button className="j45-next"
+                  disabled={step === 1 ? !selected.length || !!(slug && !job) : u === -2 || selected.some(t => !t.kind)}
+                  onClick={() => step === 1 ? go(2) : proceed(3)}>
+                  {step === 1 ? tr("分配工时") : editing && valid ? tr("更新结果") : tr("开始答题")}
+                  <ArrowRight size={18} />
+                </button>
+              </div>
+            </>
+          )}
+        >
+          <div className="j45" data-taking="">
+            {step === 1 && (
+              <div>
+                <h2>{tr("你主要把时间花在哪几件事上？")}</h2>
+                <p>
+                  {tr(
+                    "选最近四周的 3–5项工作。确实只有一两项也可以，重叠的时间只算一次。",
+                  )}
+                </p>
+                {slug && !job ? (
+                  err || <p role="status">{tr("正在读取职业任务…")}</p>
+                ) : (
+                  <>
+                    {job?.shared && (
+                      <p>{tr("这些例子适用于多个职业，请按自己的职责选择。")}</p>
+                    )}
+                    <div className="j45-tasks">
+                      {job ? tasks(locale, slug, job).map(task =>
+                        taskButton({ ...task, title: taskLabel(locale, slug, task.title) })
+                      ) : generic.map(taskButton)}
+                    </div>
+                    {job && (
+                      <>
+                        {job.duties.length > 0 && (
+                          <details className="j45-extras" open>
+                            <summary>{tr("从工作职责里补选")}{dutyCount > 0 && <span> ({dutyCount})</span>}</summary>
+                            {job.duties.map((title, i) =>
+                              taskButton({
+                                title: taskLabel(locale, slug, title),
+                                id: "d" + i,
+                                kind: "",
+                                source: tr("职业职责"),
+                                weight: 2,
+                              }),
+                            )}
+                          </details>
+                        )}
+                        <details className="j45-extras" open>
+                          <summary>{tr("没有适合的？从常见活动补选")}{genericCount > 0 && <span> ({genericCount})</span>}</summary>
+                          <div className="j45-tasks">{generic.map(taskButton)}</div>
+                        </details>
+                        <button
+                          className="j45-text"
+                          onClick={() => preview(!explore)}
+                        >
+                          {tr("还没入行，先了解职业")}
+                        </button>
+                        {explore && (
+                          <div>
+                            {job.rows.slice(0, 2).map(r => (
+                              <p key={r[1]}>
+                                {taskLabel(locale, slug, r[1])} · {r[2]} · {r[3]}
+                              </p>
+                            ))}
+                            <a href={"/" + locale + "/career/jobs/" + slug}>
+                              {tr("看完整职业资料 ↗")}
+                            </a>
+                          </div>
+                        )}
+                      </>
+                    )}
+                  </>
+                )}
+              </div>
+            )}
+            {step === 2 && (
+              <div>
+                <h2>{tr("每项工作大约占多少时间？")}</h2>
+                <p>
+                  {tr("点选耗时和主要动作，系统自动分配。")}
+                  {exact ? tr("已使用微调。") : tr("默认各项同等耗时。")}
+                  {u < 0 ? tr("下方只显示所选工作内部比例。") : ""}
+                </p>
+                {selected.map((t, i) => (
+                  <div className="j45-time" key={t.id}>
+                    <div>
+                      <b>{t.title}</b>
+                      <strong>{fractions[i]}%</strong>
+                    </div>
+                    <div className="j45-tier">
+                      {[tr("占大头"), tr("常规项"), tr("少量辅助")].map(
+                        (s, k) => (
+                          <button
+                            aria-pressed={!exact && t.weight === 3 - k}
+                            key={s}
+                            onClick={() => {
+                              select(
+                                selected.map((v, j) => ({
+                                  ...v,
+                                  weight: j === i ? 3 - k : exact ? 2 : v.weight,
+                                })),
+                              );
+                              tune(false);
+                            }}
+                          >
+                            {s}
+                          </button>
+                        ),
+                      )}
+                    </div>
+                    <div className="j45-forms">
+                      {forms.map((f) => (
+                        <button
+                          key={f}
+                          aria-pressed={t.kind === f}
+                          onClick={() =>
+                            select(
+                              selected.map((v, j) =>
+                                j === i ? { ...v, kind: f } : v,
+                              ),
+                            )
+                          }
+                        >
+                          {tr(labels[f])}
+                        </button>
+                      ))}
+                    </div>
+                    <small>
+                      {t.kind
+                        ? t.preset === t.kind
+                          ? tr("职业库初标，可更改")
+                          : tr("已选择主要动作")
+                        : tr("请点选上方最接近的动作")}
+                    </small>
+                    {selected.length > 1 && (
+                      <details>
+                        <summary>{tr("微调百分比")}</summary>
+                        <div className="j45-tier">
+                          {[60, 75, 90]
+                            .filter((n) => n < 100 - Math.max(0, u))
+                            .map((n) => (
+                              <button
+                                key={n}
+                                onClick={() => {
+                                  select(adjust(selected, i, n, u));
+                                  tune(true);
+                                }}
+                              >
+                                {n}%
+                              </button>
+                            ))}
+                        </div>
+                        <input
+                          type="range"
+                          aria-label={t.title + tr("时间占比")}
+                          min={1}
+                          max={100 - Math.max(0, u) - 1}
+                          value={Math.max(1, fractions[i])}
+                          onChange={(e) => {
+                            select(
+                              adjust(selected, i, Number(e.target.value), u),
+                            );
+                            tune(true);
+                          }}
+                        />
+                      </details>
+                    )}
+                  </div>
+                ))}
+                <b>{tr("还有没列出的工作吗？")}</b>
+                {u === -2 && (
+                  <small>{tr("请选择剩余工时，拿不准可以选“说不清”。")}</small>
+                )}
+                <div className="j45-forms j45-remaining">
+                  {[0, 10, 20, 30, 40, 50, -1].map((n) => (
+                    <button
+                      key={n}
+                      aria-pressed={u === n}
+                      onClick={() => other(n)}
+                    >
+                      {n === 0 ? tr("都列了") : n < 0 ? tr("说不清") : n + "%"}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+            {id && question()}
+          </div>
+        </ImmersiveTakeLayout>
+      </section>
+    );
+  }
   return (
     <>
-    <section className="j45" lang={locale === "zh" ? "zh-CN" : locale}>
+    {step === 0 && opening && (
+      <JobHero locale={locale} opening={opening} question={tr("AI 会取代我的工作吗？")}
+        onExample={db ? () => startExample(db) : undefined} />
+    )}
+    <section className="j45" data-opening={step === 0 && opening ? "" : undefined} lang={locale === "zh" ? "zh-CN" : locale}>
       {done ? (
         <Report45
           locale={locale}
@@ -384,18 +619,6 @@ export function Job45({
         />
       ) : (
         <div className="j45-wrap">
-          {step > 0 && (
-            <div className="j45-nav">
-              <button
-                onClick={() => (editing && valid ? go(30) : go(step - 1))}
-              >
-                <ArrowLeft size={16} />
-                {editing && valid ? tr("返回结果") : tr("上一步")}
-              </button>
-              <b>{name}</b>
-              <button onClick={reset}>{tr("重新开始")}</button>
-            </div>
-          )}
           {step === -1 && (
             <div className="j45-sheet">
               {err || (
@@ -407,22 +630,8 @@ export function Job45({
           )}
           {step === 0 && (
             <>
-              <div className="j45-intro">
+              {!opening && <div className="j45-intro">
                 <div>
-                  {opening ? <>
-                    <h1>{tr("AI 会取代我的工作吗？")}</h1>
-                    <p>{opening.intro}</p>
-                    <div className="j45-entry-actions">
-                      <button type="button" onClick={() => document.querySelector<HTMLInputElement>("#job-find input")?.focus()}>
-                        {opening.action}<ArrowRight size={16} />
-                      </button>
-                      <button type="button" onClick={() => startExample(db)} disabled={!db}>
-                        {opening.sampleLabel ?? "查看会计示例"}<ArrowRight size={16} />
-                      </button>
-                    </div>
-                    <div className="j45-entry-facts">{opening.facts.map(fact =>
-                      <span key={fact}><Check size={15} aria-hidden />{fact}</span>)}</div>
-                  </> : <>
                   <span>{tr("费马测试　 /　职业与 AI")}</span>
                   <h1>{tr("AI 会取代我的工作吗？")}</h1>
                   <p>
@@ -438,7 +647,6 @@ export function Job45({
                     {tr("先看一份会计的结果")}
                     <ArrowRight size={16} />
                   </button>
-                  </>}
                 </div>
                 <picture>
                   <img
@@ -448,10 +656,11 @@ export function Job45({
                     height="255"
                   />
                 </picture>
-              </div>
+              </div>}
               <div id="job-find" className="j45-sheet">
                 <h2 id={opening?.sampleLabel ? "ai-prompt" : undefined}>{tr("你现在做什么工作？")}</h2>
-                <label className="j45-search">
+                {opening && <p className="j45-hint">{jobLabels(locale).hint}</p>}
+                <div className="j45-search">
                   <Search size={20} />
                   <input
                     id={opening?.sampleLabel ? "fm-job-occ" : undefined}
@@ -461,17 +670,23 @@ export function Job45({
                     value={query}
                     onChange={(e) => search(e.target.value)}
                   />
-                </label>
+                  {query && <button type="button" aria-label={jobLabels(locale).clear} onClick={event => {
+                    search("");
+                    event.currentTarget.parentElement?.querySelector("input")?.focus();
+                  }}><X size={18} /></button>}
+                </div>
                 {err}
-                <p>
+                <p role="status">
                   {q
                     ? hits.length
                       ? tr("选择最接近的一项")
                       : tr("没有匹配的职业，可使用通用任务。")
                     : tr("常用职业")}
                 </p>
-                <div className="j45-hits">
-                  {hits.slice(0, 12).map((r) => (
+                <div className="j45-hits" data-searching={!!q}>
+                  {hits.slice(0, 12).map((r) => {
+                    const Icon = hotIcons[hot.indexOf(r.slug)];
+                    return (
                     <button
                       key={r.slug}
                       data-slug={r.slug}
@@ -487,10 +702,11 @@ export function Job45({
                         go(1);
                       }}
                     >
-                      {r[locale]}
+                      {!q && Icon && <Icon size={18} aria-hidden />}
+                      <span>{r[locale]}</span>
                       {q && locale !== "en" && <small>{r.en}</small>}
                     </button>
-                  ))}
+                  );})}
                 </div>
                 <button
                   className="j45-text"
@@ -509,201 +725,6 @@ export function Job45({
               </div>
             </>
           )}
-          {step === 1 && (
-            <div className="j45-sheet">
-              <div className="j45-over">
-                {tr("工作安排　01 / 02")}
-                <span>{selected.length} / 5</span>
-              </div>
-              <h2>{tr("你主要把时间花在哪几件事上？")}</h2>
-              <p>
-                {tr(
-                  "选最近四周的 3–5项工作。确实只有一两项也可以，重叠的时间只算一次。",
-                )}
-              </p>
-              {slug && !job ? (
-                err || <p role="status">{tr("正在读取职业任务…")}</p>
-              ) : (
-                <>
-                  {job?.shared && (
-                    <p>{tr("这些例子适用于多个职业，请按自己的职责选择。")}</p>
-                  )}
-                  <div className="j45-tasks">
-                    {(job ? tasks(locale, slug, job) : generic).map(taskButton)}
-                  </div>
-                  {job && (
-                    <>
-                      {job.duties.length > 0 && (
-                        <details>
-                          <summary>{tr("从工作职责里补选")}</summary>
-                          {job.duties.map((title, i) =>
-                            taskButton({
-                              title,
-                              id: "d" + i,
-                              kind: "",
-                              source: tr("职业职责"),
-                              weight: 2,
-                            }),
-                          )}
-                        </details>
-                      )}
-                      <details>
-                        <summary>{tr("没有适合的？从常见活动补选")}</summary>
-                        {generic.map(taskButton)}
-                      </details>
-                      <button
-                        className="j45-text"
-                        onClick={() => preview(!explore)}
-                      >
-                        {tr("还没入行，先了解职业")}
-                      </button>
-                      {explore && (
-                        <div>
-                          {job.rows.slice(0, 2).map((r) => (
-                            <p key={r[1]}>
-                              {r[1]} · {r[2]} · {r[3]}
-                            </p>
-                          ))}
-                          <a href={"/" + locale + "/career/jobs/" + slug}>
-                            {tr("看完整职业资料 ↗")}
-                          </a>
-                        </div>
-                      )}
-                    </>
-                  )}
-                  <button
-                    className="j45-next"
-                    disabled={!selected.length}
-                    onClick={() => go(2)}
-                  >
-                    {tr("分配工时")}
-                    <ArrowRight size={18} />
-                  </button>
-                </>
-              )}
-            </div>
-          )}
-          {step === 2 && (
-            <div className="j45-sheet">
-              <div className="j45-over">{tr("工作安排　02 / 02")}</div>
-              <h2>{tr("每项工作大约占多少时间？")}</h2>
-              <p>
-                {tr("点选耗时和主要动作，系统自动分配。")}
-                {exact ? tr("已使用微调。") : tr("默认各项同等耗时。")}
-                {u < 0 ? tr("下方只显示所选工作内部比例。") : ""}
-              </p>
-              {selected.map((t, i) => (
-                <div className="j45-time" key={t.id}>
-                  <div>
-                    <b>{t.title}</b>
-                    <strong>{fractions[i]}%</strong>
-                  </div>
-                  <div className="j45-tier">
-                    {[tr("占大头"), tr("常规项"), tr("少量辅助")].map(
-                      (s, k) => (
-                        <button
-                          aria-pressed={!exact && t.weight === 3 - k}
-                          key={s}
-                          onClick={() => {
-                            select(
-                              selected.map((v, j) => ({
-                                ...v,
-                                weight: j === i ? 3 - k : exact ? 2 : v.weight,
-                              })),
-                            );
-                            tune(false);
-                          }}
-                        >
-                          {s}
-                        </button>
-                      ),
-                    )}
-                  </div>
-                  <div className="j45-forms">
-                    {forms.map((f) => (
-                      <button
-                        key={f}
-                        aria-pressed={t.kind === f}
-                        onClick={() =>
-                          select(
-                            selected.map((v, j) =>
-                              j === i ? { ...v, kind: f } : v,
-                            ),
-                          )
-                        }
-                      >
-                        {tr(labels[f])}
-                      </button>
-                    ))}
-                  </div>
-                  <small>
-                    {t.kind
-                      ? t.preset === t.kind
-                        ? tr("职业库初标，可更改")
-                        : tr("已选择主要动作")
-                      : tr("请点选上方最接近的动作")}
-                  </small>
-                  {selected.length > 1 && (
-                    <details>
-                      <summary>{tr("微调百分比")}</summary>
-                      <div className="j45-tier">
-                        {[60, 75, 90]
-                          .filter((n) => n < 100 - Math.max(0, u))
-                          .map((n) => (
-                            <button
-                              key={n}
-                              onClick={() => {
-                                select(adjust(selected, i, n, u));
-                                tune(true);
-                              }}
-                            >
-                              {n}%
-                            </button>
-                          ))}
-                      </div>
-                      <input
-                        type="range"
-                        aria-label={t.title + tr("时间占比")}
-                        min={1}
-                        max={100 - Math.max(0, u) - 1}
-                        value={Math.max(1, fractions[i])}
-                        onChange={(e) => {
-                          select(
-                            adjust(selected, i, Number(e.target.value), u),
-                          );
-                          tune(true);
-                        }}
-                      />
-                    </details>
-                  )}
-                </div>
-              ))}
-              <b>{tr("还有没列出的工作吗？")}</b>
-              {u === -2 && (
-                <small>{tr("请选择剩余工时，拿不准可以选“说不清”。")}</small>
-              )}
-              <div className="j45-forms">
-                {[0, 10, 20, 30, 40, 50, -1].map((n) => (
-                  <button
-                    key={n}
-                    aria-pressed={u === n}
-                    onClick={() => other(n)}
-                  >
-                    {n === 0 ? tr("都列了") : n < 0 ? tr("说不清") : n + "%"}
-                  </button>
-                ))}
-              </div>
-              <button
-                className="j45-next"
-                disabled={u === -2 || selected.some((t) => !t.kind)}
-                onClick={() => proceed(3)}
-              >
-                {editing && valid ? tr("更新结果") : tr("开始答题")}{" "}
-                <ArrowRight size={18} />
-              </button>
-            </div>
-          )}
-          {id && question()}
         </div>
       )}
     </section>

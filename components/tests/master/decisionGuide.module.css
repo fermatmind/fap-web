@@ -2,6 +2,7 @@
 @media(max-width:550px) {
   [data-reading-order="8"][data-assessment-slot]:has(.decision)>div:first-child {width:calc(100% - 1.5rem)}
 }
+[data-assessment-slot] .decision > p { max-width: none; }
 .decision {
   --rust:#116854;
   --deep:#103833;

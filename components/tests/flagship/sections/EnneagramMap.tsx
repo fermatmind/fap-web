@@ -7,16 +7,16 @@ import styles from "../../holland-flagship.module.css";
 import css from "./enneagram-map.module.css";
 
 const cycles = [[3, 6, 9], [1, 4, 2, 8, 5, 7]];
-const rawPositions = Array.from({length: 9}, (_, i) => {
+const positions = Array.from({length: 9}, (_, i) => {
   const angle = (i + 1) * Math.PI * 2 / 9;
-  return { x: 110 + 87 * Math.sin(angle), y: 110 - 87 * Math.cos(angle) };
+  // Stabilize SVG and button coordinates across server and browser math engines.
+  return {
+    x: Number((110 + 87 * Math.sin(angle)).toFixed(6)),
+    y: Number((110 - 87 * Math.cos(angle)).toFixed(6)),
+  };
 });
 
-// Keep SSR and browser coordinates identical across Math.sin implementations.
-const zhPositions = rawPositions.map(({x,y})=>({x:+x.toFixed(6),y:+y.toFixed(6)}));
-
 export function EnneagramMap({ names, locale }: { locale: DisplayLocale; names: readonly string[] }) {
-  const positions = locale === "zh" ? zhPositions : rawPositions;
   const t = wording(locale);
   const [active, setActive] = useState(5);
   const wings = [(active + 7) % 9 + 1, active % 9 + 1];

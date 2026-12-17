@@ -1,4 +1,5 @@
 section[data-reading-order="6"][data-assessment-slot]:has(.historyCases)>div:first-child { width:min(100% - 64px,1180px); }
+[data-assessment-slot] .historyCases > p, [data-assessment-slot] .historyCases > nav > p { max-width: none; }
 .historyCases {
   --accent:var(--assessment-comparison-ink,#116854);
   --tint:color-mix(in srgb,var(--accent) 7%,white);

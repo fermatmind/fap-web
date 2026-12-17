@@ -81,3 +81,5 @@
     & button b{margin:0}}
 }
 [data-iq-master="job"] [data-reading-order="12"]:has(.guide){--science-color:#1658a7}
+
+.guide > div:has(> h3) > p { max-width: none; }

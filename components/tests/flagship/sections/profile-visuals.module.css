@@ -129,7 +129,7 @@
 
 .guide[data-profile-landing] header:where(:not([data-iq-opening])) div:has(> h1) {container-type:inline-size}
 .guide[data-profile-landing] header:where(:not([data-iq-opening])) div > h1 {
-  font-size:min(10.6cqi,4rem);
+  font-size:calc(min(10.6cqi,4rem) * var(--hero-copy-scale, 1));
   line-height:1.14;
   margin-bottom:1.25rem;
 }
@@ -141,14 +141,14 @@
   color:inherit;
 }
 .guide[data-profile-landing] header:where(:not([data-iq-opening])):has(.skyline) div > h1 > span:last-child {color:#ffc386}
-.guide[data-profile-landing] header:where(:not([data-iq-opening])) h1 + p {font-size:1rem;line-height:1.7;color:#e0eee7}
+.guide[data-profile-landing] header:where(:not([data-iq-opening])) h1 + p {font-size:calc(1rem * var(--hero-copy-scale, 1));line-height:1.7;color:#e0eee7}
 .guide div:has(> .skyline) {padding-top:1.6rem}
 .guide[data-profile-landing] header:where(:not([data-iq-opening])):has(.skyline) {padding-bottom:2rem}
 @media(max-width:760px){
   .guide[data-profile-landing] header:where(:not([data-iq-opening])):has(.skyline) {padding-block:9px 16px}
   .guide div:has(> .skyline) {padding-top:10px;gap:9px}
-  .guide[data-profile-landing] header:where(:not([data-iq-opening])) div > h1 {margin-bottom:12px;font-size:min(10.6cqi,2.4rem)}
-  .guide[data-profile-landing] header:where(:not([data-iq-opening])) div > h1 + p {font-size:.92rem;line-height:1.6;margin:0 0 14px;text-wrap:pretty}
+  .guide[data-profile-landing] header:where(:not([data-iq-opening])) div > h1 {margin-bottom:12px;font-size:calc(min(10.6cqi,2.4rem) * var(--hero-copy-scale, 1))}
+  .guide[data-profile-landing] header:where(:not([data-iq-opening])) div > h1 + p {font-size:calc(.92rem * var(--hero-copy-scale, 1));line-height:1.6;margin:0 0 14px;text-wrap:pretty}
   .guide div:has(> h1):where(:not([data-iq-opening] *)) > div:last-child {gap:6px 10px;font-size:.75rem;margin-top:10px}
 }
 
@@ -334,7 +334,7 @@
  .practiceStrip li + li {border:0;border-top:1px solid #ccdcd1}
 }
 
-.guide[data-landing-locale="en"][data-profile-landing] header:where(:not([data-iq-opening])) div > h1 {font-size:min(7.15cqi,3.1rem);line-height:1.16;letter-spacing:-.025em}
+.guide[data-landing-locale="en"][data-profile-landing] header:where(:not([data-iq-opening])) div > h1 {font-size:calc(min(7.15cqi,3.1rem) * var(--hero-copy-scale, 1));line-height:1.16;letter-spacing:-.025em}
 .guide[data-landing-locale="en"] .skyline svg g text:first-child {font-size:13px}
 .guide[data-landing-locale="en"] .skyline header {grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) auto}
 .guide[data-landing-locale="en"] .skyline header strong {white-space:nowrap}
@@ -456,9 +456,9 @@
  .roles .roleHero .roleTracks li {min-height:20px}
 
 }
-.roles[data-profile-landing] header:where(:not([data-iq-opening])) div>h1 {font-size:min(8.28cqi,3.65rem)}
+.roles[data-profile-landing] header:where(:not([data-iq-opening])) div>h1 {font-size:calc(min(8.28cqi,3.65rem) * var(--hero-copy-scale, 1))}
 @media(max-width:760px){
- .roles[data-profile-landing] header:where(:not([data-iq-opening])) div>h1 {font-size:min(8.28cqi,2.4rem)}
+ .roles[data-profile-landing] header:where(:not([data-iq-opening])) div>h1 {font-size:calc(min(8.28cqi,2.4rem) * var(--hero-copy-scale, 1))}
  .roles [data-career-scroll]+p {display:none}
  .roles :where(section:not([id="trio-method"])) [data-career-scroll] table,.roles :where(section:not([id="trio-method"])) [data-career-scroll] table :is(tbody,tr,th[scope=row],td,caption) {display:block;width:100%;min-width:0;white-space:normal;text-align:left;overflow-wrap:anywhere}
  .roles :where(section:not([id="trio-method"])) [data-career-scroll] thead {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
@@ -1000,3 +1000,8 @@
     font-size: clamp(18px, 8cqi, 28px);
   }
 }
+
+.guide [data-assessment-slot="03"] div:has(> .atlas) > p.atlasEnd,
+.roles [data-reading-order="12"] .jungWorkshop > p,
+.roles [data-reading-order="12"] div:has(> .jungWorkshop) > p,
+.roles [data-reading-order="13"] .practice > :is(p, h3) { max-width: none; }

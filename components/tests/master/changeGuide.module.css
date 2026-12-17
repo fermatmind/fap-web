@@ -4,6 +4,7 @@
 @media(max-width:550px) {
   [data-reading-order="7"][data-assessment-slot]:has(.changeGuide)>div:first-child {width:calc(100% - 1.5rem)}
 }
+[data-assessment-slot] .changeGuide > p { max-width: none; }
 .changeGuide {
   --rust:#116854;
   --line:color-mix(in srgb,var(--rust) 18%,white);
