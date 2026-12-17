@@ -467,7 +467,7 @@ export const copy = {
     "freeBigFiveTest": "Free Big Five Test —",
     "discoverYourComplete": "Explore Your",
     "oceanTraitProfile": "OCEAN Profile",
-    "theBigFivePersonalityTest": "The Big Five personality test shows how you approach new ideas, follow through on plans, interact with others, cooperate and handle stress. Answer 90 questions to see five scores on a 0–100 scale and get a brief explanation for free. A one-time purchase unlocks all 30 facets.",
+    "theBigFivePersonalityTest": "How do you handle change, make plans and respond to stress? Complete the 90-item Big Five personality questionnaire. See your five OCEAN scores from 0 to 100 and a short explanation of each for free. A one-time purchase unlocks all 30 facets.",
     "viewSampleReport": "Sample report",
     "itemsReverseKeyed": "90 items · 41 reverse-keyed",
     "aboutMinutes": "About 11 minutes",

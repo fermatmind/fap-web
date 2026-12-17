@@ -301,7 +301,7 @@ const Big5FlagshipLanding = defineFlagshipLanding(function configure({primaryCta
         ...(locale==="en" ? {
         "big5-application":{question:"After the report",title:"How can you use the Big Five at work and in relationships?",lead:"Your Big Five results can help you spot familiar habits. Think of the last time a team asked for a rush job, a project stalled or chores caused friction. Separate your first reaction from practical constraints, then try one change you can observe.",body:body["big5-application"]},
         "big5-model":{question:"How do five traits relate to 30 facets?",title:"What theory underlies the Big Five personality test?",lead:"FermatMind’s 90-item test uses the Five-Factor Model. People who enjoy meeting new friends may also seek out group activities. The model groups related tendencies into five broad traits. Each trait is a continuum. Facets describe more specific differences within it.",body:body["big5-model"]},
-        "why-choose":{title:"What is a Big Five personality test?",question:"Why five traits?",body:body["why-choose"],className:openingStyle.opening},
+        "why-choose":{title:"Why is the Big Five personality test also called the OCEAN personality test?",question:"Why five traits?",body:body["why-choose"],className:openingStyle.opening},
         "how-it-works":{title:localizedValue.title,question:localizedValue.question,body:body["how-it-works"],className:openingStyle.opening},
         "reading-choice":{
           title:"Should I take the Big Five, MBTI, DISC or the Enneagram?",question:"Why do personality tests give different results?",tone:"warm",

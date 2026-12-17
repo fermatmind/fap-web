@@ -14,7 +14,7 @@ export const traitProfiles: Record<"en" | "zh-TW", Record<"big5" | "iq" | "ennea
       h1: "Free Big Five Personality Test: 90 Questions",
       subheading: "See where you land on five traits",
       seoTitle: "Free Big Five Personality Test: 90 Questions and OCEAN Scores",
-      seoDescription: "Take the 90-question test in about 11 minutes. See scores for openness, conscientiousness, extraversion, agreeableness, and neuroticism for free.",
+      seoDescription: "Take a 90-question Big 5 personality test in about 11 minutes. Get five OCEAN scores free, with examples of how your traits show up in daily life.",
       startLabel: "Start the free 90-question test",
       entryNote: "No sign-up or email needed. Get all five OCEAN scores for free.",
       facts: [["Test length", "90 questions"], ["Time", "About 11 minutes"], ["Free results", "Five OCEAN trait scores"]],
