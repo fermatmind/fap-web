@@ -1,0 +1,155 @@
+.root[data-iq-master]{--paper:#fbfbfe;--cream:#f3f6ff;--line:#dfe4f1;--rust:#245aff;--ink:#161927;--muted:#56617a;--peach:#245aff;--deep:#141932;--plum:#202b52;background:white;color:#161927;min-width:0;overflow-wrap:anywhere}
+.root .hero:has(h1){background:radial-gradient(ellipse at 78% 55%,#dce6ff 0,transparent 47%),linear-gradient(145deg,#fff,#f1f3ff);color:#161927;min-height:0;padding:1.5rem 0 3.8rem;text-align:left}
+.root .hero nav{color:#525f79;flex-wrap:wrap;gap:.55rem}
+.root .hero h1[data-testid]{font-family:inherit;letter-spacing:-.045em;line-height:1.18;color:#161927;font-size:min(9.5cqi,3.65rem);font-weight:750;text-wrap:balance}
+.root .hero h1 span em{color:#245aff;font-style:normal}
+.root .hero h1+p{font-size:clamp(1rem,1.25vw,1.17rem);line-height:1.75;color:#505a70}
+.root .actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px}
+.root .actions>:is(a,button):first-child,.root .end .actions>:is(a,button){display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:50px;background:#161927;color:#fff;padding:13px 23px;min-height:49px;text-decoration:none;box-shadow:none;border:none;font-size:1rem;font-weight:650;cursor:pointer}
+.root .actions>:is(a,button):first-child:hover{background:#234fc8}
+.root .actions>a+a{display:inline-flex;align-items:center;gap:5px;color:#194bbb;text-decoration:none;font-weight:600}
+.root .actions>a+a:hover{text-decoration:underline}
+.root .hero .actions+div{color:#515c73}
+.root .sample{min-width:0;width:100%;max-width:36rem;color:#182139}
+.root .sample>*{margin-inline:auto;max-width:100%}
+.root .toc{border-left-color:#245aff;background:#f4f6ff;color:#1a2f59}
+.root .toc ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 26px}
+.root .toc a{color:#224aab;line-height:1.55}
+.root .end{background:linear-gradient(130deg,#10182c,#233870);color:white}
+.root .end .actions{justify-content:center}
+.root .end .actions>:is(a,button):first-child{background:white;color:#172d62}
+.root .end :is(h3,p,li){color:white}
+.root :focus-visible{outline:3px solid #ec9d23;outline-offset:3px}
+.root [data-master-slot="reading"]>section{scroll-margin-top:90px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:16px}
+.grid article{background:#f4f7fe;border-radius:20px;padding:22px;min-width:0}
+.grid article a,.root .grid a{color:#1749bc;text-decoration:underline}
+.grid article img{width:92px;height:112px;object-fit:contain}
+@media(max-width:760px){.root .toc ol{grid-template-columns:1fr}.root .hero:has(h1){padding:16px 0 24px}.root .hero h1[data-testid]{font-size:clamp(1.75rem,9.5cqi,3rem)}.root .hero nav{font-size:12px}.root .hero .actions{margin-top:18px}}
+
+/* Match IQ type even inside the legacy chart wrappers. */
+.root[data-iq-master] .hero .sample {align-self:center}
+.root[data-iq-master] .hero h1[data-testid="entry-h1"]{
+  font:750 min(9.5cqi,3.65rem)/1.18 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif!important;
+  letter-spacing:-.045em!important;color:#161927!important;margin:0 0 1.4rem!important
+}
+.root[data-iq-master] .hero h1[data-testid] span{display:block!important;white-space:normal!important}
+.root[data-iq-master] .hero h1[data-testid]+p{color:#505a70!important;font-size:clamp(1rem,1.25vw,1.17rem)!important;line-height:1.75!important}
+.root[data-iq-master] .hero .actions+div span{color:#414e68!important}
+.root:is([data-iq-master="disc"],[data-iq-master="big5"],[data-iq-master="enneagram"],[data-iq-master="archetypes"]) .sample{
+ color:#f5fbff;background:var(--assessment-report-bg,radial-gradient(at top right,#255f63,#122d38 68%));border-radius:24px;
+ box-shadow:0 18px 40px #1829522e
+}
+.root[data-iq-master="disc"] .sample{padding:20px}
+.root[data-iq-master="job"] .sample a{color:#1449af!important}
+.root[data-iq-master="mbti"] .sample>div{font-size:1rem}
+.root[data-iq-master] .end .actions>:first-child{color:#15254b!important;background:white!important}
+@media(max-width:760px){
+ .root[data-iq-master] .hero h1[data-testid="entry-h1"]{font-size:clamp(1.75rem,9.5cqi,3rem)!important}
+ .root[data-iq-master="disc"] .sample{padding:10px}
+}
+.root[data-iq-master] .end>:is(a,button){background:white;color:#15254b;display:inline-flex;border-radius:40px;min-height:48px;align-items:center;padding:12px 24px;gap:10px;font-weight:650}
+
+/* Use IQ's own typography, page palette, spacing and navigation. */
+.shared .sample { min-width:0; max-width:100%; align-self:center; }
+.shared .sample>* { max-width:100%; margin-inline:auto; }
+.shared .end>:is(a,button) {
+ display:inline-flex;align-items:center;gap:.65rem;min-height:48px;
+ padding:.85rem 1.55rem;border:0;border-radius:3rem;font-weight:600;box-shadow:none;text-decoration:none;
+}
+.shared .end>:is(a,button){background:white;color:#161927}
+.shared [data-master-slot="reading"]>section{scroll-margin-top:90px}
+
+.shared .hero h1, .shared .hero h1 span { text-wrap:balance; }
+.shared .hero h1 em { white-space:nowrap; }
+
+/* Product overrides use the stable product key. Unset backgrounds inherit the IQ palette. */
+.shared[data-iq-master="career"] { --assessment-accent-bg:#eff8f5; }
+.shared[data-iq-master="holland"] { --assessment-accent-bg:#edf7f7; }
+.shared[data-iq-master="archetypes"] { --assessment-accent-bg:#f5f3fc; }
+.shared:dir(rtl) :is(.hero,.toc) { text-align:start; }
+.shared :is(.hero,.toc) :is(h1,p,a,button) { overflow-wrap:anywhere; }
+/* Keep the two-digit counter intact when a long chapter title wraps. */
+.shared .toc a::before,
+:is([data-iq-an-preview="zh-TW"],[data-iq-an-preview="en"]) .toc[data-iq-opening] a::before {
+  flex: 0 0 1.4em;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Product defaults cascade to charts. A section id and chart key can override
+   a single visualization independently of language, rank or chapter order. */
+.shared[data-iq-master="holland"] {
+ --assessment-hero-bg:radial-gradient(ellipse at 79% 47%,#2d604e 0,transparent 52%),linear-gradient(124deg,#0c2925,#173f35);
+ --assessment-report-bg:linear-gradient(168deg,#fff,#f0f6f1);
+ --assessment-button-bg:#f6c394;
+ --assessment-button-ink:#24271d;
+ --paper:#fafbf8;
+ --assessment-chart-bg:linear-gradient(155deg,#fff,#f1f7f3);
+ --assessment-scoring-bg:linear-gradient(120deg,#102e29,#235445);
+ --assessment-comparison-bg:#123c31;
+ --assessment-hexagon-bg:linear-gradient(145deg,#e6f0e9,#f8faf6);
+ --chart:var(--assessment-chart-bg);
+}
+.shared .hero:has([data-heading-layout="subtitle"]) > div {width:min(100% - 2.5rem,76.5rem)}
+.shared .hero [data-heading-layout="subtitle"] > div:first-child {container-type:inline-size}
+.shared .hero .title {
+ font:700 min(10.8cqi,4.25rem)/1.14 "Noto Serif SC","Source Han Serif SC","Songti SC","Noto Serif CJK SC",Georgia,serif;
+ letter-spacing:-.055em;margin:0 0 1.2rem;
+}
+.shared .hero .title .subtitle {
+ font:700 min(4.45cqi,1.65rem)/1.4 system-ui,sans-serif;
+ letter-spacing:-.025em;margin-block-start:.85rem;
+}
+.shared[data-iq-master="holland"] .hero {
+ color:#fff9ee;padding-bottom:clamp(2rem,5vw,4.5rem);
+ & nav, & .title+p, & .actions+div {color:#f0e8e1}
+ & .title {color:#fff9ee}
+ & .title span {color:#f9e4c9}
+ & .title .subtitle {color:#b9dfcd}
+ & .actions {gap:.65rem 1rem;margin-top:1.35rem}
+ & .actions > a {padding:.65rem 1.02rem;border-radius:.53rem;min-height:48px;line-height:1.22;font-weight:700}
+ & .actions > a:first-child {background:var(--assessment-button-bg);color:var(--assessment-button-ink)}
+ & .actions > a:first-child:hover {background:#ffd7b0}
+ & .actions > a+a {color:#fff8e9;border:1px solid #8bb19d}
+ & .actions > a+a:hover {background:#ffffff19}
+ & .actions+div svg {color:#dae8a2}
+ & .sample {width:100%}
+}
+.shared[data-iq-master="holland"] [data-assessment-chart="report"] [data-holland-hero-report] {
+ --ink:#173530;--muted:#46645c;--line:#d2e2d8;--accent:#116b55;
+ width:100%;max-width:none;background:var(--assessment-report-bg);border-color:#a4c4b4;
+ box-shadow:0 14px 32px #001c1726;
+}
+.shared[data-iq-master="holland"] [data-holland-radar] {
+ --plot-bg:#f0f7f4;--plot-grid:#c8dcd6;--plot-fill:#5ca895;--plot-line:#207863;
+ & polygon:first-child {fill:var(--plot-bg)}
+ & polygon:not([data-holland-profile]), & line {stroke:var(--plot-grid)}
+ & [data-holland-profile] {fill:var(--plot-fill);stroke:var(--plot-line)}
+}
+@media(max-width:800px){
+ .shared .hero [data-heading-layout="subtitle"] {grid-template-columns:minmax(0,1fr);gap:1.5rem;padding-top:1.4rem}
+ .shared[data-iq-master="holland"] .hero .actions > a {font-size:.9rem;padding-inline:.65rem}
+ .shared[data-iq-master="holland"] .hero .actions {gap:.6rem}
+}
+
+/* Only chart types with light foreground surfaces opt into this default. */
+.shared[data-iq-master] [data-master-slot="reading"] figure:is([data-flagship-chart="step-ruler"],[data-flagship-chart="transform"]) {
+ background:var(--assessment-plot-bg,var(--assessment-chart-bg,#fff));
+ border-color:var(--assessment-plot-border,var(--line));
+ color:var(--assessment-plot-ink,var(--ink));
+}
+.shared[data-iq-master="disc"] {--assessment-chart-bg:#f4faf9}
+.shared[data-iq-master="disc"] [data-flagship-chart="transform"] {--assessment-plot-bg:linear-gradient(145deg,#fff,#edf6fa)}
+
+/* Keep the product's original hero palette inside the shared reading shell. */
+.shared [data-master-hero] {
+ --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","Noto Serif CJK SC",Georgia,serif;
+ --peach:#f6c394;
+ --ink:#182e2a;
+ --muted:#4d625a;
+ --line:#d9e4d8;
+ --rust:#265a48;
+ --deep:#102d29;
+ font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+}

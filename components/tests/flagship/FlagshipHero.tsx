@@ -12,17 +12,18 @@ export function FlagshipTextLink({ item, className }: { item: FlagshipLink; clas
     : <a className={className} href={item.href}>{item.label}</a>;
 }
 
-export function FlagshipPrimaryLink({ cta }: { cta: FlagshipPrimaryCta }) {
+export function FlagshipPrimaryLink({ cta, className=styles.primary }: { cta: FlagshipPrimaryCta; className?:string }) {
   return cta.href
-    ? <TrackedEntryCtaLink className={styles.primary} href={cta.href} data-testid={cta.testId}
+    ? <TrackedEntryCtaLink className={className} href={cta.href} data-testid={cta.testId}
       prefetch={cta.prefetch} eventProperties={cta.eventProperties}>{cta.label}<ArrowRight size={18} aria-hidden /></TrackedEntryCtaLink>
-    : <button type="button" className={styles.primary} disabled>{cta.unavailableLabel}</button>;
+    : <button type="button" className={className} disabled>{cta.unavailableLabel}</button>;
 }
 
-export function FlagshipHero({ copy, brand, primaryCta, preview, headerAttributes, prefetchBreadcrumb }: {
+export function FlagshipHero({ copy, brand, primaryCta, preview, headerAttributes, prefetchBreadcrumb, headingSeparator }: {
   copy: FlagshipHeroCopy<readonly string[]>; brand: string; primaryCta: FlagshipPrimaryCta; preview: ReactNode;
   headerAttributes?: Record<`data-${string}`, true | string> & { id?: string };
   prefetchBreadcrumb?: boolean;
+  headingSeparator?: string;
 }) {
   const Subtitle = copy.subtitlePlacement === "inside" ? "span" : "p";
   const subtitle = <Subtitle className={styles.heroSubtitle}>{copy.subtitle}</Subtitle>;
@@ -37,7 +38,7 @@ export function FlagshipHero({ copy, brand, primaryCta, preview, headerAttribute
       <div className={iq.heroGrid}>
         <div className={styles.heroCopy}>
           {copy.eyebrow && <p className={styles.eyebrow}>{copy.eyebrow}</p>}
-          <h1>{copy.title}{copy.titleSuffix && <><wbr /><span>{copy.titleSuffix.prefix}{copy.titleSuffix.text}</span></>}{copy.subtitlePlacement === "inside" && subtitle}</h1>
+          <h1 data-testid={headerAttributes?.["data-master-hero"] ? "entry-h1" : undefined}>{copy.title}{copy.titleSuffix && <><wbr /><span>{copy.titleSuffix.prefix}{copy.titleSuffix.text}</span></>}{copy.subtitlePlacement === "inside" && <>{headingSeparator}{subtitle}</>}</h1>
           {copy.subtitlePlacement === "outside" && subtitle}
           <p className={iq.heroIntro}>{copy.intro}</p>
           <div className={styles.actions}>

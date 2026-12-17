@@ -17,19 +17,19 @@ export const landing = {
     },
     "eyebrow": null,
     "title": "Free Holland Code Career Test",
-    "subtitle": "Find your RIASEC interests in 60 questions",
-    "subtitlePlacement": "outside",
-    "intro": "Find the work activities you want to spend more time doing. Finish 60 questions to see your six RIASEC scores, Holland Code and basic interpretation for free.",
+    "subtitle": "Find your three-letter RIASEC code",
+    "subtitlePlacement": "inside",
+    "intro": "Choosing a major or considering a career change? Rate how much you’d enjoy 60 work activities. Get your six interest scores, your Holland Code and a free guide to what they mean.",
     "secondaryCta": {
       "label": "View sample report",
       "href": "/en/reports/samples/holland"
     },
     "trustBadges": [
       "About 8 minutes",
-      "No account required"
+      "No sign-up"
     ]
   },
-  "primaryLabel": "Start the free test",
+  "primaryLabel": "Start the free 60-question test",
   "unavailableLabel": "Test temporarily unavailable",
   "toc": "On this page",
   "sections": "sections",
@@ -73,8 +73,8 @@ export const landing = {
     {
       "number": "03",
       "id": "holland-role-stories",
-      "title": "How do historical figures’ tasks illustrate RIASEC interests?",
-      "question": "How do people choose their work?",
+      "title": "What do RIASEC interests look like in real work?",
+      "question": "Career interests in action",
       "variant": "showcaseGrid"
     },
     {
@@ -124,40 +124,40 @@ export const landing = {
     {
       "number": "13",
       "id": "holland-faq",
-      "title": "Frequently asked questions",
-      "question": "What else should you know before starting?",
+      "title": "Holland Code test FAQ",
+      "question": "Free results, answering questions and your Holland Code",
       "variant": "faq"
     }
   ],
   "faq": [
     {
-      "question": "What does the Holland career interest test measure?",
-      "answer": "It measures how much you enjoy six kinds of work activity: Realistic, Investigative, Artistic, Social, Enterprising and Conventional. Troubleshooting equipment and explaining a problem can appeal for different reasons. Use the six scores to pick two or three types of activity you would like to try."
+      "question": "Is the Holland Code test free, including results?",
+      "answer": "Yes. After 60 questions, you can see all six RIASEC interest scores, your three-letter Holland Code and a basic interpretation for free. Try an activity from each of your two strongest interests before deciding whether to buy the optional in-depth report. The IAR sample shows how to read the results."
     },
     {
-      "question": "How long does the test take, and are the results free?",
-      "answer": "The 60 questions take about eight minutes and require no account. Rate each activity by how much you would enjoy it. In the same browser, you can see your six-score chart, individual scores, three-letter code and basic interpretation for free. Read the whole profile first, then use your code to look for activities to explore."
+      "question": "How long does it take? Do I need a résumé?",
+      "answer": "Allow about eight minutes. You don’t need an account, a résumé or a particular career in mind. Rate each activity by how much you’d enjoy it. For a repair task, imagine spending time tracking down a fault, even if you’ve never learned how to fix it."
+    },
+    {
+      "question": "How do I rate a task I’ve never done?",
+      "answer": "Think of something similar you’ve tried at school or at home. If you’ve never led a training session, recall showing a classmate how to use an app. Would you enjoy teaching someone else? If you still can’t tell, choose the middle option. Lack of experience alone says little about your interest."
+    },
+    {
+      "question": "Does the second letter in my Holland Code mean a weaker interest?",
+      "answer": "Check the scores. In the IAR sample, Investigative and Artistic both score 75, even though I appears first. Try checking the facts behind a museum exhibit, then turn those facts into a display label. Which part would you like to spend more time refining?"
     },
     {
       "question": "How can I use my Holland results to choose a major or change careers?",
-      "answer": "Pick two interests from your report and find a concrete option for each. For a major, check required courses and actual assignments. For a career change, look up frequent tasks and entry requirements in two local postings. Try a small task or talk to a practitioner, then weigh feedback, skill gaps, time and pay."
-    },
-    {
-      "question": "Do I need to buy the in-depth report to see my results?",
-      "answer": "Your six interest scores, three-letter code and basic interpretation are free after you finish the 60 questions. Use those to choose an activity to try before deciding whether to buy the in-depth report as a one-time purchase. Preview the public IAR sample to learn the layout. Your own results will reflect your answers."
-    },
-    {
-      "question": "Can the test decide which major or job I should choose?",
-      "answer": "Use your results to narrow your options. If Investigative ranks high, check how often the program or job involves analyzing information, and try one small task to see whether you would keep doing it. When you decide, weigh your interests alongside skills, course requirements, local entry routes and budget."
+      "answer": "Pick two interests and find one option for each. For a major, compare required courses and actual assignments. For a career change, look at daily tasks in two local job postings. Try one task from each, then weigh the feedback, skills you’d need to build, training time and pay."
     }
   ],
   "closing": {
     "title": "Which work activities would you enjoy most?",
     "subtitle": "Answer 60 questions in about eight minutes. Your free Holland test report shows your six interest scores, your three-letter code and a short guide to what they mean.",
     "trustBadges": [
-      "No account needed to start",
-      "Free scores and Holland Code",
-      "Basic interpretation included"
+      "60 questions",
+      "Free basic results",
+      "No sign-up"
     ]
   }
 } as const satisfies HollandFlagshipContent;
@@ -356,8 +356,8 @@ export const chapterText = {
       "aArtistic2": "A Artistic",
       "iInvestigative2": "I Investigative",
       "rRealistic2": "R Realistic",
-      "simulatedResponsesOnTheSame0": "Simulated responses on the same 0–100 scale. Only the top three are shown; the other scores stay the same and below them. The leading interests are still Artistic, Investigative and Realistic. ",
-      "readTiesAndSmallGaps": "Read ties and small gaps",
+      "simulatedResponsesOnTheSame0": "Both examples use simulated scores on the same 0–100 scale. The chart shows the top three interests. The other three scores stay below these and do not change. ",
+      "readTiesAndSmallGaps": "How to interpret ties and small gaps",
       "canAnOldReportHelpWith": "Can an old report help with a career change? When should you retake the test?",
       "startByCheckingWhetherAnInterest": "Start by checking whether an interest from your old report still fits. If you enjoy tracing data anomalies but spend most of your week entering and reconciling data, ask how much time a prospective role sets aside for analysis. Work through a short case with public data and check whether you want to pursue the cause and have the skills to do so.",
       "ifTheReportStillMatchesYour": "If the report still matches your experience, use it to compare day-to-day tasks in the roles you are considering.",
@@ -426,7 +426,7 @@ export const chapterText = {
       "theONetInterestProfilerUses": "The O*NET Interest Profiler uses U.S. occupational information. Use My Next Move to explore U.S. job profiles, then check actual postings for the location where you plan to work."
     },
     "HollandTakingFlow": {
-      "fermatmindS60QuestionHollandTest": "FermatMind’s 60-question Holland test turns your ratings of specific activities into six scores: Realistic, Investigative, Artistic, Social, Enterprising and Conventional. It takes about eight minutes. After submitting, you can see the six scores, your three-letter code and a basic interpretation for free in the same browser.",
+      "fermatmindS60QuestionHollandTest": "Rate how much you’d enjoy each of 60 work activities. The free Holland Code test takes about eight minutes and requires no account. You’ll see your six RIASEC scores when you finish.",
       "threeStepsFromTheFirstAnswer": "Three steps from the first answer to your Holland report",
       "rateHowMuchYouDEnjoy": "Rate how much you’d enjoy each activity",
       "thereAre60ActivityQuestionsTen": "There are 60 activity questions, ten per interest. Each uses five choices from strongly dislike to strongly like. If an activity is unfamiliar, picture yourself doing it and answer based on how it feels.",
@@ -442,8 +442,8 @@ export const chapterText = {
       "openTheIarSampleReport": "Open the IAR sample report"
     },
     "HollandScoreStepFigure": {
-      "howDoesOneHigherAnswerAffect": "How does one higher answer affect the Realistic score?",
-      "oneAnswerUpALevel2": "One answer up a level · +2.5 points",
+      "howDoesOneHigherAnswerAffect": "How much does one rating change the Realistic score?",
+      "oneAnswerUpALevel2": "One step up · +2.5 points",
       "inThisExampleTheReportScore": "In this example, the report score goes from 70 to 72.5. The 2.5-point step comes from raising one answer by one level. It cannot be used to estimate measurement error."
     },
     "HollandAccuracy": {
@@ -555,18 +555,18 @@ export const chapterText = {
   "roleStories": {
     "roleStories": {
       "sketchedTheMechanismOfALathe": "Sketched the mechanism of a lathe for making mirrors",
-      "rMakingAndBuilding": "R · Making and building",
+      "rMakingAndBuilding": "R · Mechanical design",
       "separatedOreFractionsAndMeasuredTheir": "Separated ore fractions and measured their radioactivity",
       "iTestingAHypothesis": "I · Testing a hypothesis",
       "wroteAPoemAboutHisLeaking": "Wrote a poem about his leaking thatched roof",
       "aWritingToExpressAnExperience": "A · Writing to express an experience",
       "usedChartsToCompareCausesOf": "Used charts to compare causes of military deaths over two periods",
       "iAnalyzingData": "I · Analyzing data",
-      "urgedDelegatesAtTheConstitutionalConvention": "Urged delegates at the Constitutional Convention to sign the shared draft",
+      "urgedDelegatesAtTheConstitutionalConvention": "Urged delegates to sign the Constitution in a speech read aloud by James Wilson",
       "ePersuadingAGroup": "E · Persuading a group",
       "putTheStepsForCalculatingBernoulli": "Put the steps for calculating Bernoulli numbers into a table",
       "cOrganizingAProcess": "C · Organizing a process",
-      "retoldAClassicalStoryInVenus": "Retold a classical story in Venus and Adonis",
+      "retoldAClassicalStoryInVenus": "Chose lines from Ovid as the epigraph for Venus and Adonis",
       "aCreativeWriting": "A · Creative writing",
       "comparedBreedsOfDomesticPigeonsAnd": "Compared breeds of domestic pigeons and discussed their common ancestry",
       "iComparingAndReasoningFromEvidence": "I · Comparing and reasoning from evidence"
@@ -599,13 +599,13 @@ export const chapterText = {
       "separatedOreFractionsAndMeasuredTheir": "separated ore fractions and measured their radioactivity",
       "florenceNightingale": ". Florence Nightingale ",
       "chartedCausesOfMilitaryDeathsIn": "charted causes of military deaths in two periods",
-      "oneUsedExperimentsAndTheOther": ". One used experiments and the other used statistics. Both followed the evidence to answer a question, a hallmark of Investigative (I) activity among the ",
-      "sixHollandInterests": "six Holland interests",
+      "oneUsedExperimentsAndTheOther": ". Lab experiments and statistical analysis both use evidence to answer questions. That’s the common thread in Investigative (I) work, one of the ",
+      "sixHollandInterests": "six Holland interest types",
       "label": ".",
       "theseEightExamplesComeFromA": "These eight examples come from a collection of ",
       "peopleInThe": " people in the ",
       "fermatmindHistoryDirectory": "FermatMind history directory",
-      "openAProfileToCheckThe": ". Open a profile to check the event and the original source. Each letter describes the activity shown on its card. A personal Holland Code comes from the person’s own assessment responses.",
+      "openAProfileToCheckThe": ". Select a portrait to check the sources. Each letter highlights one interest involved in that task. A single work can’t tell us someone’s three-letter Holland Code.",
       "tryAnActivityFromOneOf": "Try an activity from one of these stories",
       "pickTwoActivitiesThatAppealTo": "Pick two activities that appeal to you and try a small version of each. For example, chart a public dataset, then explain the result to someone new to the subject. Use the ",
       "careerExplorationWorksheet": "career exploration worksheet",

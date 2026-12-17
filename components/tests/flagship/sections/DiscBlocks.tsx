@@ -1,6 +1,5 @@
 import { DiscDimensions } from "./DiscDimensions";
 import { EvidenceTimelineFigure } from "./MeasurementSections";
-import { Check } from "lucide-react";
 import type { DiscBlock, DiscExample, FlagshipLink } from "@/content/tests/flagship/schema";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { DiscBars } from "@/components/disc60/DiscBars";
@@ -40,7 +39,7 @@ function Connector() {
   </svg>;
 }
 
-export function DiscBlocks({ block, locale, sample }: { block: DiscBlock; locale: DisplayLocale; sample: FlagshipLink }) {
+export function DiscBlocks({ block, locale }: { block: DiscBlock; locale: DisplayLocale; sample: FlagshipLink }) {
   switch (block.type) {
     case "discDimensions": return <DiscDimensions block={block} locale={locale}/>;
     case "timeline": return <div className={s.discBasics}><EvidenceTimelineFigure data={block}/></div>;
@@ -48,20 +47,14 @@ export function DiscBlocks({ block, locale, sample }: { block: DiscBlock; locale
       const scores = samples["tied-d-i"].scores_100;
       const axes = ["D", "I", "S", "C"] as const;
       const copy = locale === "en"
-        ? { names: ["Drive", "Influence", "Support", "Checking"], sample: "Sample · 60 items", gap: "D / I gap", free: "Free", basic: "Four scores and a basic interpretation", paid: "Optional purchase", extra: "Communication exercises and a PDF" }
+        ? { names: ["Drive", "Influence", "Steadiness", "Careful checking"], sample: "Sample · 60 items", gap: "D / I gap" }
         : locale === "zh-TW"
-          ? { names: ["推進處理", "表達帶動", "穩定支持", "規範核對"], sample: "模擬作答 · 60 題", gap: "D 與 I 的分差", free: "免費結果", basic: "四項分數與基礎解讀", paid: "深度報告", extra: "溝通練習與 PDF，可單次購買" }
-          : { names: ["推进处理", "表达带动", "稳定支持", "规范核对"], sample: "模拟作答 · 60 题", gap: "D 与 I 的分差", free: "免费结果", basic: "四项分数和基础解读", paid: "深度报告", extra: "沟通练习与 PDF，可按次选购" };
-      return <div className={s.discOpening}>
-        <div className={s.discReading}>
-          <p>{block.context}</p>
-          <ul>{block.checklist.map(({ label, text }) => <li key={label}>
-            <Check aria-hidden size={24}/><div><strong>{label}</strong>{text}</div>
-          </li>)}</ul>
-        </div>
+          ? { names: ["推進處理", "表達帶動", "穩定支援", "規範核對"], sample: "模擬作答 · 60 題", gap: "D 與 I 的分差" }
+          : { names: ["推进处理", "表达带动", "稳定支持", "规范核对"], sample: "模拟作答 · 60 题", gap: "D 与 I 的分差" };
+      return (
         <figure className={s.discReport} data-flagship-chart="profile" data-disc-example="tied-d-i">
           <figcaption>{block.title}<small>{copy.sample}</small></figcaption>
-          <svg viewBox="0 0 420 250" role="img" aria-label={axes.map((axis,i) => axis+" "+copy.names[i]+" "+scores[axis].toFixed(1)).join(", ")}>
+          <svg viewBox={locale==="en" ? "0 0 420 268" : "0 0 420 250"} role="img" aria-label={axes.map((axis,i) => axis+" "+copy.names[i]+" "+scores[axis].toFixed(1)).join(", ")}>
             {[0,25,50,75,100].map(tick => <g key={tick} transform={`translate(0 ${186-tick*1.6})`}>
               <path d="M37 0H415" stroke="currentColor" opacity={tick ? .16 : .45} strokeDasharray={tick ? "3 4" : undefined}/>
               <text x="29" y="5" fontSize="13" textAnchor="end" fill="#b7d1c9">{tick}</text>
@@ -72,8 +65,8 @@ export function DiscBlocks({ block, locale, sample }: { block: DiscBlock; locale
                 <rect x="-23" y={-height} width="46" height={height} fillOpacity=".17"/>
                 <rect x="-23" y={-height} width="46" height="4"/>
                 <text y={-height-9} fontSize="21" fontWeight="650">{scores[axis].toFixed(1)}</text>
-                <text y="26" fontFamily="Georgia,serif" fontSize="22" fontWeight="bold">{axis}</text>
-                <text y="47" fill="#e3efe9" fontSize="14">{copy.names[i]}</text>
+                <text y={locale==="zh" ? 26 : 22} fontFamily="Georgia,serif" fontSize="22" fontWeight="bold">{axis}</text>
+                <text y={locale==="zh" ? 47 : 51} fill="#e3efe9" fontSize="14">{locale==="zh" ? copy.names[i] : copy.names[i].split(" ").map((word,j) => <tspan key={word} x="0" dy={j ? 17 : 0}>{j ? " " : ""}{word}</tspan>)}</text>
               </g>;
             })}
           </svg>
@@ -81,10 +74,8 @@ export function DiscBlocks({ block, locale, sample }: { block: DiscBlock; locale
             <span>{copy.gap}<b>{(scores.D-scores.I).toFixed(1)}</b></span>
             <p>{block.caption}</p>
           </div>
-          <dl><dt>{copy.free}</dt><dd>{copy.basic}</dd><dt>{copy.paid}</dt><dd>{copy.extra}</dd></dl>
-          <FlagshipTextLink item={sample}/>
         </figure>
-      </div>;
+      );
     }
     case "profileCases":
     case "contextComparison": return <div className={s.discCases} data-count={block.items.length}>

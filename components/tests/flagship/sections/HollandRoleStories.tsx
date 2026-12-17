@@ -1,7 +1,7 @@
+import { HistoryCases } from "../../master/HistoryCases";
 import type { FlagshipPortrait } from "@/content/tests/flagship/schema";
 import { hollandChapterText } from "@/content/tests/flagship/holland";
 import Link from "next/link";
-import { BookOpen, ChartNoAxesColumnIncreasing, ClipboardList, Files, LibraryBig, Scale } from "lucide-react";
 import {
   globalHistoryPath,
   globalHistoryResultPath,
@@ -39,24 +39,24 @@ function resources(locale: HollandLocale) {
   const text = hollandChapterText[locale].roleStories.resources;
     const { historyDirectory, hollandGuide, explorationWorksheet } = historyResources(locale);
   return [
-    [LibraryBig, text.historicalProfiles, text.findDocumentedWorkDecisionsAndOriginal, [
+    [text.historicalProfiles, text.findDocumentedWorkDecisionsAndOriginal, [
       [text.browseHistoricalProfiles, historyDirectory],
       [text.seeLeonardoSManuscript, `${globalHistoryResultPath(locale, "leonardo-da-vinci")}#e1`],
     ]],
-    [BookOpen, text.hollandCodeGuide, text.getToKnowTheSixWork, [
+    [text.hollandCodeGuide, text.getToKnowTheSixWork, [
       [text.readTheFullGuide, hollandGuide],
       [text.compareCloseScores, "#faq-riasec-code"],
     ]],
-    [Files, text.publicIarSampleReport, text.practiceReadingSixInterestScoresAnd, [
+    [text.publicIarSampleReport, text.practiceReadingSixInterestScoresAnd, [
       [text.openTheIarSample, `/${locale}/reports/samples/holland`],
     ]],
-    [Scale, text.compareTwoCareers, text.compareEverydayTasksInIndustrialAnd, [
+    [text.compareTwoCareers, text.compareEverydayTasksInIndustrialAnd, [
       [text.compareTheDesignRoles, `/${locale}/career/compare?c1=industrial-designers&c2=graphic-designers`],
     ]],
-    [ClipboardList, text.careerExplorationWorksheet, text.recordATaskToTryAnd, [
+    [text.careerExplorationWorksheet, text.recordATaskToTryAnd, [
       [text.openTheWorksheet, explorationWorksheet],
     ]],
-    [ChartNoAxesColumnIncreasing, text.scoringThe60QuestionHollandTest, text.seeHowRawTotalsBecomeInterest, [
+    [text.scoringThe60QuestionHollandTest, text.seeHowRawTotalsBecomeInterest, [
       [text.seeTheScoringExample, "#faq-riasec-calculation"],
       [text.seeHowTheTestWorks, "#holland-flow"],
     ]],
@@ -66,25 +66,15 @@ function resources(locale: HollandLocale) {
 export function HollandRoleStories({ locale }: { locale: HollandLocale }) {
   const text = hollandChapterText[locale].roleStories.HollandRoleStories;
     const { historyDirectory, hollandGuide, explorationWorksheet } = historyResources(locale);
-  return <div className={styles.zhRoleStories}>
+  const intro = <>
     <p>{text.marieAndPierreCurie}<Link className={styles.zhInlineLink} href={`${globalHistoryResultPath(locale, "marie-curie")}#e1`} prefetch={false}>{text.separatedOreFractionsAndMeasuredTheir}</Link>{text.florenceNightingale}<Link className={styles.zhInlineLink} href={`${globalHistoryResultPath(locale, "florence-nightingale")}#e1`} prefetch={false}>{text.chartedCausesOfMilitaryDeathsIn}</Link>{text.oneUsedExperimentsAndTheOther}<Link className={styles.zhInlineLink} href={hollandGuide} prefetch={false}>{text.sixHollandInterests}</Link>{text.label}</p>
     <p>{text.theseEightExamplesComeFromA}{historyPeople.length}{text.peopleInThe}<Link className={styles.zhInlineLink} href={historyDirectory} prefetch={false}>{text.fermatmindHistoryDirectory}</Link>{text.openAProfileToCheckThe}</p>
-    <HistoryPortraitGrid locale={locale} stories={roleStories(locale)} holland />
-    <h3>{text.tryAnActivityFromOneOf}</h3>
+  </>;
+  const practice = (
     <p>{text.pickTwoActivitiesThatAppealTo}<Link className={styles.zhInlineLink} href={explorationWorksheet} prefetch={false}>{text.careerExplorationWorksheet}</Link>{text.toRecordWhichStepYouWould}</p>
-    <div className={styles.zhRoleResources}>
-      {resources(locale).map(([Icon, title, detail, links]) => (
-        <article className={styles.zhRoleResource} key={title}>
-          <span className={styles.zhRoleResourceIcon}><Icon size={18} aria-hidden /></span>
-          <h4>{title}</h4>
-          <p>{detail}</p>
-          <div className={styles.zhRoleResourceLinks}>
-            {links.map(([label, href]) => href.startsWith("#")
-              ? <a key={href} href={href}>{label}</a>
-              : <Link key={href} href={href} prefetch={false}>{label}</Link>)}
-          </div>
-        </article>
-      ))}
-    </div>
-  </div>;
+  );
+  return <HistoryCases intro={intro} practice={practice} title={text.tryAnActivityFromOneOf}
+    topics={resources(locale).map(([name,desc,links]) => [name,desc,...links] as const)}>
+    <HistoryPortraitGrid locale={locale} stories={roleStories(locale)} holland />
+  </HistoryCases>;
 }

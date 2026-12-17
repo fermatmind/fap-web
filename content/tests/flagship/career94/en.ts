@@ -44,9 +44,9 @@ export const career94EnFlagship = {
       code: "Three-letter code",
       fiction: "Fictional",
       free: "Included in the free report",
-      candidates: "Starter career directions",
+      candidates: "Careers to explore",
       top: "Top three interests",
-      remaining: "Other dimensions",
+      remaining: "Other interests: ",
       deep: "Optional in-depth preview",
       filter: "Shortlist based on interests",
       style: "Work style",
@@ -59,16 +59,16 @@ export const career94EnFlagship = {
   publisher: { name: "FermatMind", description: "Structured assessments for self-understanding and career exploration." },
   breadcrumb: { home: { label: "Home", href: "/en" }, tests: { label: "All tests", href: "/en/tests" } },
   title: "Free Career Test: Career Planning & Work Style (94 Questions) | FermatMind",
-  description: "What career is right for me? Take 94 questions in about 12–15 minutes with no sign-up. Get a free interest report, then compare how real jobs work.",
+  description: "What career is right for you? Take this free 94-question career quiz in 12–15 minutes. Explore jobs that match your interests and compare work styles and schedules.",
   hero: {
     breadcrumb: { home: { label: "Home", href: "/en" }, tests: { label: "All tests", href: "/en/tests" }, label: "FermatMind Career Test" },
     eyebrow: null,
     title: "Free Career Test",
-    subtitle: "Find work you want to do, and terms you can live with",
-    subtitlePlacement: "outside",
-    intro: "What career is right for me if I love the work but dread how the day is run? Career94 draws on Holland’s activity interests and the Theory of Work Adjustment. Start with tasks you’d repeat, then check schedule, pay and the way decisions are made.",
+    subtitle: "What career is right for me?",
+    subtitlePlacement: "inside",
+    intro: "Would you rather spend an afternoon tracking down a data error or handle urgent requests as they come in? Answer 94 questions to get a free interest report and a shortlist of careers. Then compare the pace and hours of each job.",
     secondaryCta: { label: "View the sample report", href: "/en/reports/samples/career94", purpose: "careerSample" },
-    trustBadges: ["About 12–15 minutes", "No sign-up", "Full interest report is free"],
+    trustBadges: ["Free interest report", "12–15 minutes", "No sign-up"],
   },
   start: { label: "Start the free 94-question test", href: "/en/career/assessment/take", purpose: "careerStart" },
   resume: "Resume your answers",
@@ -78,7 +78,7 @@ export const career94EnFlagship = {
   samplePreview: { example: "Fictional example", tie: "tie", candidates: "Starter directions" },
   sections: "sections",
   toc: "On this page",
-  first: { progress: "Question 1 of 94", hint: "Choose how much you would enjoy the activity. Continue in the full questionnaire to skip an item." },
+  first: { progress: "Question 1 of 94", hint: "Rate how much you’d enjoy fixing the door. Your choice takes you to question 2. Later questions cover teamwork, problem-solving and working conditions." },
   swipe: "Swipe to see all columns",
   chapters: [
     {
@@ -151,7 +151,7 @@ export const career94EnFlagship = {
       variant: "structure",
       id: "career-definition",
       title: "What does this career planning assessment measure?",
-      label: "Test structure",
+      label: "Why split 94 questions into four parts?",
       lead: "Job titles hide different workweeks. The same analyst might investigate one problem for a month or field urgent requests all day. Separate what you do, how you do it, and the terms you need.",
       blocks: [
         {
@@ -169,7 +169,7 @@ export const career94EnFlagship = {
               count: 20,
               countLabel: "20 questions",
               title: "Work style",
-              text: "Five scales describe how you like to coordinate people, tasks and methods. Two project coordinators might do similar work with very different autonomy. One can choose a tool; the other follows a procedure for every handoff.",
+              text: "Five scales describe how you like to coordinate people, tasks and methods. Two project coordinators might do similar work with very different autonomy. One can choose a tool, while the other follows a set procedure for every handoff.",
             },
             {
               count: 24,
@@ -205,9 +205,9 @@ export const career94EnFlagship = {
     {
       variant: "dimensionSpectrum",
       id: "career-matrix-title",
-      title: "What is my work style? Interests, style and conditions explained",
-      label: "The scored dimensions",
-      lead: "People looking for a career personality assessment often want to know how a normal workweek will feel. Use the activity examples, five work style scales, and six conditions to turn that question into concrete checks. The two ends of a style scale are preferences, not grades. Conditions describe your current priorities. A middle score never means that a trade-off is acceptable to everyone.",
+      title: "How do my career interests, work style and working conditions fit together?",
+      label: "Three sets of scores",
+      lead: "Think of a recent project you enjoyed. Which tasks would you happily repeat? How much did it matter that you could plan your own day? What would make you turn down a similar job? Your six interests, five work style scales and six working conditions help you answer those questions separately. You decide which conditions are essential.",
       blocks: [
         {
           type: "cards",
@@ -287,7 +287,7 @@ export const career94EnFlagship = {
         {
           type: "conditions",
           title: "24 questions · Six work conditions",
-          caption: "Several conditions can matter at once. These scores come from the fictional report.",
+          caption: "Higher scores mean a condition matters more to you right now. In this example, predictable hours and stable income both score 100.",
           items: [
             {
               axis: "predictable_hours",
@@ -464,9 +464,9 @@ export const career94EnFlagship = {
     {
       variant: "showcaseGrid",
       id: "career-jobs",
-      title: "Eight people, eight ways of working under constraints",
-      label: "Documented examples",
-      lead: "The biographies show choices people had to make with a budget, a brief, an audience or a technical constraint. Open each portrait for the evidence. The examples describe work, not the person’s test scores.",
+      title: "How did eight historical figures work within constraints?",
+      label: "Career choices and working conditions",
+      lead: "Two people who enjoy analyzing data might spend their days doing very different things. The Curies repeatedly measured radiation from ore. Florence Nightingale charted two years of deaths by cause so readers could compare one month with the next.",
       blocks: [
         {
           type: "portraits",
@@ -474,50 +474,50 @@ export const career94EnFlagship = {
             {
               personId: "leonardo-da-vinci",
               evidenceId: "e2",
-              interest: "Design under a brief",
-              activity: "An altarpiece commission fixed the subject, format and destination Its composition still left room for Leonardo to decide how a viewer would read the scene.",
+              interest: "Take on a commission",
+              activity: "Leonardo left Florence before finishing an altarpiece for San Donato. Filippino Lippi later painted another work for the same altar.",
             },
             {
               personId: "marie-curie",
               evidenceId: "e1",
               interest: "Follow an unexplained reading",
-              activity: "Ore gave off more radiation than its uranium content would explain. The Curies separated material and measured the fractions to isolate what was unusual. The procedure let them compare fractions instead of attributing the unexplained result to the original sample as a whole.",
+              activity: "Pitchblende gave off more radiation than its uranium content could explain. The Curies separated the ore into fractions and measured each one to track down the source.",
             },
             {
               personId: "florence-nightingale",
               evidenceId: "e1",
               interest: "Make comparisons visible",
-              activity: "Nightingale used paired diagrams to show causes of military deaths by month across two years The display made both the time and the cause legible.",
+              activity: "Nightingale drew one diagram for each year. Each wedge represented a month, and she used the same color for each cause of death across both diagrams.",
             },
             {
               personId: "benjamin-franklin",
               evidenceId: "e1",
-              interest: "Deliver despite disagreement",
-              activity: "At the close of the Constitutional Convention, Franklin had a speech read to the delegates It recorded his reservations while urging them to sign the finished document.",
+              interest: "Reach agreement despite doubts",
+              activity: "On the last day of the Constitutional Convention, James Wilson read Franklin’s speech aloud. Franklin questioned some provisions but urged the delegates to sign.",
             },
             {
               personId: "ada-lovelace",
               evidenceId: "e2",
-              interest: "Work across distance",
-              activity: "Lovelace studied mathematics through letters with Augustus De Morgan. Correspondence let her submit a line of reasoning for review without sharing a classroom. For the arrangement to work, she had to put enough of the problem on paper for someone else to respond asynchronously.",
+              interest: "Study at a distance",
+              activity: "Lovelace studied mathematics by exchanging letters with Augustus De Morgan. Their correspondence traces her progress from geometry to calculus.",
             },
             {
               personId: "charles-darwin",
               evidenceId: "e2",
-              interest: "Bring independent work together",
-              activity: "After receiving Wallace’s manuscript, Darwin forwarded it to Lyell Lyell and Hooker arranged for material from both researchers to be read at one meeting.",
+              interest: "Present independent work together",
+              activity: "In 1858, papers by Darwin and Wallace were read at the same meeting. Lyell and Hooker wrote a joint introduction explaining how the two naturalists had worked independently.",
             },
             {
               personId: "cai-lun",
               evidenceId: "e1",
-              interest: "Use available materials",
-              activity: "The Book of Later Han records Cai Lun making paper from materials such as bark, worn cloth and fishing nets, then presenting it at court.",
+              interest: "Choose materials and present results",
+              activity: "The Book of the Later Han records that Cai Lun made paper from bark, hemp scraps, old cloth and fishing nets. He presented the results at court in 105 CE.",
             },
             {
               personId: "james-watt",
               evidenceId: "e1",
-              interest: "Separate incompatible needs",
-              activity: "Steam needed cooling to condense, while a working cylinder needed to stay warm. Watt put condensation in a separate chamber. Separating the two steps addressed the conflict instead of asking the same part to meet both conditions.",
+              interest: "Meet two conflicting requirements",
+              activity: "Steam had to cool to condense, but the cylinder needed to stay hot. Watt moved the steam into a separate condenser so the cylinder could retain its heat.",
             },
           ],
         },
@@ -535,9 +535,9 @@ export const career94EnFlagship = {
     {
       variant: "scoring",
       id: "career-scoring",
-      title: "How are the 94 questions scored?",
-      label: "Scoring",
-      lead: "The 86 scored items produce separate 0–100 scales; the eight context answers stay as categories. Here is a worked example from the work style items. After reversing the relevant answers, the four values are 4, 4, 3 and 5. A valid mean of 4.0 becomes 75 on the test’s internal scale.",
+      title: "How are the 94 questions scored and careers ranked?",
+      label: "Do interests and working conditions add up to one score?",
+      lead: "The career test scores interests, work style and working conditions separately. Only your six interest scores determine the initial shortlist in the free report.",
       blocks: [
         {
           type: "formula",
@@ -547,7 +547,7 @@ export const career94EnFlagship = {
             reversal: "Item 4 · Reverse 1 to 5",
             profileTitle: "Compare profile shapes",
             profileLabels: ["IRA response pattern", "Industrial engineer profile"],
-            profileNote: "Center and scale each vector to compare shape. Work style and conditions do not enter initial interest ranking.",
+            profileNote: "Each profile is centered on its own mean and scaled to the same length. This compares the pattern of interests without factoring in work style or conditions.",
             compareSlug: "industrial-engineers",
           },
           direct: "Direct",
@@ -556,47 +556,29 @@ export const career94EnFlagship = {
           unit: "Score",
         },
         {
-          type: "cards",
-          items: [
-            {
-              title: "What counts as an answer?",
-              text: "Interest scales need at least six of seven answers. A work style or condition scale needs three of four. A selected 3 counts; a skipped or unsure item does not. Treating every unfamiliar activity as a 3 would flatten the profile by putting lack of exposure in the same bucket as neutrality. The minimum-answer rule keeps sparse axes from looking more precise than they are.",
-            },
-            {
-              title: "What generates a career match?",
-              text: "The first shortlist uses activity interests. If the profile is flat (SD below 10), treat example routes as trial ideas. Compare schedules, pay and work style separately. A good salary would otherwise be able to push work you dislike to the top of a combined list. Separate views let you see what drew your interest and where the job still fails a real-life check.",
-            },
+          type: "cards", columns: 2, items: [
+            { title: "How many questions do I need to answer per scale?", text: "The first 86 questions contribute to separate averages. The last eight describe your situation and carry no points. A rating of 3 counts as neutral. Skipping an unfamiliar activity or choosing “unsure” leaves it out of the average. If too few answers count, you’ll need to answer more." },
+            { title: "Why does the example score 75 for autonomy?", text: "Suppose you like choosing how to work and rarely want to follow a fixed procedure. Both responses point toward autonomy. Reversing a rating of 1 on the second item gives it a score of 5, so both answers count in the same direction." },
           ],
-          columns: 2,
         },
         {
-          type: "cards",
-          columns: 3,
+          type: "coverage",
+          scaleLabel: "The bars use the same scale. Suggested careers, matching profiles and public guides serve different purposes.",
           items: [
-            {
-              title: "743 occupations with interest vectors",
-              text: "The matching library has six activity coordinates per occupation. The algorithm compares profile shape: each vector is centered and scaled before comparison.",
-            },
-            {
-              title: "1,046 public occupation profiles",
-              text: "English profiles let you verify common tasks, settings, and entry routes. Published profiles have a broader purpose than the vector library; a profile is not a local job opening.",
-            },
-            {
-              title: "A shortlist to investigate",
-              text: "The English result starts from reported activity interests. Compare schedule, pay, training, and the way a particular employer runs its team before pursuing an initial suggestion.",
-            },
+            { count: 3, title: "Suggestions at most", text: "Pick a daily task from each suggested career and decide which one to try." },
+            { count: 743, title: "Occupations available for matching", text: "Each has six interest ratings to compare with your profile." },
+            { count: 1046, title: "Public career guides", text: "Check typical tasks, settings and entry routes. Look up local openings separately." },
           ],
         },
-        { type: "links", items: [{ label: "Read the score-gap ruler", href: "#career-evidence" }] },
       ],
       tone: "warm",
     },
     {
       variant: "stageComparison",
       id: "career-scenario-title",
-      title: "Explore a major, a first job or a career change",
-      label: "Career decisions",
-      lead: "A career test for teens can start a conversation about activities at school. For adults choosing a first job or a career change, use it to shortlist tasks, then revisit training, income and schedule constraints. Longitudinal research shows interests often become more stable in early adulthood. A stable interest profile and a change in suitable jobs can coexist. As expenses or caring responsibilities change, one non-negotiable condition can move an option up or off the list.",
+      title: "How can a career test help you choose a major, find a first job or switch careers?",
+      label: "Do career interests change over time?",
+      lead: "You might still enjoy analyzing data years into a job but find it harder to be on call. Separate the tasks you’d choose to do again from the conditions you can accept today. That can help you decide whether to look for a new team or explore a different field.",
       blocks: [
         {
           type: "trend",
@@ -608,17 +590,17 @@ export const career94EnFlagship = {
           ticks: [0.40, 0.55, 0.70, 0.85],
           highlight: { index: 2, label: "Early adulthood" },
           points: [
-            { label: "14–15.9", axisLabel: "14–15.9", value: 0.57 },
-            { label: "16–17.9", axisLabel: "16–17.9", value: 0.58 },
-            { label: "18–21.9", axisLabel: "18–21.9", value: 0.67, ci: [0.66, 0.68] },
-            { label: "22–24.9", axisLabel: "22–24.9", value: 0.70 },
+            { label: "Ages 14–15.9, ", axisLabel: "14–15.9", value: 0.57 },
+            { label: "Ages 16–17.9, ", axisLabel: "16–17.9", value: 0.58 },
+            { label: "Ages 18–21.9, ", axisLabel: "18–21.9", value: 0.67, ci: [0.66, 0.68] },
+            { label: "Ages 22–24.9, ", axisLabel: "22–24.9", value: 0.70 },
           ],
           scenario: [
-            { label: "School", detail: "Which project would I do again without being asked?" },
-            { label: "First offer", detail: "Who will review my first independent deliverable?" },
-            { label: "Career change", detail: "Which parts of my experience carry over at the pay I need?" },
+            { label: "School", detail: "Which projects would I do again? What support do the required courses offer?" },
+            { label: "First offer", detail: "What will I produce on my own? Who will review it?" },
+            { label: "Career change", detail: "Will the base pay cover my bills? How far ahead will I know my shifts?" },
           ],
-          caption: "Group-level estimates by age in years, from Low et al. (2005), Table 2. The axis begins at 0.40. Ages 18–21.9 have ρ = 0.67 (95% CI 0.66–0.68). The decision examples are separate from the research.",
+          caption: "Group-level estimates by age in years, from Low et al. (2005), Table 2. The vertical axis begins at 0.40. Ages 18–21.9 have ρ = 0.67 (95% CI 0.66–0.68). The decision examples are separate from the research.",
         },
         {
           type: "cards",
@@ -636,7 +618,7 @@ export const career94EnFlagship = {
               ],
             },
             {
-              title: "Career change at 28",
+              title: "Considering a change at 28",
               badge: "Protect income and time",
               fields: [
                 { label: "Same interests", text: "The same activities still appeal. The same person can now point to completed projects and has recurring expenses to cover." },
@@ -687,7 +669,7 @@ export const career94EnFlagship = {
       variant: "toolsCompare",
       id: "sample-comparison",
       title: "How do you compare jobs and choose an assessment?",
-      label: "Job and test comparison",
+      label: "From a career shortlist to a job application",
       lead: "Work from the specific task outward. Try a representative activity, compare teams with the same job title, then confirm any training or licensing requirement before acting on a shortlist. The three checks answer different questions: do I like doing this work, do I like this team’s version of it, and can I enter the occupation? Pick another assessment only after you know what is still unclear.",
       blocks: [
         {
@@ -780,7 +762,7 @@ export const career94EnFlagship = {
           columns: 4,
           variant: "jobs",
           title: "Try one of eight real job tasks",
-          caption: "Each card links to an occupation profile. Use public or mock materials for a 15-minute trial.",
+          caption: "Scroll across the eight job profiles and choose one close to your results. Try the task for 15 minutes using public or fictional data.",
         },
         {
           type: "cards",
@@ -856,9 +838,9 @@ export const career94EnFlagship = {
     {
       variant: "steps",
       id: "career-start",
-      title: "Start the free career test in four steps",
+      title: "How do I take the free career test?",
       label: "How to take it",
-      lead: "Allow about 12–15 minutes. No account is needed. Answer for your usual preference and skip activities you are unsure about.",
+      lead: "Set aside 12–15 minutes for 94 questions about your interests, work style, working conditions and current situation. You can start without an account.",
       blocks: [
         {
           type: "cards",
@@ -881,7 +863,7 @@ export const career94EnFlagship = {
     {
       variant: "evidenceBoundary",
       id: "career-evidence",
-      title: "Can you trust a career personality assessment?",
+      title: "How accurate are career tests? What does a work style score mean?",
       label: "Evidence and limits",
       lead: "Career94 captures self-reported preferences in this question set. A work style score of 75 on method autonomy sits toward one end of the scale. It does not tell you how much better you would perform there. Use the ruler only for the top two interest scores. Reliability asks whether results are consistent. Validity asks whether the evidence supports a specific decision. The work-style scales describe how you answered this questionnaire; the gap ruler below is specific to interests.",
       blocks: [
@@ -908,7 +890,7 @@ export const career94EnFlagship = {
               text: "Try the top activity first. Keep the next one in view as a possible second task. The runner-up may still be a frequent activity in a role you want to explore.",
             },
           ],
-          caption: "These are trial-order rules, not error bars or statistical significance. Flat profiles call for checking conditions first. The cutoffs do not apply to work style.",
+          caption: "Use these ranges to decide which activity to try first. They cannot tell you whether a gap is statistically significant or estimate measurement error. They apply only to interests.",
         },
         {
           type: "cards",
@@ -1080,40 +1062,40 @@ export const career94EnFlagship = {
   faq: [
     {
       question: "Is the career test free, including results?",
-      answer: "Yes. Start without an account and get the complete interest report on submission. Work style details, conditions and the action plan are optional. If offered at the standard U.S. price, it is a US$2.99 one-time purchase. You do not need to buy the full in-depth layer to see your core interest results. The offer and currency are shown on the result page.",
+      answer: "Yes. You can answer all 94 questions without an account and get the full interest report for free, including six interest scores and initial career suggestions. You can make a one-time purchase to explore work style, job conditions and a seven-day plan. Check the results page for the price and currency before you decide.",
     },
     {
       question: "What career is right for me?",
-      answer: "Use the report to choose tasks worth trying. Compare two current postings and try one representative task in each. The best next move may be a different team in the same occupation. If you are switching jobs, compare an adjacent role as well as a new field. Confirm what tasks make up most of the week.",
+      answer: "Pick two roles from the report. Find a current posting for each and identify the tasks that take up most of the week. If you like tracking down delivery delays, try comparing two shift schedules, then map a parcel’s route through a warehouse. Which would you do again? A different team in the same field might give you more of that work.",
     },
     {
       question: "Is this a career aptitude test?",
-      answer: "People sometimes use that term for a career quiz. Career94 asks what you enjoy and how you prefer to work. It does not test ability, determine eligibility, or predict a hiring decision. Check ability using samples, experience, coursework or skill assessments. An interest score cannot substitute for a required credential.",
+      answer: "This test asks what you enjoy and how you prefer to work. You might love analyzing data, but can you clean up a spreadsheet on your own? Compare work samples, coursework and internship feedback with the job requirements. Check any licensing rules separately.",
     },
     {
-      question: "Can I use it as a career test for teens?",
-      answer: "Yes, for exploration. Try a course project or club activity that matches one interest, then compare it with a second. For college or training decisions, review the curriculum with an advisor. A teen can compare activities in class, CTE or an after-school project. A test is one input to a conversation with an advisor or family member.",
+      question: "Can teens use this career test to choose a course or major?",
+      answer: "Yes, to explore options. If you’re considering design, compare a required course assignment with making a poster for a school club. Talk to a teacher or family member about which parts you’d willingly revise. Check entry requirements, training time and admissions criteria with the school.",
     },
     {
-      question: "Do work style or salary change the first career matches?",
-      answer: "No. Initial recommendations use the six activity interests. Compare work style, training time, guaranteed pay and scheduling afterward. A good job match on tasks may still need nights you cannot cover. Search for a different team before discarding the whole direction.",
+      question: "Do work style or salary affect my first career matches?",
+      answer: "No. The first shortlist uses your six interest scores. Check work style, pay and scheduling once you have a few options. If you enjoy coordinating deliveries but can’t work nights, look for daytime roles and ask how often the team rotates shifts or changes schedules at short notice.",
     },
     {
-      question: "What if my leading scores tie or all six are close?",
-      answer: "Try both tied interests. If the overall standard deviation is under 10, work from sample tasks and rule out unacceptable conditions instead of forcing a ranking. For uniformly low scores, try activities you have not encountered before interpreting the profile. For uniformly high scores, compare a few roles using real constraints.",
+      question: "What if my top scores tie or all six are close?",
+      answer: "Try one task for each tied interest. If the standard deviation of all six scores is below 10, the report suggests tasks to try and holds off on ranking jobs. If most scores are low, sample unfamiliar activities. If most are high, narrow the list by training time, pay and hours.",
     },
     {
-      question: "How does Career94 differ from Holland, MBTI or Big Five?",
-      answer: "Career94 adds work routines, conditions and current constraints to the activity questions. Holland 60 focuses on activities. MBTI and Big Five describe different aspects of personality for reflection. For a narrower interest question, use Holland 60; for routine and conditions use Career94. Choose a personality tool only if the unanswered question is about personality.",
+      question: "How does this career test compare with Holland, MBTI and the Big Five?",
+      answer: "The 60-question Holland test focuses on the activities you enjoy. Choose this 94-question test if you also want to compare work routines and job conditions. MBTI describes personality preferences, while the Big Five describes traits along a continuum. Neither can tell you which job to take.",
     },
     {
-      question: "Can I resume and keep my report?",
-      answer: "The same tab can usually restore a draft after a refresh. Closing the tab or changing devices can lose it. Submitted answers are scored on the server and are not public. Save the free report before leaving with a screenshot or printout. Use the recovery instructions on the result page if you paid to unlock the in-depth report.",
+      question: "Can I resume the test and save my report?",
+      answer: "Refreshing the same tab usually restores your draft. Closing it or switching devices can erase your progress. The server scores your answers privately. Print the free report or take a screenshot before leaving. If you bought the in-depth report, follow the recovery instructions on the results page.",
     },
   ],
   closing: {
-    title: "Find one career direction worth testing",
-    subtitle: "Take 94 questions and see your six interest scores, three-letter code and initial career directions free when you finish.",
-    trustBadges: ["No sign-up", "Full interest report free", "Optional one-time upgrade"],
+    title: "Find one career direction worth exploring",
+    subtitle: "Answer 94 questions in about 12–15 minutes. Your free report explains six interest scores, shows your three-letter code when the scores are distinct enough and suggests what to explore next.",
+    trustBadges: ["12–15 minutes", "No sign-up", "Free interest report"],
   },
 } satisfies Career94FlagshipContent;

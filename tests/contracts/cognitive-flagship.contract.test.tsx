@@ -1,3 +1,5 @@
+import enNavigation from "@/content/tests/iq-master/cognitive-nav.en.json";
+import twNavigation from "@/content/tests/iq-master/cognitive-nav.zh-TW.json";
 import { validateGuide } from "@/components/cognitive/validateGuide";
 import { guide } from "@/content/tests/flagship/jung-cognitive-functions-test/en";
 import { describe, it, expect, vi } from "vitest";
@@ -37,9 +39,55 @@ describe("Independent cognitive assessment", () => {
         renderToStaticMarkup(<CognitiveLanding locale={locale} />),
         "text/html",
       );
-      expect(doc.querySelectorAll("[data-assessment-slot]")).toHaveLength(13);
+      const chapterCount = 15;
+      if (locale !== "zh") {
+        const nav=[...doc.querySelectorAll("[data-assessment-slot-nav] a")];
+        expect(nav.map(a=>a.textContent)).toEqual(Object.values(locale==="en" ? enNavigation : twNavigation));
+        expect(nav.map(a=>a.getAttribute("href"))).toEqual([...doc.querySelectorAll("[data-assessment-slot]")].map(c=>"#"+c.id));
+        expect(doc.querySelector("header:has(h1)")?.textContent).not.toMatch(/JCF 64|十二原型|12 archetypes/);
+        expect(doc.querySelectorAll("#reading-fermat article")).toHaveLength(3);
+        expect([...doc.querySelectorAll("#reading-fermat figure button b")].map(x=>x.textContent)).toEqual(["87.5","75","62.5","50","50","37.5","25","12.5"]);
+        expect(doc.querySelector("#reading-choice")?.textContent).toContain("87.5");
+      }
+      const chapters = [...doc.querySelectorAll("[data-assessment-slot]")];
+      expect(chapters).toHaveLength(chapterCount);
+      if (locale === "zh") {
+        const comparison = chapters[3];
+        expect(comparison.id).toBe("apply");
+        expect(comparison.querySelectorAll("article")).toHaveLength(4);
+        expect(comparison.querySelectorAll("h3")).toHaveLength(6);
+        expect(comparison.querySelector("a[href='#cognitive-entry']")).not.toBeNull();
+        for (const section of chapters) {
+          const lead = section.querySelector("h2 + p")?.textContent?.trim();
+          if (lead) expect(section.textContent?.split(lead)).toHaveLength(2);
+        }
+        const nav = [...doc.querySelectorAll("[data-assessment-slot-nav] a")];
+        expect(nav.map(a => a.getAttribute("href"))).toEqual(chapters.map(c => "#" + c.id));
+        expect(nav.every(a => /^.{1,18}$/u.test(a.textContent ?? ""))).toBe(true);
+        const definition = doc.querySelector("#compare")!;
+        expect(definition.querySelectorAll("figure ol li")).toHaveLength(6);
+        expect(definition.querySelectorAll("[data-flagship-chart=moduleBreakdown] a")).toHaveLength(8);
+        const examples = [...definition.querySelectorAll("figure article")];
+        expect(examples).toHaveLength(2);
+        for (const example of examples) {
+          expect(example.querySelectorAll("svg rect")).toHaveLength(8);
+          expect(example.querySelector("footer")?.textContent).toMatch(/合计 24 分\s+换算后 50 分/);
+        }
+        expect(definition.querySelectorAll("svg")[0].getAttribute("aria-label")).not.toBe(definition.querySelectorAll("svg")[1].getAttribute("aria-label"));
+        const first = doc.querySelector("#benefits")!;
+        expect(first.querySelectorAll("figure")).toHaveLength(1);
+        expect(first.querySelector("details, aside")).toBeNull();
+        expect(first.querySelectorAll("a")).toHaveLength(4);
+        expect(first.querySelector("li:last-child a")?.getAttribute("href")).toBe("/zh/reports/samples/cognitive");
+        const rows = [...first.querySelectorAll("figure dl > div")];
+        expect(rows).toHaveLength(8);
+        expect(Object.fromEntries(rows.map(row => [
+          row.querySelector("dt b")?.textContent,
+          Number(row.querySelector("dd strong")?.textContent)
+        ]))).toEqual(sample.profile.scores);
+      }
       expect(doc.querySelectorAll("h1")).toHaveLength(1);
-      expect(doc.querySelectorAll("h2")).toHaveLength(13);
+      expect(doc.querySelectorAll("h2")).toHaveLength(chapterCount);
       expect(doc.querySelectorAll("[data-frequency-view]")).toHaveLength(12);
       expect(
         doc.querySelectorAll("[data-flagship-portrait] a[href*='#e']"),

@@ -113,14 +113,14 @@ export const slots = {
     type: "timeline",
     question: "五大人格簡史：研究者如何從性格詞彙中找出五個因素？",
     context: [
-      "1936 年，奧爾波特和奧德伯特從英語詞典裡整理出約 1.8 萬個與描述人有關的詞語（17,953 個）。面對「健談」「合群」「大膽」這樣的詞，研究者想知道，如果請許多人評價身邊的熟人，哪些描述經常會落在同一個人身上？",
+      "1936 年，奧爾波特和奧德伯特從英語詞典裡整理出17,953 個可以用來描述人的詞語。面對「健談」「合群」「大膽」這樣的詞，研究者想知道，如果請許多人評價身邊的熟人，哪些描述經常會落在同一個人身上？",
       "1961 年，圖佩斯和克里斯塔爾分析了八組樣本中的特質評價，發現五個因素反覆出現。此後的研究者換用夥伴提名、性格形容詞等資料，仍能辨認出相近的結構。這些研究為理解人格差異提供了一個共同框架。 ",
     ],
     reading:{
       comparison:{
         labels:["假設按中點劃分","五大人格的連續刻度"],
         example:"「內向」或「外向」", point:{label:"外向性",value:51}, peer:49, peerJoiner:" 與 ",
-        unit:"參考百分等級", caption:"以下假設兩份答卷採用同一個參照群體。第 49 與第 51 百分等級只差兩個百分等級。",
+        unit:"參考百分等級", caption:"示範用分數 · 兩人採用相同的參照群體，位置只差兩個百分等級。",
       },
       historyLink:{label:"認識五大人格模型 ↗",href:"/zh-TW/personality/big-five"},
       interpretation:{
@@ -129,7 +129,7 @@ export const slots = {
       },
       takeaway:{
         title:"得分接近，日常習慣也會一樣嗎？",
-        text:"兩個盡責性得分接近的人，可能一個喜歡事先列清單，另一個更擅長堅持做完枯燥的工作。想知道他們做事的習慣有什麼不同，可以進一步看條理性和自律等面向。",
+        text:"兩個盡責性得分接近的人，可能一個喜歡事先列清單，另一個即使覺得工作單調，也習慣一口氣做完。",
       },
       glossary:{label:"讀懂 OCEAN 五個字母 ↗",href:"/zh-TW/articles/ocean-traits-what-the-five-letters-mean"},
     },
@@ -232,8 +232,8 @@ export const faq: FlagshipFaq = [
 ];
 
 export const stories = [
-  {"personId": "c-v-raman", "sourceTitle": "1921 · 把航海所見帶回光學研究", "evidenceId": "e1", "interest": "追問原因", "activity": "航行途中，拉曼看見深藍的地中海，追問海水的顏色與光的散射有什麼關係。遇到沒見過的現象，你會當場查個究竟，還是先記下來，等它再出現？", "shortName": "錢德拉塞卡拉·文卡塔·拉曼"},
-  {"personId": "maria-sibylla-merian", "sourceTitle": "1705 · 把昆蟲與寄主植物畫在同一版", "evidenceId": "e1", "interest": "觀察與表達", "activity": "梅里安把菠蘿和蝴蝶不同發育階段畫在同一版上。整理觀察筆記時，你習慣逐項細寫，還是把幾次記錄並排放著找出關聯？", "shortName": "梅里安"},
+  {"personId": "c-v-raman", "sourceTitle": "1921 · 把航海所見帶回光學研究", "evidenceId": "e1", "interest": "追問原因", "activity": "航行途中，拉曼看見深藍的地中海，追問海水的顏色與光的散射有什麼關係。遇到沒見過的現象，你會當場查個究竟，還是先記下來，等它再出現？", "shortName": "拉曼"},
+  {"personId": "maria-sibylla-merian", "sourceTitle": "1705 · 把昆蟲與寄主植物畫在同一版", "evidenceId": "e1", "interest": "觀察與表達", "activity": "梅里安把鳳梨和蝴蝶不同發育階段畫在同一版上。整理觀察筆記時，你習慣逐項細寫，還是把幾次記錄並排放著找出關聯？", "shortName": "梅里安"},
   {"personId": "ada-lovelace", "sourceTitle": "1843 · 用伯努利數展示分析機如何操作", "evidenceId": "e1", "interest": "組織步驟", "activity": "洛夫萊斯在附註 G 中，把計算伯努利數的步驟列成表。遇到複雜任務，你習慣先列步驟，還是先動手試一遍？", "shortName": "艾達·洛夫萊斯"},
   {"personId": "yi-sun-sin", "sourceTitle": "1592至1598年 · 在戰時持續保留日常觀察", "evidenceId": "e1", "interest": "持續記錄", "activity": "李舜臣在 1592 至 1598 年間幾乎每天寫日記，留下七卷《亂中日記》。忙起來時，你會每天記幾筆，還是到週末再集中回顧？", "shortName": "李舜臣"},
   {"personId": "nelson-mandela", "sourceTitle": "1990 · 獲釋當天以演說強調自己的服務角色", "evidenceId": "e1", "interest": "公開表達", "activity": "曼德拉站在開普敦市政廳的陽臺上向民眾演講。面對陌生聽眾，你會主動開場，還是等別人先介紹話題？", "shortName": "尼爾森·曼德拉"},
@@ -274,8 +274,8 @@ export const modelDiagram = {
 };
 
 export const measurementLeads = {
-  2:"五大人格測驗通常採用自陳式問卷。你依照平常的想法、感受和行為填答，結果會以五條連續量尺呈現。開放性、盡責性、外向性、宜人性和情緒性的英文首字母組成 OCEAN，分別描述探索、自律、社交、合作與對壓力的敏感程度。",
-  3:"每個維度下有 6 個面向。對照同一行的兩種表現，想想自己平時更接近哪一端。琥珀色連結可跳到第 05 章的範例報告分析。",
+  2:"五大人格測驗通常採用自陳式問卷。你依照平常的想法、感受和行為填答，結果會以五條連續量尺呈現。OCEAN 分別代表開放性、盡責性、外向性、宜人性和情緒性。N 取自 Neuroticism，描述對壓力及負面情緒的敏感程度。",
+  3:"每項特質各有 6 個面向。對照同一張卡片上的兩種表現，想想自己平時更接近哪一端。點選琥珀色連結，可以查看報告範例中的面向落差。",
   4:"研究發現，有些個性描述經常一起出現。舉例來說，喜歡結交新朋友的人，也可能比較常參加團體活動。五因素模型將這些彼此相關的傾向歸納為五項特質，每個人在各項特質的量尺上都有自己的位置。",
 };
 export const chapterMeta = [
@@ -290,7 +290,7 @@ export const chapterMeta = [
   {"id": "big5-application", "label": "看完報告，下一步怎麼做？", "title": "如何把五大人格測驗結果用在工作和人際關係上？", "aliases": ["trio-scenario-heading", "trio-choice-heading"], "variant": "toolsCompare"},
   {"id": "big5-start", "label": "從作答到五項特質報告", "title": "五大人格測驗怎麼做？", "aliases": [], "variant": "steps"},
   {"id": "big5-standardization", "label": "測量證據與結果邊界", "title": "線上五大人格測驗準嗎？怎麼看信度、效度與分數差距？", "aliases": [], "variant": "evidenceBoundary"},
-  {"id": "big5-action", "label": "研究發現了什麼？", "title": "盡責性能預測學業和工作表現嗎？", "aliases": [], "variant": "actionPlan"},
+  {"id": "big5-action", "label": "盡責性與表現的關聯", "title": "盡責性能預測學業和工作表現嗎？", "aliases": [], "variant": "actionPlan"},
   {"id": "faq", "label": "開測前還想知道什麼？", "title": "五大人格測驗常見問題", "aliases": ["trio-faq-heading"], "variant": "faq"},
 ] as const;
 

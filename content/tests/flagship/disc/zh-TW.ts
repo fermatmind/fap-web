@@ -23,18 +23,18 @@ export const discTw: DiscFlagshipContent = {
     titleSuffix: { prefix: "", text: "從四維分數看懂" },
     subtitle: "你的行為風格",
     subtitlePlacement: "inside",
-    intro: "團隊遲遲做不了決定，你會先提方案、聽意見、協調分工，還是確認風險？回想近三個月的經驗，透過 60 道題看懂 D、I、S、C 四個方向，找出下次溝通可以調整的一步。",
+    intro: "團隊遲遲做不了決定，你會先提方案、聽意見、協調分工，還是確認風險？回想近三個月的合作經驗，答完 60 題，免費查看 D、I、S、C 四項分數與基本解讀。需要更詳細的建議時，可單次選購深度報告。",
     secondaryCta: {
       href: "/zh-TW/reports/samples/disc?version=2",
       label: "看完整報告範例"
     },
     trustBadges: [
-      "免註冊",
       "基本結果免費",
-      "預估 5–8 分鐘"
+      "約 5–8 分鐘",
+      "免註冊"
     ]
   },
-  start: "開始免費 DISC 測驗",
+  start: "免費開始 60 題測驗",
   toc: "本頁目錄",
   sections: "章",
   swipe: "左右滑動查看完整表格",
@@ -85,7 +85,7 @@ export const discTw: DiscFlagshipContent = {
       variant: "structure",
       "label": "DISC 的起源與測量方式",
       "title": "什麼是 DISC 行為風格測驗？",
-      "lead": "DISC 行為風格測驗是一份自評問卷。回想近三個月與人合作的經驗，依照自己採取各種做法的頻率作答。D、I、S、C 分別代表推進處理、表達帶動、穩定支持和規範核對。你可以在四個面向都很主動。",
+      "lead": "DISC 行為風格測驗是一份自評問卷，幫你了解人際互動中的行為習慣。回想近三個月與人合作的經驗，依照自己採取各種做法的頻率作答。D、I、S、C 分別代表推進處理、表達帶動、穩定支援和規範核對。四個向度分開計分，你可能在好幾項都得高分。",
       "blocks": [
         {
           "type": "timeline",
@@ -153,7 +153,7 @@ export const discTw: DiscFlagshipContent = {
             "text": "不同版本的題數和答法各有不同。費馬版採五點頻率量尺，從「幾乎從不」到「幾乎總是」。每個面向各有 15 題，涵蓋啟動任務、表達意見、持續合作、因應變化與交付前確認，每種情境各 3 題。"
           },
           "scoring": {
-            "label": "看一道題如何計分 →",
+            "label": "看一題怎麼計分 →",
             "href": "#questionnaire-method"
           }
         }
@@ -187,7 +187,7 @@ export const discTw: DiscFlagshipContent = {
             },
             {
               "axis": "S",
-              "name": "穩定支持",
+              "name": "穩定支援",
               "question": "誰能接下空出來的班？",
               "text": "S 較高時，你可能先問搭檔哪段時間方便，再陪他走一遍流程。S 較低時，你可能直接重排班次，讓各自接手的人自行安排。",
               "prompt": "換班以後，你還會在什麼時候聯絡代班的人？",
@@ -457,7 +457,7 @@ export const discTw: DiscFlagshipContent = {
       variant: "showcaseGrid",
       "label": "一次表現能代表平常的風格嗎？",
       "title": "從八段歷史紀錄中，如何理解 DISC 行為風格？",
-      "lead": "上一章的前兩份答卷中，D 都是 83.3 分，I 卻相差 15 分。推動決定和公開發言，也可以由不同的人完成。富蘭克林建議代表簽署草案，宣讀講稿的卻是威爾遜。只看誰開口，很容易忽略是誰提出下一步。",
+      "lead": "提出建議和上臺發言，可能是不同人做的事。富蘭克林建議代表簽署憲法，威爾遜代他宣讀講稿。對照 DISC 範例就能看到，前兩份答卷的 D 都是 83.3 分，I 卻相差 15 分。",
       "blocks": [
         {
           "type": "portraits",
@@ -835,7 +835,7 @@ export const discTw: DiscFlagshipContent = {
       id: "disc-questions",
       variant: "faq",
       label: "開始前還想知道什麼？",
-      title: "作答與報告常見問題",
+      title: "DISC 測驗常見問題",
       lead: "從免費結果包含哪些內容，到換職務後是否需要重測，這裡整理了八個常見問題。",
       blocks: []
     }
@@ -843,7 +843,7 @@ export const discTw: DiscFlagshipContent = {
   faq: [
     {
       question: "DISC 測驗免費嗎？能看哪些結果？",
-      answer: "費馬 DISC 測驗免註冊，也不用填電子信箱。答完 60 題並送出後，就能免費查看 D、I、S、C 四項分數、行為風格組合和基本解讀。想進一步了解合作情境和溝通練習，可以另購單次進階報告。",
+      answer: "費馬 DISC 測驗聚焦於過去三個月你與人合作時的行為。作答免註冊，也不用填電子信箱。答完 60 題並送出後，就能免費查看 D、I、S、C 四項分數、行為風格組合和基本解讀。想進一步了解合作情境和溝通練習，可以另購單次進階報告。",
     },
     {
       question: "DISC 測驗要多久？中途能繼續嗎？",
@@ -876,11 +876,11 @@ export const discTw: DiscFlagshipContent = {
   ],
   closing: {
     title: "從一次真實合作開始",
-    subtitle: "想一件最近一起完成的事，再選出自己平常會採取的做法。",
+    subtitle: "回想過去三個月與人合作的經驗，花約 5–8 分鐘回答 60 題。送出後即可免費查看四項分數、行為風格組合和基本解讀。",
     trustBadges: [
-      "免註冊",
+      "60 題",
       "基本結果免費",
-      "預估 5–8 分鐘"
+      "免註冊"
     ]
   }
 };

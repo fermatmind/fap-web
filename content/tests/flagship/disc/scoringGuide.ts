@@ -69,7 +69,7 @@ export const scoringGuide: Record<DisplayLocale, ScoringGuide> = {
     "dimensions": [
       "推進處理",
       "表達帶動",
-      "穩定支持",
+      "穩定支援",
       "規範核對"
     ],
     "linearTitle": "為什麼 45 分換算後是 50 分？",
@@ -105,7 +105,7 @@ export const scoringGuide: Record<DisplayLocale, ScoringGuide> = {
       "Drive",
       "Influence",
       "Steadiness",
-      "Checking"
+      "Careful checking"
     ],
     "linearTitle": "Why does a raw total of 45 become 50?",
     "linearIntro": "The midpoint between 15 and 75 is 45. Each extra raw point adds about 1.67 points on the report scale. Move the slider to 45 to see where the marker falls.",

@@ -55,24 +55,26 @@ describe("Enneagram 105 flagship", () => {
     expect(isCookieBannerPath("/zh/tests/" + slug)).toBe(true);
     expect(isCookieBannerPath("/zh")).toBe(true);
   });
-  it("preserves headings, anchors, FAQ and exactly 27 editorial destinations", () => {
+  it("preserves headings, anchors, FAQ and exactly 28 editorial destinations", () => {
     const doc = landing();
     const heading = doc.querySelector("h1")!;
     expect(heading.textContent).toBe("九型人格免费测试 —测出你的完整九型动机剖面。");
     expect(heading.lastElementChild?.textContent).toBe("九型动机剖面。");
     expect(heading.nextElementSibling?.textContent).toMatch(/50 为中立基线.*0–100.*105 道五点自评.*近分提示/);
-    expect(doc.querySelectorAll("h2")).toHaveLength(13);
+    expect(doc.querySelectorAll("h2")).toHaveLength(15);
     const toc = doc.querySelectorAll("[data-assessment-slot-nav] a");
-    expect(toc).toHaveLength(13);
-    for (const a of toc)
-      expect(doc.querySelector(a.getAttribute("href") + " h2")?.textContent).toBe(a.textContent);
+    expect(toc).toHaveLength(15);
+    expect([...toc].map(a => a.getAttribute("href"))).toEqual(
+      [...doc.querySelectorAll("[data-assessment-slot]")].map(section => "#" + section.id),
+    );
+    expect([...toc].every(a => /^.{1,18}$/u.test(a.textContent ?? ""))).toBe(true);
     for (const id of "what-it-is choose-version scored-report-example trio-report-view how-it-works trio-results trio-insight trio-insight-heading trio-explorer-panel trio-exploration trio-matrix-heading trio-scenario-heading trio-choice-heading faq trio-faq-heading trio-method trio-method-heading why-choose why-choose-title enneagram-model enneagram-likert-scoring enneagram-science enneagram-application".split(
       " ",
     ))
       expect(doc.querySelectorAll("#" + id), id).toHaveLength(1);
     const faq = [...doc.querySelectorAll("#faq details")];
     expect(faq).toHaveLength(8);
-    expect(faq.map((d) => d.hasAttribute("open"))).toEqual([true, true, true, false, false, false, false, false]);
+    expect(faq.map((d) => d.hasAttribute("open"))).toEqual([true, true, false, false, false, false, false, false]);
     const json = JSON.parse(doc.querySelector('script[type="application/ld+json"]')!.textContent!);
     expect(
       json.mainEntity.map((q: { name: string; acceptedAnswer: { text: string } }) => [
@@ -83,7 +85,7 @@ describe("Enneagram 105 flagship", () => {
     const links = [...doc.querySelectorAll("[data-assessment-slot] a")]
       .map((a) => a.getAttribute("href")!)
       .filter((s) => s.startsWith("/") && s !== href);
-    expect(new Set(links).size).toBe(27);
+    expect(new Set(links).size).toBe(28);
     expect(links.every((s) => s.startsWith("/zh/") && !s.includes("?"))).toBe(true);
     expect(links.filter((s) => /#e[12]$/.test(s))).toHaveLength(8);
   });
@@ -104,16 +106,21 @@ describe("Enneagram 105 flagship", () => {
   it("guides readers from scale midpoint through alternative explanations without changing the sample", () => {
     const doc = landing();
     const sample = parse(renderToStaticMarkup(<EnneagramPublicSample />));
-    expect([...doc.querySelectorAll("[data-reading-guide] ol")].map(x => x.children.length)).toEqual([3, 3, 4, 3]);
+    expect(doc.querySelectorAll("[data-assessment-slot-nav] ol > li")).toHaveLength(15);
     expect(doc.querySelector("[data-holland-inline-instruction]")?.textContent).toContain("平时的反应");
     const value = doc.querySelector("#trio-results")!;
-    expect(doc.querySelector("[data-reading-guide] b")?.textContent).toBe("看懂价值与九型");
+    expect(doc.querySelector("[data-assessment-slot-nav] strong")?.textContent).toContain("本页导览");
     expect(value.querySelector("h2")?.textContent).toBe("九型人格测试能告诉你什么？");
-    expect(value.querySelectorAll("svg")).toHaveLength(1);
+    expect(value.querySelectorAll("figure svg")).toHaveLength(1);
     expect(value.querySelectorAll("svg circle")).toHaveLength(9);
     expect(value.querySelector("[data-report-access]")).toBeNull();
-    expect(value.querySelector('a[href="/zh/reports/samples/enneagram"]')).toBeNull();
-    expect(value.querySelectorAll("ol:first-of-type > li h3")).toHaveLength(4);
+    expect(value.querySelectorAll("ul > li > span > strong")).toHaveLength(4);
+    expect(value.querySelectorAll("aside,details")).toHaveLength(0);
+    expect(value.querySelectorAll("figure circle[data-ink=amber]")).toHaveLength(2);
+    expect(value.querySelector("figure strong")?.textContent).toBe("1.45 分");
+    expect([...value.querySelectorAll("a")].map(a => a.getAttribute("href"))).toEqual([
+      "#choose-version", "#trio-method", "#trio-exploration", "/zh/reports/samples/enneagram",
+    ]);
     for (const score of ["39.93", "39.57", "39.71"]) {
       expect(value.querySelector("figure")?.previousElementSibling?.textContent).not.toContain(score);
       expect(doc.querySelector("#profiles aside")?.textContent).toContain(score);
@@ -121,7 +128,7 @@ describe("Enneagram 105 flagship", () => {
     expect(doc.querySelectorAll('#profiles [data-midpoint="50"]')).toHaveLength(27);
     expect(sample.querySelector("[data-midpoint]")).toBeNull();
     expect([...doc.querySelector("[data-flagship-history]")!.children].map(el => el.tagName))
-      .toEqual(["P", "H3", "P", "P", "FIGURE", "H3", "P", "DIV", "H3", "P", "FIGURE", "H3", "FIGURE", "ASIDE", "H3", "P"]);
+      .toEqual(["P", "H3", "P", "P", "FIGURE", "H3", "P", "DIV", "H3", "P", "P", "FIGURE", "H3", "FIGURE", "ASIDE", "H3", "P", "P"]);
     const allocation = doc.querySelector("[data-primary-counts]")!;
     expect(allocation.querySelectorAll("div > span")).toHaveLength(9);
     expect(allocation.querySelector("div")?.textContent).toBe("");
@@ -249,13 +256,20 @@ describe("Enneagram 105 flagship", () => {
         1,
       );
     const contexts = doc.querySelector("#contexts")!;
-    expect(contexts.querySelectorAll("article > dl")).toHaveLength(2);
-    expect(contexts.querySelectorAll("article > h4")).toHaveLength(2);
-    expect(contexts.querySelectorAll("figure dl")).toHaveLength(2);
+    const [situations] = enneagramZh.chapters[7].blocks;
+    expect(contexts.querySelectorAll("article")).toHaveLength(2);
+    contexts.querySelectorAll("article").forEach((example,index)=>{
+      expect(example.querySelector(":scope > h3")?.textContent).toBe(situations.states[index]);
+      expect(example.querySelector(":scope > p")?.textContent).toBe(situations.rows.map(row=>row[index+1]).join(""));
+    });
+    expect(contexts.querySelectorAll("figure")).toHaveLength(2);
+    expect(contexts.querySelectorAll('figure[data-flagship-chart="contextComparison"] dl')).toHaveLength(2);
+    expect(contexts.querySelectorAll("figure:last-child dl dt")).toHaveLength(4);
+    expect(contexts.querySelector("figure:last-child")?.textContent).toMatch(/58.30.*56.85.*1.45/);
     expect(contexts.querySelector("figcaption")?.textContent).toContain("教学示意");
     expect([...contexts.querySelectorAll("figure dd i")].map(el => el.getAttribute("style")))
       .toEqual([58, 57, 54, 58, 59, 54].map(score => "width:" + score + "%"));
-    expect(contexts.querySelectorAll("figure + h3 + p + ul li")).toHaveLength(3);
+    expect(contexts.querySelectorAll("h3 + p + p + ul li")).toHaveLength(3);
     expect(contexts.querySelector("[data-ink=alert]")).toBeNull();
     expect(landing(false).querySelector('a[href*="/take"],[role=radiogroup]')).toBeNull();
   });
@@ -305,21 +319,47 @@ describe.each(["en", "zh-TW"] as const)("Enneagram localization %s", (locale) =>
       ),
     );
     expect(doc.querySelector("h1")?.textContent).toBe(
-      locale === "en" ? "Free Enneagram Test —Discover Your Complete9-Type Motivation Profile." : "免費九型人格測驗 —看見你的完整九型動機輪廓。",
+      locale === "en" ? "Free Enneagram Test —Discover Your Complete 9-Type Motivation Profile." : "免費九型人格測驗 —看見你的完整九型動機輪廓。",
     );
     expect(isCookieBannerPath("/" + locale + "/tests/" + slug)).toBe(true);
     expect(isCookieBannerPath("/" + locale)).toBe(true);
     expect(doc.querySelectorAll("#trio-exploration article a")).toHaveLength(9);
-    expect(doc.querySelectorAll("#enneagram-timeline li")).toHaveLength(5);
+    expect(doc.querySelectorAll("#enneagram-timeline li")).toHaveLength(6);
+    {
+      expect(Array.from(doc.querySelectorAll("#enneagram-timeline li strong"), node => node.textContent))
+        .toEqual(["1970", "1987", "1997", "2004", "2021", locale === "en" ? "Today" : "本頁"]);
+      expect(doc.querySelector("#enneagram-timeline li:last-child a")?.getAttribute("href")).toBe("#trio-method");
+    }
     expect(doc.querySelectorAll("#history [data-flagship-portrait]")).toHaveLength(8);
-    expect(doc.querySelectorAll("#faq details[open]")).toHaveLength(3);
+    expect(doc.querySelectorAll("#faq details[open]")).toHaveLength(2);
+    expect(doc.querySelectorAll("#faq details a")).toHaveLength(8);
+    expect(doc.querySelector("#enneagram-faq-4 p")?.textContent).toContain("58.30");
+    expect(doc.querySelector("#enneagram-faq-6 p")?.textContent).toContain("5w6");
     expect(doc.querySelector("#enneagram-first")?.textContent).toBe(firstQuestions[locale].text);
-    expect(doc.querySelectorAll("h2")).toHaveLength(13);
+    const count = 15;
+    expect(doc.querySelectorAll("h2")).toHaveLength(count);
+    const ids = [...doc.querySelectorAll<HTMLAnchorElement>("[data-assessment-slot-nav] a")].map(a=>a.hash.slice(1));
+    expect(new Set(ids).size).toBe(count);
+    expect(ids).toEqual([...doc.querySelectorAll("h2")].map(h=>h.closest("section[id]")?.id));
     expect(doc.querySelectorAll("#faq details")).toHaveLength(8);
     const links = [...doc.querySelectorAll("[data-assessment-slot] a")]
       .map((a) => a.getAttribute("href")!)
       .filter((url) => url.startsWith("/") && !url.includes("/take?"));
-    expect(new Set(links).size).toBe(27);
+    const internal = new Set(links);
+    {
+      const comparison = doc.querySelector("#reading-choice")!;
+      const five = "/" + locale + "/tests/big-five-personality-test-ocean-model";
+      expect(comparison.querySelectorAll("article > svg")).toHaveLength(4);
+      expect(comparison.querySelectorAll("h3")).toHaveLength(6);
+      expect([...comparison.querySelectorAll("a")].map(a => a.getAttribute("href"))).toEqual([
+        "#trio-exploration", five,
+        "/" + locale + "/articles/enneagram-workplace-friction-core-motivations",
+        "/" + locale + "/articles/mbti-vs-enneagram-reading-results",
+        "/" + locale + "/articles/how-to-choose-an-enneagram-test", "#choose-version",
+      ]);
+      expect(internal.delete(five)).toBe(true);
+    }
+    expect(internal.size).toBe(27);
     expect(links.every((url) => url.startsWith("/" + locale + "/") && !url.includes("?"))).toBe(true);
     const sample = parse(renderToStaticMarkup(<EnneagramPublicSample locale={locale} />));
     expect(sample.querySelectorAll("h2")).toHaveLength(7);

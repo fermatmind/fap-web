@@ -1,3 +1,4 @@
+import {ReportGuide,SampleLink} from "../../master/ReportGuide";import r from "../../master/reading.module.css";
 import { eqUi, type EqLocale } from "@/content/tests/flagship/eq60/ui";
 import type { SelfReportBlock, SelfReportAxis } from "@/content/tests/flagship/schema";
 import { Plot } from "./EditorialSvg";
@@ -256,4 +257,39 @@ export function SelfReportBlocks({ block: b, locale }: { block: Illustrated; loc
     case "trust":
       return <div className="text-center text-sm">{b.text}</div>;
   }
+}
+
+export function EqReading({block,locale}:{locale:EqLocale;block:Extract<SelfReportBlock,{type:"pairedReading"}>}){
+  const en=locale==="en",tw=locale==="zh-TW";
+  function example(index:number){
+    const pair=block.pairs[index],axes=pair.axes.map(i=>block.axes[i]);
+    const gap=Math.abs(axes[0].score-axes[1].score);
+    return {label:pair.tab,question:en?["Why do I rush others when I know I’m anxious?","How do I ask for quiet when my roommate needs to study?","Does leaving early mean my friend is upset?"][index]:tw?["已經知道自己在著急，為什麼還會催人？","體諒室友的難處，怎麼說出自己的需要？","朋友想先回家，是因為不開心嗎？"][index]:["知道自己着急，为什么还会催人？","理解室友的难处，怎么说自己的需要？","别人想先走，是因为不开心吗？"][index],
+      custom:<figure className={r.emotion}>
+        <figcaption>{en?`Gap of ${gap} points`:`相差 ${gap} 分`}<span>{en?"Sample report · Standard scores":tw?"模擬範例 · 虛線代表參考中心 100":"模拟样张 · 虚线为参考中心 100"}</span></figcaption>
+        <StandardRows axes={axes} locale={locale}/>
+        <dl>{pair.readings.map(item=><div key={item.label}><dt>{item.label}</dt><dd>{item.text}</dd></div>)}</dl>
+      </figure>};
+  }
+  if(en)return <ReportGuide locale={locale} summary={[
+    ["Free results","What does a 22-point gap mean?","Awareness 109","Regulation 87",<>In the sample, the person finds it easier to recognize feelings than to change how they respond. The gap between these <a href="#eq-scoring">standard scores</a> suggests a skill to practice. It can’t tell you that one ability is 22% weaker or where you rank.</>],
+    ["Full report","What could I say next?","Empathy 101","Relationships 89",<>You can understand why your roommate needs to study and still ask for a quiet room. The optional paid report draws on <a href="#trio-exploration">all four scores</a> to suggest actions. Try one request and listen to the response.</>]
+  ]} title="How do these scores play out in everyday life?" hint={block.caption} scale="Standard scores"
+    pairs={[example(0),example(1),example(2)]}
+    end={["When did you react differently?",<>“Awareness-first” is the heading in this sample report. Recall a time you quickly softened your tone. How well did you know the other person, and how rushed were you? Without <a href="#eq-standardization">an estimate of error in the difference</a>, these scores alone can’t establish statistical significance.</>]}
+    sample={<SampleLink href="/en/reports/samples/eq">Explore the full EQ sample report</SampleLink>}/>;
+  if(tw)return <ReportGuide locale={locale} summary={[
+    ["免費四向度結果","相差 22 分，代表什麼？","覺察 109","調節 87",<>範例中的填答者覺得自己很快就能察覺情緒，調整反應卻比較費力。兩項<a href="#eq-scoring">標準分數</a>的落差可以幫你選擇練習方向。相差 22 分，不能解讀成能力相差 22%，也無法推算排名。</>],
+    ["完整報告","理解對方後，怎麼開口？","共情 101","關係管理 89",<>體諒室友要準備考試，也可以說「我明天得早起，十點後能不能到交誼廳練習？」可選購的完整報告會根據<a href="#trio-exploration">四個向度的分數</a>提供行動建議。先試一次，看看對方怎麼回應。</>]
+  ]} title="從三個生活情境讀懂同一份自評" hint={block.caption} scale="標準分數"
+    pairs={[example(0),example(1),example(2)]}
+    end={["哪一次經驗和報告描述不同？",<>「覺察先行型」是這份範例的解讀標題。回想一次你很快就調整語氣的經驗，比較當時的時間壓力和彼此的關係。少了<a href="#eq-standardization">分差的誤差估計</a>，光看這幾個數字，無法判斷差異是否顯著。</>]}
+    sample={<SampleLink href="/zh-TW/reports/samples/eq">查看完整情商測驗報告範例</SampleLink>}/>;
+  return <ReportGuide summary={[
+    ["免费四维结果","这 22 分意味着什么？","觉察 109","调节 87",<>样张里，答题者自评能较早识别情绪，改变反应却更费力。两项<a href="#eq-scoring">标准分</a>的差值可以提示练习方向，不能解释成调节能力低了 22%。</>],
+    ["完整报告","怎样把理解变成一句话？","共情 101","关系管理 89",<>看懂别人的难处后，还要表达自己的需要。可选购的完整报告会结合<a href="#trio-exploration">四项分数</a>给出行动建议。先从一个具体场景试起，观察对方怎样回应。</>]
+  ]} title="同一份自评，放在三个场景里看" hint={block.caption} scale="标准分"
+    pairs={[example(0),example(1),example(2)]}
+    end={["哪次经历和报告不同？",<>“觉察先行型”是样张的解读标题。再找一次你很快就调整了语气的经历，比较当时的时间压力和关系。缺少<a href="#eq-standardization">分差的误差估计</a>，仅凭这几个数字无法判断差异是否显著。</>]}
+    sample={<SampleLink href="/zh/reports/samples/eq">查看完整情商报告样张</SampleLink>}/>;
 }

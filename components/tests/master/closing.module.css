@@ -1,0 +1,26 @@
+.career{--finish:#155d4e}
+[data-iq-master][data-iq-an-preview] .closing[data-assessment-slot]{
+ --holland-content-width:min(100% - 2.5rem,72rem);
+ @media(max-width:550px){--holland-content-width:calc(100% - 1.5rem)}
+ &>div:first-child{width:var(--holland-content-width)}
+ & details{scroll-margin-top:12rem}
+ & summary::before,& summary:hover,& details a{color:var(--finish)}
+ & summary:focus-visible{outline-color:var(--finish)}
+ & summary::after{background:linear-gradient(var(--finish) 0 0) center / 14px 2px no-repeat,linear-gradient(var(--finish) 0 0) center / 2px 14px no-repeat,color-mix(in srgb,var(--finish) 9%,white)}
+ & details[open] summary::after{background:linear-gradient(white 0 0) center / 14px 2px no-repeat,var(--finish)}
+ & [class*=iqFinish]{
+   background:radial-gradient(ellipse at 0 0,var(--finish),transparent 70%),linear-gradient(125deg,#112431,color-mix(in srgb,var(--finish) 70%,#101927));
+   &>svg{color:color-mix(in srgb,var(--finish) 25%,white)}
+   &>p,& li{color:#f1f7f7}
+   &>:is(a,button){background:white;color:var(--finish);min-height:3.5rem}
+ }
+}
+.holland{--finish:#116b55}
+.cognitive{--finish:#106054}
+.big5{--finish:#155344}
+.closing :is([id="trio-faq-heading"],[id="assessment-faq"]){scroll-margin-top:12rem}
+.enneagram{--finish:#133e62}
+.eq{--finish:#105443}
+.disc{--finish:#176352}
+.archetypes{--finish:#225646}
+.job{--finish:#1658a7}

@@ -1,0 +1,46 @@
+.tools,.choices {
+  --accent:var(--assessment-comparison-ink,#156251);
+  --rust:var(--accent);
+  --tint:color-mix(in srgb,var(--accent) 5%,white);
+  background:color-mix(in srgb,var(--accent) 16%,white);
+}
+.tools.tools article,.choices.choices>div:last-child {
+  background:linear-gradient(145deg,var(--tint),white 65%);
+}
+.tools .icon {
+  position:absolute;
+  right:6%;
+  top:clamp(1rem,3vw,2.5rem);
+  width:clamp(2.2rem,5vw,4.5rem);
+  height:auto;
+  color:var(--accent);
+}
+.tools.tools article a,.tools.tools article p:first-of-type,.choices.choices p a {color:var(--accent)}
+.choices.choices>div:last-child>a {background:var(--accent);color:white}
+.choices.choices>div:last-child>a:hover {filter:brightness(.86)}
+
+/* Restore the IQ comparison column when an outer product wrapper sets its own width. */
+[data-reading-order="4"][data-assessment-slot]:has(.tools)>div:first-child {
+  width:min(100% - 2.5rem,72rem);
+}
+@media(max-width:550px) {
+  [data-reading-order="4"][data-assessment-slot]:has(.tools)>div:first-child {
+    width:min(100% - 1.5rem,72rem);
+  }
+}
+.cases>div {min-width:0}
+.cases figure table th:first-child {width:20%}
+.cases figure table :is(th,td) {padding:.6rem .45rem;overflow-wrap:anywhere}
+.cases figure [role=region] {display:block;overflow-x:auto}
+.cases figure figcaption {padding:.7rem;font-size:.9rem}
+.cases h3[id] {scroll-margin-top:10rem}
+/* Same series as the dimension explorers, scoped to Chinese tool comparisons. */
+[data-iq-master="career"] :is(.tools,.choices) {--assessment-comparison-ink:#116854}
+[data-iq-master="holland"] :is(.tools,.choices) {--assessment-comparison-ink:#116b55}
+[data-iq-master="cognitive"] :is(.tools,.choices) {--assessment-comparison-ink:#106054}
+[data-iq-master="big5"] :is(.tools,.choices) {--assessment-comparison-ink:#155344}
+[data-iq-master="enneagram"] :is(.tools,.choices) {--assessment-comparison-ink:#133e62}
+[data-iq-master="eq"] :is(.tools,.choices) {--assessment-comparison-ink:#105443}
+[data-iq-master="disc"] :is(.tools,.choices) {--assessment-comparison-ink:#176352}
+[data-iq-master="archetypes"] :is(.tools,.choices) {--assessment-comparison-ink:#225646}
+[data-iq-master="job"] :is(.tools,.choices) {--assessment-comparison-ink:#1658a7}

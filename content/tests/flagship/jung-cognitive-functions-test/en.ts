@@ -2,11 +2,11 @@ import type { CognitiveGuide } from "../schema";
 export const guide = {
   locale: "en",
   intro:
-    "When plans change, do you look for a pattern or check what just happened? Rate 64 everyday situations. Get eight independent scores and a free chart without signing up. A full report with PDF is optional.",
+    "Think back over the past three months. Answer 64 questions about how you take in information and make decisions. See all eight scores, their ranking and your chart for free, with no sign-up.",
   subtitle: "Which clues do you notice first?",
   end: "Think of a decision you made this week",
   endnote:
-    "Recall what you actually did over the past three months. You can start with one question and return in this browser.",
+    "Think back over the past three months and rate how often you used each approach. The 64 questions take about 13 minutes. See all eight scores and your chart for free.",
   chapters: [
     {
       id: "benefits",
@@ -110,10 +110,10 @@ export const guide = {
     },
     {
       id: "scenario",
-      title: "Eight documented decisions, eight questions for you",
-      lead: "Each portrait links to a recorded episode. Read what happened and decide what you would have checked. The questions are for you. We have no test scores for these people.",
+      title: "Can one decision reveal which cognitive functions someone uses most?",
+      lead: "One decision tells us too little to rank someone’s cognitive functions. We can check where Galileo recorded points of light near Jupiter each night. Those notes can’t tell us how he usually made decisions in other settings.",
       number: "06",
-      question: "06   /   Check the evidence",
+      question: "06   /   Eight examples of observation and inference",
       variant: "documentedActivity",
       cards: [],
       group: "Check the evidence",
@@ -143,19 +143,19 @@ export const guide = {
     },
     {
       id: "retest",
-      title: "Why might my ranking change on a retest?",
-      lead: "Compare what your role required on each occasion. You may plan a visit one week and guide people around the next. Those jobs give you different opportunities to use the same process.",
+      title: "Why do my cognitive functions rank differently on a retest?",
+      lead: "Planning a visit might draw on past experience (introverted sensing, Si). Leading the tour gives you more chances to respond to what you see (extraverted sensing, Se).",
       number: "08",
-      question: "08   /   Check the evidence",
+      question: "08   /   How does a change of role affect scores?",
       variant: "contextComparison",
       cards: [
         {
-          title: "Before the visit",
-          text: "The route has changed twice. Compare the latest map with last year’s notes. Record which difference changed your schedule.",
+          title: "Planning the visit with last year’s notes",
+          text: "Your notes say the walk from the station took 20 minutes last year. The new map shows two extra crossings, so you bring the meeting time forward. You’ve used a past experience to estimate how much time to allow.",
         },
         {
-          title: "On the day",
-          text: "The entrance is blocked. Walk the alternative route and check where the group slows down. Note what you could only discover on site.",
+          title: "Changing course at the entrance",
+          text: "The main entrance is closed. At the backup entrance, a line is forming at the left gate. You direct the rest of the group to the right.",
         },
         {
           title: "Compare like with like",
@@ -167,22 +167,22 @@ export const guide = {
     {
       id: "apply",
       title: "Cognitive functions, MBTI or Jungian archetypes?",
-      lead: "Think about a disagreement at work. Are you trying to understand which information you trusted, how you generally prefer to decide or why you took a particular role?",
+      lead: "Think about a disagreement at work. To retrace what you noticed and how you reached a decision, explore the eight cognitive functions. For your usual preferences across situations, try MBTI. If you wonder why you keep stepping in to mediate, start with the 12 archetypes.",
       number: "09",
-      question: "09   /   Check the evidence",
+      question: "09   /   Which personality test should I take?",
       variant: "assessmentBoundary",
       cards: [
         {
-          title: "Cognitive functions",
-          text: "Which clues did I use? Eight scores let you compare checking a rule with noticing how a decision affects someone.",
+          title: "Cognitive functions test",
+          text: "Your team has two proposals. Do you first check whether everyone means the same thing by “finished,” or ask who would have to work late? Compare Ti and Fe. When did you use each approach in recent discussions?",
         },
         {
           title: "MBTI preferences",
-          text: "Which approach do I tend to prefer across situations? Use the four preference pairs to explore a broader pattern.",
+          text: "Think about choosing a proposal at work, planning a trip and dividing chores at home. What do you usually weigh first? MBTI describes four preference pairs. Bringing up a rule in one meeting tells you little about your overall preference for Thinking or Feeling.",
         },
         {
           title: "Jungian archetypes",
-          text: "Which role draws me in, and why? Explore motives behind taking charge, caring for someone or looking for answers.",
+          text: "You might step in because you want to support a colleague who’s overwhelmed or because you want to restore order. Read the Caregiver and Ruler descriptions. Which motive fits your experience more closely?",
         },
       ],
     },
@@ -249,7 +249,7 @@ export const guide = {
     },
     {
       id: "faq",
-      title: "Frequently asked questions about the test",
+      title: "Jungian cognitive functions test FAQ",
       lead: "Questions about access, close scores and type comparisons.",
       number: "13",
       question: "13   /   Take the test",
@@ -283,7 +283,7 @@ export const guide = {
       displayName: "Florence Nightingale",
       evidenceId: "e1",
       activity:
-        "How many soldiers died of disease and how many of wounds? Nightingale charted two years of deaths by month and cause, making the difference clear.",
+        "Nightingale charted two years of military deaths by month, using color to distinguish the causes.",
       interest: "Compare records",
       prompt: "Which categories would let you check a proposed explanation?",
     },
@@ -292,7 +292,7 @@ export const guide = {
       displayName: "Xu Xiake",
       evidenceId: "e2",
       activity:
-        "Which river should one follow upstream to trace the Yangtze? In Su Jiang Ji Yuan, his account of the river’s source, Xu Xiake compared the Min and Jinsha rivers, questioning the traditional route along the Min.",
+        "Tracing the source of the Yangtze, Xu Xiake compared the Min and Jinsha rivers in his account Su Jiang Ji Yuan.",
       interest: "Check a route",
       prompt: "What observation would make you question a familiar account?",
     },
@@ -310,9 +310,9 @@ export const guide = {
       displayName: "Galileo Galilei",
       evidenceId: "e1",
       activity:
-        "Galileo initially took the points of light near Jupiter for fixed stars. After repeated observations, he published their changing positions in The Starry Messenger, revising his first judgment.",
+        "Galileo initially thought the lights were fixed stars. In The Starry Messenger, he showed how their positions changed.",
       interest: "Revise a prediction",
-      prompt: "How many observations would make you revise your first guess?",
+      prompt: "What would you record over time to check your first guess?",
     },
     {
       personId: "rosa-parks",
@@ -345,44 +345,36 @@ export const guide = {
   ],
   faq: [
     {
-      question: "What does a Jung cognitive function test measure?",
-      answer:
-        "It asks how often you use eight ways of noticing information and making judgments. The 12 archetypes explore roles and motives instead.",
+      question: "Is the cognitive functions test free? Can I see all eight scores?",
+      answer: "Yes. You get all eight scores, rankings, a chart, three balance comparisons and a basic interpretation for free. If the pattern is clear enough, you’ll also see a possible type. A one-time purchase adds the full report with examples of communication and reactions under pressure, plus a PDF download.",
     },
     {
-      question: "Is this an official Myers-Briggs cognitive functions test?",
-      answer:
-        "No. FermatMind wrote these items independently. MBTI® describes four preference pairs. Here you get eight scores and a tentative comparison with 16 type patterns.",
+      question: "How long will it take? What if I act differently at work and at home?",
+      answer: "Allow about 13 minutes for 64 questions. Choose one of five frequency options based on the last three months. You might routinely check who’s doing what at meetings but rarely do that on trips with friends. Use the setting in the question and recall several similar occasions before answering.",
     },
     {
-      question: "How long does the test take?",
-      answer:
-        "Allow about 13 minutes for 64 items. Answer for the past three months and use all five frequency options as needed.",
+      question: "Should I take the Jungian functions test or the 12 archetypes test to understand my role on a team?",
+      answer: "The eight functions describe how you gather information and make decisions. The archetypes explore what draws you to a role. When you volunteer to research a problem, the functions test asks how you look for clues. The archetypes test explores what you hope to get out of doing the research.",
     },
     {
-      question: "Is the full cognitive functions test free?",
-      answer:
-        "All eight scores, the chart, three balances and initial explanations are free. A one-time purchase adds a full interpretation and PDF.",
+      question: "Is this an official Myers-Briggs test? Why might my type differ?",
+      answer: "No. FermatMind wrote these questions independently. MBTI® combines four pairs of preferences. Here, you rate how often you use eight approaches. The report compares those scores with 16 reference patterns. When results differ, consider which descriptions fit your recent decisions before settling on a label.",
     },
     {
       question: "What if two functions share the top score?",
-      answer:
-        "Ties share a rank. A gap of 3.125 is only one response step. A flat profile may have no type suggestion.",
+      answer: "Keep both in view. The last time a deadline changed, did you first anticipate what else might slip or check who could take over? Look for another time when you reversed that order. Even a 3.125-point gap amounts to moving one answer by one step.",
     },
     {
       question: "Can low scores reveal my shadow functions?",
-      answer:
-        "No. A rarely used process might reflect your circumstances. The report offers alternatives to try under pressure.",
+      answer: "No. A low score means you reported using an approach less often. You may have had few opportunities to use it. A fixed procedure can leave little room to suggest alternatives. Notice what you do next time there’s no established way to handle a problem.",
     },
     {
-      question: "When is it worth taking the test again?",
-      answer:
-        "After your routine changes, collect fresh examples before retaking it. Compare similar situations and note any change in responsibilities.",
+      question: "When should I retake the test after changing jobs?",
+      answer: "Wait until you’ve had several comparable experiences in the new role. Look at responsibilities alongside your scores. If a colleague used to gather feedback and you now lead discussions, you have more opportunities to ask for other people’s views. That can change your answers.",
     },
     {
-      question: "Do I need an account to see my results?",
-      answer:
-        "No. Keep this browser available to return to your private result. The public sample uses fictional answers.",
+      question: "Do I need an account? Will friends see my scores if I share the sample?",
+      answer: "No account is required. Everyone who opens the public sample sees the same fictional answers and scores. To show a friend how to read a report, share the sample link. Return to your own results in the browser you used for the test and check which link you’re sharing.",
     },
   ],
 } as const satisfies CognitiveGuide;

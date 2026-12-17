@@ -22,14 +22,14 @@ const directions = [t("上", "up", "上"), t("右", "right", "右"), t("下", "d
   const [answer, setAnswer] = useState<number>();
   return <div className={styles.practice}>
     <strong>{t("模拟题 · 下一格选哪个？", "Practice · What comes next?", "模擬題 · 下一格選哪個？")}</strong>
-    <div role="img" aria-label={t("指针依次朝上、朝右、朝下，下一格待选", "The pointer faces up, right, then down. Choose the next direction.", "指標依次朝上、朝右、朝下，下一格待選")}>
+    <div role="img" aria-label={t("指针依次朝上、朝右、朝下，下一格待选", "The pointer faces up, right, then down. Choose the next direction.", "指針依序朝上、朝右、朝下，請選出下一個方向")}>
       {[0,1,2].map(turn => <Dial key={turn} turn={turn} />)}
       <b>?</b>
     </div>
-    <div role="group" aria-label={t("选择下一格的指针方向", "Choose the next direction", "選擇下一格的指標方向")}>
+    <div role="group" aria-label={t("选择下一格的指针方向", "Choose the next direction", "選擇下一格的指針方向")}>
       {[0,3,1].map(turn => <button key={turn} type="button" aria-label={t(`朝${directions[turn]}`, `Point ${directions[turn]}`, `朝${directions[turn]}`)}
         aria-pressed={answer === turn} onClick={() => setAnswer(turn)}><Dial turn={turn} /></button>)}
     </div>
-    <small aria-live="polite">{answer === undefined ? t("点选一个方向试试，练习不计分。", "Choose a direction. Practice won’t affect your score.", "點選一個方向試試，練習不計分。") : answer === 3 ? t("答对了！每次顺时针转 90°，下一格朝左。", "Correct! Each step turns 90° clockwise. Next comes left.", "答對了！每次順時針轉 90°，下一格朝左。") : t("再试试。观察指针每次转了多少度。", "Try again. How far does the pointer turn at each step?", "再試試。觀察指標每次轉了多少度。")}</small>
+    <small aria-live="polite">{answer === undefined ? t("点选一个方向试试，练习不计分。", "Choose a direction. Practice won’t affect your score.", "點選一個方向試試，練習不計分。") : answer === 3 ? t("答对了！每次顺时针转 90°，下一格朝左。", "Correct! Each step turns 90° clockwise. Next comes left.", "答對了！每次順時針轉 90°，下一格朝左。") : t("再试试。观察指针每次转了多少度。", "Try again. How far does the pointer turn at each step?", "再試試。看看指針每次轉了幾度。")}</small>
   </div>;
 }

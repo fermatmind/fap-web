@@ -1,0 +1,87 @@
+[data-iq-master] .guide.guide {
+  --accent:var(--guide-color,#155d4e);
+  --ink:#171b2b;
+  --muted:#465870;
+  --line:color-mix(in srgb,var(--accent) 18%,white);
+  --tint:color-mix(in srgb,var(--accent) 7%,white);
+  min-width:0;
+  grid-template-columns:minmax(0,1fr);
+  & > div > div {min-width:0}
+  & figure {background:linear-gradient(145deg,white,var(--tint))}
+  & > aside {background:var(--tint)}
+  & .action {padding:0;background:none;box-shadow:none;border:none}
+  & .action a {display:inline-flex;align-items:center;gap:.6rem;padding:.9rem 1.2rem;background:var(--guide-button,#f8c38e);color:var(--guide-ink,#24271d);border-radius:.6rem;text-decoration:none;font-weight:700}
+  & [data-flagship-chart="score-bands"] {
+    & figcaption {border:0;padding-top:0;font-weight:bold;color:var(--ink)}
+    & p:last-child {font-size:.9rem;line-height:1.65;margin-top:.75rem}
+  }
+}
+.chart {font-variant-numeric:tabular-nums}
+.controls {display:flex;gap:.45rem;flex-wrap:wrap;margin:1rem 0}
+.controls button {
+  border:1px solid var(--line);background:white;color:var(--accent);font-weight:600;
+  padding:.4rem .7rem;min-height:44px;border-radius:.6rem;cursor:pointer;font-size:.92rem;
+  &[aria-pressed=true]{background:var(--accent);color:white}
+  &:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+}
+.metric {
+  display:grid;grid-template-columns:1fr auto;gap:.3rem 1rem;margin-top:.75rem;
+  & b {color:var(--accent)}
+  & div {grid-column:1/-1;background:var(--line);border-radius:.5rem}
+  & i {display:block;block-size:.65rem;border-radius:.5rem;background:var(--accent)}
+}
+.axis {display:flex;justify-content:space-between;color:var(--muted);font-size:.84rem;margin:.4rem 0 1rem}
+[data-reading-order="10"][data-assessment-slot]:has(.guide)>div:first-child {
+  width:min(100% - 2.5rem,72rem);
+  @media(max-width:550px){width:calc(100% - 1.5rem)}
+}
+[data-iq-master="holland"] .guide {--guide-color:#116b55}
+[data-iq-master="cognitive"] .guide {
+  --guide-color:#106054;
+  & [data-flagship-chart="stepRuler"] figcaption {padding:0;border:none;font-weight:700;color:var(--ink)}
+  & [data-flagship-chart="stepRuler"] {
+    & p, & small, & b {color:var(--ink)}
+    & button {
+      min-height:44px;background:white;border-color:var(--accent);color:var(--accent);
+      &:hover {background:var(--tint)}
+      &[aria-pressed=true]{background:var(--accent);color:white}
+      &:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+    }
+  }
+}
+.metric .frequencyCells {
+  display:grid;grid-template-columns:repeat(32,1fr);gap:1px;background:none;
+  & i {height:1rem;border-radius:2px}
+  & i[data-filled=false] {background:var(--line)}
+}
+[data-iq-master="big5"] .guide {
+  --guide-color:#155344;
+  & figure:has(svg) {grid-template-columns:minmax(0,1fr)}
+  & figcaption p {font-size:.92rem;line-height:1.65}
+}
+.boundary {
+  display:grid;grid-template-columns:repeat(5,1fr);margin-top:1.5rem;
+  & button {padding:.75rem 0;color:var(--accent);font-weight:700;border-bottom:5px solid #a9cbbf;cursor:pointer;min-height:48px}
+  & button:nth-last-child(-n+2){border-color:#e8b46b}
+  & button[aria-pressed=true]{background:var(--accent);color:white;border-radius:.6rem .6rem 0 0}
+  & button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+}
+.boundaryLabels {display:grid;grid-template-columns:3fr 2fr;text-align:center;margin:.5rem 0 1.5rem;color:var(--muted)}
+[data-iq-master="enneagram"] .guide {
+  --guide-color:#133e62;
+  & figure ul {list-style:none;padding:0;font-size:.88rem;line-height:1.7;margin:.8rem 0 0}
+}
+[data-iq-master="eq"] .guide {--guide-color:#105443}
+[data-iq-master="eq"] [data-reading-order="10"][data-assessment-slot]:has(.guide)>div>div:first-child {width:100%;max-width:none}
+.eqProfile {
+  & svg {max-width:23rem;margin-inline:auto}
+  & figcaption div {display:grid;grid-template-columns:1fr auto;column-gap:.7rem;border-bottom:1px solid var(--line);padding:.45rem 0}
+  & div span:last-child {grid-column:1/-1;color:var(--ink)}
+}
+[data-iq-master="job"] .guide {--guide-color:#1658a7;--guide-button:#1658a7;--guide-ink:white}
+.jobTime {
+  display:grid;grid-template-columns:repeat(10,1fr);gap:.2rem;margin:1.35rem 0;
+  & i {height:2.35rem;background:var(--accent);border-radius:.25rem}
+  & i:nth-child(n+8){background:#a65c19}
+  & i:last-child{background:#367365}
+}

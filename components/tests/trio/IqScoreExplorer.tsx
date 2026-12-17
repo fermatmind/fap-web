@@ -33,11 +33,11 @@ type Band = { label: string; share: string; meaning: string };
 export function IqScoreExplorer({ locale, bands }: { locale: IqAnLocale; bands: Band[] }) {
   const t = iqAnText(locale);
 const examples = [
-  { score: 70, question: t("IQ 70 分意味着什么？", "What does an IQ of 70 mean?", "IQ 70 分意味著什麼？") },
+  { score: 70, question: t("IQ 70 分意味着什么？", "What does an IQ of 70 mean?", "IQ 70 分代表什麼？") },
   { score: 85, question: t("IQ 85 分算正常吗？", "Is 85 within the typical IQ range?", "IQ 85 分算正常嗎？") },
   { score: 100, question: t("智商多少算平均水平？", "What is an average IQ score?", "智商多少算是平均水準？") },
   { score: 115, question: t("IQ 115 分算高吗？", "Is 115 a high IQ?", "IQ 115 分算高嗎？") },
-  { score: 125, question: t("IQ 125 分能排前多少？", "What percentile is an IQ of 125?", "IQ 125 大約是前幾％？") },
+  { score: 125, question: t("IQ 125 分能排前多少？", "What percentile is an IQ of 125?", "IQ 125 分大約排在前百分之幾？") },
   { score: 130, question: t("IQ 130 分就进前 2% 吗？", "Does IQ 130 put you in the top 2%?", "IQ 130 分就進前 2% 嗎？") },
 ];
   const [score, setScore] = useState(115);

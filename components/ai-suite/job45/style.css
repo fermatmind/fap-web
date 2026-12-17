@@ -789,3 +789,42 @@
 .j45:lang(en) .j45-plot {
   min-width: 0;
 }
+
+.j45 .j45-entry-actions,
+.j45 .j45-entry-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+  align-items: center;
+  margin-top: 20px;
+}
+.j45 .j45-entry-actions button {
+  min-height: 46px;
+  border: 1px solid #8fa7c4;
+  padding: 10px 14px;
+  font-weight: 650;
+  color: white;
+}
+.j45 .j45-entry-actions button:first-child {
+  color: #102950;
+  border-color: #ffd07b;
+  background: #ffd07b;
+}
+.j45 .j45-entry-facts span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  color: #e0ebfa;
+}
+.j45 .j45-entry-facts svg { color: #ffd07b; }
+@media (max-width: 600px) {
+  .j45 .j45-entry-actions { gap: 8px; }
+  .j45 .j45-entry-actions button {
+    flex: 1;
+    justify-content: center;
+    font-size: clamp(12px, 3.65vw, 14px);
+    padding-inline: 4px;
+    gap: 4px;
+  }
+}

@@ -1,0 +1,98 @@
+[data-reading-order="5"][data-assessment-slot]:has(.score)>div:first-child {
+  width:min(100% - 2.5rem,72rem);
+}
+@media(max-width:550px) {
+  [data-reading-order="5"][data-assessment-slot]:has(.score)>div:first-child { width:calc(100% - 1.5rem); }
+}
+.score {
+  --rust:var(--assessment-comparison-ink,#156251);
+  --tint:color-mix(in srgb,var(--rust) 6%,white);
+  --line:color-mix(in srgb,var(--rust) 20%,white);
+  --cream:white;
+  --ink:#171c2b;
+  --muted:#495674;
+  color:var(--muted);
+  font-size:clamp(1rem,1.2vw,1.125rem);
+  line-height:1.8;
+}
+.score :is(h3,h4) {color:var(--ink);font-weight:700;line-height:1.45;font-size:1.25rem}
+.score a {color:var(--rust);text-decoration:underline;text-underline-offset:.2em}
+.plot {margin:1.5rem auto;max-width:56rem}
+.score>div:last-child>div:first-child {background:linear-gradient(145deg,white,var(--tint))}
+.score>div:last-child ol li::before {color:var(--rust);border-color:var(--line)}
+.score>div:last-child ol li:not(:last-child)::after {background:var(--line)}
+.score>div:last-child ol+div {border-color:var(--line);flex-wrap:wrap}
+.score>div:last-child ol+div strong {color:var(--rust)}
+.score [data-career-coverage] ul {grid-template-columns:1fr;gap:0}
+.score [data-career-coverage] li {display:grid;grid-template-columns:auto 1fr;align-items:center;gap:.2rem .8rem;padding:.65rem 0;border:0;border-top:1px solid var(--line);background:none;border-radius:0}
+.score [data-career-coverage] li :is(svg,p) {grid-column:1/-1;margin:0}
+.score [data-career-coverage] li h4 {margin:0;font-size:1rem}
+.holland,.holland [id] {scroll-margin-top:10rem}
+.holland .plot {max-width:44rem}
+.track {display:block;background:var(--line);height:.55rem;border-radius:.6rem;overflow:hidden}
+.track span {display:block;height:100%;border-radius:inherit;background:var(--rust)}
+.ruler {margin:auto;max-width:44rem;padding:clamp(.9rem,3vw,2rem);border:1px solid var(--line);border-radius:1.2rem;background:linear-gradient(140deg,white,var(--tint));text-align:center}
+.ruler :is(figcaption,strong) {font-weight:700;color:var(--rust);font-size:1.1rem}
+.ruler svg {display:block;width:100%;margin:.8rem 0;fill:var(--ink);font-size:18px}
+.ruler input {display:block;width:100%;accent-color:var(--rust);margin:1rem auto}
+.ruler label {font-size:.94rem}
+.score.score table tr[data-example] {color:var(--rust);background:var(--tint)}
+[data-iq-master="cognitive"] .score {--assessment-comparison-ink:#106054}
+[data-iq-master="big5"] .score {--assessment-comparison-ink:#155344}
+.plot:has(.twins) {max-width:none}
+.twins {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.twins figure {margin:0;height:100%}
+.twins.twins figure>div p:nth-child(2) {font-size:clamp(1.1rem,2.1vw,1.7rem)}
+.norms.norms table :is(td,th) {white-space:normal;text-align:left;line-height:1.6;overflow-wrap:anywhere}
+.norms.norms table :is(td,th):nth-child(3) {width:47%}
+.norms,.twins [id] {scroll-margin-top:10rem}
+@media(max-width:900px) {
+  .twins {grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:480px) {
+  .norms.norms table :is(td,th):nth-child(3) {width:41%}
+}
+.weighted .score {--assessment-comparison-ink:#133e62}
+.weighted [id] {scroll-margin-top:10rem}
+.weighted .plot {max-width:44rem}
+.weighted .norms.norms table :is(td,th):nth-child(3) {width:42%}
+@media(max-width:480px) {
+  .weighted .norms.norms table :is(td,th) {padding:.6rem .12rem;font-size:.82rem}
+  .weighted .norms.norms table th:first-child {white-space:nowrap}
+}
+.weighted .score>div:last-child, [data-iq-master="disc"] .score>div:last-child {overflow:clip}
+[data-iq-master="eq"] .score {--assessment-comparison-ink:#105443}
+.eqTable.eqTable table :is(th,td):nth-child(3) {width:auto;text-align:right}
+.eqTable.eqTable table :is(th,td) {padding:.8rem .1rem}
+@media(max-width:400px) {
+  .eqTable.eqTable table :is(th,td) {font-size:.8rem}
+}
+/* EQ's original slot 07 limits only the heading to 1080px. */
+[data-iq-master="eq"] [data-reading-order="5"][data-assessment-slot]:has(.score)>div:first-child>div:first-child {
+  width:100%;
+  max-width:none;
+}
+[data-iq-master="disc"] .score {--assessment-comparison-ink:#176352}
+.twins [data-flagship-chart="transform"] svg>text:nth-of-type(-n+5) {font-size:18px}
+.norms table td svg {width:100%;display:block}
+[data-iq-master="archetypes"] .score {--assessment-comparison-ink:#205647}
+[data-iq-master="archetypes"] .plot {max-width:44rem}
+.roleTable {width:100%;font-size:clamp(.8rem,1.3vw,.95rem);font-variant-numeric:tabular-nums}
+.roleTable :is(th,td) {padding:.42rem 0;text-align:left;border-top:1px solid var(--line)}
+.roleTable.roleTable caption {margin:1rem 0;font-size:1rem}
+.roles.roles {list-style:none;margin:1rem 0 0;padding:0}
+.roles.roles li {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.2rem .5rem;padding:.75rem 0;border-top:1px solid var(--line)}
+.roles.roles li h3 {display:flex;align-items:center;gap:.5rem;font-size:1rem;margin:0}
+.roles.roles li h3 b {color:var(--rust);font-variant-numeric:tabular-nums;min-width:5rem}
+.roles.roles li p {margin:0;font-size:.92rem}
+[data-iq-master="job"] .score {--assessment-comparison-ink:#1658a7}
+
+.eqTable[lang="en"] table :is(th,td):is(:first-child,:last-child) {
+  white-space: normal;
+  line-height: 1.4;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+.eqTable[lang="en"] table :is(th,td):is(:nth-child(2),:nth-child(3)) {
+  padding-inline: .35rem;
+}

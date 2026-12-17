@@ -133,9 +133,9 @@ export const enneagramEn = {
     subtitle: "9-Type Motivation Profile.",
     subtitlePlacement: "inside",
     intro:
-      "Explore nine core motivations and the fears behind them, each on an independent 0–100 scale with a neutral midpoint of 50. Rate 105 statements on a five-point scale to get all nine scores and your leading types free, with an optional full report available for a one-time purchase.",
+      "What drives your choices at work, in relationships and under stress? Rate 105 statements on a five-point scale to explore nine motivations and their underlying fears. Each score runs from 0 to 100, with 50 as the neutral midpoint. See your top types and compare close scores for free. The full report is an optional one-time purchase.",
     secondaryCta: { label: "Explore the nine types", href: "#trio-exploration" },
-    trustBadges: ["105 items · About 12 minutes", "Free scores · No sign-up or email", "Compare close scores"],
+    trustBadges: ["All nine scores free", "About 12 minutes", "No sign-up or email"],
   },
   chapters: [
     {
@@ -165,7 +165,7 @@ export const enneagramEn = {
       title: "What is an Enneagram test?",
       tone: "warm",
       aliases: ["how-it-works", "trio-insight", "trio-insight-heading", "trio-explorer-panel"],
-      lead: "An Enneagram test is a self-report questionnaire about the concerns that shape your decisions. The traditional model groups nine types into three centers. The Gut centers on autonomy and boundaries, the Heart on connection and worth, and the Head on safety and uncertainty. FermatMind scores each type separately so you can compare explanations against your experience.",
+      lead: "An Enneagram test is a self-report questionnaire about the concerns that shape your decisions. The traditional model groups nine types into three centers. The Gut center focuses on autonomy and boundaries, the Heart on connection and worth, and the Head on safety and uncertainty. FermatMind uses 105 five-point ratings to score each type separately so you can compare explanations against your experience.",
       variant: "allocation",
       blocks: [
         { type: "allocation", counts, labels: names,
@@ -177,9 +177,9 @@ export const enneagramEn = {
               { before: "Two people can agree that they check their work carefully. One fears making a mistake, the other letting someone down. An ", link: { label: "Enneagram questionnaire", href: "/en/articles/enneagram-personality-test-explained" }, after: " uses several statements to explore the difference. Researchers then ask whether responses are consistent and whether the scales distinguish the proposed motivations. In 2021, Hook and colleagues found mixed evidence across 104 independent samples." },
             ],
             events: [
-              { year: "1920s", title: "Gurdjieff", text: "The nine-point figure", source: { label: "History of the diagram", href: "https://www.enneagraminstitute.com/the-traditional-enneagram/" } },
-              { year: "1970s", title: "Ichazo & Naranjo", text: "Teaching in Arica", source: { label: "History of the symbol", href: "https://www.enneagraminstitute.com/the-traditional-enneagram/" } },
+              { year: "1970", title: "Arica, Chile", text: "Naranjo studies with Ichazo", source: { label: "History of the symbol", href: "https://www.enneagraminstitute.com/the-traditional-enneagram/" } },
               { year: "1987", title: "Don Riso", text: "Personality Types", source: { label: "Author biography", href: "https://www.enneagraminstitute.com/remembering-don-riso/" } },
+              { year: "1997", title: "Riso & Hudson", text: "Found the Enneagram Institute", source: { label: "About the Institute", href: "https://www.enneagraminstitute.com/about/" } },
               { year: "2004", title: "Newgent et al.", text: "RHETI study", source: { label: "Read the study", href: "https://eric.ed.gov/?id=EJ699124" } },
               { year: "2021", title: "Hook et al.", text: "104 independent samples", source: { label: "Read the review", href: "https://doi.org/10.1002/jclp.23097" } },
               { year: "Today", title: "FermatMind", text: "105 ratings", source: { label: "See the calculation", href: "#trio-method" } },
@@ -187,11 +187,11 @@ export const enneagramEn = {
             caption: "From a diagram to self-report scales. Select a milestone to read its source.",
             comparison: {
               title: "What does a five-point rating capture that a forced choice misses?",
-              lead: "Suppose you always check a draft before sending it. Asked to choose between missing a mistake and letting someone down, you pick the first. How much did the second matter? A forced-choice item records a preference between two statements. The 105-item form uses a 5-point Likert scale so you can endorse both concerns, one or neither.",
+              lead: "Suppose you always check a draft before sending it. Asked to choose between missing a mistake and letting someone down, you pick the first. How much did the second matter?\nEach forced choice on the earlier 144-item form records a preference between two statements. The 105-item form uses a 5-point Likert scale so you can endorse both concerns, one or neither.",
               statements: ["I worry about missing an error", "I worry about letting someone down"],
               caption: "Illustrative wording. The first format records one choice. The second records two separate ratings.",
               note: "Does Type 6 have an advantage with 17 items to Type 5’s eight?",
-              explanation: "The count alone gives no automatic advantage. Each item appears once here under its primary type, but it can contribute to several scores. Each weighted sum is divided by the sum of the absolute weights for that type. This adjusts for different totals without establishing equal precision.",
+              explanation: "The count alone gives no automatic advantage. Each item appears once here under its primary type, but it can contribute to several scores. Each weighted sum is divided by the sum of the absolute weights for that type, then converted to a score from 0 to 100. This adjusts for different totals without establishing equal precision.",
               meaning: "What do the nine scores mean?",
             },
             scoring: { label: "scoring rules", href: "#trio-method" },
@@ -204,7 +204,7 @@ export const enneagramEn = {
       label: "Why might two people do the same thing?",
       title: "What are the nine Enneagram types?",
       aliases: ["trio-matrix-heading"],
-      lead: "A colleague asks you to cover a rush job. You mean to say no but hear yourself say yes. Are you worried about seeming uncaring, starting an awkward conversation or looking incapable? Those concerns might point to Types 2, 9 or 3. You can feel all three. The numbers below identify types, not ranks. Pick two cards that sound familiar and recall a real choice. If saying no would cost you neither a friendship nor anyone’s respect, would you still take the job?",
+      lead: "A colleague asks you to cover a rush job. You mean to say no but hear yourself say yes. Are you worried about seeming uncaring, starting an awkward conversation or looking incapable? Those concerns might point to Types 2, 9 or 3. You can feel all three. If your colleague would understand and nobody would question your ability, would you still take it on?",
       variant: "categoryGrid",
       blocks: [{ type: "categoryGrid", items: types, counts }],
     },
@@ -221,7 +221,7 @@ export const enneagramEn = {
           notes: [
             {
               label: "How to read the nine-point diagram",
-              text: "Types 1 through 9 sit around a circle, so 9 and 1 are neighbors too. In traditional theory, the types on either side of the core type are possible wings. Type 5 sits between 4 and 6. The lines across the circle connect it to 7 and 8.",
+              text: "Types 1 through 9 sit around a circle, so 9 and 1 are neighbors too. In traditional theory, the types on either side of the core type are possible wings. Type 5 sits between 4 and 6, so its possible wings are 5w4 and 5w6. The lines across the circle connect it to 7 and 8.",
             },
             {
               label: "How would 5w4 and 5w6 approach the same research question?",
@@ -261,7 +261,7 @@ export const enneagramEn = {
       label: "Does double-checking always mean you fear mistakes?",
       title: "Can a historical figure’s actions reveal their Enneagram type?",
       tone: "warm",
-      lead: "Type 5 and Type 1 are just 1.45 points apart in our sample. How far can you get with even less information, such as a single documented action? Different paths can lead to the same outcome, a principle known as equifinality. The records below establish what people did. The alternative explanations are prompts for you, without assigning anyone a score, a type or a private motive.",
+      lead: "No. Li Shizhen revised his manuscript several times. Shen Kuo compared different ways to support a magnetic needle. Both checked details carefully. The records tell us what they did, but we can’t tell whether the same concerns usually drove them.",
       variant: "portraits",
       blocks: [
         {
@@ -272,8 +272,8 @@ export const enneagramEn = {
               evidenceId: "e1",
               interest: "Checking sources",
               activity: "Li Shizhen drew on earlier texts and direct observation, revising his manuscript several times.",
-              alternatives: "You might check a source late at night to understand a cause or to keep a known error out of print.",
-              prompt: "The typo is fixed. Would you stop if the cause was still unclear?",
+              alternatives: "You might reread a source late at night to understand the reasoning or to catch mistakes before publication.",
+              prompt: "You’ve fixed the error. Would you stop if you still didn’t understand the reasoning?",
             },
             {
               personId: "du-fu",
@@ -303,7 +303,7 @@ export const enneagramEn = {
               personId: "charles-darwin", displayName: "Charles Darwin",
               evidenceId: "e1",
               interest: "Comparing evidence",
-              activity: "Darwin compared domestic pigeons’ plumage, build and fertility across crosses in discussing common ancestry.",
+              activity: "To explore whether pigeon breeds shared an ancestor, Darwin compared their coloring and build and examined the fertility of their crossbred offspring.",
               alternatives: "You might seek another source to complete an explanation or check for an exception.",
               prompt: "What would you still check if nobody challenged you?",
             },
@@ -311,7 +311,7 @@ export const enneagramEn = {
               personId: "shen-kuo",
               evidenceId: "e1",
               interest: "Testing a discrepancy",
-              activity: "Shen Kuo recorded a magnetic needle’s slight eastward deviation and compared ways to suspend it.",
+              activity: "Shen Kuo recorded a magnetic needle’s slight eastward deviation and compared ways to support it.",
               alternatives: "You might try a different method out of curiosity or to prevent the next error.",
               prompt: "If the difference had no practical effect, would you still investigate?",
             },
@@ -329,7 +329,7 @@ export const enneagramEn = {
               interest: "Agreeing with reservations",
               activity: "Franklin urged the delegates to sign the Constitution despite his reservations about parts of it.",
               alternatives: "You might accept a compromise to move things forward or to end a dispute.",
-              prompt: "If disagreement carried no social cost, would you keep talking or sign?",
+              prompt: "If disagreeing wouldn’t strain the relationship, would you keep talking or sign?",
             },
           ],
         },
@@ -398,7 +398,7 @@ export const enneagramEn = {
       label: "Does the setting matter?",
       title: "Why did my top Enneagram type change when I retook the test?",
       tone: "warm",
-      lead: "You may have recalled different situations each time. A deadline or an argument can affect what comes to mind. Small changes can reverse a close ranking, so compare each type across reports before interpreting the order.",
+      lead: "When two types score close together, a small change can reverse their order. Compare each type’s scores across reports, then recall the situations you had in mind. You might have held back in two meetings for quite different reasons.",
       variant: "contextComparison",
       blocks: [
         {
@@ -407,7 +407,7 @@ export const enneagramEn = {
           rows: [
             ["What happened", "A colleague spots a mismatch between two budgets. You jot down the figures, then check the spreadsheets alone before replying.", "A director asks why costs ran over. You take notes again, then check with your manager about who should explain the overrun."],
             ["What might worry you", "If you speak before you understand the discrepancy, the team could spend half an hour debating the wrong premise.", "You know where the money went. You’re unsure whether an answer will sound like a commitment on behalf of your department."],
-            ["What brought relief", "The spreadsheets had different cutoffs. Once you see that, you relax. Who sounded more forceful no longer matters.", "Your manager says, “You walk them through the numbers. I’ll explain who was responsible.” The figures haven’t changed, but you relax."],
+            ["What brought relief", "You relax when you see the spreadsheets cover different dates. It no longer matters who sounded more forceful.", "Your manager says, “You walk them through the numbers. I’ll explain who was responsible.” The figures haven’t changed, but you relax."],
             ["Look for an exception", "Think of a meeting when you had all the details. If you still hesitated, what else was at stake?", "If everyone knew their roles in advance, would you still want to check the numbers before answering?"],
           ],
         },
@@ -530,14 +530,14 @@ export const enneagramEn = {
       label: "How much can I trust my results?",
       title: "How accurate is the Enneagram test?",
       aliases: ["why-choose-title"],
-      lead: "The scores summarize how strongly you endorsed nine sets of statements. They can suggest motivations to explore. Neither a high score nor a wide gap tells you the probability that a type is correct.",
+      lead: "FermatMind’s 105 questions measure how strongly you identify with descriptions of nine motivations. The top scores suggest types to explore, and the gap helps you decide which to read first. Even a wide gap can’t tell you the probability that a type fits you.",
       variant: "rawGapBands",
       blocks: [
         {
           type: "rawGapBands",
           marker: 0.057933,
           questions: [
-            { label: "Internal consistency", text: "Do items intended to measure the same motivation tend to give consistent answers?" },
+            { label: "Internal consistency", text: "Do people answer questions about the same motivation consistently?" },
             { label: "Test–retest reliability", text: "Do the same people get similar results after an interval under comparable conditions?" },
             { label: "Construct validity", text: "Does the evidence support interpreting these scores as nine distinct motivations?" },
           ],
@@ -602,10 +602,10 @@ export const enneagramEn = {
           type: "cards",
           columns: 1,
           variant: "workshop",
-          title: "A week of observation. What makes you hold back?",
+          title: "What makes you hold back? A seven-day exercise",
           items: [
             {
-              title: "Open a fictional seven-day journal · No real participant data",
+              title: "Seven-day journal · Fictional example",
               text: "In the sample, Type 5 scores 58.30 and Type 1 scores 56.85. Imagine you often hold back in meetings. Are you still working through the details, or afraid of overlooking a mistake? This fictional journal explores both possibilities.",
               fields: [
                 { label: "Monday · A last-minute change", text: "I blamed the client for a sloppy brief. The change itself took two minutes. What bothered me was losing the thread just as I’d worked it out.", tag: "Leans toward 5 · Interrupted focus" },
@@ -642,7 +642,7 @@ export const enneagramEn = {
       answer: "It measures how strongly you endorse statements about nine possible motivations. Traditional theory groups them into the Gut (Body), Heart and Head centers. The same silence might protect a relationship, give you time to think or help you avoid a mistake. Your scores offer starting points for comparing those explanations with your experience.",
     },
     {
-      question: "How long does it take, and what’s free?",
+      question: "How long does the Enneagram test take, and which results are free?",
       answer: "Most people should allow about 12 minutes for 105 ratings. You can start without an account or email address. All nine scores, leading candidates and close-score guidance are free. The optional full report compares your top three across relationships, work and stress, with exercises. It’s a one-time purchase with no subscription.",
     },
     {
@@ -650,7 +650,7 @@ export const enneagramEn = {
       answer: "There’s no established type-identification accuracy rate for these 105 items. Hook and colleagues reviewed 104 independent samples and found mixed evidence for reliability and validity. Newgent and colleagues studied 287 people using the RHETI and found value for reflection. Neither study tested this questionnaire. Avoid using a score for diagnosis, hiring or relationship decisions.",
     },
     {
-      question: "Why do my scores add up to more than 100? Am I 58% Type 5?",
+      question: "Why can my scores add up to more than 100? What does 58.30 for Type 5 mean?",
       answer: "Each type has its own 0–100 scale, so the scores don’t have to add up to 100. The midpoint is 50. In the sample, Type 5 scores 58.30, or 8.30 points above the midpoint. That tells you how responses combined on this scale. It gives neither a share of your personality nor a population ranking.",
     },
     {
@@ -659,7 +659,7 @@ export const enneagramEn = {
     },
     {
       question: "Is my second-highest type my wing? What if Type 1 comes second to 5?",
-      answer: "Only the two neighbors of a core type qualify as possible wings in the traditional model. Type 5 sits between 4 and 6. Type 1 can be another explanation worth exploring, but it isn’t adjacent. Even an adjacent runner-up doesn’t establish a wing. Research on wings remains limited.",
+      answer: "Only the two neighbors of a core type qualify as possible wings in the traditional model. Type 5 sits between 4 and 6, so its possible wings are 5w4 and 5w6. Type 1 can be another explanation worth exploring, but it isn’t adjacent. Even an adjacent runner-up doesn’t establish a wing. Research on wings remains limited.",
     },
     {
       question: "Should I take the Enneagram, MBTI or Big Five first?",
@@ -672,7 +672,7 @@ export const enneagramEn = {
   ],
   closing: {
     title: "What keeps drawing you to the same choices?",
-    subtitle: "Take about 12 minutes to see all nine scores and your leading types free, without signing up.",
-    trustBadges: ["About 12 minutes", "No account or email", "All nine scores free"],
+    subtitle: "Recall a few recent decisions as you answer 105 questions in about 12 minutes. See all nine motivation scores, your leading candidate and guidance on close scores for free.",
+    trustBadges: ["105 questions", "Free basic results", "No sign-up"],
   },
 } as const satisfies ProfileLandingContent;

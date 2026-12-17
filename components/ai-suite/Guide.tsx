@@ -92,7 +92,7 @@ function Chart({
     </div>
   );
 }
-export function Comparison({ guide: { shared: u }, slug, locale }: Props) {
+export function Comparison({ guide: { shared: u }, slug, locale, embedded }: Props & {embedded?:boolean}) {
   const links = getVerifiedExternalSiteLinks(locale),
     job = slug === "will-ai-replace-my-job";
   const tests: AiSuiteSlug[] = [
@@ -102,8 +102,8 @@ export function Comparison({ guide: { shared: u }, slug, locale }: Props) {
     "ai-age-guesser",
   ];
   return (
-    <section className="fm-section" id="compare" data-testid="section-related">
-      <h2>{u.compare}</h2>
+    <section className="fm-section" id={embedded?undefined:"compare"} data-testid="section-related">
+      {!embedded&&<h2>{u.compare}</h2>}
       {!job && <p>{u.tableNote}</p>}
       <Chart
         header={u.compareHead}
@@ -122,8 +122,8 @@ export function Guide({
   guide: { page: g, shared: u },
   locale,
   slug,
-  names,
-}: Props) {
+  names, part,
+}: Props & {part?:"read"|"jobs"|"method"}) {
   const links = getVerifiedExternalSiteLinks(locale),
     shape = slug === "ai-face-shape-detector",
     color = slug === "ai-color-analysis",
@@ -131,8 +131,8 @@ export function Guide({
     balance = slug === "ai-attractiveness-test";
   return (
     <>
-      <section className="fm-section" id="read">
-        <h2>{g.title}</h2>
+      {(!part||part==="read")&&<section className="fm-section" id={part?undefined:"read"}>
+        {!part&&<h2>{g.title}</h2>}
         <p>{g.lead}</p>
         <div className={"r5-grid " + (balance || age ? "r5-five" : "")}>
           {g.grid.map(([a, b, c, d], i) => {
@@ -185,10 +185,10 @@ export function Guide({
             <p>{g.example[2]}</p>
           </div>
         </aside>
-      </section>
-      {"jobs" in g && (
+      </section>}
+      {(!part||part==="jobs")&&"jobs" in g && (
         <section className="fm-section">
-          <h2>{u.jobTitle}</h2>
+          {!part&&<h2>{u.jobTitle}</h2>}
           <p>{u.jobLead}</p>
           <Chart
             header={u.jobHead}
@@ -197,12 +197,12 @@ export function Guide({
           />
         </section>
       )}
-      <section
+      {(!part||part==="method")&&<section
         className="fm-section"
-        id="method"
+        id={part?undefined:"method"}
         data-testid="section-methodology"
       >
-        <h2>{u.method}</h2>
+        {!part&&<h2>{u.method}</h2>}
         <div className="r5-steps">
           {g.steps.map(([title, detail], i) => (
             <div key={title}>
@@ -228,7 +228,7 @@ export function Guide({
             <a href={links.mentalAge}>{u.ageLink} ↗</a>
           </aside>
         )}
-      </section>
+      </section>}
     </>
   );
 }

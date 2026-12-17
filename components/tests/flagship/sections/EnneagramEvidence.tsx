@@ -1,30 +1,18 @@
+import {EnneagramAccuracyGuide} from "../../master/EnneagramAccuracyGuide";
 import { wording } from "@/content/tests/flagship/enneagram-personality-test-nine-types/wording";
 import type { DisplayLocale } from "@/lib/i18n/locales";
-import { Check } from "lucide-react";
-import Link from "next/link";
 import { HollandScrollRegion } from "@/components/tests/HollandScrollRegion";
 import { enneagramLanding } from "@/content/tests/flagship/enneagram-personality-test-nine-types";
 import styles from "../../holland-flagship.module.css";
 import iq from "../../trio/iq-an-landing.module.css";
 import css from "./profile-visuals.module.css";
 
-export function EnneagramAccuracy({ locale }: { locale: DisplayLocale }) {
+export function EnneagramAccuracy({ locale,action }: { locale: DisplayLocale;action:React.ReactNode }) {
   const t = wording(locale);
   const chapter = enneagramLanding[locale].chapters[10];
-  const [gap, explanation, limits, reading] = chapter.blocks;
-  const guide = reading.items[0];
+  const [gap] = chapter.blocks;
   const marker = 20 + 360 * gap.marker / 0.45;
-  return (
-    <div className={styles.zhEditorialBody + " " + styles.zhAccuracy} id={chapter.aliases[0]}>
-      <p><strong>{chapter.lead}</strong></p>
-      <h3>{t("信度和效度，分别回答什么问题？", "信度和效度，分別回答什麼問題？", "What do reliability and validity tell us?")}</h3>
-      <p>{t("觉得一段描述很像自己，可以成为继续观察的理由。要判断一份问卷是否可靠、能支持哪些解释，还要看研究者怎样检验它。", "覺得一段描述很像自己，可以成為繼續觀察的理由。要判斷一份問卷是否可靠、能支持哪些解釋，還要看研究者怎樣檢驗它。", "Recognizing yourself in a description is a reason to explore it. To judge whether a questionnaire gives consistent results and supports the interpretation you want to make, look at how it was tested.")}</p>
-      <ul className={styles.zhEditorialChecks}>
-        {gap.questions.map(q => <li key={q.label}><Check size={17} aria-hidden /><span><strong>{q.label}　</strong>{q.text}</span></li>)}
-      </ul>
-      <p>{t("不同问卷的题目和算法各有差异。读到某个信度系数时，先核对题本、样本和研究方法。", "不同問卷的題目和計分方式各有差異。讀到某個信度係數時，先核對問卷、樣本和研究方法。", "Questionnaires differ in wording and scoring. Before interpreting a reliability estimate, check the instrument, sample and method. ")}<Link className={styles.zhInlineLink} href={guide.href} prefetch={false}>{guide.label}</Link> · <a className={styles.zhInlineLink} href="#enneagram-science">{t("查看两项九型研究", "查看兩項九型研究", "Read two Enneagram studies")}</a></p>
-      <h3>{t("五号和一号只差 1.45 分，该先看哪一项？", "五號和一號只差 1.45 分，該先看哪一項？", "Types 5 and 1 are 1.45 points apart. Which should I read first?")}</h3>
-      <p>{t("建议把两项放在一起读。样张中五号 58.30 分，一号 56.85 分。回想你上次迟迟没有交稿时，给你更多时间弄懂细节，还是有人帮你确认没有错误，更能让你放心？", "建議把兩項放在一起讀。範例報告中五號 58.30 分，一號 56.85 分。回想你上次遲遲沒有交稿時，給你更多時間弄懂細節，還是有人幫你確認沒有錯誤，更能讓你放心？", "Read them together. In the sample, Type 5 scores 58.30 and Type 1 scores 56.85. Last time you held back a draft, would more time to understand the details or a second pair of eyes have helped you let it go?")}</p>
+  const chart=(
       <figure className={styles.zhAccuracyFigure} data-flagship-chart="rawGapBands">
         <strong>{t("前两项原始强度差与建议阅读顺序", "前兩項原始強度差與建議閱讀順序", "Raw intensity margin and suggested reading order")}</strong>
         <svg viewBox="0 0 400 82" className={css.gapScale} role="img" aria-label={t("样张原始强度差约 0.058，落在小于 0.15 的并排阅读区间。图示放大 0 到 0.45，最后一段继续向右延伸。", "範例報告原始強度差約 0.058，落在小於 0.15 的並排閱讀區間。圖示放大 0 到 0.45，最後一段繼續向右延伸。", "The sample margin of about 0.058 falls below 0.15. The scale zooms in on 0 to 0.45. The arrow indicates larger margins.")}>
@@ -37,13 +25,10 @@ export function EnneagramAccuracy({ locale }: { locale: DisplayLocale }) {
           {["0", "0.15", "0.30", "0.45"].map((v, i) => <text key={v} x={20 + 120 * i} y="71" textAnchor="middle">{v}</text>)}
         </svg>
         <figcaption>{t("样张的原始强度差为 ", "範例報告的原始強度差為 ", "The sample’s raw intensity margin is ")}{gap.marker}{t("，乘以 25 后约为 1.45 分。图中放大了 0 到 0.45 这一段，箭头表示更大的分差。", "，乘以 25 後約為 1.45 分。圖中放大了 0 到 0.45 這一段，箭頭表示更大的分差。", ". Multiply by 25 for about 1.45 points. The chart shows 0 to 0.45 in detail. The arrow continues toward larger margins.")}</figcaption>
+            <ul>{gap.bands.map(b=><li key={b.label}><strong>{b.label}</strong> · {b.equivalent}</li>)}</ul>
       </figure>
-      <p>{gap.bands.map(b => <span key={b.label}><strong>{b.label}{locale === "en" ? "." : "。"}</strong> {b.equivalent}{locale === "en" ? ". " : "。"}{b.text} </span>)}</p>
-      <p>{explanation.text} <a className={styles.zhInlineLink} href="#profiles">{t("对照三种分布", "對照三種分佈", "Compare three profiles")}</a> · <a className={styles.zhInlineLink} href="#contexts">{t("比较两次结果", "比較兩次結果", "Compare two results")}</a></p>
-      <h3>{t("哪些判断不能只靠一份报告？", "哪些判斷不能只靠一份報告？", "What can’t a single report tell me?")}</h3>
-      <div className={css.boundaries}>{limits.items.map(item => <article key={item.title}><h4>{item.title}</h4><p>{item.text}</p></article>)}</div>
-    </div>
   );
+  return <EnneagramAccuracyGuide locale={locale} chart={chart} action={action}/>;
 }
 
 export function EnneagramResearch({ locale }: { locale: DisplayLocale }) {
