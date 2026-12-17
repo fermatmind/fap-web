@@ -4,8 +4,8 @@ import type { DiscFlagshipContent } from "../schema";
 export const discEn: DiscFlagshipContent = {
   locale: "en",
   brand: "DISC work styles",
-  title: "Free DISC Assessment — 60 Questions and Four Work Style Scores",
-  description: "Take a free 60-question DISC assessment in about 5–8 minutes. See four work style scores and what close scores mean. No sign-up required. A detailed report is optional.",
+  title: "Free DISC Personality Test: 60 Questions on Work Styles",
+  description: "Take a free DISC personality quiz in 5–8 minutes. Answer 60 questions about work, see all four scores and learn how to read close results. No sign-up required.",
   hero: {
     breadcrumb: {
       home: {
@@ -22,7 +22,7 @@ export const discEn: DiscFlagshipContent = {
     title: "Free DISC Assessment",
     subtitle: "How do you work with others?",
     subtitlePlacement: "inside",
-    intro: "When a decision stalls, do you propose a plan, ask for ideas, coordinate the handoff or check the details? Answer 60 questions about the past three months to get your D, I, S and C scores and a basic interpretation for free. You can buy the full report for a one-time fee.",
+    intro: "When a project stalls, do you push for a decision or ask for more input? This 60-question DISC personality quiz covers the past three months. See your D, I, S and C scores and a basic interpretation free. The full report is an optional one-time purchase.",
     secondaryCta: {
       href: "/en/reports/samples/disc?version=2",
       label: "Explore a sample report"
@@ -84,7 +84,7 @@ export const discEn: DiscFlagshipContent = {
       variant: "structure",
       "label": "Origins and measurement",
       "title": "What is a DISC behavioral style test?",
-      "lead": "A DISC test is a self-report questionnaire about how you work with others. Think back over the past three months and rate how often you took action (D), drew others into a discussion (I), supported teammates (S) or checked requirements (C). You can do all four often.",
+      "lead": "A DISC personality assessment describes how you work with others. Think about the past three months. How often did you push for a decision (D), invite input (I), offer support (S) or check the details (C)? All four scores can be high. This self-report can’t tell you whom to hire.",
       "blocks": [
         {
           "type": "timeline",
@@ -162,7 +162,7 @@ export const discEn: DiscFlagshipContent = {
       id: "disc-directions",
       variant: "dimensionSpectrum",
       "label": "Is a higher score better?",
-      "title": "What do the four DISC scores mean?",
+      "title": "How do I read the four scores in my DISC profile?",
       "lead": "Each DISC dimension has its own 0–100 scale. A higher score means you reported doing something more often over the past three months. All four can be high or low. No score is inherently better. Imagine registration opens on Friday and your check-in volunteer just cancelled. What would you do first?",
       "blocks": [
         {
@@ -842,10 +842,10 @@ export const discEn: DiscFlagshipContent = {
   faq: [
     {
       question: "Is the DISC test free? What results do I get?",
-      answer: "Think about how you’ve worked with others over the past three months. You can answer all 60 questions without registering or giving an email address. Your D, I, S and C scores, style combination and basic interpretation are free. An optional one-time purchase adds a detailed report with workplace scenarios and communication exercises.",
+      answer: "For this DISC personality test, think about how you’ve worked with others over the past three months. You can answer all 60 questions without registering or giving an email address. Your D, I, S and C scores, style combination and basic interpretation are free. An optional one-time purchase adds a detailed report with workplace scenarios and communication exercises.",
     },
     {
-      question: "How long does DISC take, and can I finish later?",
+      question: "How long does the free DISC personality quiz take, and can I finish later?",
       answer: "Allow 5–8 minutes for 60 questions. If browser storage is available, unfinished answers stay in this tab for up to 24 hours after the last save. Refreshing usually works, but closing the tab, switching accounts or changing devices may lose your progress.",
     },
     {
@@ -853,8 +853,8 @@ export const discEn: DiscFlagshipContent = {
       answer: "No. On FermatMind DISC, 75 means your average across the 15 items for that dimension was 4 after adjusting for scoring direction. Each dimension has its own 0–100 scale. The scores can add up to more than 100 and don’t give a population rank.",
     },
     {
-      question: "If my report shows D and I, which is higher?",
-      answer: "D / I means the report discusses taking action and inviting participation together. FermatMind groups dimensions within 6.25 points of the highest score. With D at 80 and I at 75, D still leads. Only equal raw totals count as a tie.",
+      question: "My DISC profile shows D and I together. Did I score equally on both?",
+      answer: "Not necessarily. Say you scored 80 on D and 75 on I, with S and C both below 70. D leads, but I is within 6.25 points of it, so the report discusses both. You might push for a decision and ask for input along the way. Check all four scores before choosing a label. A tie requires equal raw totals.",
     },
     {
       question: "Do four similar scores mean I’m equally skilled in every area?",
