@@ -19,7 +19,7 @@ import {
 import { peers } from "@/lib/sevenSinsLocal/alternates";
 import { EntertainmentAutoAds } from "@/components/entertainment/EntertainmentDisplayAd";
 import { Shell } from "@/components/sevenSinsLocal/Shell";
-import { Landing } from "@/components/sevenSinsLocal/Landing";
+import { Landing, italianLandingTitle } from "@/components/sevenSinsLocal/Landing";
 import { Guide } from "@/components/sevenSinsLocal/Guide";
 import { Take } from "@/components/sevenSinsLocal/Take";
 import { Article } from "@/components/sevenSinsLocal/Article";
@@ -72,7 +72,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     (pair ? pair.sin + " · " + pair.virtue + " — " + pair.title : copy.title);
   const hidden = take || params || isConfiguredStagingSiteUrl();
   return {
-    title,
+    title: lang === "it" && suffix === test ? italianLandingTitle : title,
     description: post?.description ?? pair?.hook ?? copy.description,
     alternates: {
       canonical,

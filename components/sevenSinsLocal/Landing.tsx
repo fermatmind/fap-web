@@ -7,6 +7,9 @@ import { Samples } from "./Radar";
 import { Schema } from "./Shell";
 import s from "./local.module.css";
 
+// Keep copy.h1 unchanged for the quiz, results and exported cards.
+export const italianLandingTitle = "Test dei 7 peccati capitali e delle 7 virtù";
+
 const examples = ["5444", "2525", "5243"].map((values, k) => {
   const answers = Object.fromEntries(
     source.questions.map((q, i) => [
@@ -38,7 +41,7 @@ export function Landing({
       <section data-ent-module="hero" className={s.hero}>
         <div>
           <p className={s.facts}>{u[1]}</p>
-          <h1>{copy.h1}</h1>
+          <h1>{lang === "it" ? italianLandingTitle : copy.h1}</h1>
           <p>{copy.feature.intro}</p>
           {cta}
           {
