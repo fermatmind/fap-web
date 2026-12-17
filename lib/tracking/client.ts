@@ -4,7 +4,7 @@ import { captureHistoryReferral, historyQuizTakeSource, historySeoConversionPayl
 import { randomUuid } from "@/lib/browser/compat";
 import { isMbtiCanonicalLandingPath } from "@/lib/mbti/entryTracking";
 
-import { isCookieBannerPath } from "@/lib/consent/bannerPaths";
+import { isTraditionalAnalyticsPath } from "@/lib/consent/bannerPaths";
 import { hasAnalyticsConsent } from "@/lib/consent/store";
 import { buildApiUrl } from "@/lib/api-base";
 import { buildSearchIntelligenceTrackingPayload, deriveSearchIntelligenceSourceEngine } from "@/lib/tracking/attribution";
@@ -265,7 +265,7 @@ function dispatchBrowserAnalyticsEvent(
   if (typeof window === "undefined") return;
   const pathname = window.location.pathname;
   const isTraditional = pathname === "/zh-TW" || pathname.startsWith("/zh-TW/");
-  if (isTraditional && !isCookieBannerPath(pathname)) return;
+  if (isTraditional && !isTraditionalAnalyticsPath(pathname)) return;
   const analyticsWindow = window as AnalyticsWindow;
   const ga4EventName = mapTrackingEventToGa4Name(eventName);
   const ga4Payload = { ...payload };

@@ -146,6 +146,11 @@
 - External navigation and redirect targets must be allowlisted or strictly validated. User-controlled HTML and structured data must remain escaped or sanitized at the correct boundary.
 - Caches and service-worker state are derived behavior. Candidate publication, validation, and activation must not make stale or partial content authoritative; failure retains the last known good version.
 
+## Analytics consent protection
+
+- Show the prompt on ordinary public pages and core assessments in all three locales when the visitor has no saved choice. Re-evaluate on navigation. Hide it throughout entertainment quizzes, private reports, payment, orders, print, PDF and internal surfaces. A hidden prompt never implies permission. Respect both saved choices and allow changes on the privacy page. Keep sensitive analytics exclusions and frozen results intact.
+- Before any direct or indirect change to these rules, including shared layout, routing, storage, withdrawal and analytics loading, check the proposed scope against this policy and record an independent second review and its passing decision before editing. Verify direct entry, navigation, mobile, storage failure and both choices across locales.
+
 ## Rule maintenance
 
 - Change active rules in the same scoped commit that requires them. Keep rules short, enforceable, and tied to a current classifier, test, or product boundary.

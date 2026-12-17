@@ -10,7 +10,6 @@ import { CAREER_EXPLORATION_PILOT, CAREER_INTEREST_PILOTS, careerExplorationPilo
 import { releasedCareerInterestEntries } from "@/lib/career/interestRelease";
 import { Container } from "@/components/layout/Container";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { DeferredCookieBanner } from "@/components/legal/DeferredCookieBanner";
 import { resolveLocale } from "@/lib/i18n/getDict";
 import { localizedPath, type Locale } from "@/lib/i18n/locales";
 import { buildBreadcrumbJsonLd, buildCollectionPageJsonLd } from "@/lib/seo/generateSchema";
@@ -439,7 +438,6 @@ export default async function CareerTestsPage({ params }: PageProps) {
         ))}
       </section>
     </Container>
-    {traditional && <DeferredCookieBanner locale="zh" traditional />}
     </>
   );
 }

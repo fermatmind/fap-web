@@ -35,7 +35,7 @@ const landing = (enabled = true) =>
   );
 
 describe("Enneagram 105 flagship", () => {
-  it("shows the nine-score preview on the Chinese landing without prompting for cookies", () => {
+  it("shows the nine-score preview on the Chinese landing with the public consent prompt", () => {
     const doc = landing();
     const hero = doc.querySelector("h1")!.closest("header")!;
     expect(hero.textContent).not.toContain("ENNEAGRAM");
@@ -52,7 +52,7 @@ describe("Enneagram 105 flagship", () => {
     });
     expect(card.querySelector("header")?.textContent).toContain("1.45 分");
     expect(card.querySelector("svg")?.textContent).toContain("50 中立线");
-    expect(isCookieBannerPath("/zh/tests/" + slug)).toBe(false);
+    expect(isCookieBannerPath("/zh/tests/" + slug)).toBe(true);
     expect(isCookieBannerPath("/zh")).toBe(true);
   });
   it("preserves headings, anchors, FAQ and exactly 27 editorial destinations", () => {
@@ -307,7 +307,7 @@ describe.each(["en", "zh-TW"] as const)("Enneagram localization %s", (locale) =>
     expect(doc.querySelector("h1")?.textContent).toBe(
       locale === "en" ? "Free Enneagram Test —Discover Your Complete9-Type Motivation Profile." : "免費九型人格測驗 —看見你的完整九型動機輪廓。",
     );
-    expect(isCookieBannerPath("/" + locale + "/tests/" + slug)).toBe(false);
+    expect(isCookieBannerPath("/" + locale + "/tests/" + slug)).toBe(true);
     expect(isCookieBannerPath("/" + locale)).toBe(true);
     expect(doc.querySelectorAll("#trio-exploration article a")).toHaveLength(9);
     expect(doc.querySelectorAll("#enneagram-timeline li")).toHaveLength(5);

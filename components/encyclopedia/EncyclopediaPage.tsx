@@ -2,7 +2,6 @@ import type { ReactNode } from "react";
 import type { PersonalityPublicContentAsset } from "@/lib/cms/personality-public-content-assets";
 import { PublicContentAssetRenderer } from "@/components/personality/PublicContentAssetRenderer";
 import { notFound } from "next/navigation";
-import { DeferredCookieBanner } from "@/components/legal/DeferredCookieBanner";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { archetypeTerms, careerEvidence, readEncyclopedia, riasecTerms, sourceList } from "@/lib/encyclopedia/content";
 import { seedGraph, seedMetadata, type Crumb } from "@/lib/encyclopedia/metadata";
@@ -318,7 +317,6 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset, c
         {content}
       </main>
       )}
-      {locale === "zh-TW" && <DeferredCookieBanner locale="zh" traditional />}
     </>
   );
 }

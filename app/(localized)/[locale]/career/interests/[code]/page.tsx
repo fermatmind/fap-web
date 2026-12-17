@@ -8,7 +8,6 @@ import { notFound } from "next/navigation";
 import { CareerInterestDirectory } from "@/components/career/CareerInterestDirectory";
 import { Breadcrumb } from "@/components/breadcrumb/Breadcrumb";
 import { Container } from "@/components/layout/Container";
-import { DeferredCookieBanner } from "@/components/legal/DeferredCookieBanner";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { CAREER_INTEREST_SOURCE } from "@/lib/career/explorationPilot";
 import { getInterestDirectory } from "@/lib/career/interestDirectory";
@@ -270,7 +269,6 @@ export default async function CareerInterestPage({ params }: Props) {
           {traditionalCombo ? "開始何倫職業興趣測驗（60 題）" : translate(zh ? "做免费的霍兰德职业兴趣测评" : "Take the free Holland career interest assessment")}
         </Link>
       </Container>
-      {traditionalCombo && <DeferredCookieBanner locale="zh" traditional />}
     </main>
   );
 }

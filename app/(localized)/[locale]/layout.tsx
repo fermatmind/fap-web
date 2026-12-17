@@ -95,8 +95,8 @@ export default async function LocalizedRootLayout({
               children
             ) : (
               <>
-                <SiteChrome locale={resolvedLocale} productPriority={productPriority} allowWebViewImageStyles={isWeChatIosResult}>{children}</SiteChrome>
                 <DeferredCookieBanner locale={resolvedLocale} />
+                <SiteChrome locale={resolvedLocale} productPriority={productPriority} allowWebViewImageStyles={isWeChatIosResult}>{children}</SiteChrome>
               </>
             )}
           </LocaleProvider>

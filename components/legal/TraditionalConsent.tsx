@@ -6,11 +6,11 @@ import { buildAnalyticsBootstrapScript, getAnalyticsScriptConfig } from "@/compo
 import { DeferredCookieBanner } from "@/components/legal/DeferredCookieBanner";
 import { useAnalyticsPageView } from "@/hooks/useAnalytics";
 import { shouldSuppressServerAnalyticsBootstrap } from "@/lib/tracking/browserAnalyticsSuppression";
-import { isCookieBannerPath, TRADITIONAL_COOKIE_BANNER_PATHS } from "@/lib/consent/bannerPaths";
+import { isTraditionalAnalyticsPath, TRADITIONAL_ANALYTICS_PATHS } from "@/lib/consent/bannerPaths";
 
 export function TraditionalConsent() {
   const pathname = usePathname() ?? "";
-  const eligible = isCookieBannerPath(pathname);
+  const eligible = isTraditionalAnalyticsPath(pathname);
 
   useLayoutEffect(() => {
     if (!eligible || document.getElementById("fm-analytics-bootstrap")) return;
@@ -27,12 +27,12 @@ export function TraditionalConsent() {
     if (nonce) script.nonce = nonce;
     script.text = buildAnalyticsBootstrapScript(
       { ...config, googleAdsConversionId: "" },
-      TRADITIONAL_COOKIE_BANNER_PATHS,
+      TRADITIONAL_ANALYTICS_PATHS,
     );
     document.head.appendChild(script);
   }, [eligible, pathname]);
 
   useAnalyticsPageView("landing_pv", undefined, eligible, undefined, false);
 
-  return eligible ? <DeferredCookieBanner locale="zh" traditional /> : null;
+  return <DeferredCookieBanner locale="zh" traditional />;
 }

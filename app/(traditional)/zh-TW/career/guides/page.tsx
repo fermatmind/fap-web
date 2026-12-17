@@ -1,4 +1,3 @@
-import { DeferredCookieBanner } from "@/components/legal/DeferredCookieBanner";
 import CareerGuidesPage, { generateMetadata as generateCareerGuidesMetadata } from "@/app/(localized)/[locale]/career/guides/page";
 
 export const dynamic = "force-dynamic";
@@ -10,8 +9,5 @@ export function generateMetadata() {
 }
 
 export default async function TraditionalCareerGuidesPage() {
-  return <>
-    {await CareerGuidesPage({ params })}
-    <DeferredCookieBanner locale="zh" traditional />
-  </>;
+  return CareerGuidesPage({ params });
 }

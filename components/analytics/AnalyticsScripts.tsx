@@ -114,7 +114,10 @@ export function buildAnalyticsBootstrapScript(config: AnalyticsScriptConfig, all
 
   function hasAnalyticsConsent() {
     try {
-      var raw = window.localStorage.getItem(consentKey);
+      if (window.location.hash === "#analytics-off" || (document.cookie || "").split(/;\\s*/).indexOf("fm_analytics_off=1") >= 0) return false;
+      var raw;
+      try { raw = window.sessionStorage.getItem(consentKey); } catch (error) {}
+      if (!raw) raw = window.localStorage.getItem(consentKey);
       if (!raw) return false;
       var parsed = JSON.parse(raw);
       return parsed && parsed.analytics === "granted";
@@ -240,6 +243,11 @@ export function buildAnalyticsBootstrapScript(config: AnalyticsScriptConfig, all
     if (event && event.detail && event.detail.analytics === "granted") {
       loadAnalytics();
     }
+  });
+
+  window.addEventListener("storage", function (event) {
+    if (event.key !== consentKey && event.key !== null) return;
+    if (loaded && !hasAnalyticsConsent()) window.location.reload();
   });
 
   loadAnalytics();

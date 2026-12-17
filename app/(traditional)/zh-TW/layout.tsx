@@ -18,10 +18,10 @@ export default function TraditionalLayout({ children }: { children: React.ReactN
     <html lang="zh-TW">
       <body className={siteFontClassName}>
         <LocaleProvider locale="zh">
+          <TraditionalConsent />
           <SiteChrome locale="zh-TW" productPriority={createProductPriorityEnvSnapshot()}>
             {children}
           </SiteChrome>
-          <TraditionalConsent />
         </LocaleProvider>
       </body>
     </html>

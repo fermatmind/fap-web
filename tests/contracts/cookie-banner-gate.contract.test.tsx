@@ -8,10 +8,12 @@ import { COOKIE_BANNER_ENABLED } from "@/components/layout/siteChromeRules";
 const CONSENT_KEY = "fm_consent_v1";
 const route = vi.hoisted(() => ({ pathname: "/zh" }));
 
-vi.mock("next/navigation", () => ({ usePathname: () => route.pathname }));
+vi.mock("next/navigation", () => ({ useSearchParams: () => new URLSearchParams(window.location.search), usePathname: () => route.pathname }));
 
 afterEach(() => {
+  vi.restoreAllMocks();
   window.localStorage.clear();
+  window.sessionStorage.clear();
   route.pathname = "/zh";
 });
 
@@ -37,20 +39,12 @@ describe("cookie banner gate contract", () => {
     "/zh/tests/play/global-history-quiz/take",
     "/en/share/friendship/example/manage",
     "/zh/tests/explore/disc/take",
-    "/zh/tests/disc-behavioral-style-test",
-    "/zh/tests/enneagram-personality-test-nine-types",
-    "/en/tests/enneagram-personality-test-nine-types",
-    "/zh-TW/tests/enneagram-personality-test-nine-types",
-    "/zh/tests/big-five-personality-test-ocean-model",
-    "/zh/tests/big-five-personality-test-ocean-model/",
-    "/en/tests/big-five-personality-test-ocean-model",
-    "/zh-TW/tests/big-five-personality-test-ocean-model",
-    "/en/tests/jung-archetypes",
-    "/zh-TW/tests/mbti-test",
-    "/en/tests-extra",
     "/zh-TW/tests/explore/seven-sins-virtues-test",
-    "/en/tests/big-five-personality-test-ocean-model/take",
-    "/zh/tests/iq-test-intelligence-quotient-assessment/take",
+    "/zh/attempts/123/report",
+    "/zh/career/assessment/report",
+    "/en/orders/123",
+    "/en/cms-preview/articles",
+    "/en/ad-placement/answer/explore/example",
     "/zh-TW/result/preview",
     "/zh/pay/resume",
   ])("hides the banner on %s without storing an analytics decision", (pathname) => {
@@ -72,15 +66,22 @@ describe("cookie banner gate contract", () => {
 
   const firstVisitPaths = ["zh", "en", "zh-TW"].flatMap(locale => [
     `/${locale}/tests`,
+    `/${locale}/tests/disc-behavioral-style-test`,
+    `/${locale}/tests/enneagram-personality-test-nine-types`,
+    `/${locale}/tests/jung-archetypes`,
+    `/${locale}/tests/iq-test-intelligence-quotient-assessment/take`,
+    `/${locale}/career/interests/cri`,
+    `/${locale}/reports/samples/mbti`,
+    `/${locale}/blog/example`,
     ...(["MBTI", "BIG5_OCEAN", "RIASEC", "IQ_RAVEN", "EQ_60"] as const).map(
       scale => `/${locale}/tests/${SCALE_CANONICAL_SLUG_MAP[scale]}`,
     ),
-  ]).filter(path => !path.endsWith("/big-five-personality-test-ocean-model"));
+  ]);
 
-  it.each(firstVisitPaths)("keeps the consent prompt off %s", async pathname => {
+  it.each(firstVisitPaths)("offers consent on %s", async pathname => {
     route.pathname = pathname;
     render(<LocaleProvider locale="zh"><CookieBanner /></LocaleProvider>);
-    expect(screen.queryByTestId("cookie-banner-decline")).toBeNull();
+    expect(await screen.findByTestId("cookie-banner-decline")).toBeVisible();
     expect(window.localStorage.getItem(CONSENT_KEY)).toBeNull();
   });
 
@@ -91,6 +92,27 @@ describe("cookie banner gate contract", () => {
     view.rerender(<LocaleProvider locale="zh"><CookieBanner traditional /></LocaleProvider>);
     expect(screen.queryByTestId("cookie-banner-decline")).not.toBeInTheDocument();
     expect(JSON.parse(window.localStorage.getItem(CONSENT_KEY) || "{}")).toMatchObject({ analytics });
+  });
+
+  it("remembers a refusal in session storage when persistent writes fail", async () => {
+    const write = Storage.prototype.setItem;
+    vi.spyOn(Storage.prototype, "setItem").mockImplementation(function (this: Storage, key, value) {
+      if (this === localStorage) throw new Error("blocked");
+      write.call(this, key, value);
+    });
+    render(<LocaleProvider locale="zh"><CookieBanner /></LocaleProvider>);
+    fireEvent.click(await screen.findByTestId("cookie-banner-decline"));
+    expect(screen.queryByTestId("cookie-banner-decline")).toBeNull();
+    expect(JSON.parse(sessionStorage.getItem(CONSENT_KEY)!)).toMatchObject({ analytics: "denied" });
+  });
+
+  it("allows a previously declined choice to be changed on the privacy page", async () => {
+    localStorage.setItem(CONSENT_KEY, JSON.stringify({ analytics: "denied" }));
+    route.pathname = "/zh/privacy";
+    render(<LocaleProvider locale="zh"><CookieBanner /></LocaleProvider>);
+    fireEvent.click(await screen.findByText("更改分析 Cookie 设置"));
+    fireEvent.click(await screen.findByTestId("cookie-banner-accept"));
+    expect(JSON.parse(localStorage.getItem(CONSENT_KEY)!)).toMatchObject({ analytics: "granted" });
   });
 
   it("stores granted analytics consent and hides after accept", async () => {

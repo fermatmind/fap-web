@@ -1,8 +1,10 @@
 "use client";
 
-import { useEffect, useSyncExternalStore } from "react";
-import { usePathname } from "next/navigation";
+import { Suspense, useEffect, useState, useSyncExternalStore } from "react";
+import { usePathname, useSearchParams } from "next/navigation";
 import { useLocale } from "@/components/i18n/LocaleContext";
+import { isCookieBannerPath } from "@/lib/consent/bannerPaths";
+import { hasSensitiveAnalyticsQuery } from "@/lib/tracking/browserAnalyticsSuppression";
 import { COOKIE_BANNER_ENABLED } from "@/components/layout/siteChromeRules";
 import { getConsent, setAnalyticsConsent, type AnalyticsConsent } from "@/lib/consent/store";
 import { readBrowserCookies, writeBrowserCookie } from "@/lib/browser/storage";
@@ -23,6 +25,15 @@ function subscribeConsentStore(onStoreChange: () => void) {
   };
 }
 
+function subscribeToHash(listener: () => void) {
+  window.addEventListener("hashchange", listener);
+  window.addEventListener("popstate", listener);
+  return () => {
+    window.removeEventListener("hashchange", listener);
+    window.removeEventListener("popstate", listener);
+  };
+}
+
 function getConsentSnapshot(): BannerSnapshot {
   return getConsent().analytics;
 }
@@ -32,8 +43,15 @@ function getServerConsentSnapshot(): BannerSnapshot {
 }
 
 export function CookieBanner({ traditional = false }: { traditional?: boolean } = {}) {
-  const locale = useLocale();
+  return <Suspense fallback={null}><ConsentPrompt traditional={traditional} /></Suspense>;
+}
+
+function ConsentPrompt({ traditional }: { traditional: boolean }) {
   const pathname = usePathname() ?? "";
+  const locale = useLocale();
+  const search = useSearchParams();
+  const [editingPath, setEditingPath] = useState("");
+  const hash = useSyncExternalStore(subscribeToHash, () => window.location.hash, () => "");
   const dict = getDictSync(locale);
   const copy = traditional ? {
     message: "我們會使用必要的 Cookie 維持網站運作。你可以選擇是否同意使用分析 Cookie，幫助我們改善網站。",
@@ -53,23 +71,39 @@ export function CookieBanner({ traditional = false }: { traditional?: boolean } 
   }, [consent]);
 
   const updateConsent = (next: Extract<BannerConsent, "granted" | "denied">) => {
+    setEditingPath("");
     setAnalyticsConsent(next);
     window.dispatchEvent(
       new CustomEvent(CONSENT_UPDATED_EVENT, {
         detail: { analytics: next },
       })
     );
+    if (consent === "granted" && next === "denied") {
+      writeBrowserCookie("fm_uv_consent=; Path=/; Max-Age=0; SameSite=Lax; Secure");
+      // A fresh document unloads third-party scripts, including their timers.
+      window.location.reload();
+    }
   };
 
-  // Previously saved analytics choices still apply on eligible landing pages.
-  const homepage = pathname === "/" || /^\/(?:zh|en|zh-TW)\/?$/u.test(pathname);
-  if (!COOKIE_BANNER_ENABLED || !homepage || consent !== "unknown") return null;
+  if (!COOKIE_BANNER_ENABLED || consent === "pending" || !isCookieBannerPath(pathname, hash)
+    || hasSensitiveAnalyticsQuery(search.toString())) return null;
 
+  if (consent !== "unknown" && editingPath !== pathname) {
+    if (!pathname.endsWith("/privacy")) return null;
+    return (
+      <button type="button" className="mx-auto block min-h-11 p-3 underline print:hidden"
+        onClick={() => setEditingPath(pathname)}>
+        {traditional ? "更改分析 Cookie 設定" : locale === "zh" ? "更改分析 Cookie 设置" : "Change analytics cookie settings"}
+      </button>
+    );
+  }
+
+  const answering = /\/take\/?$/.test(pathname);
   return (
     <div
       data-visual-volatile="true"
       data-cookie-banner="true"
-      className="fixed inset-x-3 bottom-[calc(0.75rem+env(safe-area-inset-bottom,0px))] z-40 mx-auto max-w-[340px] rounded-xl border border-[var(--fm-border)] bg-white/95 p-3 shadow-md print:hidden min-[1280px]:right-5 min-[1280px]:bottom-[calc(1.25rem+env(safe-area-inset-bottom,0px))] min-[1280px]:left-auto min-[1280px]:m-0 min-[1280px]:w-[min(340px,calc((100vw_-_680px)/2_-_20px))] min-[1280px]:p-4 min-[1280px]:backdrop-blur"
+      className={answering ? "mx-auto w-full max-w-xl bg-white p-3 print:hidden" : "fixed inset-x-3 bottom-[calc(0.75rem+env(safe-area-inset-bottom,0px))] z-40 mx-auto max-w-[340px] rounded-xl border border-[var(--fm-border)] bg-white/95 p-3 shadow-md print:hidden min-[1280px]:right-5 min-[1280px]:bottom-[calc(1.25rem+env(safe-area-inset-bottom,0px))] min-[1280px]:left-auto min-[1280px]:m-0 min-[1280px]:w-[min(340px,calc((100vw_-_680px)/2_-_20px))] min-[1280px]:p-4 min-[1280px]:backdrop-blur"}
     >
       <p className="m-0 text-sm text-slate-700">{copy.message}</p>
       <div className="mt-3 flex flex-wrap gap-2">

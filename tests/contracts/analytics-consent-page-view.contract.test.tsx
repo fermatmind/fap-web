@@ -16,7 +16,7 @@ const hoisted = vi.hoisted(() => ({
 }));
 
 vi.mock("next/navigation", () => ({
-  usePathname: () => hoisted.pathname,
+  useSearchParams: () => new URLSearchParams(window.location.search), usePathname: () => hoisted.pathname,
 }));
 
 vi.mock("@/lib/analytics", () => ({
@@ -117,9 +117,6 @@ it("offers consent on a Taiwan test landing after an entertainment visit and rec
 
   hoisted.pathname = "/zh-TW/tests/mbti-personality-test-16-personality-types";
   view.rerender(wrap());
-  expect(screen.queryByRole("button", { name: "同意分析 Cookie" })).toBeNull();
-  hoisted.pathname = "/zh-TW";
-  view.rerender(wrap());
   const accept = await screen.findByRole("button", { name: "同意分析 Cookie" });
   expect(hoisted.trackLandingPageView).not.toHaveBeenCalled();
   fireEvent.click(accept);
@@ -133,4 +130,21 @@ it("offers consent on a Taiwan test landing after an entertainment visit and rec
   view.rerender(wrap());
   expect(screen.queryByRole("button", { name: "同意分析 Cookie" })).not.toBeInTheDocument();
   expect(hoisted.trackLandingPageView).toHaveBeenCalledTimes(2);
+});
+
+it("keeps a withdrawal after navigating away from the storage fallback fragment", async () => {
+  const { hasAnalyticsConsent, setAnalyticsConsent } = await import("@/lib/consent/store");
+  const previous = window.location.href;
+  try {
+    setAnalyticsConsent("granted");
+    expect(hasAnalyticsConsent()).toBe(true);
+    window.history.replaceState(null, "", "/en/privacy#analytics-off");
+    expect(hasAnalyticsConsent()).toBe(false);
+    window.history.replaceState(null, "", "/en/tests");
+    expect(hasAnalyticsConsent()).toBe(false);
+  } finally {
+    window.history.replaceState(null, "", previous);
+    setAnalyticsConsent("unknown");
+    window.localStorage.removeItem("fm_consent_v1");
+  }
 });
