@@ -26,7 +26,7 @@ export type MixCopy={
 
 export function JobMix({copy}:{copy?:MixCopy}){
   return <div className={s.body}>
-    <p>{copy?.intro??"工时占比表示你把多少时间花在某类任务上。会计示例把十小时里的九小时归到整理与起草，一小时归到沟通、现场与决定。想知道 AI 究竟能帮多少，可以先看这九小时里，哪些步骤能交给工具，哪些还得自己复核。"}</p>
+    <p>{copy?.intro??"以会计的十小时工作为例，核对发票和凭证用四小时，银行对账用三小时，起草报表用两小时，另有一小时用于沟通。前三项合计九小时。AI 可以标出疑似重复的付款，但还需要人逐笔核实。这九小时是任务用时，不能直接算成节省的时间。"}</p>
     <JobTime copy={copy?.time}/>
     <ul className={s.cards} tabIndex={0} aria-label={copy?.label??"六种工作任务的分类示例"}>
       {(copy?.activities??activities).map(([label,question,text])=><li key={label}><b>{label}</b><strong>{question}</strong><p>{text}</p></li>)}
