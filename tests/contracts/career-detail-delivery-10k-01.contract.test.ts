@@ -79,8 +79,11 @@ describe("CAREER-DETAIL-DELIVERY-10K-01", () => {
       'REQUIRE_CAREER_RENDERER_REVISION="${REQUIRE_CAREER_RENDERER_REVISION:-1}"',
     );
     expect(source).toContain('[[ "$REQUIRE_CAREER_RENDERER_REVISION" == "1" ]]');
-    expect(source).toContain("complete PM2 restart to retire prior release workers");
-    expect(source).toContain('pm2 restart "${APP_DIR}/ecosystem.config.cjs" --only "$APP_NAME" --update-env');
+    const handoff = source.indexOf('DEPLOY_SHA="$DEPLOY_SHA" APP_DIR="$APP_DIR" PM2_BIN="pm2"');
+    expect(handoff).toBeGreaterThan(0);
+    expect(source.indexOf('pm2 save', handoff)).toBeGreaterThan(handoff);
+    expect(rendererUseIndex).toBeGreaterThan(handoff);
+    expect(source).not.toMatch(/pm2 (?:restart|delete) /);
     expect(source).toContain('require_career_renderer_revision "$PUBLIC_BASE_URL" "public"');
   });
 
