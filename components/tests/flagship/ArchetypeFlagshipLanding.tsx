@@ -33,7 +33,7 @@ export const ArchetypeFlagshipLanding = defineFlagshipLanding<{ locale?: Display
     const { ArchetypeVisual, RoleHero, Wheel } = archetypeVisuals(locale);
     const primaryCta = {
       href: take,
-      label: t("免费开始 48 题荣格测试", "免費開始 48 題榮格測驗", "Start the free 48-item archetype test"),
+      label: t("免费开始 48 题十二原型测试", "免費開始 48 題十二原型測驗", "Start the free 48-item archetype test"),
       testId: "free-assessment-start-archetypes",
       unavailableLabel: t("暂时无法开始测试", "暫時無法開始測驗", "Test temporarily unavailable"),
       switchLink: {
@@ -134,7 +134,7 @@ export const ArchetypeFlagshipLanding = defineFlagshipLanding<{ locale?: Display
               <FlagshipPrimaryLink
                 cta={{
                   ...primaryCta,
-                  label: t("继续上次的荣格测试", "繼續上次的榮格測驗", "Resume the Jungian Archetypes Test"),
+                  label: t("继续上次的十二原型测试", "繼續上次的十二原型測驗", "Resume the Jungian Archetypes Test"),
                   testId: "jung-resume",
                 }}
               />

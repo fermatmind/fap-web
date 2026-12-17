@@ -47,7 +47,7 @@ export default function Page(){
     ending={{
       intro:"Time estimates, free results and privacy",facts:["Up to 16 questions","No sign-up","Free task recommendations"],
       questions:[
-        {id:"faq-why-task",q:"Can this test predict my chances of losing my job to AI?",
+        {id:"faq-why-task",q:"“Is my job safe from AI?” Can the test give me a yes or no?",
           a:"No. Two people in operations may have very different routines. One compiles daily sales figures while the other negotiates discounts with suppliers. AI can help put a report together, but deciding how much of a discount to offer takes judgment. The test highlights steps that could change. It can’t predict staffing decisions.",link:["What the assessment can tell you","#limits"]},
         {id:"faq-hours",q:"Do the percentages show how much time I’ll save?",
           a:"No. They reflect your own time estimates. In the accounting example, organizing and drafting take up 90% of the time. Even if a tool flags duplicate payments, someone still needs to check each one. Compare similar batches of transactions with and without AI, including time spent checking and correcting the work.",link:["See the accountant’s report","#try"]},
@@ -80,7 +80,7 @@ export default function Page(){
       }}/>,
       scope:<JobDefinition copy={englishScope}/>,
       mix:<JobMix copy={{
-        intro:"The chart shows how you spend your working hours. In the accounting example, nine hours out of ten go to organizing and drafting. The other hour goes to communication. Look inside those nine hours to see which steps AI could handle and which results you would still need to check.",
+        intro:"In this ten-hour accounting example, matching invoices takes four hours, reconciling accounts takes three and drafting reports takes two. The last hour goes to discussion. AI may flag a duplicate invoice, but someone still needs to verify it. Nine hours spent on tasks doesn’t mean nine hours saved.",
         time:{
           caption:"Accounting example · Four tasks in three groups",unit:"h",
           labels:["Organizing and drafting","Analysis and review","People, fieldwork and decisions"],

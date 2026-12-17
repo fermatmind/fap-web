@@ -64,7 +64,7 @@ export function CognitiveDefinition({children,source}:{children:ReactNode;source
 }
 
 const traditional = {
-  lead:"「榮格八維」是八種認知功能的通稱，描述你怎麼接收資訊、做出判斷。感覺、直覺、思考、情感各有內向和外向兩個方向。把功能和方向的字母合在一起，就能看出 Si、Se 這類縮寫的意思。",
+  lead:"這裡的「認知功能」指你平常接收資訊、做判斷的方式。題目沒有記憶力考題，也不能用來篩檢認知退化。榮格八維把感覺、直覺、思考與情感各分為內向、外向兩個方向，例如 Si 和 Se 就是感覺的兩種方向。",
   origin:[
     "四種功能怎麼變成八種組合？",
     "兩個人都贊成延期，一個發現原先估錯了工期，一個擔心同事得連著好幾天加班。只看決定，很難知道各自在意什麼。榮格在《心理類型》中區分四種功能。感覺和直覺涉及你留意到哪些資訊，思考和情感則涉及你如何據此做判斷。",
@@ -96,7 +96,7 @@ const traditional = {
 };
 
 const english = {
-  lead:"The eight Jungian cognitive functions describe ways of taking in information and making judgments. Each of four functions, sensing, intuition, thinking and feeling, can have an inward or outward focus. A two-letter code such as Si names one combination.",
+  lead:"A Jung personality test may describe a type or give separate scores. This Jungian functions test asks how often you use eight cognitive functions. Sensing, intuition, thinking and feeling can each focus inward or outward. That gives you pairs such as Si and Se.",
   origin:[
     "How do four functions become eight?",
     "Two colleagues want to move a deadline. One spotted a mistake in the time estimate. The other is worried about asking the team to work late all week. You can’t tell what mattered to each person from the decision alone. In Psychological Types, Jung distinguished sensing and intuition, which concern what we notice, from thinking and feeling, which concern how we judge it.",

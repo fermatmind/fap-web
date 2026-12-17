@@ -718,7 +718,7 @@ export const jung = {
       id: "what-is-jung",
       question: "What does this test measure?",
       title: "What are Jungian archetypes, and why twelve?",
-      lead: "The 12 archetypes test is a self-report questionnaire about the roles you take on in everyday life. FermatMind’s 48 items ask you to recall the past three months and rate how closely you identify with descriptions of twelve roles, including Hero, Sage and Caregiver.",
+      lead: "In this free archetype quiz, think back over the past three months. When a plan fell apart, did you step in, look for an explanation or help someone else? Your 48 answers show how strongly you identify with 12 roles, including the Hero, Sage and Caregiver.",
       blocks: [plot("origins")],
     },
     {
@@ -1101,12 +1101,12 @@ export const jung = {
   ],
   faq: [
     {
-      question: "What does the Jungian 12 Archetypes Test measure?",
+      question: "What does the Jung archetypes test tell me about the roles I take on?",
       answer:
         "The 48 questions ask about roles you’ve taken on over the past three months. They cover four themes of stability, exploration, change and belonging. A Sage might spot gaps in the evidence yet postpone action for one more source. Look for the cost of overusing a strength. Your answers can’t identify what Jung called the shadow.",
     },
     {
-      question: "How long does it take? What’s free? Do I need a subscription?",
+      question: "How long does the free archetype test take? What costs extra, and is there a subscription?",
       answer:
         "Answer 48 items in about 10 minutes without registering or giving an email. You can see all twelve scores and the highest-ranking archetypes for free. For role combinations, risks of overuse and situational exercises, preview the public sample before deciding on a one-time purchase of the full report. No subscription is required. Neither version includes a clinical diagnosis.",
     },
@@ -1121,7 +1121,7 @@ export const jung = {
         "Each of the twelve archetypes can independently reach 100, so the sum can exceed 100. The scale midpoint is 50. Choosing the middle option on all four items or choosing 2, 3, 3 and 4 gives the same total of 12, which converts to 50. The score alone can’t tell you how you compare with other people. Review each answer to see when you identify most strongly with the role.",
     },
     {
-      question: "What if two roles tie for first or all twelve scores are close?",
+      question: "What archetype am I if two roles tie for first or all twelve scores are close?",
       answer:
         "Compare the highest and lowest first. If the gap is at most 6.25, the report names no primary archetype. Think of a time you recently took the initiative. With a wider spread and two tied leaders, keep both interpretations. For a Sage–Explorer tie, recall having a reliable answer but still wanting to try for yourself.",
     },

@@ -17,9 +17,9 @@ export const landing = {
     },
     "eyebrow": null,
     "title": "Free Holland Code Career Test",
-    "subtitle": "Find your three-letter RIASEC code",
+    "subtitle": "Find your three-letter code with the RIASEC test",
     "subtitlePlacement": "inside",
-    "intro": "Choosing a major or considering a career change? Rate how much you’d enjoy 60 work activities. Get your six interest scores, your Holland Code and a free guide to what they mean.",
+    "intro": "Choosing a major or considering a career change? This free RIASEC test asks how much you’d enjoy 60 work activities. See your six interest scores, three-letter Holland Code and basic interpretation.",
     "secondaryCta": {
       "label": "View sample report",
       "href": "/en/reports/samples/holland"
@@ -135,11 +135,11 @@ export const landing = {
       "answer": "Yes. After 60 questions, you can see all six RIASEC interest scores, your three-letter Holland Code and a basic interpretation for free. Try an activity from each of your two strongest interests before deciding whether to buy the optional in-depth report. The IAR sample shows how to read the results."
     },
     {
-      "question": "How long does it take? Do I need a résumé?",
+      "question": "How long does the career interest survey take? Do I need a résumé?",
       "answer": "Allow about eight minutes. You don’t need an account, a résumé or a particular career in mind. Rate each activity by how much you’d enjoy it. For a repair task, imagine spending time tracking down a fault, even if you’ve never learned how to fix it."
     },
     {
-      "question": "How do I rate a task I’ve never done?",
+      "question": "How do I rate an activity I’ve never tried on the RIASEC test?",
       "answer": "Think of something similar you’ve tried at school or at home. If you’ve never led a training session, recall showing a classmate how to use an app. Would you enjoy teaching someone else? If you still can’t tell, choose the middle option. Lack of experience alone says little about your interest."
     },
     {
@@ -272,7 +272,7 @@ export const chapterText = {
       "seeHowTheFermatmind60Item": "See how the FermatMind 60-item test is scored"
     },
     "HollandHistory": {
-      "aHollandCodeTestAsksWhich": "A Holland Code test asks which kinds of work you enjoy. RIASEC stands for Realistic, Investigative, Artistic, Social, Enterprising and Conventional. FermatMind’s 60 questions ask you to rate individual activities and turn your answers into six scores.",
+      "aHollandCodeTestAsksWhich": "A Holland career test is a career interest inventory. Rate how much you would enjoy each activity, even if you’ve never tried it. Your 60 answers give you six scores for Realistic, Investigative, Artistic, Social, Enterprising and Conventional interests.",
       "whyDidHollandStudyPeopleAnd": "Why did Holland study people and work environments together?",
       "hollandUsedTheSameCategoriesTo": "Holland used the same categories to describe what a person enjoys and what a job commonly involves. Repairing equipment is typically a Realistic task. Investigating what caused a breakdown can also draw on Investigative interests. Two jobs with the same title can differ in how much troubleshooting, inspecting and recordkeeping they involve.",
       "theFrameworkLedToTwoKinds": "The framework led to two kinds of tools. The ",

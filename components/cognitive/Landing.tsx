@@ -35,14 +35,20 @@ const name = (l: DisplayLocale) =>
   pick(l)("Jungian Cognitive Functions Test", "荣格八维测试", "榮格八維測驗");
 const description = (l: DisplayLocale) =>
   pick(l)(
-    "Explore Ni, Ne, Ti, Te, Fi, Fe, Si and Se in 64 questions. See all eight scores and your leading patterns free. No sign-up required.",
-    "64 道日常情境题，免注册查看八项认知功能分数、排序与基础解读。完整报告和 PDF 可选购。",
-    "用 64 道生活情境題看看你怎麼接收資訊、做決定。免註冊就能看八項分數、排序與基本解讀，另可選購完整報告和 PDF。",
+    "Take a 64-question Jungian functions test. Explore Ni, Ne, Si, Se, Ti, Te, Fi and Fe. See all eight cognitive function scores and your ranking free.",
+    "用 64 道情境题做一次荣格认知功能测试，看看你习惯先找事实、联想可能性，还是先想判断标准。免注册，免费查看八项分数、排序和基础解读，完整报告与 PDF 可另购。",
+    "這份榮格八維測驗用 64 道情境題，帶你看自己怎麼接收資訊、做決定。免註冊，免費查看八項認知功能分數、排序與圖表，完整報告與 PDF 可另購。",
   );
 export function cognitiveMetadata(l: DisplayLocale) {
   const url = canonicalUrl(path(l));
   return {
-    title: { absolute: name(l) + " | FermatMind" },
+    title: {
+      absolute: pick(l)(
+        "Free Jung Cognitive Functions Test (64 Questions) | FermatMind",
+        "免费荣格八维测试（64 题）｜八项认知功能排序 | 费马测试",
+        "免費榮格八維測驗（64 題）｜認知功能測驗 | 費馬測試",
+      ),
+    },
     description: description(l),
     robots: { index: true, follow: true },
     alternates: {
@@ -225,7 +231,7 @@ export const CognitiveLanding = defineFlagshipLanding<{
             ? <CognitiveDecisionEn score={sample.profile.scores.Ni} model={chapters[3].cards[2].text}/>
             : <CognitiveDecisionTw score={sample.profile.scores.Ni} model={chapters[3].cards[2].text}/>,
         },
-        balance:isEnglish ? {question:"The theory behind function order",title:"How do function pairs and the 16 types fit together?",lead:"Start with your eight self-reported frequency scores. A function pair compares two ways of thinking. Each of the three balances compares two averages. The 16 function stacks come from type dynamics and give you theoretical sequences to check against your experience.",body:body.balance} : {question:"功能順序的理論依據",title:"功能軸和 16 型的功能順序怎麼看？",lead:"讀榮格八維報告時，先看八項自評頻率，再比較功能軸兩端的做法。三組平衡用平均分數呈現兩邊的差距。16 型的參考順序則來自類型動力學，讓你用實際經驗核對自己做決定的過程。",body:body.balance},
+        balance:isEnglish ? {question:"The theory behind function order",title:"How do function pairs and the 16 types fit together?",lead:"A Jung typology test may describe a type through a function stack, a proposed order of functions. Your eight scores rank the habits you report. A pair compares two functions, while each of the three balances compares two averages. See how your results fit the proposed order.",body:body.balance} : {question:"功能順序的理論依據",title:"功能軸和 16 型的功能順序怎麼看？",lead:"讀榮格八維報告時，先看八項自評頻率，再比較功能軸兩端的做法。三組平衡用平均分數呈現兩邊的差距。16 型的參考順序則來自類型動力學，讓你用實際經驗核對自己做決定的過程。",body:body.balance},
         limits:isEnglish?{question:"Eight ways to approach a handoff",title:"How can I use my cognitive function scores at work and in relationships?",lead:"Pick a situation in your report that comes up often. Change one action and check the outcome together. At a handoff, ask a colleague to explain the next step in their own words. You’ll hear what’s clear and where they still have doubts.",body:body.limits}:{question:"從八項分數看一次工作交接",title:"怎麼把榮格八維測驗結果用在工作和溝通上？",lead:"從報告挑一個常遇到的情境，先改一個動作，讓雙方都能檢查效果。例如工作交接時，請接手的同事複述下一步，就能聽出哪些事已經說清楚，哪些地方還拿不準。",body:body.limits},
         "reading-fermat":!isEnglish?{
           title:"為什麼選擇費馬榮格八維測驗？",question:"從八項分數回看一次決定",tone:"warm",

@@ -57,7 +57,7 @@ export function CareerDefinition({children}: {children: ReactNode}) {
 }
 
 const traditional = {
-  lead:"職涯測驗把「我適合什麼工作」拆成幾個可以逐一確認的問題。費馬用 94 題了解你喜歡哪些任務、習慣怎麼做事、在意哪些工作條件，以及目前有哪些選擇。拿這四項資訊對照職缺說明，就能找出面試時還要問清楚的事。",
+  lead:"選職涯性向測驗前，先分清楚你想知道「喜不喜歡」還是「做不做得到」。這 94 題整理你喜歡的活動、做事方式、在意的工作條件和目前的選擇。第一批職務依六類興趣列出，實際能力要用作品或試做確認。",
   origin:[
     "為什麼只看職業興趣還不夠？",
     "同樣是專案專員，有人整天在追進度，有人能專心做分析。想像你正要查出報表裡的數字為什麼對不上，電話又響了。讓你累的是查資料，還是思緒一直被打斷？如果下班後你還惦記著那筆數字，也許可以先找一個能專心分析的團隊，再決定要不要轉行。",
@@ -92,7 +92,7 @@ const traditional = {
 };
 
 const english = {
-  lead:"A career planning assessment turns “What job would suit me?” into questions you can check against real job postings. FermatMind’s 94 questions cover the tasks you enjoy, how you prefer to work, the conditions you value and the options open to you right now. Compare those answers with the job description to decide what to ask at an interview.",
+  lead:"A career personality test can help you describe how you like to work. Here, your six interest scores shape your first shortlist. Then consider your work values. If a predictable schedule matters to you, ask how often each role requires a last-minute change.",
   origin:[
     "Why don’t career interests tell the whole story?",
     "You’re about to work out why the numbers in a report don’t add up when the phone rings again. Is it the analysis that wears you out, or having to keep starting over? If you’re still intrigued by the numbers after work, it may be worth trying a team that protects time for analysis before changing careers.",

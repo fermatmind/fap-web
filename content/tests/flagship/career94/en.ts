@@ -58,15 +58,15 @@ export const career94EnFlagship = {
   brand: "FermatMind Career Test",
   publisher: { name: "FermatMind", description: "Structured assessments for self-understanding and career exploration." },
   breadcrumb: { home: { label: "Home", href: "/en" }, tests: { label: "All tests", href: "/en/tests" } },
-  title: "Free Career Test: Career Planning & Work Style (94 Questions) | FermatMind",
-  description: "What career is right for you? Take this free 94-question career quiz in 12–15 minutes. Explore jobs that match your interests and compare work styles and schedules.",
+  title: "Free Career Test: 94 Questions on Interests & Work Style | FermatMind",
+  description: "What career is right for you? Take a free career quiz in 12–15 minutes. Explore 94 questions about interests and work style, then compare your career shortlist.",
   hero: {
     breadcrumb: { home: { label: "Home", href: "/en" }, tests: { label: "All tests", href: "/en/tests" }, label: "FermatMind Career Test" },
     eyebrow: null,
     title: "Free Career Test",
     subtitle: "What career is right for me?",
     subtitlePlacement: "inside",
-    intro: "Would you rather spend an afternoon tracking down a data error or handle urgent requests as they come in? Answer 94 questions to get a free interest report and a shortlist of careers. Then compare the pace and hours of each job.",
+    intro: "What career is right for you if you enjoy finding data errors but dislike being on call? This free career quiz uses 94 questions to help you explore your options. Get an interest report and a shortlist of careers, then compare hours and pace.",
     secondaryCta: { label: "View the sample report", href: "/en/reports/samples/career94", purpose: "careerSample" },
     trustBadges: ["Free interest report", "12–15 minutes", "No sign-up"],
   },
@@ -578,7 +578,7 @@ export const career94EnFlagship = {
       id: "career-scenario-title",
       title: "How can a career test help you choose a major, find a first job or switch careers?",
       label: "Do career interests change over time?",
-      lead: "You might still enjoy analyzing data years into a job but find it harder to be on call. Separate the tasks you’d choose to do again from the conditions you can accept today. That can help you decide whether to look for a new team or explore a different field.",
+      lead: "A college major quiz can help you ask a more specific question than “What major should I choose?” Try one assignment from each course and see which you would do again. Taking a career change quiz? You may still like analyzing data but want a job without on-call shifts.",
       blocks: [
         {
           type: "trend",
@@ -838,7 +838,7 @@ export const career94EnFlagship = {
     {
       variant: "steps",
       id: "career-start",
-      title: "How do I take the free career test?",
+      title: "How do I take the free career assessment?",
       label: "How to take it",
       lead: "Set aside 12–15 minutes for 94 questions about your interests, work style, working conditions and current situation. You can start without an account.",
       blocks: [
@@ -1061,7 +1061,7 @@ export const career94EnFlagship = {
   ],
   faq: [
     {
-      question: "Is the career test free, including results?",
+      question: "Is the full interest report included in this free career assessment?",
       answer: "Yes. You can answer all 94 questions without an account and get the full interest report for free, including six interest scores and initial career suggestions. You can make a one-time purchase to explore work style, job conditions and a seven-day plan. Check the results page for the price and currency before you decide.",
     },
     {
@@ -1069,11 +1069,11 @@ export const career94EnFlagship = {
       answer: "Pick two roles from the report. Find a current posting for each and identify the tasks that take up most of the week. If you like tracking down delivery delays, try comparing two shift schedules, then map a parcel’s route through a warehouse. Which would you do again? A different team in the same field might give you more of that work.",
     },
     {
-      question: "Is this a career aptitude test?",
+      question: "Is this a career aptitude test or a skills assessment?",
       answer: "This test asks what you enjoy and how you prefer to work. You might love analyzing data, but can you clean up a spreadsheet on your own? Compare work samples, coursework and internship feedback with the job requirements. Check any licensing rules separately.",
     },
     {
-      question: "Can teens use this career test to choose a course or major?",
+      question: "Can a career quiz for teens help me choose a course or college major?",
       answer: "Yes, to explore options. If you’re considering design, compare a required course assignment with making a poster for a school club. Talk to a teacher or family member about which parts you’d willingly revise. Check entry requirements, training time and admissions criteria with the school.",
     },
     {

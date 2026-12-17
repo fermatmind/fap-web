@@ -353,15 +353,15 @@ export const guide = {
       answer: "Allow about 13 minutes for 64 questions. Choose one of five frequency options based on the last three months. You might routinely check who’s doing what at meetings but rarely do that on trips with friends. Use the setting in the question and recall several similar occasions before answering.",
     },
     {
-      question: "Should I take the Jungian functions test or the 12 archetypes test to understand my role on a team?",
+      question: "Which Jung test should I take to explore my role on a team?",
       answer: "The eight functions describe how you gather information and make decisions. The archetypes explore what draws you to a role. When you volunteer to research a problem, the functions test asks how you look for clues. The archetypes test explores what you hope to get out of doing the research.",
     },
     {
-      question: "Is this an official Myers-Briggs test? Why might my type differ?",
+      question: "Is this an official MBTI cognitive functions test? Why might my results differ?",
       answer: "No. FermatMind wrote these questions independently. MBTI® combines four pairs of preferences. Here, you rate how often you use eight approaches. The report compares those scores with 16 reference patterns. When results differ, consider which descriptions fit your recent decisions before settling on a label.",
     },
     {
-      question: "What if two functions share the top score?",
+      question: "If two functions tie for first, how do I identify my dominant function?",
       answer: "Keep both in view. The last time a deadline changed, did you first anticipate what else might slip or check who could take over? Look for another time when you reversed that order. Even a 3.125-point gap amounts to moving one answer by one step.",
     },
     {

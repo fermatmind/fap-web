@@ -126,7 +126,9 @@ export const EqFlagshipLanding = defineFlagshipLanding<{ primaryCta: FlagshipPri
             ch.id,
             <div key={ch.id}>
               {((locale !== "zh" && ch.id!=="eq-application") || ch.id === "how-it-works" || ch.id === "eq-basics" || ch.id === "trio-exploration") && ch.aliases?.map((id) => (
-                <span key={id} id={id} className={shared.anchor} />
+                ch.id === "eq-standardization" && id === "eq-quality" ? null : (
+                  <span key={id} id={id} className={shared.anchor} />
+                )
               ))}
               {ch.id === "how-it-works" && ch.blocks[0]?.type === "reportLayers" ? (
                 <Value copy={locale==="zh" ? opening.eq : valueEntry}>

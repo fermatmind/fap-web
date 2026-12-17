@@ -319,7 +319,7 @@ describe.each(["en", "zh-TW"] as const)("Enneagram localization %s", (locale) =>
       ),
     );
     expect(doc.querySelector("h1")?.textContent).toBe(
-      locale === "en" ? "Free Enneagram Test —Discover Your Complete 9-Type Motivation Profile." : "免費九型人格測驗 —看見你的完整九型動機輪廓。",
+      locale === "en" ? "Free Enneagram Test —What drives your choices?" : "免費九型人格測驗 —看見你的完整九型動機輪廓。",
     );
     expect(isCookieBannerPath("/" + locale + "/tests/" + slug)).toBe(true);
     expect(isCookieBannerPath("/" + locale)).toBe(true);
