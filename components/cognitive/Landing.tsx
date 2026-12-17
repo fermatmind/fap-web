@@ -37,12 +37,12 @@ const description = (l: DisplayLocale) =>
   pick(l)(
     "Take a 64-question Jungian functions test. Explore Ni, Ne, Si, Se, Ti, Te, Fi and Fe. See all eight cognitive function scores and your ranking free.",
     "64 道日常情境题，免注册查看八项认知功能分数、排序与基础解读。完整报告和 PDF 可选购。",
-    "用 64 道生活情境題看看你怎麼接收資訊、做決定。免註冊就能看八項分數、排序與基本解讀，另可選購完整報告和 PDF。",
+    "這份榮格八維測驗用 64 道情境題，帶你看自己怎麼接收資訊、做決定。免註冊，免費查看八項認知功能分數、排序與圖表，完整報告與 PDF 可另購。",
   );
 export function cognitiveMetadata(l: DisplayLocale) {
   const url = canonicalUrl(path(l));
   return {
-    title: { absolute: l === "en" ? "Free Jung Cognitive Functions Test (64 Questions) | FermatMind" : name(l) + " | FermatMind" },
+    title: { absolute: l === "en" ? "Free Jung Cognitive Functions Test (64 Questions) | FermatMind" : l === "zh-TW" ? "免費榮格八維測驗（64 題）｜認知功能測驗 | 費馬測試" : name(l) + " | FermatMind" },
     description: description(l),
     robots: { index: true, follow: true },
     alternates: {
