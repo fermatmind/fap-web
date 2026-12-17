@@ -96,7 +96,7 @@ const traditional = {
 };
 
 const english = {
-  lead:"The eight Jungian cognitive functions describe ways of taking in information and making judgments. Each of four functions, sensing, intuition, thinking and feeling, can have an inward or outward focus. A two-letter code such as Si names one combination.",
+  lead:"A Jung personality test may describe a type or give separate scores. This Jungian functions test asks how often you use eight cognitive functions. Sensing, intuition, thinking and feeling can each focus inward or outward. That gives you pairs such as Si and Se.",
   origin:[
     "How do four functions become eight?",
     "Two colleagues want to move a deadline. One spotted a mistake in the time estimate. The other is worried about asking the team to work late all week. You can’t tell what mattered to each person from the decision alone. In Psychological Types, Jung distinguished sensing and intuition, which concern what we notice, from thinking and feeling, which concern how we judge it.",
