@@ -130,7 +130,7 @@ export const appliedProfiles: Record<"en" | "zh-TW", Record<"jung" | "disc" | "e
       h1: "Free EQ Test: 60 Questions",
       subheading: "See how you notice, handle, and talk about feelings",
       seoTitle: "Free Emotional Intelligence Test (EQ): 60 Questions",
-      seoDescription: "Take the 60-question self-assessment in about 10 minutes. Get free scores for self-awareness, emotion regulation, empathy and relationship management if your responses pass quality checks.",
+      seoDescription: "How do you handle difficult conversations? Take a 10-minute EQ test. Get four scores and basic feedback free if your answers pass the quality checks.",
       startLabel: "Start the free 60-question EQ test",
       entryNote: "No sign-up or email needed. Get scores in all four areas for free.",
       facts: [["Current assessment", "60 questions"], ["Estimated time", "10 minutes"], ["Free result", "Four EQ scores"]],

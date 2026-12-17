@@ -21,11 +21,11 @@ export const hero: FlagshipHeroCopy = {
   breadcrumb: { home: link("Home", "/en"), tests: link("Tests", "/en/tests"), label: "Breadcrumbs" },
   eyebrow: null,
   title: "Free EQ Test",
-  titleSuffix: { prefix: "", text: "60-item self-report" },
-  subtitle: "How do you react?",
+  titleSuffix: { prefix: "", text: "— How do you handle" },
+  subtitle: "emotions under pressure?",
   subtitlePlacement: "inside",
   intro:
-    "When you feel angry, can you still hear the other person’s concerns and talk things through? This 60-question emotional intelligence test takes about 10 minutes. If your answers pass the quality checks, you get four scores and basic feedback for free. The full report is an optional one-time purchase.",
+    "A colleague challenges your idea. Can you stay calm and hear their concern? This 60-question emotional intelligence test takes about 10 minutes. If your answers pass the quality checks, you get four scores and basic feedback free. The full report is an optional one-time purchase.",
   secondaryCta: link("View full sample", "/en/reports/samples/eq"),
   trustBadges: ["No sign-up", "About 10 minutes", "Free basic results"],
 };
@@ -71,7 +71,7 @@ export const chapters = [
     aliases: ["trio-results"],
     question: "Why can two EQ tests give different answers?",
     title: "What is an emotional intelligence test?",
-    lead: "An EQ test assesses emotional intelligence (EI), which involves recognizing and understanding emotions, using them to guide thinking and managing emotions in yourself or others. Tests collect different kinds of evidence. FermatMind’s EQ60 is a self-report questionnaire about how you see your usual reactions.",
+    lead: "An emotional quotient test can give you more than one score. EQ60 is a self-report measure. This emotional intelligence quiz asks how you usually respond in four areas. You might notice frustration and steady your voice, yet miss a colleague’s concern.",
     blocks: [
       {
         type: "timeline",
@@ -1159,12 +1159,12 @@ export const chapters = [
 
 export const faq: FlagshipFaq = [
   {
-    question: "What does an emotional intelligence test measure?",
+    question: "How does an EQ test differ from an empathy test?",
     answer:
-      "FermatMind EQ60 measures how you rate your everyday emotional responses across four dimensions: Self-awareness, Emotion regulation, Empathy and Relationship management. Recognizing that you feel hurt and explaining what you need are separate steps. Looking at each score helps you decide what to practice.",
+      "Empathy is one of the four skills you rate in EQ60. The others are self-awareness, emotion regulation and relationship management. You might notice that someone feels left out yet struggle to bring them into the conversation. An empathy test alone would tell you less about how you manage that interaction.",
   },
   {
-    question: "How long does the EQ test take, and are the results free?",
+    question: "Is the EQ test free? How long does it take, and which results can I see?",
     answer:
       "The 60 questions take about 10 minutes. Start without signing up. If responses pass quality checks, all four scores and basic interpretations are free. Otherwise, you get quality feedback only. Paying cannot reveal those scores. If your responses pass the checks, you can make a one-time purchase for the full report, which explains how scores fit together and offers practical suggestions. No subscription is required. The public example uses fixed simulated responses.",
   },
