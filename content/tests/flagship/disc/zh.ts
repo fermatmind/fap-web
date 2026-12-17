@@ -5,7 +5,7 @@ export const discZh: DiscFlagshipContent = {
   locale: "zh",
   brand: "DISC 行为风格",
   title: "免费 DISC 行为风格测试（60 题）｜四维分数与沟通建议",
-  description: "用 60 道行为频率题回顾最近三个月的协作经历。预计 5–8 分钟，免注册，免费查看 D、I、S、C 四项分数和接近方向的基础解读。深度报告可按次选购。",
+  description: "用 60 道题回顾近三个月的协作经历。约 5–8 分钟完成 DISC 行为风格测试，免注册，免费查看 D、I、S、C 四项分数和相近风格的基础解读，深度报告可单次购买。",
   hero: {
     breadcrumb: {
       home: {
@@ -85,7 +85,7 @@ export const discZh: DiscFlagshipContent = {
       variant: "structure",
       "label": "DISC 的起源与测量方式",
       "title": "什么是 DISC 行为风格测试？",
-      "lead": "DISC 行为风格测试是一份自评问卷。你回想最近三个月的合作经历，按频率回答自己做过哪些事。D、I、S、C 分别对应推进处理、表达带动、稳定支持和规范核对。一个人可以在四个方向上都很主动。",
+      "lead": "做 DISC 人格测试时，先想想上一次项目延期。你多常主动推进处理（D）、带动讨论（I）、支持同事（S），或核对要求（C）？按近三个月的实际频率作答。四项都可以高，分数不能用来决定是否录用。",
       "blocks": [
         {
           "type": "timeline",
@@ -843,7 +843,7 @@ export const discZh: DiscFlagshipContent = {
   faq: [
     {
       question: "DISC 性格测试免费吗？能看哪些结果？",
-      answer: "费马 DISC 测试关注过去三个月你在合作中常用的行为方式。可以免费作答，无需注册或填写邮箱。提交 60 题后，你能看到 D、I、S、C 四项分数、行为风格组合和基础解读。想进一步了解具体合作场景和沟通练习，可以按次选购深度报告。",
+      answer: "这份 DISC 职场测试只描述过去三个月的协作习惯，不能用来筛选求职者。可以免费作答，无需注册或填写邮箱。提交 60 题后，你能看到 D、I、S、C 四项分数、行为风格组合和基础解读。想进一步了解具体合作场景和沟通练习，可以按次选购深度报告。",
     },
     {
       question: "DISC 测试要多久？中途能继续吗？",
@@ -866,8 +866,8 @@ export const discZh: DiscFlagshipContent = {
       answer: "不建议用 DISC 分数设定录用门槛。比如，D 分数高说明一个人自评较常推动决定，无法据此判断他能否带好团队。要了解带队能力，可以请候选人讲一次项目延期时怎样分工，再结合工作样本和实际结果评估。",
     },
     {
-      question: "费马 DISC 和 Everything DiSC® 是同一套题吗？",
-      answer: "费马 DISC 和 Everything DiSC® 是两款不同的产品。费马采用自主设计的 60 道行为频率题，有自己的计分规则和报告。即使两份报告都出现 D、I、S、C，也不能直接换算分数。若培训指定了版本，请先向组织方确认。",
+      question: "费马 DISC、Everything DiSC® 和动物性格测试可以对照吗？",
+      answer: "可以比较它们问了什么，但不能直接换算分数。费马 DISC 使用自编的 60 道行为频率题，和 Everything DiSC® 的题本与计分方式不同。也不能用老虎或孔雀等动物标签推断四项分数。参加培训前，请核对指定版本。",
     },
     {
       question: "换了岗位，多久后再做 DISC 测试合适？",
