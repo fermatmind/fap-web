@@ -193,7 +193,7 @@ const ZH_TRIO_DETAIL_COPY: Partial<Record<string, {h1: string; seoTitle: string;
   [SCALE_CANONICAL_SLUG_MAP.EQ_60]: {
     h1: "免费情商测试（EQ）60 题四维自评",
     seoTitle: "免费情商测试（EQ）｜60 题四维自评",
-    seoDescription: "约 10 分钟完成 60 题情商自评，免费查看自我觉察、情绪调节、共情理解和关系管理分数。",
+    seoDescription: "约 10 分钟完成 60 题情商自测。作答可信时，可免费查看自我觉察、情绪调节、共情理解和关系管理四项分数及基础解读。",
   },
   [SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN]: iqLandingDetailCopy.zh,
   [SCALE_CANONICAL_SLUG_MAP.ENNEAGRAM]: {
