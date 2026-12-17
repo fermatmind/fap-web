@@ -22,7 +22,7 @@ const jungSearch = {
   "zh-TW": {
     h1: "榮格十二原型免費測驗（48 題）",
     seoTitle: "榮格十二原型免費測驗（48 題）｜查看十二原型分布",
-    seoDescription: "約 10 分鐘完成 48 題自評，免費查看十二項原型分數。可依需要購買角色與動機的完整解讀。",
+    seoDescription: "榮格 12 原型測驗共 48 題，約 10 分鐘完成。免費看十二項分數，比較自己常扮演的角色。完整報告提供角色與動機解讀，可單次購買。",
   },
   en: {
     h1: "Free Jungian 12 Archetypes Test (48 Questions)",
