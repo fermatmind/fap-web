@@ -751,7 +751,7 @@ export const copy = {
     "freeBigFiveTest": "免費五大人格測驗 —",
     "discoverYourComplete": "從日常習慣看見",
     "oceanTraitProfile": "你的五項人格特質。",
-    "theBigFivePersonalityTest": "五大人格（OCEAN）以 0–100 的連續量尺，描繪你平常如何探索新事物、執行計畫、與人互動、合作及因應壓力。答完 90 題，免註冊就能免費查看五項特質分數與基本說明，也可單次購買完整報告，深入了解 30 個面向。",
+    "theBigFivePersonalityTest": "這份五大人格測驗（也稱大五人格測驗）用 0–100 分呈現 OCEAN 五項特質。你可以看看自己平常怎麼嘗試新事物、執行計畫、與人互動、合作及因應壓力。免註冊完成 90 題，免費看五項分數與基本說明。完整報告可單次購買，進一步看 30 個面向。",
     "viewSampleReport": "查看範例報告",
     "itemsReverseKeyed": "90 題含 41 道反向題",
     "aboutMinutes": "約 11 分鐘",

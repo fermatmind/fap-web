@@ -186,7 +186,7 @@ export const traitProfiles: Record<"en" | "zh-TW", Record<"big5" | "iq" | "ennea
       name: "五大人格",
       h1: "免費五大人格測驗（90 題）",
       subheading: "從五項特質認識自己的日常習慣",
-      seoTitle: "免費五大人格測驗（90 題）｜OCEAN 五項特質",
+      seoTitle: "免費大五人格測驗（90 題）｜OCEAN 五項特質",
       seoDescription: "約 11 分鐘完成 90 題，免費查看開放性、盡責性、外向性、親和性與神經質五項分數。",
       startLabel: "免費開始 90 題五大人格測驗",
       entryNote: "免註冊、免填電子郵件。完成作答後免費查看 OCEAN 五項特質分數。",
