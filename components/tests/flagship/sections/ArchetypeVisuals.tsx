@@ -1,5 +1,11 @@
-import { ArrowUpRight, Check } from "lucide-react";
-import iq from "../../trio/iq-an-landing.module.css";
+import {ReportGuide,SampleLink} from "../../master/ReportGuide";
+import r from "../../master/reading.module.css";
+import {Science} from "../../master/Science";
+import {RoleEvidence} from "../../master/RoleEvidence";
+import layout from "../../master/opening.module.css";
+import concept from "../../master/concept.module.css";
+import { ConceptPair } from "../../master/ConceptFigures";
+import { Check } from "lucide-react";
 import Link from "next/link";
 import type { ArchetypeExample, ArchetypePlot } from "@/content/tests/flagship/schema";
 import { archetypeContent } from "@/content/tests/flagship/jung-test";
@@ -12,8 +18,23 @@ import css from "./profile-visuals.module.css";
 
 const pmaiManual =
   "https://assets.website-files.com/5fc7fbb375805cc285353295/65d8ffa286160b97014347f7_PMAI_Manual_2021-1.pdf#page=22";
+const traditionalOrigins = {
+  situation:"先保留客戶的意見，只改一個條件。假如同事有足夠的時間自己修改，你還會主動接手嗎？如果你仍想找出雙方從哪裡開始理解不同，可以先看智者。如果知道同事不再需要幫忙，你就放心了，可以先看照顧者。",
+  label:"同一份退回的提案，兩個不同的問題", caption:"情境範例 · 我們看得到一個人逐條核對意見。光憑這個動作，還看不出他最在意什麼。",
+  functions:["榮格八維 · 認知功能","我怎麼理解客戶的回饋？","回想收到信的第一分鐘，你先注意到什麼？","讀到「方向不太對」","感覺","逐句比對原始需求和批註","直覺","從幾則批註推想目標有什麼變化","再看你怎麼判斷 · 思考與情感"],
+  roles:["十二原型 · 角色動機","我為什麼主動接手？","交件後，哪件事解決了才讓你鬆一口氣？","接手修改提案","智者","終於弄懂誤會從哪裡開始","照顧者","同事終於能準時下班","兩種動機可能同時出現"],
+};
+
+const englishOrigins = {
+  situation:"Now keep the feedback the same and change one thing. Your colleague has plenty of time to revise the proposal. Would you still step in? If you still want to trace the misunderstanding, explore the Sage. If you’re relieved your colleague has the support they need and happy to step back, consider the Caregiver.",
+  label:"Two questions about a returned proposal", caption:"Illustration · You can see someone checking the feedback. That alone won’t tell you what matters most to them.",
+  functions:["Eight cognitive functions","How do I interpret feedback?","What caught your attention in the first minute after you opened the email?","“This isn’t quite the direction we had in mind.”","Sensing","Check each comment against the original brief.","Intuition","Look for a shift in the client’s goals across several comments.","Next, consider how you judge the options using thinking and feeling."],
+  roles:["Twelve archetypes","Why did I volunteer?","When you sent back the proposal, what gave you the greatest sense of relief?","Taking over the revisions","Sage","I finally understood where the misunderstanding began.","Caregiver","My colleague could go home on time.","Both motives can play a part."],
+};
+
 export function archetypeVisuals(locale: DisplayLocale) {
   const t = wording(locale);
+  const origin = locale==="zh-TW" ? traditionalOrigins : locale==="en" ? englishOrigins : undefined;
   const { applications, families, guide, jung, sample, names, sources, retest } = archetypeContent[locale];
   const changes: Record<string, readonly [number, number, string]> = retest;
   const workshop = [
@@ -219,33 +240,13 @@ export function archetypeVisuals(locale: DisplayLocale) {
             "Center 0, dashed line 50, outer ring 100. Adjacent positions reflect display order only.",
           )}
         </p>
-        <p>
-          <b>{t("免注册免费查看", "免註冊即可免費查看", "Free without signup")}</b>　
-          {t(
-            "十二项独立分数、整体轮廓与领先排序。",
-            "十二項分數分開計算，可查看整體分布及排名較前的原型。",
-            " See all twelve scores, your overall profile and which roles rank highest. Each score is calculated separately.",
-          )}
-        </p>
-        <p>
-          <b>{t("可选完整报告", "可選完整報告", "Optional full report")}</b>　
-          {t(
-            "按次购买，无需订阅。对照领先角色、过度使用的代价和场景练习。",
-            "完整報告按次購買，無須訂閱。比較分數較高的角色，了解長處用過頭的代價，再試試情境練習。",
-            " Pay per report. No subscription required. Compare your leading roles, see what overusing a strength can cost you and try the exercises.",
-          )}
-        </p>
-        <p>
-          {t(
-            "费马独立编写 48 题，非官方 PMAI。",
-            "費馬自行編製 48 題，非官方 PMAI。",
-            "FermatMind wrote these 48 items independently. This is separate from the official PMAI.",
-          )}
-        </p>
+        <p><b>{t("这份样张中得分最高的三项", "範例中得分最高的三項", "Highest scores in this sample")}</b>{locale==="en" ? " " : "　"}{scores.map((score, index) => ({score, name: names[index]}))
+          .sort((a, b) => b.score - a.score).slice(0, 3)
+          .map(({name, score}) => name + " " + score + (locale==="en" ? "" : " 分")).join(locale==="en" ? ", " : "、")}{locale==="en" ? "." : "。"}</p>
       </figure>
     );
   }
-  function ArchetypeVisual({ view }: ArchetypePlot) {
+  function ArchetypeVisual({ view,readings }: ArchetypePlot & {readings?:React.ReactNode}) {
     switch (view) {
       case "rolePreview":
         return (
@@ -321,7 +322,7 @@ export function archetypeVisuals(locale: DisplayLocale) {
         );
       case "origins":
         return (
-          <div className={holland.zhHistory + " " + css.jungHistory}>
+          <div data-role-definition={locale} className={layout.history + " " + css.jungHistory}>
             <h3>
               {t(
                 "从荣格的原型理论到皮尔逊的十二个角色",
@@ -332,7 +333,7 @@ export function archetypeVisuals(locale: DisplayLocale) {
             <p>
               {t(
                 "故事里的英雄可能是远行的少年，也可能是留下来保护村庄的人。人物的身份和经历各不相同，面对危险、接受考验的情节却反复出现。荣格在",
-                "故事裡的英雄可能是遠行的少年，也可能是留下來保護村莊的人。人物的身份和經歷各不相同，面對危險、接受考驗的情節卻反覆出現。榮格在",
+                "故事裡的英雄可能是遠行的少年，也可能是留下來保護村莊的人。人物的身分和經歷各不相同，面對危險、接受考驗的情節卻反覆出現。榮格在",
                 "A hero might be a young traveler or someone who stays to protect a village. Identities and experiences vary, yet danger and trials recur. In ",
               )}
               <a href={sources[0].href}>
@@ -352,7 +353,7 @@ export function archetypeVisuals(locale: DisplayLocale) {
               {t(
                 "今天常说的「十二」来自后来的整理。卡罗尔·皮尔逊在 1986 年用六个原型描述个人成长，1991 年在",
                 "今天常說的「十二」來自後來的整理。卡羅爾·皮爾森在 1986 年用六個原型描述個人成長，1991 年在",
-                "The familiar twelve came later. Carol Pearson described personal growth through six archetypes in 1986. In 1991, in ",
+                "The familiar twelve came later. Carol Pearson described personal growth through six archetypes in 1986. In ",
               )}
               <a href={sources[1].href}>
                 {t("《唤醒内在的英雄》", "《喚醒內在的英雄》", "Awakening the Heroes Within")}
@@ -360,7 +361,7 @@ export function archetypeVisuals(locale: DisplayLocale) {
               {t(
                 "中扩展到十二个。2001 年，她和玛格丽特·马克又用这套思路分析品牌如何讲故事。用来理解自己时，值得问的是，哪些角色常在你的生活里出现？",
                 "中擴展到十二個。2001 年，她和瑪格麗特·馬克又用這套思路分析品牌如何講故事。用來理解自己時，值得問的是，哪些角色常在你的生活裡出現？",
-                ", she expanded the framework to twelve. In 2001 she and Margaret Mark applied it to brand storytelling. For self-reflection, ask which roles recur in your own life.",
+                ", published in 1991, she expanded the framework to twelve. In 2001 she and Margaret Mark applied it to brand storytelling. For self-reflection, ask which roles recur in your own life.",
               )}
             </p>
             <figure>
@@ -430,78 +431,47 @@ export function archetypeVisuals(locale: DisplayLocale) {
             <p>
               {t(
                 "客户退回了方案，你主动接手，把对方的意见逐条核对了一遍。要理解你怎样判断问题出在哪儿，可以从荣格在 1921 年的",
-                "客戶退回了方案，你主動接手，把對方的意見逐條查核了一遍。要理解你怎樣判斷問題出在哪裡，可以從榮格在 1921 年的",
+                "客戶退回提案，你主動接手，逐條核對對方的意見。要了解你怎麼判斷問題出在哪裡，可以從榮格在 1921 年的",
                 "A client returns a proposal. You volunteer to check each comment. To explore how you identify the problem, start with Jung’s 1921 book ",
               )}
               <a href="https://www.yorku.ca/pclassic/Jung/types.htm">
-                {t("《心理类型》", "《心理型別》", "Psychological Types")}
+                {t("《心理类型》", "《心理類型》", "Psychological Types")}
               </a>
               {t(
-                "中讨论的四种心理功能和内倾、外倾两种态度入手。换个问题，如果同事已经能处理好，你还想接手吗？这就问到了角色背后的动机。",
-                "中討論的四種心理功能和內傾、外傾兩種態度入手。換個問題，如果同事已經能處理好，你還想接手嗎？這就問到了角色背後的動機。",
-                ", which describes four functions and two attitudes, introversion and extraversion. Would you still step in if a colleague had it covered? That question gets at the motive behind a role.",
+                "中讨论的四种心理功能和内倾、外倾两种态度入手。你先找出客户改动过的字句，还是先猜测他对整份方案的期待变了？",
+                "談到的四種心理功能和內傾、外傾兩種態度看起。每種功能各有兩個取向，合起來就是八維。你會先找出客戶改了哪些字句，還是先猜想對方對整份提案的期待變了？",
+                ", which describes four functions. Each can have an introverted or extraverted orientation, giving eight combinations. Do you first notice the exact words the client changed, or do you sense a shift in the project’s goals?",
               )}
             </p>
-            <figure className={css.roleDiagram}>
-              <div className={css.rolePair}>
-                <article>
-                  <small>{t("荣格八维 · 认知功能", "榮格八維 · 認知功能", "Eight cognitive functions")}</small>
-                  <h4>{t("我怎样理解反馈？", "我怎樣理解回饋？", "How do I interpret feedback?")}</h4>
-                  <div>
-                    <b>{t("感知", "感知", "Perceiving")}</b>
-                    {t("感觉、直觉", "感覺、直覺", "Sensing, intuition")}
-                  </div>
-                  <div>
-                    <b>{t("判断", "判斷", "Judging")}</b>
-                    {t("思维、情感", "思考、情感", "Thinking, feeling")}
-                  </div>
-                  <p>
-                    {t(
-                      "每种功能都有内倾和外倾两种取向，合起来就是常说的「八维」。",
-                      "感覺、直覺、思考與情感各有內傾和外傾兩種取向，合起來就是常說的「榮格八維」。",
-                      "Each of the four functions can have an introverted or extraverted orientation. That gives eight combinations.",
-                    )}
-                  </p>
+              <p>{origin?.situation ?? "现在把客户的意见保持不变，只换一个条件。假如同事有充足时间自己修改，你还会主动接手吗？如果你仍想查出双方从哪里开始理解不同，可以先看智者。如果同事不再需要帮忙，你也就放心离开了，可以先看照顾者。"}</p>
+              <ConceptPair label={origin?.label ?? "同一次退稿，两个不同的问题"} caption={origin?.caption ?? "教学示例 · 核对反馈是看得见的行为。只看这一步，还分不清当事人最在意什么。"}>
+                <article><small>{origin?.functions[0] ?? "荣格八维 · 认知功能"}</small><h4>{origin?.functions[1] ?? "我怎样理解反馈？"}</h4>
+                  <p>{origin?.functions[2] ?? "回想收到邮件后的第一分钟，自己先注意到什么？"}</p>
+                  <dl className={concept.branches}>
+                    <dt>{origin?.functions[3] ?? "读到“方向不太对”"}</dt>
+                    <dd><b>{origin?.functions[4] ?? "感觉"}</b>{origin?.functions[5] ?? "逐句对照原始需求和批注"}</dd>
+                    <dd><b>{origin?.functions[6] ?? "直觉"}</b>{origin?.functions[7] ?? "从几条批注推想目标的变化"}</dd>
+                  </dl>
+                  <footer>{origin?.functions[8] ?? "再看怎样判断 · 思维与情感"}</footer>
                 </article>
-                <span aria-hidden="true">↔</span>
-                <article>
-                  <small>
-                    {t("十二原型 · 角色动机", "十二原型 · 角色動機", "Twelve archetypes · Motives")}
-                  </small>
-                  <h4>{t("我为什么主动接手？", "我為什麼主動接手？", "Why volunteer to take over?")}</h4>
-                  <div>
-                    <b>{t("智者", "智者", "Sage")}</b>
-                    {t("想弄清误解出在哪儿", "想弄清誤解出在哪裡", "Find the misunderstanding")}
-                  </div>
-                  <div>
-                    <b>{t("照顾者", "照顧者", "Caregiver")}</b>
-                    {t("想替同事分担压力", "想替同事分擔壓力", "Ease a colleague’s burden")}
-                  </div>
-                  <p>
-                    {t(
-                      "两种动机可以并存。回想过去几次，哪一种更常促使你接手？",
-                      "兩種動機可以並存。回想過去幾次，哪一種更常促使你接手？",
-                      "Both motives can coexist. Which has prompted you to take over more often lately?",
-                    )}
-                  </p>
+                <article><small>{origin?.roles[0] ?? "十二原型 · 角色动机"}</small><h4>{origin?.roles[1] ?? "我为什么主动接手？"}</h4>
+                  <p>{origin?.roles[2] ?? "回想交稿后，哪件事解决了才让自己松一口气？"}</p>
+                  <dl className={concept.branches}>
+                    <dt>{origin?.roles[3] ?? "接手修改方案"}</dt>
+                    <dd><b>{origin?.roles[4] ?? "智者"}</b>{origin?.roles[5] ?? "终于弄懂误解从哪里开始"}</dd>
+                    <dd><b>{origin?.roles[6] ?? "照顾者"}</b>{origin?.roles[7] ?? "同事终于能按时下班"}</dd>
+                  </dl>
+                  <footer>{origin?.roles[8] ?? "两种动机可以同时出现"}</footer>
                 </article>
-              </div>
-              <figcaption>
-                {t(
-                  "同样是核对反馈，八维关注你怎样处理信息，十二原型关注你为什么愿意做这件事。",
-                  "同樣是查核回饋，榮格八維關注你怎樣處理資訊，十二原型關注你為什麼願意做這件事。",
-                  "When you check feedback, the eight functions concern how you process information. The twelve roles concern why you volunteer.",
-                )}
-              </figcaption>
-            </figure>
-            <aside className={css.roleCaution}>
-              <strong>
+              </ConceptPair>
+            <aside className={layout.note}>
+              <h4>
                 {t(
                   "十二原型分数能换算成八维分数吗？",
                   "十二原型分數能換算成榮格八維分數嗎？",
                   "Can I convert archetype scores to cognitive function scores?",
                 )}
-              </strong>
+              </h4>
               <p>
                 {t(
                   "不能。费马 48 题只评估你对十二种角色描述的认同程度，",
@@ -531,17 +501,17 @@ export function archetypeVisuals(locale: DisplayLocale) {
             </h3>
             <p>
               {t(
-                "如果每次都由你接手，同事可能渐渐认定「有事找你就行」。你习惯向大家展示的那一面，荣格称为「人格面具」（Persona）。如果你连对自己都很难承认「我也想有人帮我」，这份需要或许值得从",
-                "如果每次都由你接手，同事可能漸漸認定「有事找你就行」。你習慣向大家展示的那一面，榮格稱為「人格面具」（Persona）。如果你連對自己都很難承認「我也想有人幫我」，這份需要或許值得從",
-                "If you always step in, colleagues may decide you’re the one to call. Jung called the side you show others the persona. If it’s hard even to admit to yourself that you want help too, consider that need through the lens of the ",
+                "如果每次都由你接手，同事可能渐渐认定「有事找你就行」。你为适应团队期待而展示的那一面，荣格称为「人格面具」（Persona）。如果你连对自己都很难承认「我也想有人帮我」，这份需要或许值得从",
+                "如果每次都由你接手，同事可能漸漸認定「有事找你就行」。你為了回應團隊期待而展現的那一面，榮格稱為「人格面具」（Persona）。如果你連對自己都很難承認「我也想有人幫我」，這份需要或許值得從",
+                "If you always step in, colleagues may decide you’re the one to call. Jung called the public face you adopt to meet social expectations the persona. If it’s hard even to admit to yourself that you want help too, consider that need through the lens of the ",
               )}
               <a href="https://www.thesap.org.uk/articles-on-jungian-psychology-2/about-analysis-and-therapy/the-shadow/">
                 {t("「阴影」（Shadow）", "「陰影」（Shadow）", "shadow")}
               </a>
               {t(
-                "的角度去理解。问卷无法直接测出这两者。读",
-                "的角度來理解。這份問卷無法判定你的人格面具或陰影。閱讀",
-                ". Your scores can’t identify your persona or shadow. As you read the ",
+                "的角度去理解。这两个概念用来讨论人怎样适应外界期待、又可能忽略自己哪些感受。读",
+                "的角度來理解。這兩個概念讓你思考自己如何適應外界的期待，又可能忽略了哪些感受。閱讀",
+                ". These concepts invite you to reflect on how you meet others’ expectations and which feelings you might overlook. As you read the ",
               )}
               <a href={guide}>{t("十二原型指南", "十二原型指南", "archetype guide")}</a>
               {t(
@@ -550,6 +520,9 @@ export function archetypeVisuals(locale: DisplayLocale) {
                 ", ask yourself whether you could comfortably let go the last time someone offered to help.",
               )}
             </p>
+            {locale === "en" && <p>FermatMind’s 48 items ask how closely you identify with each role. They can’t identify your persona or shadow. Take the Sage score of 87.5 in the <a href="#profiles">sample report</a>. Ask the respondent about a time they pressed for an explanation and another time they felt just as curious but stayed quiet. What changed about the deadline or who was responsible for the decision?</p>}
+            {locale === "zh-TW" && <p>費馬的 48 題只記錄你對角色描述的認同程度，無法直接測出人格面具或陰影。以<a href="#profiles">公開報告範例</a>中智者的 87.5 分為例，可以請填答者回想兩次經驗。哪一次主動追問了原因？哪一次明明很好奇，卻沒開口？比較當時的時間壓力和分工，會比直接認定自己就是智者更有收穫。</p>}
+            {locale === "zh" && <p>费马的 48 道题只记录你对角色描述的认同程度，无法直接测出人格面具或阴影。比如<a href="#profiles">公开样张</a>里智者得了 87.5 分，你可以请答题者讲一次主动追问原因的经历，再讲一次明明好奇却没有追问的经历。比较两次的时间压力和分工，往往比给人贴上一个固定称呼更有用。</p>}
           </div>
         );
       case "classificationMatrix":
@@ -587,112 +560,47 @@ export function archetypeVisuals(locale: DisplayLocale) {
             </p>
           </figure>
         );
-      case "caseComparison":
-        return (
-          <>
-            <p className={css.scoreReadingGuide}>
-              {t("可以打开", "可以開啟", "Open the ")}
-              <a href={sample}>{t("十二原型公开样张", "十二原型公開範例", "public sample")}</a>
-              {t("查看完整分布，或按", "查看完整分布，或按", " to see all scores, or use the ")}
-              <a href="#trio-method">{t("四题计分示例", "四題計分示例", "four-item example")}</a>
-              {t(
-                "核对分数。读自己的报告时，先看最高分和最低分相隔多远，再比较前两项。",
-                "查核分數。讀自己的報告時，先看最高分和最低分相隔多遠，再比較前兩項。",
-                " to check the math. Start with the distance between your highest and lowest scores, then compare the top two.",
-              )}
-            </p>
-            <h3 className={css.scoreComparisonTitle}>
-              {t(
-                "前两项并列，和十二项都接近，有什么区别？",
-                "前兩項並列，和十二項都接近，有什麼區別？",
-                "How does a tie at the top differ from twelve close scores?",
-              )}
-            </h3>
-            <div className={css.roleGrid}>
-              {jung.examples.map((example, i) => (
-                <article key={example.title}>
-                  <small>{example.source}</small>
-                  <h3>
-                    {
-                      [
-                        t("前两项相差 12.5 分", "前兩項相差 12.5 分", "Top two 12.5 points apart"),
-                        t("两项同为 75 分", "兩項同為 75 分", "Both score 75"),
-                        t("十二项只差一档", "十二項只差一格", "One step across all twelve"),
-                      ][i]
-                    }
-                  </h3>
-                  <Tracks example={example} compact />
-                  <p>
-                    <strong>{t("怎么读", "怎麼讀", "How to read it")}</strong>
-                    {
-                      [
-                        t(
-                          "智者 87.5 分，探索者 75 分，最低的英雄为 6.25 分。先比较前两项，再回头看最低项。",
-                          "智者 87.5 分，探索者 75 分，最低的英雄為 6.25 分。先比較前兩項，再回頭看最低項。",
-                          "Sage 87.5, Explorer 75 and Hero lowest at 6.25. Compare the top two, then revisit the lowest.",
-                        ),
-                        t(
-                          "探索者和创造者并列第一，魔术师 68.75 分，只低一档。可以把三项放在一起读。",
-                          "探索者和創造者並列第一，魔術師 68.75 分，只低一格。可以把三項放在一起讀。",
-                          "Explorer and Creator tie for first. Magician at 68.75 is just one step behind. Read all three together.",
-                        ),
-                        t(
-                          "最低 50 分，最高 56.25 分。全图的差距只相当于一道题改变一档。",
-                          "最低 50 分，最高 56.25 分。全圖的差距只相當於一道題改變一格。",
-                          "Lowest 50, highest 56.25. The entire spread equals moving one answer by one step.",
-                        ),
-                      ][i]
-                    }
-                  </p>
-                  <p>
-                    <strong>{t("容易误读", "容易誤讀", "Common misreading")}</strong>
-                    {
-                      [
-                        t(
-                          "领先两档无法证明每次查资料都是为了求知，也可能是出发前做准备。",
-                          "領先兩格無法證明每次查資料都是為了求知，也可能是出發前做準備。",
-                          "A two-step lead can’t prove that every search reflects curiosity. You might be preparing for a trip.",
-                        ),
-                        t(
-                          "图上谁排在前面由原型顺序决定。并列时无需硬选一个主导角色。",
-                          "同分時，圖表依預設的原型順序排列。兩個角色仍然並列，不必硬選一個當作主原型。",
-                          "Tied scores stay tied. The chart uses a preset order to decide which role appears first. You don’t have to choose a single leader.",
-                        ),
-                        t(
-                          "分数集中可能和常选中间档有关，不能推断十二种能力一样强。",
-                          "分數集中可能和常選中間選項有關，不能推斷十二種能力一樣強。",
-                          "Clustering may reflect frequent middle responses. It doesn’t imply twelve equal abilities.",
-                        ),
-                      ][i]
-                    }
-                  </p>
-                  <p>
-                    <strong>{t("试着问自己", "試著問自己", "Ask yourself")}</strong>
-                    {example.action}
-                  </p>
-                </article>
-              ))}
-            </div>
-          </>
-        );
-      case "fourItemRange":
-        return (
-          <div className={css.scoreMethod}>
-            <h3>
-              {t(
-                "为什么每提高一档，报告就多 6.25 分？",
-                "為什麼每提高一格，報告就多 6.25 分？",
-                "Why does one response step add 6.25 points?",
-              )}
-            </h3>
-            <p>
-              {t(
-                "每题最低记 1 分，最高记 5 分。四题合计从 4 到 20，一共有 17 个可能的整数，相邻两点之间共有 16 个间隔。把 100 分均分成 16 格，每格就是 6.25 分。",
-                "每題最低記 1 分，最高記 5 分。四題合計從 4 到 20，共有 17 種可能的整數總分，從最低到最高分之間有 16 個等距區間。把 100 分均分成 16 格，每格就是 6.25 分。",
-                "Each item scores 1 to 5. Four items total 4 to 20, giving 17 possible totals separated by 16 equal steps. Divide 100 points into 16 equal parts and each is worth 6.25.",
-              )}
-            </p>
-            <figure className={css.roleScale}>
+      case "caseComparison": {
+          const panel=(i:number,question:string,note:string,ask:string)=>{
+            const example=jung.examples[i];
+            return {label:example.source,question,custom:<div className={r.roles}>
+              <Tracks example={example} compact/>
+              <p><strong>{t("怎么读","怎麼讀","How to read it")}</strong>{locale==="en"?" ":null}{note}</p><p><strong>{t("试着问自己","試著問自己","Ask yourself")}</strong>{locale==="en"?" ":null}{ask}</p>
+            </div>};
+          };
+          if(locale==="zh-TW")return <ReportGuide locale={locale} extra={readings} summary={[
+            ["免費結果","智者 87.5 分代表什麼？","智者 87.5","探索者 75",<>智者的四題合計 18 分，比探索者多 2 分。依照<a href="#trio-method">四題的計分方式</a>換算後，兩者相差 12.5 分。光看 87.5 分，無法知道你在所有受測者中的排名，也不能說智者占了你性格的 87.5%。</>],
+            ["情境練習","選課時，你願意多花時間做哪件事？","查證資料","親自試做",<>你可能會先查課程大綱、看學長姐的心得，也想親自試試另一種解題方式。兩種動機可以並存。可另購的完整報告提供情境練習，幫你回想自己在哪個環節最投入。</>]
+          ]} title="前兩名並列，跟十二項分數都很接近有什麼不同？" hint="三張圖的原型順序相同。比較長條的長度，回想一次你做過的選擇。" scale="認同分數"
+          pairs={[
+            panel(0,"前兩名相差 12.5 分，只看智者就夠了嗎？","探索者也有 75 分。你查資料可能是想弄懂原因，也可能是為了出發前做好準備。",jung.examples[0].action),
+            panel(1,"兩項同為 75 分，還要看第三名嗎？","探索者與創造者並列，魔術師有 68.75 分，只差一個刻度。接下新專案時，這三種動機都值得想一想。",jung.examples[1].action),
+            panel(2,"十二項只差一個刻度，排名還重要嗎？","最低 50 分，最高 56.25 分，差距相當於一題改選相鄰選項。常選中間選項也會讓分數集中，無法據此判定十二種能力一樣強。",jung.examples[2].action)
+          ]} end={["最低分能提供什麼線索？",<>範例中的英雄只有 6.25 分。假如你一直查資料，卻遲遲沒動手，先寫下還缺哪項資訊，再挑一件十分鐘內能試完的事。做完後回想一下，當初讓你猶豫的是證據不足，還是怕第一次就做錯？光憑低分無法判斷你有沒有勇氣。</>]}
+          sample={<SampleLink href={sample}>查看十二原型公開報告範例</SampleLink>}/>;
+          if(locale==="en")return <ReportGuide locale={locale} extra={readings} summary={[
+            ["Free profile","What does a Sage score of 87.5 mean?","Sage 87.5","Explorer 75",<>The four Sage answers total 18, two points more than Explorer. The <a href="#trio-method">four-item scoring formula</a> turns that gap into 12.5 points on a 0–100 scale. The score tells you neither your percentile nor what percentage of you is a Sage.</>],
+            ["Practice scenario","How would you choose a course?","Check the evidence","Try it yourself",<>You might look up the syllabus and read student reviews, then try a new way to solve a sample problem. Both motives can play a part. The optional paid report includes exercises to help you notice which step held your attention.</>]
+          ]} title="How does a tie at the top differ from a cluster of twelve scores?" hint="The roles appear in the same order in each chart. Compare the bars and recall a choice you made." scale="Agreement"
+          pairs={[
+            panel(0,"With a 12.5-point lead, is Sage the whole story?","Explorer also scores 75. You might enjoy the research itself or see it as preparation for a field visit.",jung.examples[0].action),
+            panel(1,"If two roles tie at 75, does third place matter?","Explorer and Creator share the lead. Magician scores 68.75, just one step behind. Think about all three when you recall why you took on a project.",jung.examples[1].action),
+            panel(2,"How much does rank tell you when all twelve scores are close?","The range from 50 to 56.25 is just one response step on one item. Frequently choosing the middle option can produce a cluster. It tells you little about how your abilities compare.",jung.examples[2].action)
+          ]} end={["What can your lowest score tell you?",<>Hero scores 6.25 in the sample. Next time research keeps you from starting, write down the key fact you still need. Pick a small step you can try in ten minutes. Looking back, did you lack evidence or worry about getting it right the first time? A low score alone proves neither a lack of courage nor a suppressed need.</>]}
+          sample={<SampleLink href={sample}>View the full sample archetype report</SampleLink>}/>;
+          return <ReportGuide extra={readings} summary={[
+            ["免费轮廓","智者 87.5 分代表什么？","智者 87.5","探索者 75",<>智者的四题合计 18 分，比探索者多 2 分。按<a href="#trio-method">四题计分方法</a>换算后相差 12.5 分。这个读数无法说明你在人群中的排名，也不能说性格里有 87.5% 是智者。</>],
+            ["场景练习","选课时，你愿意在哪一步多花时间？","查证依据","亲手尝试",<>一边查课程依据和往届反馈，一边想换种方法解题，两种动机可以同时出现。可选购的完整报告提供场景练习，帮助你回想自己在哪一步最投入。</>]
+          ]} title="前两项并列，和十二项都接近有什么区别？" hint="每张图都按同一顺序列出角色。比较柱长，再回忆一次具体选择。" scale="认同分数"
+          pairs={[
+            panel(0,"前两项相差 12.5 分，要只看智者吗？","探索者也有 75 分。查资料可能是享受求知，也可能只为出发做准备。","上次调研找到可靠答案后，你还有多想去现场？"),
+            panel(1,"两项同为 75 分，第三项还重要吗？","探索者和创造者并列，魔术师 68.75 分，只低一档。可以把三项放在一起比较。","如果目的地由你选，但必须沿用旧方法，你最舍不得放弃什么？"),
+            panel(2,"十二项只差一档，还要按名次读吗？","最低 50 分，最高 56.25 分，差距只相当于一题改变一档。分数集中不能证明十二种能力一样强。","哪件事没人要求，你也愿意主动投入时间？")
+          ]} end={["最低分能给你什么线索？",<>样张里英雄得了 6.25 分。查资料迟迟没动手时，写下还缺哪条信息，再选一件十分钟就能试完的事。试过以后再看，卡住你的是缺少证据，还是担心第一次就得做对？低分本身不能证明你缺乏勇气。</>]}
+          sample={<SampleLink href={sample}>查看十二原型公开样张</SampleLink>}/>;
+        }
+      case "fourItemRange": {
+        const rangePlot = <figure className={css.roleScale}>
               <figcaption>
                 {t(
                   "原型得分 =（四题合计 − 4）× 6.25",
@@ -702,7 +610,7 @@ export function archetypeVisuals(locale: DisplayLocale) {
               </figcaption>
               <svg
                 className={css.slope}
-                viewBox="0 0 390 234"
+                viewBox={locale==="zh" ? "0 0 390 234" : "0 -14 390 260"}
                 role="img"
                 aria-label={t(
                   "四题合计 4 到 20 分，线性换算至 0 到 100 分。12 对应 50，18 对应 87.5。",
@@ -711,7 +619,7 @@ export function archetypeVisuals(locale: DisplayLocale) {
                 )}
               >
                 <g fill="currentColor" fontSize="14">
-                  <text x="8" y="16">
+                  <text x="8" y={locale==="zh" ? 16 : 7}>
                     {t("报告分数", "報告分數", "Report score")}
                   </text>
                   {[0, 25, 50, 75, 100].map((v) => (
@@ -761,192 +669,12 @@ export function archetypeVisuals(locale: DisplayLocale) {
                   "The horizontal axis shows the four-item total and the vertical axis the report score. Dots mark every possible score. Dashed lines show the midpoint and Sage example.",
                 )}
               </p>
-            </figure>
-            <p>
-              {t(
-                "从横轴的 12 向上找，正好落在 50 分。这里的 50 表示四道题平均选到第 3 档。即使没有其他人参加测试，你也能算出自己的分数。",
-                "從橫軸的 12 向上找，正好落在 50 分。這裡的 50 表示四道題的平均得分為 3。即使沒有其他人參加測驗，你也能算出自己的分數。",
-                "Trace up from 12 on the horizontal axis to 50. Here 50 means an average response of 3. You can calculate your score even if nobody else takes the test.",
-              )}
-            </p>
-            <h3>
-              {t("从四次选择到智者 87.5 分", "從四次選擇到智者 87.5 分", "From four answers to Sage 87.5")}
-            </h3>
-            <p>
-              {t(
-                "以智者为例，假设四次选择依次是「非常符合」「比较符合」「比较符合」「非常符合」。沿着下面三步，就能把文字选项换成图上的一个点。",
-                "以智者為例，假設四次選擇依次是「非常符合」「比較符合」「比較符合」「非常符合」。沿著下面三步，就能把文字選項換成圖上的一個點。",
-                "Suppose your Sage answers are “Very much like me,” “Mostly like me,” “Mostly like me” and “Very much like me.” These three steps turn the words into a point on the chart.",
-              )}
-            </p>
-            <ol>
-              {[
-                [
-                  t("把五档选项记成数字", "把五個選項記成數字", "Number the five options"),
-                  t(
-                    "从「完全不符合」「不太符合」「一般符合」「比较符合」到「非常符合」，依次记 1 到 5 分。示例中的四次选择对应 5、4、4、5。",
-                    "從「完全不符合」「不太符合」「一般符合」「比較符合」到「非常符合」，依次記 1 到 5 分。其中一種可能的作答組合是 5、4、4、5。",
-                    "“Not at all like me,” “A little like me,” “Somewhat like me,” “Mostly like me” and “Very much like me” score 1 through 5. One possible set of answers is 5, 4, 4, 5.",
-                  ),
-                ],
-                [
-                  t(
-                    "只加总同一个原型的四题",
-                    "只加總同一個原型的四題",
-                    "Add only the four items for that archetype",
-                  ),
-                  t(
-                    "5 + 4 + 4 + 5 = 18。每道题只计入一个原型。即使同一份答卷里探索者也得了高分，智者的合计仍是 18。",
-                    "5 + 4 + 4 + 5 = 18。每道題只計入一個原型。即使同一份答卷裡探索者也得了高分，智者的合計仍是 18。",
-                    "5 + 4 + 4 + 5 = 18. Each item counts toward one archetype. Even if Explorer scores high on the same questionnaire, the Sage total stays at 18.",
-                  ),
-                ],
-                [
-                  t("换算到 0–100 线性量尺", "換算到 0–100 線性量尺", "Convert to a linear 0–100 scale"),
-                  t(
-                    "四题全选最低档也有 4 分，所以先减去 4。智者比起点多出 14 格，换算后得到（18 − 4）× 6.25 = 87.5 分。",
-                    "四題全選最低選項也有 4 分，所以先減去 4。智者比起點多出 14 格，換算後得到（18 − 4）× 6.25 = 87.5 分。",
-                    "Four minimum answers still total 4, so subtract 4 first. Sage is 14 steps above the starting point, giving (18 − 4) × 6.25 = 87.5.",
-                  ),
-                ],
-              ].map(([title, body], index) => (
-                <li key={title}>
-                  <span aria-hidden="true">{index + 1}</span>
-                  <div>
-                    <h4>{title}</h4>
-                    <p>{body}</p>
-                  </div>
-                </li>
-              ))}
-            </ol>
-            <p>
-              {t(
-                "探索者四题合计 16 分，换算后是 75 分。两项都减去相同的起点，比较时可以直接用合计之差来算，得到（18 − 16）× 6.25 = 12.5 分。",
-                "探索者四題合計 16 分，換算後是 75 分。兩項都減去相同的起點，比較時可以直接用合計之差來算，得到（18 − 16）× 6.25 = 12.5 分。",
-                "Explorer totals 16 and scores 75. Both totals have the same starting point, so the gap is (18 − 16) × 6.25 = 12.5 points.",
-              )}
-            </p>
-            <h3>
-              {t(
-                "知道分数，能还原每道题的答案吗？",
-                "知道分數，能還原每道題的答案嗎？",
-                "Can you recover individual answers from a score?",
-              )}
-            </h3>
-            <p>
-              {t(
-                "用报告分数除以 6.25，再加 4，可以还原四题合计。比如 87.5 分对应 18，但 5、5、5、3 也能合计为 18。下表每行只展示一种答法。",
-                "用報告分數除以 6.25，再加 4，可以還原四題合計。比如 87.5 分對應 18，但 5、5、5、3 也能合計為 18。下表每行只展示一種答法。",
-                "Divide the report score by 6.25 and add 4 to recover the total. For instance, 87.5 corresponds to 18, but 5, 5, 5, 3 also total 18. Each row below gives one possibility.",
-              )}
-            </p>
-          </div>
-        );
+            </figure>;
+        return rangePlot;
+      }
       case "roleShift":
-        return (
-          <div className={css.retestEssay}>
-            <p>
-              {t(
-                "假设第一次统治者得了 75 分，探索者得了 62.5 分。第二次，只要统治者有一题低一档，探索者有一题高两档，第一名就会互换。按",
-                "只比較圖中的三個原型。假設第一次統治者得 75 分，探索者得 62.5 分。第二次，統治者有一題低一格，探索者有一題高兩格，其他答案不變，兩者的排名就會互換。依",
-                "Consider just the three roles in the chart. Suppose Ruler starts at 75 and Explorer at 62.5. Lower one Ruler response by one step and raise one Explorer response by two. If all other answers stay the same, the lead changes hands. Under the ",
-              )}
-              <a href="#trio-method">{t("四题计分规则", "四題計分規則", "four-item scoring rule")}</a>
-              {t(
-                "，这两处变化分别相当于 6.25 分和 12.5 分。",
-                "，這兩處變化分別相當於 6.25 分和 12.5 分。",
-                ", those shifts equal 6.25 and 12.5 points respectively.",
-              )}
-            </p>
-            <aside>
-              <strong>
-                {t(
-                  "第一名换了，能证明性格变了吗？",
-                  "第一名換了，能證明性格變了嗎？",
-                  "Does a new leader prove your personality changed?",
-                )}
-              </strong>
-              <p>
-                {t(
-                  "仅凭两次排序还无法判断。分数告诉你这两次怎样评价自己，却无法单独区分近期经历、题意理解和长期习惯各起了多大作用。",
-                  "僅憑兩次排序還無法判斷。分數告訴你這兩次怎樣評價自己，卻無法單獨區分近期經歷、題意理解和長期習慣各起了多大作用。",
-                  "Two rankings alone can’t tell. Scores capture how you rated yourself each time but can’t separate the effects of recent experiences, interpretations of the items and lasting habits.",
-                )}
-              </p>
-            </aside>
-            <h3>
-              {t(
-                "刚换角色时，哪些经历最容易被想起？",
-                "剛換角色時，哪些經歷最容易被想起？",
-                "What comes to mind first after a role change?",
-              )}
-            </h3>
-            <p>
-              {t(
-                "刚开始带团队，你每天都在分配任务、确认进度。回想过去三个月，最近几周的会议可能先跳出来，盖过此前独自摸索新工具的日子。试着各写下一件上任前后的事，看看答题时有没有漏掉其中一段。",
-                "剛開始帶領團隊，你每天都在分配任務、確認進度。回想過去三個月，最近幾週的會議可能先跳出來，蓋過此前獨自摸索新工具的日子。試著各寫下一件上任前後的事，看看作答時有沒有漏掉其中一段。",
-                "As a new team lead, you assign tasks and check progress daily. Thinking back three months, recent meetings might overshadow earlier days learning a tool alone. Write down one event before and one after the change. Did either get overlooked?",
-              )}
-            </p>
-            <h3>
-              {t(
-                "等新职责变成日常，怎样看出习惯是否延续？",
-                "等新職責變成日常，怎樣看出習慣是否延續？",
-                "Once duties become routine, what shows a habit persists?",
-              )}
-            </h3>
-            <p>
-              {t("皮尔逊的", "皮爾森的", "Pearson’s ")}
-              <a href={sources[1].href}>{t("原型框架", "原型框架", "archetype framework")}</a>
-              {t(
-                "把角色放在人生不同阶段的任务里理解。要判断一种做法是否已经成为习惯，可以留意职责以外的选择。比如工作日排班是你的任务，到了周末，朋友已经订好车票，你还会主动查好备用路线吗？",
-                "把角色放在人生不同階段的任務裡理解。要判斷一種做法是否已經成為習慣，可以留意職責以外的選擇。比如工作日排班是你的任務，到了週末，朋友已經訂好車票，你還會主動查好備用路線嗎？",
-                " interprets roles through the tasks of different life stages. Look beyond your duties for signs of habit. If scheduling is your weekday job, do you still check backup routes on weekends when friends have already booked the tickets?",
-              )}
-            </p>
-            <h3>
-              {t(
-                "同样是出门，为什么有时想安排，有时想探索？",
-                "同樣是出門，為什麼有時想安排，有時想探索？",
-                "Why plan one trip and explore on another?",
-              )}
-            </h3>
-            <p>
-              {t(
-                "两次出行都可能很符合你。把同行的人、需要承担的后果和自己能做主的部分放在一起看，更容易分清你当时看重什么。",
-                "這兩趟旅行都可能很符合你。把同行的人、需要承擔的後果和自己能作主的部分放在一起看，更容易分清你當時看重什麼。",
-                "Both trips may reflect you. Consider who came along, which consequences you faced and what you could decide to see what mattered then.",
-              )}
-            </p>
-            <div className={css.travelPair}>
-              <article>
-                <h4>
-                  <b>{t("和同事出差", "和同事出差", "Traveling with colleagues")}</b>
-                  {t("统治者", "統治者", "Ruler")}
-                </h4>
-                <p>
-                  {t(
-                    "你把路线发到群里，逐一确认到达时间。若已经有人负责接站，你还会检查每段行程，还是只想确认没人落单？后一个顾虑也能从照顾者的角度理解。",
-                    "你把路線發到群組裡，逐一確認到達時間。若已經有人負責接站，你還會檢查每段行程，還是只想確認沒人落單？後一個顧慮也能從照顧者的角度理解。",
-                    "You share the route and check each arrival time. If someone is already meeting the group, do you still check every connection or just want nobody left alone? The latter also fits a Caregiver perspective.",
-                  )}
-                </p>
-              </article>
-              <article>
-                <h4>
-                  <b>{t("独自去旅行", "獨自去旅行", "Traveling alone")}</b>
-                  {t("探索者", "探索者", "Explorer")}
-                </h4>
-                <p>
-                  {t(
-                    "你留出半天，沿陌生小街走到一座老建筑前。若事先知道街道尽头有什么，你还想绕这一趟吗？如果最吸引你的是查清建筑的来历，也可以看看智者。",
-                    "你留出半天，沿陌生小街走到一座老建築前。若事先知道街道盡頭有什麼，你還想繞這一趟嗎？如果最吸引你的是查清建築的來歷，也可以看看智者。",
-                    "You leave half a day open and follow a side street to an old building. Would you still detour if you knew what awaited you? If tracing the building’s history appeals most, consider the Sage too.",
-                  )}
-                </p>
-              </article>
-            </div>
-            <figure className={css.roleChange}>
+      {
+        const shift = <figure className={css.roleChange}>
               <figcaption>
                 <span>{t("三项分数怎样换位", "三項分數怎樣換位", "How three scores change rank")}</span>
                 <small>
@@ -1020,53 +748,9 @@ export function archetypeVisuals(locale: DisplayLocale) {
                   "Only 62.5 to 75 is shown. Lines connect the two attempts. The dashed line shows the unchanged Sage score.",
                 )}
               </p>
-            </figure>
-            <p>
-              {t(
-                "第一次，统治者领先探索者 12.5 分。第二次，探索者反过来领先 6.25 分。智者两次都是 68.75 分，第二次却多了一个并列第二的角色。只读第一名，就会漏掉这条稳定的线索。",
-                "第一次，統治者領先探索者 12.5 分。第二次，探索者反過來領先 6.25 分。智者兩次都得 68.75 分，卻從單獨第二變成並列第二。只看第一名，就會忽略這項分數沒有改變。",
-                "Ruler initially leads Explorer by 12.5 points. Next time Explorer leads by 6.25. Sage stays at 68.75 but moves from second place alone to a tie for second. Looking only at first place would hide that unchanged score.",
-              )}
-            </p>
-            <h3>
-              {t("下次复测前，先核对三件事", "再測前，先確認三件事", "Three checks before retesting")}
-            </h3>
-            <ul>
-              <li>
-                {t(
-                  "两次都用费马 48 题。其他问卷即使有同名原型，分数也未必能直接相减。",
-                  "兩次都用費馬 48 題。其他問卷即使有同名原型，分數也未必能直接相減。",
-                  "Use FermatMind’s 48 items both times. Scores from other tests may not be directly comparable even when the role names match.",
-                )}
-              </li>
-              <li>
-                {t(
-                  "两次都回想各自作答前的三个月。除了印象最深的一天，也找一个普通的工作日或周末。",
-                  "兩次都回想各自作答前的三個月。除了印象最深的一天，也找一個普通的工作日或週末。",
-                  "Recall the three months before each attempt. Include an ordinary workday or weekend alongside the most memorable day.",
-                )}
-              </li>
-              <li>
-                {t(
-                  "把同一原型的两次得分并排写下，标出期间换岗、搬家或开始照顾家人等变化，再看名次。",
-                  "把同一原型的兩次得分並排寫下，標出期間換崗、搬家或開始照顧家人等變化，再看名次。",
-                  "Write both scores for each role side by side. Note changes such as switching jobs, moving or caring for family before comparing ranks.",
-                )}
-              </li>
-            </ul>
-            <p>
-              {t(
-                "如果刚结束一段密集出差，可以等生活恢复平常，观察几次自己能自由安排的出行再决定是否复测。想知道一档的变化能说明多少，可以对照",
-                "如果剛結束一段密集出差，可以等生活恢復平常，觀察幾次自己能自行規劃的行程再決定是否再測。想知道一格的變化能說明多少，可以對照",
-                "After intensive business travel, consider waiting for normal routines to return and observing a few trips you plan freely before retesting. To interpret a one-step change, see ",
-              )}
-              <a href="#why-choose">
-                {t("分差与测量边界", "分差與衡量邊界", "score gaps and measurement limits")}
-              </a>
-              {locale === "en" ? "." : "。"}
-            </p>
-          </div>
-        );
+            </figure>;
+        return shift;
+      }
       case "roleApplications":
         return (
           <div className={css.practice}>
@@ -1087,7 +771,7 @@ export function archetypeVisuals(locale: DisplayLocale) {
             </div>
             <p>
               {t(
-                "一句话是否合适，要看对方怎么回应。比如你提出一起算第一条数据，同事却说他已经算完，只想请你核对结论。听到这里，先把原来准备接手的工作放下。",
+                "同事只想请你看结论，就把准备接手的计算留给他。",
                 "一句話是否合適，要看對方怎麼回應。比如你提出一起算第一條資料，同事卻說他已經算完，只想請你查核結論。聽到這裡，先把原來準備接手的工作放下。",
                 "The other person’s response tells you whether the words fit. You offer to work out the first entry together. Your colleague has finished and wants only a check of the conclusion. Set aside the work you planned to take over.",
               )}
@@ -1101,7 +785,7 @@ export function archetypeVisuals(locale: DisplayLocale) {
             </h3>
             <p>
               {t(
-                "假设这周你已经替同事调整了三次排期。你想帮他赶上进度，也想留出自己的写作时间。把事实、需要和下一步分开说，比一句「你怎么总让我收拾残局」更容易让人听清你希望改变什么。",
+                "比起「你怎么总让我收拾残局」，试着说清事实、需要和下一步。",
                 "假設這週你已經替同事調整了三次時程。你想幫他趕上進度，也想留出自己的寫作時間。把事實、需要和下一步分開說，比一句「你怎麼總讓我收拾殘局」更容易讓人聽清你希望改變什麼。",
                 "You’ve adjusted a colleague’s schedule three times this week. You want to help them catch up and protect your writing time. Separate the facts, your needs and the next step. That makes the change you want clearer than asking “Why am I always cleaning up after you?”",
               )}
@@ -1149,7 +833,7 @@ export function archetypeVisuals(locale: DisplayLocale) {
             </figure>
             <p>
               {t(
-                "如果对方说周四太晚，就接着问哪一步今天必须定下来。下面三个场景可以展开对照，看看同一个动作背后还有哪些可能。",
+                "如果周四太晚，问问哪一步今天必须定。展开下表换个场景练习。",
                 "如果對方說週四太晚，就接著問哪一步今天必須定下來。下面三個場景可以展開對照，看看同一個動作背後還有哪些可能。",
                 "If Thursday sounds too late, ask which step needs a decision today. Expand the next three situations to compare possible reasons for the same action.",
               )}
@@ -1370,103 +1054,64 @@ export function archetypeVisuals(locale: DisplayLocale) {
           </div>
         );
       case "sourceScope":
-        return (
-          <div className={holland.zhEditorialBody + " " + css.jungEvidence}>
-            <h3>
-              {t(
-                "一项职业调查和一本技术手册，各自发现了什么？",
-                "一項職業調查和一本技術手冊，各自發現了什麼？",
-                "What did a career survey and a technical manual each find?",
-              )}
-            </h3>
-            <p>
-              {t("荣格的", "榮格的", "Jung’s ")}
-              <a href={sources[0].href}>{t("原型理论", "原型理論", "archetype theory")}</a>
-              {t(
-                "讨论故事中反复出现的心理模式。皮尔逊后来用",
-                "討論故事中反覆出現的心理模式。皮爾森後來用",
-                " addresses recurring psychological patterns in stories. Pearson later used ",
-              )}
-              <a href={sources[1].href}>{t("十二个原型", "十二個原型", "twelve archetypes")}</a>
-              {t(
-                "描述个人成长。要看这些角色和现实经历有什么联系，可以从皮尔逊与马尔原型指标（PMAI）的研究入手。",
-                "描述個人成長。要看這些角色和現實經歷有什麼關聯，可以從皮爾森與馬爾原型指標（PMAI）的研究入手。",
-                " to describe personal growth. Research on the Pearson-Marr Archetype Indicator (PMAI) offers a starting point for exploring connections with real experiences.",
-              )}
-            </p>
-            <div className={iq.equations + " " + holland.slotResearch + " " + css.jungStudies}>
-              <article className={holland.evidence}>
-                <p className={holland.overline}>Coetzee · 2012</p>
-                <strong>{t("270 人", "270 人", "270 people")}</strong>
-                <h3>
-                  {t(
-                    "原型主题与就业能力满意度",
-                    "原型主題與受訪者對自身就業能力的滿意程度",
-                    "Archetypal themes and how people rate their own employability",
-                  )}
-                </h3>
-                <p>
-                  {t(
-                    "南非 270 名在服务业工作、通过远程教育读本科的学生参加了调查。原型主题、职业取向和对自身就业能力的满意程度之间存在关联。调查没有用录用记录或绩效评分来检验预测能力。",
-                    "南非 270 名在服務業工作、透過遠距教育攻讀學士學位的學生參加了調查。原型主題、職業取向和對自身就業能力的滿意程度之間存在關聯。調查沒有用錄用記錄或績效評分來檢驗預測能力。",
-                    "The survey involved 270 distance-learning undergraduates in South Africa who worked in the service sector. Archetypal themes, career orientations and satisfaction with personal employability were associated. The study didn’t test prediction using hiring records or performance ratings.",
-                  )}
-                </p>
-                <a href="https://ir.unisa.ac.za/handle/10500/12047">
-                  {t("阅读研究摘要", "閱讀研究摘要", "Read the abstract")}{" "}
-                  <ArrowUpRight size={15} aria-hidden />
-                </a>
-              </article>
-              <article className={holland.evidence}>
-                <p className={holland.overline}>
-                  {t(
-                    "Blandin、Marr 与 Pearson · 2021",
-                    "Blandin、Marr 與 Pearson · 2021",
-                    "Blandin, Marr and Pearson · 2021",
-                  )}
-                </p>
-                <strong>{t("5,000 条记录", "5,000 筆紀錄", "5,000 records")}</strong>
-                <h3>
-                  {t(
-                    "PMAI 十二个分量表的内部一致性",
-                    "PMAI 十二個分量表的內部一致性",
-                    "Internal consistency of the twelve PMAI subscales",
-                  )}
-                </h3>
-                <p>
-                  {t(
-                    "手册分析了 5,000 条作答记录。现实者和变革者两个分量表的内部一致性系数低于手册采用的 0.70 参考值。作者没有计算重测相关，无法据此判断个人排名多久会变。",
-                    "手冊分析了 5,000 筆作答紀錄。部分分量表的內部一致性係數低於作者採用的 0.70 參考值，例如 PMAI 的現實者與變革者。作者未估算再測相關，無法據此判斷個人排名多久會改變。",
-                    "The manual analyzed 5,000 response records. Some PMAI subscales, including Realist and Revolutionary, had internal consistency coefficients below the authors’ reference value of 0.70. The authors did not estimate test–retest correlations, so these data can’t tell us how often an individual’s rankings change.",
-                  )}
-                </p>
-                <a href={pmaiManual}>
-                  {t("查看技术手册第 4 章", "查看技術手冊第 4 章", "Read chapter 4 of the manual")}{" "}
-                  <ArrowUpRight size={15} aria-hidden />
-                </a>
-              </article>
-            </div>
-            <p className={holland.note}>
-              {t(
-                "两份资料研究的是 PMAI，涉及的版本也有差异。样本量说明研究覆盖了多少人或记录，两项数字都不能用作费马 48 题的准确率。",
-                "兩份資料研究的是 PMAI，涉及的版本也有差異。樣本量說明研究覆蓋了多少人或記錄，兩項數字都不能用作費馬 48 題的準確率。",
-                "Both sources study the PMAI, in different versions. Sample sizes count people or records. Neither number is an accuracy rate for FermatMind’s 48 items.",
-              )}
-            </p>
-            <h3>
-              {t(
-                "选工作时，怎样核对自己喜欢的角色？",
-                "選工作時，怎樣查核自己喜歡的角色？",
-                "How can you check which roles you enjoy when choosing work?",
-              )}
-            </h3>
-            <p>
-              {t(
-                "比如你喜欢把混乱的事情理清楚。做用户研究时，你可能享受追查原因，却不喜欢连续访谈。做项目协调时，你可能喜欢安排进度，却不愿每天催交。比较岗位时，先问从业者上周在哪些任务上花的时间最多，再挑一项亲手做。",
-                "比如你喜歡把混亂的事情理清楚。做使用者研究時，你可能享受追查原因，卻不喜歡連續訪談。做專案協調時，你可能喜歡安排進度，卻不願每天催交。比較職務時，先問從業者上週在哪些任務上花的時間最多，再挑一項親手做。",
-                "Suppose you enjoy bringing order to confusion. In user research you might love tracing causes but dislike back-to-back interviews. In project coordination you might enjoy scheduling but dislike daily reminders. Ask practitioners where most time went last week, then try one task yourself.",
-              )}
-            </p>
+        if(locale==="zh")return <>
+          <Science intro={["从一个动作能看出角色动机吗？",
+            "店员说处理退货太慢，你想去门店看一次。你可能想找到拖慢流程的原因，也可能想试试另一条路径。别人看到的都是你出发去了门店。",
+            <>荣格的<a href={sources[0].href}>原型理论</a>讨论反复出现的心理模式。皮尔逊后来用<strong>十二个原型</strong>描述个人成长。借用智者和探索者这两个角色，可以为同一个动作提出两种解释。</>,
+            "要区分这两种解释，可以换个条件再问。假如已经有一份详尽的调查报告，哪件事还会吸引你去现场？",
+            <a key="pearson" href={sources[1].href}>皮尔逊 · 十二原型与个人成长</a>
+          ]} diagram={<RoleEvidence/>} comparison={[
+            ["怎样了解一个人喜欢的角色？","问他上周最想再做一次的工作。喜欢理清混乱的人，可能享受追查原因，却不喜欢连续访谈。做项目协调时，他可能喜欢安排进度，却不愿每天催交。",
+            "把喜欢和回避的任务各列一项，再向从业者打听它们各占多少时间。角色描述帮你找到要问的问题。",null],
+            ["怎样判断一项工作做得好不好？","改进退货流程时，可以事先约定观察两件事，顾客等了多久，店员有没有选错订单。即使一个人很喜欢尝试新方法，效果也要靠实际记录来判断。",
+            "问卷收集自我描述，现场记录反映任务表现。两者能否相互预测，需要用同一批人的数据检验。",null]
+          ]} heading="皮尔逊与马尔原型指标（PMAI）有哪些证据？" studies={[
+            ["调查问的是哪种满意度？","270 人","南非服务业在职远程教育本科生","Coetzee 发现原型主题、职业取向和对自身就业能力的满意程度存在关联。受访者评价的是自己找到工作的能力。调查没有用实际录用记录或绩效评分验证预测能力。",<a key="coetzee" href="https://ir.unisa.ac.za/handle/10500/12047">Coetzee（2012）· 职业调查</a>],
+            ["同组题目的一致性怎样？","5,000 条","PMAI 技术手册分析的作答记录","现实者和变革者两个分量表的内部一致性系数低于手册采用的 0.70 参考值。作者没有计算重测相关，因此单看这些记录，无法判断同一个人的排序多久会变化。",<a key="manual" href={pmaiManual}>Blandin 等（2021）· 技术手册第 4 章</a>]
+          ]} note={["费马 48 题能用这些数字解释吗？",<>两份资料涉及不同版本的 PMAI，样本量不能换算成费马的准确率。读自己的结果时，可以用下面的练习分清自己愿意做什么，以及实际做得如何。</>]}/>
+          {classroom()}
+          <p>这一周，每次想再查一份资料时，写下什么信息会改变决定。周末各找一次求证帮了忙和耽误行动的经历。想进一步比较喜欢的工作任务，可以试试<Link prefetch={false} href="/zh/tests/holland-career-interest-test-riasec">霍兰德职业兴趣测试</Link>。如果准备复测，先<a href="#contexts">核对近期经历的变化</a>，再<a href="#profiles">比较三种分布</a>。</p>
+        </>;
+        if(locale==="zh-TW")return <>
+          <Science intro={["從一個動作就能看出背後的動機嗎？",
+            "店員說退貨流程太慢，你想去門市看一看。你可能想找出卡在哪一步，也可能想試試別的做法。旁人看到的，都是你跑了一趟門市。",
+            <>榮格的<a href={sources[0].href}>原型理論</a>探討反覆出現的心理模式。皮爾森後來用<strong>十二個原型</strong>描述個人成長。借用智者和探索者這兩個角色，就能為同一個動作提出兩種解釋。</>,
+            "想分辨這兩種動機，可以換個條件想想。假如手邊已經有一份詳盡的調查報告，還有什麼會吸引你到現場？",
+            <a key="pearson" href={sources[1].href}>皮爾森談十二原型與個人成長</a>
+          ]} diagram={<RoleEvidence locale={locale}/>} comparison={[
+            ["怎麼看出自己喜歡哪種角色？","想想上週做過的工作，哪一件你最想再做一次？你可能喜歡抽絲剝繭找出原因，卻不想接連訪談好幾個人。擔任專案協調人時，你也許喜歡排進度，卻不喜歡每天催件。",
+            "列出一件喜歡的任務和一件想避開的任務，再請教做這份工作的人，兩者各占多少時間。角色描述能幫你找出值得追問的細節。",null],
+            ["怎麼判斷工作做得好不好？","改善退貨流程前，先約好要記錄兩件事。顧客等了多久？店員有沒有選錯訂單？即使你很喜歡嘗試新方法，成效仍要靠紀錄來判斷。",
+            "問卷記錄你怎麼看自己，現場紀錄反映你實際做得如何。要了解前者能否預測後者，得蒐集同一批人的兩種資料來檢驗。",null]
+          ]} heading="皮爾森與馬爾原型指標（PMAI）有哪些研究證據？" studies={[
+            ["研究問的是哪一種滿意度？","270 人","在南非服務業任職、透過遠距教學攻讀學士學位的學生","Coetzee 發現，原型主題、職涯取向和受訪者對自身就業能力的滿意程度有關。受訪者評估的是自己找工作的能力。研究並未用實際錄取紀錄或績效評分檢驗預測能力。",<a key="coetzee" href="https://ir.unisa.ac.za/handle/10500/12047">Coetzee（2012）的職涯調查</a>],
+            ["同一組題目的一致性如何？","5,000 筆","PMAI 技術手冊分析的作答紀錄","現實者和變革者兩個分量表的內部一致性係數低於手冊採用的 0.70 參考值。作者沒有計算重測相關，光看這些紀錄無法判斷同一個人的排序多久會改變。",<a key="manual" href={pmaiManual}>Blandin 等人（2021）技術手冊第 4 章</a>]
+          ]} note={["能用這些數字說明費馬 48 題的準確度嗎？","兩份資料探討的是不同版本的 PMAI。樣本數無法換算成費馬測驗的準確率。試試下面的練習，分開觀察自己想做什麼、實際做得如何。"]}/>
+          {classroom()}
+          <p>接下來一週，每次想多查一份資料時，寫下什麼資訊會改變你的決定。週末各找一次查證幫上忙和耽誤行動的經驗。想比較自己喜歡的工作任務，可以試試<Link prefetch={false} href="/zh-TW/tests/holland-career-interest-test-riasec">霍蘭德職業興趣測驗</Link>。想再測一次，先<a href="#contexts">回顧最近的生活變化</a>，再<a href="#profiles">比較三種分布</a>。</p>
+        </>;
+        return <>
+          <Science intro={["Can you infer a motive from one action?",
+            "A store clerk says returns take too long. You offer to visit the store. You might want to find the cause of the delay or try a different process. All your colleagues see is the visit.",
+            <>Jung’s <a href={sources[0].href}>theory of archetypes</a> explores recurring psychological patterns. Carol Pearson later used <strong>twelve archetypes</strong> to describe personal growth. The Sage and the Explorer offer two possible explanations for the same visit.</>,
+            "To tell those explanations apart, change one detail. If you already had a thorough report on the delay, what would still make you want to go?",
+            <a key="pearson" href={sources[1].href}>Pearson on the twelve archetypes and personal growth</a>
+          ]} diagram={<RoleEvidence locale={locale}/>} comparison={[
+            ["Which roles do you enjoy?","Think of a task from last week that you’d gladly do again. You might enjoy tracing a problem to its source but dread back-to-back interviews. As a project coordinator, you might love planning a schedule and hate sending daily reminders.",
+            "Name one task you seek out and one you avoid. Ask someone in the role how much time each takes. An archetype can help you decide what to ask.",null],
+            ["How well did the work go?","Before changing the returns process, agree on what to record. How long did customers wait? Did staff ever select the wrong order? Even if you love experimenting, you need those records to judge the outcome.",
+            "A questionnaire captures how you describe yourself. Direct observations show how you performed. To test whether one predicts the other, researchers need both kinds of data from the same people.",null]
+          ]} heading="What evidence supports the Pearson-Marr Archetype Indicator (PMAI)?" studies={[
+            ["What kind of satisfaction did the survey measure?","270 students","Distance-learning undergraduates working in South Africa’s service sector","Coetzee found associations among archetypal themes, career orientations and satisfaction with one’s own employability. Students rated how satisfied they were with their ability to find work. The study didn’t test predictions against hiring records or performance ratings.",<a key="coetzee" href="https://ir.unisa.ac.za/handle/10500/12047">Coetzee’s career survey (2012)</a>],
+            ["How consistent were items within each scale?","5,000 records","Responses analyzed in the PMAI technical manual","The Realist and Revolutionary subscales had internal consistency coefficients below the authors’ benchmark of 0.70. The authors didn’t estimate test–retest correlations, so these data can’t tell us how long someone’s ranking will hold.",<a key="manual" href={pmaiManual}>Blandin et al. (2021), technical manual, chapter 4</a>]
+          ]} note={["What do these numbers tell us about FermatMind’s 48 questions?","The two sources cover different versions of the PMAI. Neither sample size tells us how accurate FermatMind’s test is. Try the exercise below to separate what you enjoy from how well you do it."]}/>
+          {classroom()}
+          <p>This week, whenever you want to check one more source, write down what information would change your decision. At the end of the week, find one time checking helped and one time it delayed action. To compare tasks you enjoy, try the <Link prefetch={false} href="/en/tests/holland-career-interest-test-riasec">Holland career interest test</Link>. Before retesting, <a href="#contexts">review recent changes in your life</a> and <a href="#profiles">compare three score patterns</a>.</p>
+        </>;
+    }
+  }
+
+  function classroom(){return (
             <article
               className={holland.slotSubsection + " " + css.jungWorkshop}
               aria-labelledby="jung-workshop-title"
@@ -1514,39 +1159,6 @@ export function archetypeVisuals(locale: DisplayLocale) {
                 </div>
               </div>
             </article>
-            <aside className={css.jungNext}>
-              <strong>
-                {t(
-                  "想把课堂里的发现带回日常？",
-                  "想把課堂裡的發現帶回日常？",
-                  "Want to take the classroom exercise into everyday life?",
-                )}
-              </strong>
-              <p>
-                {t(
-                  "接下来一周，每次想再查一份资料时，写下什么信息会改变你的决定。周末找出一次求证帮了忙的经历，再找一次继续查资料反而耽误行动的经历。",
-                  "接下來一週，每次想再查一份資料時，寫下什麼資訊會改變你的決定。週末找出一次求證幫了忙的經歷，再找一次繼續查資料反而耽誤行動的經歷。",
-                  "For a week, whenever you want another source, write down what would change your decision. At the weekend find one time checking helped and one when more research delayed action.",
-                )}
-              </p>
-              <div>
-                <Link href={`/${locale}/tests/holland-career-interest-test-riasec`}>
-                  {t(
-                    "霍兰德职业兴趣测试 · 60 题",
-                    "霍蘭德職業興趣測驗 · 60 題",
-                    "Holland career interests · 60 items",
-                  )}
-                </Link>
-                <a href="#contexts">
-                  {t("复测前核对生活变化", "再測前查核生活變化", "Review life changes before retesting")}
-                </a>
-                <a href="#profiles">{t("比较三种分布", "比較三種分布", "Compare three patterns")}</a>
-              </div>
-            </aside>
-          </div>
-        );
-    }
-  }
-
-  return { RoleHero, ArchetypeVisual };
+  );}
+  return { RoleHero, ArchetypeVisual, Wheel };
 }

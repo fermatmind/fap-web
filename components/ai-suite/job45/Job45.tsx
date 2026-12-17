@@ -1,4 +1,5 @@
-import { useCallback, useEffect, useState, useRef } from "react";
+"use client";
+import { createContext, useContext, useCallback, useEffect, useState, useRef } from "react";
 import {
   ArrowLeft,
   ArrowRight,
@@ -81,7 +82,19 @@ function tasks(locale: Language, slug: string, job?: JobFile): Task[] {
     };
   });
 }
+const Example = createContext<(() => void) | undefined>(undefined);
+
+export function JobExampleLink({href, label}: {href: string; label: string}) {
+  const open = useContext(Example);
+  return <a href={href} onClick={event => {
+    if (!open || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    open();
+  }}>{label}</a>;
+}
+
 export function Job45({
+  opening,
   locale,
   directory,
   children,
@@ -89,6 +102,7 @@ export function Job45({
   onStage,
 }: {
   locale: Language;
+  opening?: { action: string; intro: string; facts: string[]; sampleLabel?: string };
   directory: DirectoryRow[];
   children?: React.ReactNode;
   onFocus?: (v: boolean) => void;
@@ -361,6 +375,7 @@ export function Job45({
     );
   };
   return (
+    <>
     <section className="j45" lang={locale === "zh" ? "zh-CN" : locale}>
       {done ? (
         <Report45
@@ -394,6 +409,20 @@ export function Job45({
             <>
               <div className="j45-intro">
                 <div>
+                  {opening ? <>
+                    <h1>{tr("AI 会取代我的工作吗？")}</h1>
+                    <p>{opening.intro}</p>
+                    <div className="j45-entry-actions">
+                      <button type="button" onClick={() => document.querySelector<HTMLInputElement>("#job-find input")?.focus()}>
+                        {opening.action}<ArrowRight size={16} />
+                      </button>
+                      <button type="button" onClick={() => startExample(db)} disabled={!db}>
+                        {opening.sampleLabel ?? "查看会计示例"}<ArrowRight size={16} />
+                      </button>
+                    </div>
+                    <div className="j45-entry-facts">{opening.facts.map(fact =>
+                      <span key={fact}><Check size={15} aria-hidden />{fact}</span>)}</div>
+                  </> : <>
                   <span>{tr("费马测试　 /　职业与 AI")}</span>
                   <h1>{tr("AI 会取代我的工作吗？")}</h1>
                   <p>
@@ -409,6 +438,7 @@ export function Job45({
                     {tr("先看一份会计的结果")}
                     <ArrowRight size={16} />
                   </button>
+                  </>}
                 </div>
                 <picture>
                   <img
@@ -420,10 +450,11 @@ export function Job45({
                 </picture>
               </div>
               <div id="job-find" className="j45-sheet">
-                <h2>{tr("你现在做什么工作？")}</h2>
+                <h2 id={opening?.sampleLabel ? "ai-prompt" : undefined}>{tr("你现在做什么工作？")}</h2>
                 <label className="j45-search">
                   <Search size={20} />
                   <input
+                    id={opening?.sampleLabel ? "fm-job-occ" : undefined}
                     data-testid="job-search"
                     aria-label={tr("查找职业")}
                     placeholder={tr("输入职业名称，例如会计、程序员、电工")}
@@ -478,7 +509,6 @@ export function Job45({
               </div>
             </>
           )}
-          {step === 0 && children}
           {step === 1 && (
             <div className="j45-sheet">
               <div className="j45-over">
@@ -677,5 +707,7 @@ export function Job45({
         </div>
       )}
     </section>
+    {step === 0 && (opening ? <Example.Provider value={db ? () => startExample(db) : undefined}>{children}</Example.Provider> : children)}
+    </>
   );
 }

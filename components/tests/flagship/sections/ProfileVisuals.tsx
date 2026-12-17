@@ -418,7 +418,7 @@ export function ProfileVisual({ block, locale }: { locale: DisplayLocale; block:
                 </article>
               ))}
             </div>
-            <p className={s.atlasEnd}>{t("若有", "若有", "When ")}<a href="#profiles">{t("两项分数接近", "兩項分數接近", "two scores are close")}</a>{t("，可以各找一次符合的经历和一次反例，再看", "，可以各找一次符合的經歷和一次反例，再看", ", find an example and an exception for each. Compare ")}<a href="#enneagram-model">{t("核心型与侧翼的区别", "核心型與側翼的區別", "core type and wings")}</a>{t("。卡片上的题数按主归属统计，", "。卡片上的題數按主歸屬統計，", ". The counts above list primary items. In ")}<a href="#trio-method">{t("实际计分", "實際計分", "scoring")}</a>{t("时一道题可以影响多项，题数多的类型不会自动排在前面。", "時一道題可以影響多項，題數多的類型不會自動排在前面。", ", one item can affect several types. More items don’t guarantee a higher score.")}</p>
+            {locale!=="zh" && <p className={s.atlasEnd}>{t("若有", "若有", "When ")}<a href="#profiles">{t("两项分数接近", "兩項分數接近", "two scores are close")}</a>{t("，可以各找一次符合的经历和一次反例，再看", "，可以各找一次符合的經歷和一次反例，再看", ", find an example and an exception for each. Compare ")}<a href="#enneagram-model">{t("核心型与侧翼的区别", "核心型與側翼的區別", "core type and wings")}</a>{t("。卡片上的题数按主归属统计，", "。卡片上的題數按主歸屬統計，", ". The counts above list primary items. In ")}<a href="#trio-method">{t("实际计分", "實際計分", "scoring")}</a>{t("时一道题可以影响多项，题数多的类型不会自动排在前面。", "時一道題可以影響多項，題數多的類型不會自動排在前面。", ", one item can affect several types. More items don’t guarantee a higher score.")}</p>}
           </>
         );
     case "relationshipMap":

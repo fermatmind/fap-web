@@ -120,7 +120,7 @@ export const slots = {
       comparison:{
         labels:["Split at the midpoint","A continuous scale"],
         example:"Introvert or extrovert", point:{label:"Extraversion",value:51}, peer:49, peerJoiner:" and ",
-        unit:"Reference percentile", caption:"Illustration using a single reference group. The 49th and 51st percentiles are two percentile points apart.",
+        unit:"Percentile ranks", caption:"Illustration using a single reference group. The 49th and 51st percentiles are two percentile points apart.",
       },
       historyLink:{label:"Explore the Big Five model ↗",href:"/en/personality/big-five"},
       interpretation:{
@@ -129,7 +129,7 @@ export const slots = {
       },
       takeaway:{
         title:"Do similar scores mean similar habits?",
-        text:"Two people with similar Conscientiousness scores may approach work quite differently. One loves making lists. The other sticks with tedious tasks until they’re done. Compare Orderliness and Self Discipline to see where their habits diverge.",
+        text:"Two people with similar Conscientiousness scores may approach work quite differently. One loves making lists. The other sticks with tedious tasks until they’re done.",
       },
       glossary:{label:"What OCEAN stands for ↗",href:"/en/articles/ocean-traits-what-the-five-letters-mean"},
     },
@@ -202,7 +202,7 @@ export const slots = {
       { label: "31–69 · Middle", end:69, meaning:"Both patterns may feel familiar. What changes your choice?" },
       { label: "70–100 · Higher", end:100, meaning:"When does this tendency help, and when does it become a burden?" },
     ],
-    critical:" 30 and 31 sit one point apart. Crossing a label boundary hardly makes two people different kinds of company.",
+    critical:"The 30th and 31st percentiles are one point apart. Two people on either side of that line may behave much the same in a group.",
     sample:{title:"Who are the 120,000 people in the sample?",text:"The example draws on global IPIP-NEO open data for adults aged 18–60. This broader sample is not nationally representative. Without a suitable reference, the report maps the mean to a linear 0–100 score. It tells you where you fall on the scale, without ranking you against people."},
     limits:{title:"What requires other evidence?",items:["Openness describes how you approach experience. It cannot establish IQ.","Higher Neuroticism reflects stress sensitivity. It cannot diagnose a mental disorder.","Conscientiousness cannot replace a work sample or serve as a hiring cutoff."]} },
   12: { type:"effectChart", studies:[
@@ -244,11 +244,11 @@ export const stories = [
 
 export const dimensionGuide = {
   intro:{
-    lead:"Each trait has its own 0–100 scale. FermatMind labels 0–30 lower, 31–69 middle and 70–100 higher. These ",
-    bands:"score ranges",
-    explanation:" help you find your bearings without judging your personality. Two people with the same Conscientiousness score may excel at different things, from setting priorities to finishing tedious work. To see ",
-    facets:"what an overall score can hide",
-    closing:", think about planning an event. How do you choose a format, divide the work and handle surprises?",
+    lead:"Each Big Five trait has its own scale. Your ",
+    bands:"percentile rank",
+    explanation:" shows where you fall in a reference group. FermatMind labels 0–30 lower, 31–69 middle and 70–100 higher. Either end can be useful. Even people with the same score can differ in ",
+    facets:"the habits behind it",
+    closing:". Imagine planning an event with classmates. Which approaches sound like yours?",
   },
   examples:{
     O:["How do you pick a format?","Higher scorers might try something the group has never done. Lower scorers might start with last year’s plan and keep what worked.","What would you choose with plenty of time and money?"],
@@ -275,13 +275,13 @@ export const modelDiagram = {
 
 export const measurementLeads = {
   2:"Most Big Five tests ask you to describe your usual thoughts, feelings and behavior. Five continuous scales capture how you approach new experiences, follow through, socialize, cooperate and respond to stress. The initials of Openness, Conscientiousness, Extraversion, Agreeableness and Neuroticism spell OCEAN.",
-  3:"Each trait has six facets. Compare the two examples and consider where you usually fall. Amber links take you to the sample analysis in section 05.",
+  3:"Each trait has six facets. Compare the two examples on each card and consider which feels more familiar. Follow the amber links to see how the facets differ in the sample report.",
   4:"Certain personality descriptions tend to go together. People who enjoy meeting new friends may also seek out group activities. The model groups related tendencies into five broad traits. Each trait is a continuum, and you have a score on each one.",
 };
 export const chapterMeta = [
   {"id": "how-it-works", "label": "Why take the test?", "title": "What can the Big Five tell you?", "aliases": ["trio-results"], "variant": "resultShowcase"},
   {"id": "why-choose", "label": "Why five?", "title": "What is a Big Five personality test?", "aliases": ["why-choose-title"], "variant": "structure"},
-  {"id": "trio-exploration", "label": "Is higher better?", "title": "What do the five trait scores mean?", "aliases": ["trio-matrix-heading"], "variant": "dimensionSpectrum"},
+  {"id": "trio-exploration", "label": "Is higher better?", "title": "What do the Big Five trait scores mean?", "aliases": ["trio-matrix-heading"], "variant": "dimensionSpectrum"},
   {"id": "big5-model", "label": "How do 30 facets fit into five traits?", "title": "What theory underlies the Big Five test?", "aliases": ["big5-method"], "variant": "framework"},
   {"id": "trio-insight", "label": "Why can a facet score differ from the overall trait score?", "title": "How do I read my Big Five results?", "aliases": ["trio-explorer-panel"], "variant": "comparisonCards"},
   {"id": "big5-stories", "label": "Can one act define us?", "title": "What can eight historical records teach us about personality?", "aliases": [], "variant": "showcaseGrid"},
@@ -290,7 +290,7 @@ export const chapterMeta = [
   {"id": "big5-application", "label": "After the report", "title": "How can you use the Big Five at work and in relationships?", "aliases": ["trio-scenario-heading", "trio-choice-heading"], "variant": "toolsCompare"},
   {"id": "big5-start", "label": "From answers to results", "title": "How do I take the Big Five test?", "aliases": [], "variant": "steps"},
   {"id": "big5-standardization", "label": "Reliability and validity", "title": "How accurate is an online Big Five test?", "aliases": [], "variant": "evidenceBoundary"},
-  {"id": "big5-action", "label": "What does research show?", "title": "Can Conscientiousness predict grades and job performance?", "aliases": [], "variant": "actionPlan"},
+  {"id": "big5-action", "label": "Conscientiousness and performance", "title": "Can Conscientiousness predict grades and job performance?", "aliases": [], "variant": "actionPlan"},
   {"id": "faq", "label": "Before you begin", "title": "Big Five test FAQs", "aliases": ["trio-faq-heading"], "variant": "faq"},
 ] as const;
 

@@ -109,8 +109,26 @@ it.each(["zh", "zh-TW", "en"] as const)("renders the complete %s edition without
   if (locale === "en") expect(text).not.toMatch(/[、，。]|\p{Script=Han}/u);
   if (locale === "zh-TW") expect(text).not.toMatch(/[测态标图语维绪觉应评题写调见选间]/u);
   expect(doc.querySelectorAll("h1")).toHaveLength(1);
-  expect(doc.querySelectorAll("h2")).toHaveLength(13);
-  expect(doc.querySelectorAll("[data-assessment-slot-nav] a")).toHaveLength(13);
+  if (locale === "en") expect(doc.querySelector("h1")?.textContent).toBe("Free EQ Test 60-item self-report How do you react?");
+  const count = 15;
+  expect(doc.querySelectorAll("h2")).toHaveLength(count);
+  const toc = Array.from(doc.querySelectorAll("[data-assessment-slot-nav] a"));
+  expect(toc).toHaveLength(count);
+  expect(toc.map(a=>a.getAttribute("href"))).toEqual(Array.from(doc.querySelectorAll("h2"), h=>"#"+h.closest("section[id]")?.id));
+  if (locale === "zh") {
+    const sections = Array.from(doc.querySelectorAll("[data-assessment-slot]"));
+    expect(toc.map(a => a.getAttribute("href"))).toEqual(sections.map(section => "#" + section.id));
+    expect(toc.every(a => /^.{1,18}$/u.test(a.textContent ?? ""))).toBe(true);
+    const first = sections[0];
+    expect(first.id).toBe("how-it-works");
+    expect(first.textContent).toContain("为什么要做情商测试？");
+    expect(first.querySelectorAll("ul > li")).toHaveLength(4);
+    expect(first.querySelectorAll("figure svg")).toHaveLength(1);
+    expect(first.querySelectorAll("details, aside")).toHaveLength(0);
+    expect(Array.from(first.querySelectorAll("li a"), a => a.getAttribute("href"))).toEqual([
+      "#eq-start", "#eq-scoring", "#trio-exploration", "/zh/reports/samples/eq",
+    ]);
+  }
   expect(doc.querySelectorAll('[role="tab"]')).toHaveLength(3);
   expect(doc.querySelector("#eq-first")?.textContent).toEqual(samples[locale].first.question);
   const urls = new Set(Array.from(doc.links, a => a.getAttribute("href")!));
@@ -125,7 +143,9 @@ it.each(["zh", "zh-TW", "en"] as const)("renders the complete %s edition without
   const wall = chapters[5].blocks[0];
   for (const { personId, evidenceId } of wall.items)
     expect(urls.has('/' + locale + '/tests/explore/global-history-quiz/results/' + personId + '#' + evidenceId)).toBe(true);
-  expectFlagshipFaq(doc, faq, 3);
+  expectFlagshipFaq(doc, faq, 2);
+  expect(doc.querySelectorAll("#faq details a")).toHaveLength(8);
+  expect(doc.querySelectorAll("#faq #trio-faq-heading")).toHaveLength(1);
 });
 
 const intervalLabels = {

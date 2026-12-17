@@ -1,3 +1,4 @@
+import layout from "../../master/opening.module.css";
 import { wording } from "@/content/tests/flagship/enneagram-personality-test-nine-types/wording";
 import { ArrowRight } from "lucide-react";
 import css from "./enneagram-history.module.css";
@@ -16,7 +17,7 @@ export function HistoryTimeline({ history, lead, locale, allocation }: { allocat
 
   const captionId = history.id + "-caption";
   return (
-    <div className={css.prose} data-flagship-history>
+    <div className={`${layout.history} ${css.zh}`} data-flagship-history>
       <p>{lead}</p>
       <h3>{history.title}</h3>
       {history.paragraphs.map(({ before, link, after }) => (
@@ -25,7 +26,7 @@ export function HistoryTimeline({ history, lead, locale, allocation }: { allocat
       <figure id={history.id} className={css.timeline}>
         <HollandScrollRegion labelId={captionId} locale={locale}>
           <ol className={css.events}>
-            {(locale === "zh" ? history.events : history.events.slice(0, 5)).map(({ year, title, text, source }) => (
+            {history.events.map(({ year, title, text, source }) => (
               <li key={year}>
                 <a href={source.href} title={source.label} aria-label={year + " · " + title + " · " + text + " · " + source.label}>
                   <strong>{year}</strong>
@@ -57,7 +58,7 @@ function FormatComparison({ history, allocation, locale }: { locale: DisplayLoca
   return (
     <>
       <h3 id="enneagram-formats" className={css.heading}>{copy.title}</h3>
-      <p>{copy.lead}</p>
+      {copy.lead.split("\n").map(p=><p key={p}>{p}</p>)}
       <figure className={css.comparison} data-flagship-scope>
         <div className={css.panels}>
           <article>
@@ -101,8 +102,16 @@ function FormatComparison({ history, allocation, locale }: { locale: DisplayLoca
         <p>{copy.explanation}</p>
       </aside>
       <h3 className={css.heading}>{copy.meaning}</h3>
-      <p>
-        <strong>{t("50 分是量尺中点。", "50 分是量尺中點。", "50 is the midpoint. ")}</strong>{t("按本题本的", "按這份問卷的", "Under this form’s ")}<a href={history.scoring.href}>{history.scoring.label}</a>{t("，某一型的加权总和为零，就得到 50 分。相关题目全选中立，或正负贡献刚好抵消，都能得到这个结果。", "，某一型的加權總和為零，就得到 50 分。相關題目全選中立，或正負分數剛好抵消，都能得到這個結果。", ", a weighted sum of zero gives 50. Neutral responses and offsetting positive and negative contributions can both produce it. In the ")}<a href="#profiles">{t("公开样张", "公開範例", "public sample")}</a>{t("中五号得了 58.30 分，表示这次作答的加权结果高于中点 8.30 分。它既不表示五号占人格的 58.3%，也不表示超过了 58.3% 的人。五号与一号只差 1.45 分，读", "中五號得了 58.30 分，表示這次作答的加權結果高於中點 8.30 分。它既不表示五號占人格的 58.3%，也不表示超過了 58.3% 的人。五號與一號只差 1.45 分，讀", ", Type 5 scores 58.30, or 8.30 above the midpoint, and leads Type 1 by 1.45. That doesn’t mean 58.3% of someone’s personality or a higher score than 58.3% of people. As you explore the ")}<a href="#trio-exploration">{t("九种动机", "九種動機", "nine motivations")}</a>{t("时，不妨回想一次迟迟不肯交稿的经历。假如已有同事替你把关，你还想独自弄懂每一步吗？还是只要确认没有错误，就能放心交稿？", "時，不妨回想一次遲遲不肯交稿的經歷。假如已有同事替你把關，你還想獨自弄懂每一步嗎？還是隻要確認沒有錯誤，就能放心交稿？", ", recall a draft you hesitated to send. Would you still want to work through every detail if someone else checked it, or would knowing it was accurate be enough?")}</p>
+      {locale === "zh" ? <>
+        <p><strong>50 分是量尺中点。</strong>按本题本的<a href={history.scoring.href}>{history.scoring.label}</a>，相关题目全选中立，或正负贡献刚好抵消，都会得到 50 分。<a href="#profiles">公开样张</a>里五号得了 58.30 分，表示高于中点 8.30 分。这个数既不代表人格占比，也不能用来推算人群排名。</p>
+        <p>样张里五号只比一号高 1.45 分。对照<a href="#trio-exploration">九种动机</a>，回想一次迟迟不肯交稿的经历。如果同事已经逐项核对过，你能放心交稿了吗？如果你仍想独自弄懂每一步，可以再找一次没有交稿压力的经历，看这种需要是否依然强烈。</p>
+      </> : locale === "zh-TW" ? <>
+        <p><strong>50 分是量尺中點。</strong>依照這份問卷的<a href={history.scoring.href}>{history.scoring.label}</a>，相關題目全選中立，或加權後的正負分數剛好抵銷，都會得到 50 分。<a href="#profiles">公開報告範例</a>中，第五型得到 58.30 分，比中點高 8.30 分。這個分數無法用來推算人格占比或在人群中的排名。</p>
+        <p>範例裡的第五型只比第一型高 1.45 分。對照<a href="#trio-exploration">九種動機</a>，想想上一次你遲遲不敢交稿的情況。如果同事已經逐項核對過，你就能放心交稿嗎？如果你還想自己弄懂每個步驟，試著回想一次沒有交稿壓力的經驗。當時你也一樣在意嗎？</p>
+      </> : <>
+        <p><strong>50 is the midpoint.</strong> Under the <a href={history.scoring.href}>{history.scoring.label}</a>, a type scores 50 if all its ratings are neutral or the positive and negative contributions cancel out. In the <a href="#profiles">sample report</a>, Type 5 scores 58.30, or 8.30 points above the midpoint. That score tells you neither what percentage of your personality is Type 5 nor where you rank among other people.</p>
+        <p>Type 5 leads Type 1 by just 1.45 points. As you compare the <a href="#trio-exploration">nine motivations</a>, recall a draft you hesitated to send. Would you feel ready if a colleague had checked it for errors? If you still wanted to understand every step yourself, try recalling a time when you had no deadline. Was the urge just as strong?</p>
+      </>}
     </>
   );
 }

@@ -19,19 +19,20 @@ describe("Big Five 90 简中旗舰",()=>{
     expect(doc.querySelector("h1")?.textContent).toBe("大五人格免费测试 —测出你的完整五维人格剖面。");
     expect(doc.querySelector("h1 + p")?.textContent).toMatch(/OCEAN.*0–100.*完成 90 题.*免费.*五维分数和基础解读.*按次解锁 30 个侧面/);
     const toc=[...doc.querySelectorAll("[data-assessment-slot-nav] a")];
-    expect(toc).toHaveLength(13);
-    expect(toc.map(a=>a.textContent)).toEqual([...doc.querySelectorAll("h2")].map(h=>h.textContent));
+    expect(toc).toHaveLength(15);
+    expect(toc.map(a=>a.getAttribute("href"))).toEqual([...doc.querySelectorAll("[data-assessment-slot]")].map(section=>"#"+section.id));
+    expect(toc.every(a=>/^.{1,18}$/u.test(a.textContent??""))).toBe(true);
     for (const id of "what-it-is choose-version scored-report-example trio-report-view how-it-works trio-results trio-insight trio-insight-heading trio-explorer-panel trio-exploration trio-matrix-heading trio-scenario-heading trio-choice-heading faq trio-faq-heading trio-method trio-method-heading why-choose why-choose-title big5-model big5-scoring big5-standardization big5-method big5-application".split(" ")) {
       expect(doc.querySelectorAll("#"+id),id).toHaveLength(1);
     }
     const links=[...doc.querySelectorAll("a:not(nav a)")].map(a=>a.getAttribute("href")!).filter(x=>x.startsWith("/zh/")&&x!==href);
     expect(links.some(l=>l.includes("?"))).toBe(false);
-    expect(new Set(links).size).toBe(27);
+    expect(new Set(links).size).toBe(28);
     expect(doc.querySelectorAll('a[href$="#e1"]')).toHaveLength(8);
     expect(doc.querySelectorAll('[data-facet]')).toHaveLength(30);
     expect(doc.querySelectorAll('[data-assessment-slot="05"] [data-flagship-chart="profile"] svg')).toHaveLength(3);
     expect(doc.querySelectorAll('[data-assessment-slot="12"] article figure')).toHaveLength(2);
-    expect(doc.querySelectorAll('#faq details[open]')).toHaveLength(3);
+    expect(doc.querySelectorAll('#faq details[open]')).toHaveLength(2);
     const questions=[...doc.querySelectorAll('#faq details')].map(d=>[d.querySelector('summary')?.textContent,d.querySelector('p')?.textContent]);
     const json=JSON.parse(doc.querySelector('script[type="application/ld+json"]')!.textContent!);
     expect(json.mainEntity.map((q:{name:string;acceptedAnswer:{text:string}})=>[q.name,q.acceptedAnswer.text])).toEqual(questions);
@@ -58,20 +59,18 @@ describe("Big Five 90 简中旗舰",()=>{
     expect(report.querySelector("h2")?.textContent).toBe("大五人格测试能告诉你什么？");
     expect(report.querySelector("[data-percentile-example]")).toBeNull();
     expect(report.textContent).not.toContain("虚构答卷");
-    const points = [...report.querySelectorAll("[data-report-guide] li")];
+    const points = [...report.querySelectorAll("li")];
     expect(points).toHaveLength(4);
-    expect(points.slice(0,3).map(p=>p.textContent).join("")).not.toMatch(/主张表达|刺激寻求|秩序感|自律续航/);
-    expect(points[3].textContent).toMatch(/外向性总分为 30.*主张表达为 88.*刺激寻求只有 11/);
-    expect([...report.querySelectorAll("figure dd")].map(n=>n.textContent)).toEqual([
-      "O 开放性 42","C 尽责性 39","E 外向性 30","A 宜人性 47","N 神经质 13",
-      "主张表达 88","刺激寻求 11","秩序感 77","自律续航 5",
+    expect(points[2].textContent).toMatch(/秩序感.*77.*自律续航.*5/);
+    expect(report.querySelectorAll("figure")).toHaveLength(1);
+    expect(report.querySelectorAll("article,aside,details")).toHaveLength(0);
+    expect([...report.querySelectorAll("figure dl > div")].map(row=>[
+      row.querySelector("dt")?.textContent, Number(row.querySelector("dd b")?.textContent)
+    ])).toEqual([...slots[1].readings,...slots[5].cases[1].facets].map(({label,value})=>[label,value]));
+    expect([...report.querySelectorAll("a")].map(a=>a.getAttribute("href"))).toEqual([
+      "#big5-start","#big5-scoring","#trio-insight","/zh/reports/samples/big5"
     ]);
-    expect(report.querySelectorAll("article")).toHaveLength(0);
-    for (const target of ["#trio-insight","#big5-standardization","/zh/reports/samples/big5"]) {
-      const selector = 'a[href="'+target+'"]';
-      expect(report.querySelector(selector)).toBeNull();
-      expect(doc.querySelector(selector)).not.toBeNull();
-    }
+    expect(doc.querySelector('a[href="#big5-standardization"]')).not.toBeNull();
     const scoring = doc.querySelector("#big5-scoring")!;
     expect(doc.querySelector("#big5-model")?.textContent).not.toMatch(/线性分|25 ×|怎么计分/);
     expect(scoring.querySelector("[data-linear-scale]")).not.toBeNull();
@@ -174,7 +173,9 @@ describe("Big Five 90 简中旗舰",()=>{
       expect(column.slice(1)).toEqual([scene.explanation,scene.boundary,scene.action]);
     }
     const accuracy = doc.querySelector("#big5-standardization")!;
-    expect(accuracy.querySelectorAll("ul li")).toHaveLength(3);
+    expect([...accuracy.querySelectorAll("dl dt")].map(el=>el.textContent)).toEqual(["内部一致性","重测信度","效度"]);
+    expect(accuracy.querySelectorAll("dl dd strong")).toHaveLength(3);
+    expect(accuracy.querySelectorAll("figure button[aria-pressed]")).toHaveLength(5);
     expect([...accuracy.querySelectorAll("[data-point]")].map(n=>n.textContent)).toEqual(["30","31"]);
     expect(accuracy.querySelectorAll("article")).toHaveLength(2);
     const outcomes = doc.querySelector("#big5-action")!;

@@ -25,7 +25,7 @@ export const hero: FlagshipHeroCopy = {
   subtitle: "How do you react?",
   subtitlePlacement: "inside",
   intro:
-    "Can you spot your anger, hear the other person’s concerns and talk through a disagreement? This 60-question emotional intelligence test takes about 10 minutes and gives you free scores and feedback on four dimensions if your answers pass quality checks, with an optional one-time fee for the full report.",
+    "When you feel angry, can you still hear the other person’s concerns and talk things through? This 60-question emotional intelligence test takes about 10 minutes. If your answers pass the quality checks, you get four scores and basic feedback for free. The full report is an optional one-time purchase.",
   secondaryCta: link("View full sample", "/en/reports/samples/eq"),
   trustBadges: ["No sign-up", "About 10 minutes", "Free basic results"],
 };
@@ -406,7 +406,7 @@ export const chapters = [
             ],
           },
         ],
-        caption: "Standard scores range from 55 to 145. The dashed line marks the reference center of 100. The three comparisons reuse four scores. Each dimension was measured once.",
+        caption: "Standard scores range from 55 to 145. The center mark on each scale is 100. All three examples use the same four scores. Each dimension was measured once.",
       },
       {
         type: "guidance",
@@ -425,7 +425,7 @@ export const chapters = [
     tone: "warm",
     question: "Emotions and communication in history",
     title: "Can historical records tell us someone’s EQ?",
-    lead: "A letter can show how someone expressed longing. A speech preserves their words but rarely tells us how nervous they were. These eight records document actions and words without comparable EQ scores. Select a portrait or name to read the evidence, then consider how you might respond.",
+    lead: "You can’t judge someone’s emotional intelligence from a single letter or speech. A letter can show how someone expressed longing. A transcript preserves a speaker’s words but rarely tells you how nervous they felt.",
     blocks: [
       {
         type: "portraits",
@@ -443,8 +443,8 @@ export const chapters = [
             evidenceId: "e1",
             displayName: "Yi Sun-sin",
             interest: "Emotional awareness",
-            activity: "From 1592 to 1598, Yi wrote almost daily in his war diary, recording what he saw and how he felt.",
-            reflection: "Think back to an argument. What did you feel during the argument, and did that feeling change?",
+            activity: "Yi’s seven-volume wartime diary contains almost daily entries from 1592 to 1598.",
+            reflection: "Think back to an argument. At what point did you start feeling hurt? What had you felt a moment earlier?",
           },
           {
             personId: "zhuge-liang",
@@ -460,7 +460,7 @@ export const chapters = [
             displayName: "Ashoka",
             interest: "Emotion regulation",
             activity: "In his thirteenth rock edict, Ashoka expressed remorse for the deaths and displacement caused by the conquest of Kalinga.",
-            reflection: "After harsh words in anger, how would you acknowledge the hurt once you’ve cooled down?",
+            reflection: "If you snapped at someone, how would you acknowledge the hurt you caused once you’d cooled down?",
           },
           {
             personId: "confucius",
@@ -500,7 +500,7 @@ export const chapters = [
         type: "cards",
         columns: 4,
         title: "From their stories to a conversation of your own",
-        caption: "Choose a conversation that stayed with you, write down the other person’s words, separate feelings from assumptions and turn your guess into a question you can ask.",
+        caption: "Recall a conversation that stayed with you. Write down the other person’s words. Separate what you felt from what you assumed, then turn that assumption into a question.",
         items: [
           {
             badge: "01",
@@ -1089,7 +1089,7 @@ export const chapters = [
             badge: "2019 · 58 studies",
             title: "What evidence supports practice?",
             text: "Mattingly and Kraiger reviewed published and unpublished studies of emotional intelligence training. Both before-and-after comparisons and comparisons with control groups supported the benefits of training overall. Studies used different measures.",
-            link: literature[5],
+            link: { ...literature[5], label: "Mattingly and Kraiger" },
           },
           {
             badge: "2024 · Workplace training",
@@ -1107,7 +1107,7 @@ export const chapters = [
           { label: "Training vs. control · 27 studies", value: 0.47, low: 0.31, high: 0.62 },
           { label: "Before vs. after · 50 studies", value: 0.44, low: 0.29, high: 0.59 },
         ],
-        caption: "The 2024 review covered training in emotional intelligence, empathy and emotion regulation. Dots show average effects and lines show 95% confidence intervals. The analyses overlap, so neither study counts nor effects can be added together. The earlier chart shows the subset included in the follow-up analysis. The intervals reflect uncertainty about the average effect. They do not predict your individual score change.",
+        caption: "The 2024 review covered training in emotional intelligence, empathy and emotion regulation. Dots show average effects and lines show 95% confidence intervals. The analyses overlap, so neither study counts nor effects can be added together. The chart in the previous chapter covers only studies included in the follow-up analysis. The intervals reflect uncertainty about the average effect. They do not predict your individual score change.",
       },
       {
         type: "note",
@@ -1164,7 +1164,7 @@ export const faq: FlagshipFaq = [
       "FermatMind EQ60 measures how you rate your everyday emotional responses across four dimensions: Self-awareness, Emotion regulation, Empathy and Relationship management. Recognizing that you feel hurt and explaining what you need are separate steps. Looking at each score helps you decide what to practice.",
   },
   {
-    question: "How long does the EQ test take? Do results cost anything?",
+    question: "How long does the EQ test take, and are the results free?",
     answer:
       "The 60 questions take about 10 minutes. Start without signing up. If responses pass quality checks, all four scores and basic interpretations are free. Otherwise, you get quality feedback only. Paying cannot reveal those scores. If your responses pass the checks, you can make a one-time purchase for the full report, which explains how scores fit together and offers practical suggestions. No subscription is required. The public example uses fixed simulated responses.",
   },

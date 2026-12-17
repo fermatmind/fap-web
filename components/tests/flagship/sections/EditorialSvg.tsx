@@ -147,7 +147,7 @@ export function AllocationChart({ counts, groups, unit = "题" }: {
 }
 
 export function ProfileColumns({ points, tie, flat, baseline, decimals, labeledAxes }: {
-  baseline?: { label: string; value: number };
+  baseline?: { label: string; value: number; labelY?: number };
   labeledAxes?: readonly string[];
   decimals?: 2;
   points: readonly Point[]; tie?: { axes: readonly [string, string]; label: string }; flat?: string;
@@ -167,7 +167,7 @@ export function ProfileColumns({ points, tie, flat, baseline, decimals, labeledA
     </g>)}
     {flat && <rect x="29" y={y(high)} width="216" height={y(low) - y(high)} className={s.band} />}
     {baseline && <g>
-      <text x="137" y="13" textAnchor="middle" className={s.em}>{baseline.label} {baseline.value}</text>
+      <text x="137" y={baseline.labelY ?? 13} textAnchor="middle" className={s.em}>{baseline.label} {baseline.value}</text>
       <path d={`M29 ${y(baseline.value)}H245`} className={s.tie} strokeWidth="2" />
     </g>}
     {points.map(({ axis, value, tone }, i) => <g key={axis}>
@@ -334,13 +334,14 @@ export function ReversalChart({ raw, corrected, mean, score, labels }: ReversalP
   </Plot>;
 }
 
-export function ProfileOverlay({ axes, series, labels }: {
+export function ProfileOverlay({ axes, series, labels, bottomInset = 0 }: {
+  bottomInset?: number;
   axes: readonly string[]; series: readonly [readonly number[], readonly number[]]; labels: readonly [string, string];
 }) {
   const x = (i: number) => 36 + i * 39;
   const y = (value: number) => 65 - value * 38;
   return <div className={s.overlay}>
-    <Plot height={128} label={series.map((values, i) => `${labels[i]}：${values.map((v, j) => `${axes[j]} ${decimal(v)}`).join("，")}`).join("。")}>
+    <Plot height={128 + bottomInset} label={series.map((values, i) => `${labels[i]}：${values.map((v, j) => `${axes[j]} ${decimal(v)}`).join("，")}`).join("。")}>
       {[-1, 0, 1].map(tick => <g key={tick}><path d={`M30 ${y(tick)}H238`} className={tick === 0 ? s.base : s.grid} />
         <text textAnchor="end" x="26" y={y(tick) + 4} className={s.tick}>{tick}</text></g>)}
       {series.map((values, index) => <g key={index}>

@@ -16,10 +16,11 @@ export const landing = {
       "label": "目前位置"
     },
     "eyebrow": null,
-    "title": "免費霍蘭德職業興趣測驗",
-    "subtitle": "60 題看六類興趣與何倫碼",
-    "subtitlePlacement": "outside",
-    "intro": "看見自己想投入哪類工作活動。作答 60 題後，免費查看六型分數、三字何倫碼與基本解讀。",
+    "title": "霍蘭德職業興趣測驗",
+    "titleSuffix": { "prefix": "（", "text": "60 題免費版）" },
+    "subtitle": "找出你的三字何倫碼，探索適合的職涯方向",
+    "subtitlePlacement": "inside",
+    "intro": "選科系、找工作或考慮轉職時，哪些事你會想一做再做？依喜好評估 60 項工作活動，免費查看 RIASEC 六型興趣分數、三字何倫碼與基本解讀。",
     "secondaryCta": {
       "label": "查看報告樣張",
       "href": "/zh-TW/reports/samples/holland"
@@ -73,8 +74,8 @@ export const landing = {
     {
       "number": "03",
       "id": "holland-role-stories",
-      "title": "從歷史人物的工作認識 RIASEC 興趣",
-      "question": "實際的職涯選擇如何形成？",
+      "title": "從歷史人物的工作，怎麼看出 RIASEC 活動類型？",
+      "question": "從工作任務看職業興趣",
       "variant": "showcaseGrid"
     },
     {
@@ -103,7 +104,7 @@ export const landing = {
       "number": "07",
       "id": "holland-flow",
       "title": "霍蘭德職業興趣測驗怎麼做？",
-      "question": "作答與規格",
+      "question": "從作答到六型興趣報告",
       "tone": "dark",
       "variant": "steps"
     },
@@ -124,40 +125,40 @@ export const landing = {
     {
       "number": "13",
       "id": "holland-faq",
-      "title": "常見問題",
-      "question": "開始前還想知道什麼？",
+      "title": "霍蘭德職業興趣測驗常見問題",
+      "question": "免費結果、作答方式與何倫碼",
       "variant": "faq"
     }
   ],
   "faq": [
     {
       "question": "Holland 六型人格測驗（霍蘭德職業興趣測驗）在測什麼？",
-      "answer": "測驗衡量你對六類工作活動的喜好：實作型 R、研究型 I、藝術型 A、社會型 S、企業型 E 和事務型 C。喜歡排除故障和喜歡解釋問題，可以分別查看對應的活動分數，再挑兩三類想進一步接觸或試做的活動。"
+      "answer": "這份測驗看你對實作、研究、藝術、社會、企業和事務六類工作活動的喜好。答完 60 題，就能免費查看六型分數、三字何倫碼和基本解讀。可以先從分數較高的兩類各挑一項活動試做，再決定是否單次選購深度報告。想先看報告內容，可以打開 IAR 公開範例。"
     },
     {
-      "question": "60 題要做多久？結果可以免費看嗎？",
-      "answer": "60 題通常約 8 分鐘，不必註冊就能開始。每題依你對活動的喜歡程度選答。完成後，可在作答的瀏覽器免費查看六型興趣圖、各型分數、三字何倫碼和基本解讀。建議先看六型輪廓，再用何倫碼找想深入探索的活動。"
+      "question": "60 題要做多久？需要先準備履歷嗎？",
+      "answer": "通常約 8 分鐘，不必註冊、準備履歷或先選定職業。每題依照你對活動的喜歡程度作答。例如看到「修理東西」，即使還不會修，也可以想想自己願不願意花時間找出故障原因。"
     },
     {
-      "question": "如何用霍蘭德結果選系或準備轉職？",
-      "answer": "先從報告挑兩個興趣方向，各找一個能核對的選項。選系時查必修課綱和實際作業；轉職時查兩則本地職缺的高頻任務與入行要求。各試一項小任務，或和從業者聊聊，再一起比較回饋、技能差距、時間和收入條件。"
+      "question": "沒做過的工作，要怎麼回答？",
+      "answer": "回想在學校或生活中做過的類似活動。比方說，沒辦過教育訓練，可以想想教同學用新軟體的經驗。學會操作後，你會想再教另一個人嗎？實在想像不出來，可以選中間的選項，不必因為沒經驗就選不喜歡。"
     },
     {
-      "question": "一定要購買深度報告才能看結果嗎？",
-      "answer": "完成 60 題即可免費查看六型分數、三字何倫碼和基本解讀。可以先用這些資訊找一項活動試做，再決定要不要單次選購深度報告。開測前可先用公開 IAR 範例熟悉版面，自己的結果依實際作答而定。"
+      "question": "何倫碼的第二個字母代表興趣比較低嗎？",
+      "answer": "先看實際分數。公開範例的何倫碼是 IAR，研究型 I 和藝術型 A 都是 75 分。字母有先後，興趣分數卻相同。試著替同一場展覽查證一段史料，再把這段史料做成解說牌。哪一件事讓你更想花時間做得更好？"
     },
     {
-      "question": "霍蘭德測驗能替我決定要選哪個科系或工作嗎？",
-      "answer": "霍蘭德結果適合用來縮小探索範圍。比如研究型分數高，可以先查課程或職務是否常做資料分析，再試一項小任務，看看自己想不想持續投入。真正做決定時，把興趣、技能、課程要求、本地入行條件和預算一起考量。"
+      "question": "如何用霍蘭德測驗結果選系或準備轉職？",
+      "answer": "先從報告挑兩個興趣方向。選系時，比較兩門必修課的課程大綱和實際作業。轉職時，對照兩則職缺的日常任務與入行條件。各試做一項小任務，聽聽從業人員的回饋，再一起比較技能落差、進修時間和收入。"
     }
   ],
   "closing": {
     "title": "想知道自己更喜歡哪些工作活動嗎？",
     "subtitle": "約 8 分鐘完成 60 題。作答後可免費查看霍蘭德測驗報告的六型興趣分數、三字何倫碼和基本解讀。",
     "trustBadges": [
-      "免註冊即可作答",
-      "免費查看六型分數與何倫碼",
-      "附基本結果解讀"
+      "60 題",
+      "基本結果免費",
+      "免註冊"
     ]
   }
 } as const satisfies HollandFlagshipContent;
@@ -426,7 +427,7 @@ export const chapterText = {
       "theONetInterestProfilerUses": "O*NET 使用美國職業資料。教育部 UCAN 提供職業興趣探索與獨立的職能診斷，可依校方輔導流程使用。想瞭解台灣職務條件，可用台灣就業通與 104 核對實際職缺；104 的生涯興趣測驗也可作為查找學群與職涯方向的參考。"
     },
     "HollandTakingFlow": {
-      "fermatmindS60QuestionHollandTest": "費馬霍蘭德 60 題將你對工作活動的喜好整理成六型分數：實作型、研究型、藝術型、社會型、企業型和事務型。通常約 8 分鐘可完成。交卷後，在原本作答的瀏覽器可以免費查看六型分數、三字何倫碼和基本解讀。",
+      "fermatmindS60QuestionHollandTest": "霍蘭德職業興趣測驗共 60 題，依你對各項工作活動的喜好作答。免註冊，約 8 分鐘就能完成，交卷後可免費查看六型興趣報告。",
       "threeStepsFromTheFirstAnswer": "從作答到霍蘭德報告的三個步驟",
       "rateHowMuchYouDEnjoy": "評估自己有多喜歡這項活動",
       "thereAre60ActivityQuestionsTen": "全卷 60 道活動題，每型各有 10 道。每題都從「非常不喜歡」到「非常喜歡」選一級。如果沒接觸過，可以先想像自己真的在做，再按感受選答。",
@@ -555,18 +556,18 @@ export const chapterText = {
   "roleStories": {
     "roleStories": {
       "sketchedTheMechanismOfALathe": "畫出製鏡車床的結構草圖",
-      "rMakingAndBuilding": "R・動手製作",
+      "rMakingAndBuilding": "R・機械設計",
       "separatedOreFractionsAndMeasuredTheir": "分離礦料後，測量各部分的放射性",
       "iTestingAHypothesis": "I・用實驗查證",
       "wroteAPoemAboutHisLeaking": "把茅屋漏雨的經歷寫成詩",
       "aWritingToExpressAnExperience": "A・文學表達",
       "usedChartsToCompareCausesOf": "以圖表比較兩個時期的軍隊死因",
       "iAnalyzingData": "I・分析資料",
-      "urgedDelegatesAtTheConstitutionalConvention": "在制憲會議上勸說代表簽署共同文本",
+      "urgedDelegatesAtTheConstitutionalConvention": "透過威爾遜代讀的講稿，建議代表簽署憲法",
       "ePersuadingAGroup": "E・協調與說服",
       "putTheStepsForCalculatingBernoulli": "用表格寫出計算伯努利數的步驟",
       "cOrganizingAProcess": "C・整理流程",
-      "retoldAClassicalStoryInVenus": "將古典故事寫成《維納斯與阿多尼斯》",
+      "retoldAClassicalStoryInVenus": "在《維納斯與阿多尼斯》書名頁引用奧維德的詩句作為題詞",
       "aCreativeWriting": "A・文學創作",
       "comparedBreedsOfDomesticPigeonsAnd": "比較家鴿品種並討論共同祖先",
       "iComparingAndReasoningFromEvidence": "I・比較與推理"
@@ -597,15 +598,15 @@ export const chapterText = {
     "HollandRoleStories": {
       "marieAndPierreCurie": "居禮夫婦",
       "separatedOreFractionsAndMeasuredTheir": "分離礦料後測量各部分的放射性",
-      "florenceNightingale": "；南丁格爾則",
+      "florenceNightingale": "。南丁格爾則",
       "chartedCausesOfMilitaryDeathsIn": "製圖比較兩個時期的軍隊死因",
-      "oneUsedExperimentsAndTheOther": "。一組透過實驗，另一位利用統計，兩者都用證據追查問題，屬於",
+      "oneUsedExperimentsAndTheOther": "。做實驗和分析統計資料都要靠證據釐清問題，這兩項工作都屬於",
       "sixHollandInterests": "霍蘭德六型興趣",
       "label": "中的研究型（I）活動。",
-      "theseEightExamplesComeFromA": "這八個例子選自收錄",
+      "theseEightExamplesComeFromA": "以下八個例子選自收錄 ",
       "peopleInThe": " 位人物的",
       "fermatmindHistoryDirectory": "費馬歷史人物庫",
-      "openAProfileToCheckThe": "。開啟人物卡即可核對事件和原始出處。字母標的是卡片上這項活動對應的興趣類型。個人的何倫碼需要本人作答才能得出。",
+      "openAProfileToCheckThe": "。點選頭像可以查閱作品和史料。每個字母只標出這項活動涉及的一種興趣，單憑一件作品，無法推斷作者的三字何倫碼。",
       "tryAnActivityFromOneOf": "從人物故事延伸到自己的職涯探索",
       "pickTwoActivitiesThatAppealTo": "挑兩件同樣有興趣的活動，各做一次小練習。例如用公開資料畫對照圖，再把結果寫成一段給外行人看的說明。用",
       "careerExplorationWorksheet": "職涯探索工作表",

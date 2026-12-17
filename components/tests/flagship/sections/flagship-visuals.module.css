@@ -133,12 +133,12 @@
 .discProfile footer {display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:#b8d0ca;gap:.5rem}
 .discProfile footer a {display:inline-flex;align-items:center;min-height:38px;font-weight:700;white-space:nowrap}
 @media(max-width:540px){.discReadout strong{font-size:.82rem}.discProfile .discTabs button{font-size:.78rem}.discProfile footer{font-size:.74rem}}
-:global([data-disc-landing]) header:has(.discProfile) h1 {max-width:none;letter-spacing:-.045em;font-size:clamp(38px,4.05vw,70px);line-height:1.22;text-wrap:balance}
-:global([data-disc-landing]) header:has(.discProfile) h1 > span:last-child {display:block;color:#fbc488;font:inherit;letter-spacing:inherit;margin:0}
-:global([data-disc-landing]) header:has(.discProfile) h1+p {font-size:clamp(16px,1.1vw,19px);line-height:1.85;margin:1.2rem 0}
-@media(max-width:700px){:global([data-disc-landing]) header:has(.discProfile) h1 {font-size:clamp(29px,7.9vw,42px);line-height:1.24}}
-:global([data-disc-landing]) header:has(.discProfile) h1 > span:first-of-type:not(:last-child) {display:block;color:inherit;font:inherit;letter-spacing:inherit}
-:global([data-disc-landing]) header:has(.discProfile) h1 > span {text-wrap:balance}
+:global([data-disc-landing]) header:where(:not([data-iq-opening])):has(.discProfile) h1 {max-width:none;letter-spacing:-.045em;font-size:clamp(38px,4.05vw,70px);line-height:1.22;text-wrap:balance}
+:global([data-disc-landing]) header:where(:not([data-iq-opening])):has(.discProfile) h1 > span:last-child {display:block;color:#fbc488;font:inherit;letter-spacing:inherit;margin:0}
+:global([data-disc-landing]) header:where(:not([data-iq-opening])):has(.discProfile) h1+p {font-size:clamp(16px,1.1vw,19px);line-height:1.85;margin:1.2rem 0}
+@media(max-width:700px){:global([data-disc-landing]) header:where(:not([data-iq-opening])):has(.discProfile) h1 {font-size:clamp(29px,7.9vw,42px);line-height:1.24}}
+:global([data-disc-landing]) header:where(:not([data-iq-opening])):has(.discProfile) h1 > span:first-of-type:not(:last-child) {display:block;color:inherit;font:inherit;letter-spacing:inherit}
+:global([data-disc-landing]) header:where(:not([data-iq-opening])):has(.discProfile) h1 > span {text-wrap:balance}
 .discProfile[data-view="scene"] {padding:0;border:0;box-shadow:none;background:transparent}
 .sceneHead {display:flex;justify-content:space-between;align-items:center;color:#c3d8ce;font-size:.84rem;letter-spacing:.08em;border-bottom:1px solid #cce5db40}
 .sceneHead button,.backScene {min-height:44px;cursor:pointer;letter-spacing:0;color:#ffce90;font-size:.9rem}
@@ -318,4 +318,16 @@ section[data-assessment-slot="02"]:has(.discBasics) {
     & .discBasics [data-evidence-timeline] ol { min-height:244px; }
     & div:has(> .discBasics) > p, & .discBasics > div:has(>h3) > p { font-size:16px; }
   }
+}
+
+:global([data-landing-locale="zh-TW"]) .tableArt,
+:global([data-landing-locale="en"]) .tableArt {
+  container: disc-seats / inline-size;
+}
+@container disc-seats (max-width: 416px) {
+  .tableArt b { font-size:1.34rem; width:40px; height:40px; margin:0; }
+  .tableArt button { font-size:.75rem; gap:2px; padding:0; }
+  .tableArt button:nth-of-type(-n+2) { top:4%; }
+  .tableArt button:nth-of-type(n+3) { bottom:4%; }
+  .seatScore { font-size:1rem; }
 }

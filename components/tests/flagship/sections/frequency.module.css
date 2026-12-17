@@ -208,6 +208,10 @@
 .embedded {
   margin-top: 24px;
 }
+/* Leave room for paired closing punctuation in the embedded Chinese report. */
+.embedded:lang(zh-TW) [data-mobile] h4 + p {
+  padding-inline-end: 0.5em;
+}
 .embedded [class*="portrait"] h3 {
   color: #ffda9d;
   font-size: 3rem;
@@ -242,4 +246,41 @@
 }
 .chapter[data-frequency-view="threeSteps"] > div > a[data-testid] {
   color: #182f29;
+}
+
+.chapter .functionProfile {
+  margin: 0;
+  padding: clamp(1rem, 2.4vw, 2rem);
+  border: 1px solid var(--edge);
+  border-radius: 1.25rem;
+  color: var(--forest);
+  background: linear-gradient(145deg, #fff, #eff8f6);
+  font-variant-numeric: tabular-nums;
+}
+.functionProfile figcaption { font-size: 1.3rem; font-weight: 700; line-height: 1.45; }
+.functionProfile figcaption small { display: block; margin-top: .35rem; font-size: .88rem; font-weight: 500; color: #42655f; }
+.functionProfile > div { margin-top: 1.15rem; border-top: 1px solid var(--edge); padding-top: 1rem; }
+.chapter .functionProfile h3 { margin: 0 0 .7rem; font-size: 1.05rem; }
+.functionProfile dl { display: grid; gap: .7rem; margin: 0; font-size: .95rem; }
+.functionProfile dl > div, .functionProfile dd { display: grid; align-items: center; gap: .7rem; }
+.functionProfile dl > div { grid-template-columns: 6.25em minmax(0, 1fr); }
+.functionProfile dt b { display: inline-block; width: 2em; }
+.functionProfile dd { margin: 0; grid-template-columns: minmax(0, 1fr) 3em; text-align: right; }
+.functionProfile dd span { border-radius: 1rem; background: #dceae6; }
+.functionProfile dd i { display: block; height: .5rem; border-radius: inherit; background: #187363; }
+.functionProfile > div:last-of-type dd i { background: #a56820; }
+.chapter .functionProfile p { margin: 1.25rem 0 0; line-height: 1.7; font-size: .92rem; color: #385952; }
+
+[data-language="en"] .functionProfile dl > div {
+  grid-template-columns: minmax(0, min(13.5em, 56%)) minmax(0, 1fr);
+}
+[data-language="en"] .functionProfile dt {
+  display: grid;
+  grid-template-columns: 2em 1fr;
+}
+@media (max-width: 540px) {
+  [data-language="en"] .functionProfile dl > div {
+    grid-template-columns: 1fr;
+    gap: .15rem;
+  }
 }

@@ -22,8 +22,8 @@ const tasks = {
   const [selected, setSelected] = useState<IqPerformanceDimension["code"]>("VSI");
   const [name, action, tip] = tasks[selected];
   return <figure className={styles.taskProfile} aria-labelledby="iq-profile-title">
-    <figcaption id="iq-profile-title">{t("八类题型表现", "eight task types", "八類題型表現")}<span>{t("公开报告样张", "Public sample report", "公開報告範例")}</span></figcaption>
-    <p>{t("选择一行，查看这类题考什么、怎么练。", "Choose a row to explore the task and a practice tip.", "選擇一行，查看這類題考什麼、怎麼練。")}</p>
+    <figcaption id="iq-profile-title">{t("八类题型表现", "Results by task type", "八類題型表現")}<span>{t("公开报告样张", "Public sample report", "公開報告範例")}</span></figcaption>
+    <p>{t("选择一行，查看这类题考什么、怎么练。", "Choose a row to explore the task and a practice tip.", "點選題型，看看這類題目測什麼、可以怎麼練習。")}</p>
     <div className={styles.taskHead} aria-hidden="true"><span>{t("题型", "Task", "題型")}</span><span>{t("答对 / 总题数", "Correct / total", "答對 / 總題數")}</span><span>{t("正确率", "Accuracy", "答對率")}</span></div>
     <div role="group" aria-label={t("选择题型", "Choose a task", "選擇題型")}>
       {rows.map(({code, correct, total, percentCorrect}) => {

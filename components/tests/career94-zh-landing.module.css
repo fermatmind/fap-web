@@ -25,6 +25,9 @@
 .sampleCandidates span { color: var(--body); font-size: 11px; }
 .sample .scoreList { display: grid; gap: 4px; }
 .scoreList li { display: grid; grid-template-columns: 20px 4em minmax(0, 1fr) 2em; align-items: center; gap: 6px; font-size: 12px; }
+[data-landing-locale="en"] [data-master-hero="career"] .scoreList li {
+  grid-template-columns: 20px 7em minmax(0, 1fr) 2em;
+}
 .scoreList li > span:first-child { width: 19px; height: 19px; font-size: 11px; }
 .scoreList b { text-align: right; font-variant-numeric: tabular-nums; }
 .sample .remainingScores { margin-top: 5px; color: var(--body); font-size: 11px; }

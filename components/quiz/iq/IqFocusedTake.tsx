@@ -17,14 +17,14 @@ export function IqFocusedTake({ locale, total, current, answered, prompt, artwor
   const text = (zh: string, tw: string, en: string) => locale === "en" ? en : locale === "zh-TW" ? tw : zh;
   const saveNote = text("进度保存在此设备", "進度儲存在此裝置", "Progress is saved on this device");
   const simple = inline && editorial;
-  const stable = locale === "zh" && (editorial || !inline);
+  const stable = (locale === "zh" && (editorial || !inline)) || (simple && (locale === "zh-TW" || locale === "en"));
   const Title = inline ? "h3" : "h1";
   return <section className={styles.shell} data-stable={stable || undefined} data-inline={inline || undefined} data-editorial={editorial || undefined} aria-labelledby={simple ? "iq-take-prompt" : "iq-take-title"}>
     <div className={styles.frame}>
       {(!simple || stable) && <header className={styles.header}>
         {!simple && <Title id="iq-take-title">{text("智商测试", "智商測驗", "IQ Test")}</Title>}
         <div className={styles.progressLine}>
-          <strong aria-live="polite">{stable ? `第 ${current} 题，共 ${total} 题` : text(`第 ${current} 题 / 共 ${total} 题`, `第 ${current} 題 / 共 ${total} 題`, `Question ${current} / ${total}`)}</strong>
+          <strong aria-live="polite">{stable && locale === "zh" ? `第 ${current} 题，共 ${total} 题` : text(`第 ${current} 题 / 共 ${total} 题`, `第 ${current} 題 / 共 ${total} 題`, `Question ${current} / ${total}`)}</strong>
           {stable && <span>{Math.round(answered * 100 / total)}%</span>}
         </div>
         <progress className={styles.progress} value={answered} max={total}
@@ -34,7 +34,7 @@ export function IqFocusedTake({ locale, total, current, answered, prompt, artwor
         <h2 id="iq-take-prompt">{prompt}</h2>
         {artwork}
         {children}
-        {simple && <p className={styles.inlineHint}>{text("观察图形的变化规律，选出能补全图案的一项。", "選一個答案繼續", "Choose an answer to continue")}</p>}
+        {simple && <p className={styles.inlineHint}>{text("观察图形的变化规律，选出能补全图案的一项。", "觀察圖形的變化規律，選出能補全圖案的選項。", "Look for the pattern and choose the option that completes the matrix.")}</p>}
       </article>
       {actions && <div className={styles.actions}>
         {actions}

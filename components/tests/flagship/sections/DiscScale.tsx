@@ -21,7 +21,7 @@ export function DiscScale({locale, initial}: {locale: DisplayLocale; initial: nu
       <p className={base.formula}>(R − 15) ÷ 60 × 100</p>
       <output htmlFor="disc-score-input">{t.raw} {raw}　→　{t.score} {value.toFixed(1)}</output>
     </div>
-    <svg viewBox="0 0 490 230" role="img" aria-label={t.graph+" "+point}>
+    <svg viewBox={locale==="zh" ? "0 0 490 230" : "0 -10 490 240"} role="img" aria-label={t.graph+" "+point}>
       {[0,25,50,75,100].map(tick => <g key={tick}>
         <line className={base.zhScoringGridLine} x1="54" x2="450" y1={y(tick)} y2={y(tick)}/>
         <text x="42" y={y(tick)+6} textAnchor="end">{tick}</text>

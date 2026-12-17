@@ -22,18 +22,18 @@ export const discEn: DiscFlagshipContent = {
     title: "Free DISC Assessment",
     subtitle: "How do you work with others?",
     subtitlePlacement: "inside",
-    intro: "When a decision stalls, do you propose a plan, ask for ideas, coordinate the handoff or check the details? Answer 60 questions about the past three months to see how your four DISC scores fit together.",
+    intro: "When a decision stalls, do you propose a plan, ask for ideas, coordinate the handoff or check the details? Answer 60 questions about the past three months to get your D, I, S and C scores and a basic interpretation for free. You can buy the full report for a one-time fee.",
     secondaryCta: {
       href: "/en/reports/samples/disc?version=2",
       label: "Explore a sample report"
     },
     trustBadges: [
-      "No sign-up",
-      "Free core results",
-      "About 5–8 minutes"
+      "Four free scores",
+      "About 5–8 minutes",
+      "No sign-up"
     ]
   },
-  start: "Start the free DISC test",
+  start: "Start the free 60-question test",
   toc: "On this page",
   sections: "sections",
   swipe: "Swipe to see all columns",
@@ -194,7 +194,7 @@ export const discEn: DiscFlagshipContent = {
             },
             {
               "axis": "C",
-              "name": "Checking",
+              "name": "Careful checking",
               "question": "Is the new roster ready to share?",
               "text": "With a higher C, you might compare each entry with the registration page. With a lower C, you might share confirmed shifts now and check the full list later.",
               "prompt": "If you had time for one last check, what would you verify?",
@@ -456,7 +456,7 @@ export const discEn: DiscFlagshipContent = {
       variant: "showcaseGrid",
       "label": "Can one action reveal a pattern?",
       "title": "What can eight historical records teach us about DISC?",
-      "lead": "In the previous examples, two profiles scored 83.3 on D but differed by 15 points on I. A similar distinction matters in the archives. Franklin proposed signing a draft. Wilson read the speech aloud. If you notice only who spoke, you miss who proposed the next step.",
+      "lead": "Benjamin Franklin urged delegates to sign the U.S. Constitution. James Wilson read the speech aloud for him. Who proposed the next step, and who addressed the room? You can see why it helps to look at more than one DISC score. Two sample profiles both score 83.3 on D, yet their I scores differ by 15 points.",
       "blocks": [
         {
           "type": "portraits",
@@ -490,7 +490,7 @@ export const discEn: DiscFlagshipContent = {
               "evidenceId": "e1",
               "displayName": "Marie Curie",
               "interest": "Investigate a discrepancy",
-              "activity": "An ore was more radioactive than expected. The Curies separated the material and measured its parts.",
+              "activity": "Pitchblende was more radioactive than expected. The Curies separated it into fractions and measured each one.",
               "prompt": "When a result surprises you, what do you check first?"
             },
             {
@@ -834,7 +834,7 @@ export const discEn: DiscFlagshipContent = {
       id: "disc-questions",
       variant: "faq",
       label: "Before you start",
-      title: "Questions about the test and report",
+      title: "DISC test FAQ",
       lead: "Eight common questions about free results, reading your scores and retaking DISC after a job change.",
       blocks: []
     }
@@ -842,7 +842,7 @@ export const discEn: DiscFlagshipContent = {
   faq: [
     {
       question: "Is the DISC test free? What results do I get?",
-      answer: "You can take all 60 questions without registering or giving an email address. Your four scores, style combination and basic interpretation are free. An optional one-time purchase adds a detailed report with workplace scenarios and communication exercises.",
+      answer: "Think about how you’ve worked with others over the past three months. You can answer all 60 questions without registering or giving an email address. Your D, I, S and C scores, style combination and basic interpretation are free. An optional one-time purchase adds a detailed report with workplace scenarios and communication exercises.",
     },
     {
       question: "How long does DISC take, and can I finish later?",
@@ -874,12 +874,12 @@ export const discEn: DiscFlagshipContent = {
     },
   ],
   closing: {
-    title: "Start with a real collaboration",
-    subtitle: "Think of a recent shared task and rate what you usually did.",
+    title: "Think of a time you worked with others",
+    subtitle: "Use examples from the past three months to answer 60 questions in about 5–8 minutes. Get your four scores, style combination and a basic interpretation for free.",
     trustBadges: [
-      "No sign-up",
+      "60 questions",
       "Free core results",
-      "About 5–8 minutes"
+      "No sign-up"
     ]
   }
 };

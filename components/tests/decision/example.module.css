@@ -1,0 +1,8 @@
+.trial a:hover{text-decoration:underline;text-underline-offset:4px}
+.trial p{font-size:16px;line-height:1.72;color:#334b61;margin:0;text-align:left}
+.trial a:focus-visible{outline:3px solid #d27b00;outline-offset:3px}
+.trial a{display:inline-flex;gap:6px;align-items:center;color:var(--accent,#145887);font-size:15px;line-height:1.45;font-weight:650;min-height:44px;margin:6px 12px 0 0}
+.trial{background:#ecf6f4;border-left:4px solid #168273;border-radius:0 14px 14px 0;padding:20px 24px;margin:16px 0}
+.trial strong{color:#10584d;font-size:19px}
+.trial p{margin-top:8px}
+@media(max-width:800px){.trial{padding:19px}}

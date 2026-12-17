@@ -1,3 +1,8 @@
+import hollandEnNav from "@/content/tests/iq-master/holland-nav.en.json";
+import hollandTwNav from "@/content/tests/iq-master/holland-nav.zh-TW.json";
+import careerEnNav from "@/content/tests/iq-master/career-nav.en.json";
+import careerTwNav from "@/content/tests/iq-master/career-nav.zh-TW.json";
+import hollandNav from "@/content/tests/iq-master/holland-nav.zh.json";
 import { career94Delivery, validFlagshipLink } from "@/lib/tests/flagshipLinks";
 import { validateCareer94, validPortraitEvidence, validateVisual } from "@/lib/tests/flagshipValidation";
 import { getCoxEstimate } from "@/lib/entertainment/global-history/result-v2";
@@ -103,16 +108,50 @@ function assertVisualContract(root: HTMLElement, slug: string, locale: DisplayLo
 }
 
 function renderContract(root: HTMLElement, slug: string, locale: DisplayLocale, closedFrom: number, start: string) {
+  const careerNav = slug === "career94" && locale !== "zh" ? (locale === "en" ? careerEnNav : careerTwNav) : undefined;
+  const hollandLabels = slug === "holland" ? (locale==="en" ? hollandEnNav : locale==="zh-TW" ? hollandTwNav : hollandNav) : undefined;
+  const chapterCount = locale === "zh" || hollandLabels || careerNav ? 15 : 13;
+  if (careerNav) {
+    expect([...root.querySelectorAll("[data-reading-order]")].map(n=>n.id)).toEqual(Object.keys(careerNav));
+    const grid = root.querySelector("#reading-choice #sample-comparison-4[role=group]");
+    expect(grid?.getAttribute("aria-labelledby")).toBe("reading-choice-heading");
+    expect(grid?.getAttribute("aria-describedby")).toBe("sample-comparison-4-hint");
+    expect(root.querySelector("#reading-choice p#sample-comparison-4-hint")?.textContent?.trim()).toBeTruthy();
+    expect(grid?.querySelectorAll("article > svg")).toHaveLength(4);
+    expect(grid?.querySelectorAll("article > a")).toHaveLength(4);
+    expect(root.querySelectorAll("#reading-choice h3")).toHaveLength(6);
+    expect(root.querySelectorAll("#reading-choice table, #reading-choice details")).toHaveLength(0);
+    expect(root.querySelector("#reading-choice a[href='#career-tradeoffs']")).toBeTruthy();
+    expect(root.querySelector("#reading-choice a:last-child[href='" + start + "']")).toBeTruthy();
+    expect(root.querySelector("#sample-comparison-4-hint")).toBeTruthy();
+    expect(root.querySelectorAll("#reading-fermat h3").length).toBeGreaterThanOrEqual(2);
+    expect(root.querySelector("[data-master-hero=career] h1 span")?.textContent).toContain(locale==="en" ? "What career is right for me?" : "我適合什麼工作");
+  }
+  if (locale === "zh") {
+    expect(root.querySelector("#real-example")).toBeNull();
+    if (slug === "career94") {
+      const hero = root.querySelector('[data-master-hero="career"][data-career-hero]');
+      expect(hero?.querySelector("h1")?.textContent).toContain(career94ZhFlagship.hero.title);
+      expect(hero?.querySelector("section h3")).toBeTruthy();
+    } else {
+      expect(root.querySelector('[data-assessment-chart="report"]')).toBeTruthy();
+    }
+    if (slug === "holland") {
+      expect(root.querySelector("h1")?.firstChild?.textContent).toBe("霍兰德职业兴趣测试");
+      expect(root.querySelector("h1 span:last-child")?.textContent).toContain("RIASEC");
+      expect([...root.querySelectorAll("figure svg circle[data-letter]")].map(dot => dot.getAttribute("data-letter"))).toEqual([..."RIASEC"]);
+    }
+  }
   const headings = [...root.querySelectorAll("[data-assessment-slot] h2")];
   expect(root.querySelectorAll("h1")).toHaveLength(1);
-  expect(root.querySelectorAll("h2")).toHaveLength(13);
-  expect(headings).toHaveLength(13);
+  expect(root.querySelectorAll("h2")).toHaveLength(chapterCount);
+  expect(headings).toHaveLength(chapterCount);
   const hrefs = [...root.querySelectorAll("[data-assessment-slot-nav] a")].map(a => a.getAttribute("href"));
   expect(hrefs).toEqual(headings.map(heading => `#${heading.closest("section")?.id}`));
   for (const href of hrefs) expect(root.querySelectorAll(href!)).toHaveLength(1);
 
   expect([...root.querySelectorAll("[data-assessment-slot-nav] a")].map(a => a.textContent))
-    .toEqual(headings.map(h => h.textContent));
+    .toEqual(hollandLabels ? Object.values(hollandLabels) : careerNav ? Object.values(careerNav) : headings.map(h => h.textContent));
   const internal = [...root.querySelectorAll<HTMLAnchorElement>("a[href]")].map(a => a.getAttribute("href")!)
     .filter(href => href.startsWith("/") && !href.startsWith("//"));
   for (const href of internal) {
@@ -128,7 +167,7 @@ function renderContract(root: HTMLElement, slug: string, locale: DisplayLocale, 
 
   assertVisualContract(root, slug, locale);
 
-  const faqSection = root.querySelector('[data-assessment-slot="13"]')!;
+  const faqSection = root.querySelector(`[data-assessment-slot="${chapterCount}"]`)!;
   const details = [...faqSection.querySelectorAll("details")];
   const faq = JSON.parse(document.getElementById(slug === "holland" ? "contract-holland-faq" : "free-assessment-faq")!.textContent!);
   expect(details.map(item => item.open)).toEqual(details.map((_, i) => i < closedFrom));
@@ -139,7 +178,7 @@ function renderContract(root: HTMLElement, slug: string, locale: DisplayLocale, 
   })));
 
   const closing = faqSection.querySelector("h3")!.parentElement!;
-  expect([...closing.children].map(node => node.tagName)).toEqual(["H3", "P", "A", "UL"]);
+  expect([...closing.children].map(node => node.tagName)).toEqual(["svg", "H3", "P", "A", "UL"]);
   expect(closing.querySelector("p")?.textContent?.trim()).toBeTruthy();
   expect(closing.querySelectorAll("ul > li")).toHaveLength(3);
 }
@@ -152,15 +191,21 @@ describe("flagship landing shell", () => {
       createElement(HollandFlagshipLanding, { copy, start: { href } }),
     ));
     const root = container.querySelector<HTMLElement>("[data-holland-flagship]")!;
-    renderContract(root, "holland", copy.locale, 3, href);
-    expect(root.querySelectorAll(`.${hollandStyles.zhFlowSteps} > li`)).toHaveLength(3);
+    renderContract(root, "holland", copy.locale, 2, href);
+    const flowSelector = copy.locale === "zh" ? '#holland-flow ol[aria-label="从作答到霍兰德报告的三个步骤"]' : copy.locale==="zh-TW" ? '#holland-flow ol[aria-label="從作答到霍蘭德報告的三個步驟"]' : '#holland-flow ol[aria-label="Three steps from the first answer to your Holland report"]' ;
+    expect(root.querySelectorAll(flowSelector + " > li")).toHaveLength(3);
+    expect(root.querySelectorAll(flowSelector + " button[aria-pressed]")).toHaveLength(3);
     expect([...root.querySelectorAll('[role="region"][aria-describedby]')]).toHaveLength(8);
   });
 
   it.each(Object.values(career94FlagshipContent))("renders registered Career94 $locale through the locked shell", copy => {
     const { container } = render(createElement(Career94FlagshipLanding, { copy }));
     const root = container.querySelector<HTMLElement>("[data-career94-landing]")!;
-    renderContract(root, "career94", copy.locale, 3, copy.start.href);
+    renderContract(root, "career94", copy.locale, 2, copy.start.href);
+    expect(root.querySelectorAll("#assessment-faq details a")).toHaveLength(8);
+    if(copy.locale==="zh-TW"){
+      expect(root.querySelector("#career-faq-3 summary")?.textContent).toContain("繁體中文");
+    }
     expect([...root.querySelectorAll('#career-tradeoffs figure')].map(n => n.getAttribute("data-flagship-chart")))
       .toEqual(["profile", "status", "profile"]);
     expect(root.querySelectorAll('#career-tradeoffs [data-flagship-chart="profile"] li')).toHaveLength(12);
@@ -177,8 +222,33 @@ describe("flagship landing shell", () => {
       expect(root.querySelector("#career-tradeoffs")?.textContent).toContain("SD < 10");
       expect(root.querySelector("#career-jobs ul")?.nextElementSibling?.textContent).toContain("30 秒就地对照练习");
     }
-    expect(root.querySelectorAll('[data-variant="steps"] > li')).toHaveLength(4);
-    expect(root.querySelectorAll("[data-career-scroll]")).toHaveLength(1);
+    {
+      const flow = root.querySelector("#career-start")!;
+      expect(flow.textContent).toContain("12–15");
+      expect(flow.querySelectorAll("ol > li > h3")).toHaveLength(3);
+      expect(flow.querySelectorAll("ol > li > div")).toHaveLength(3);
+      expect(flow.querySelectorAll("button[aria-pressed]")).toHaveLength(2);
+      expect(flow.querySelector('a[href="#career-scoring"]')).toBeTruthy();
+      expect(flow.querySelector(`a[href="/${copy.locale}/reports/samples/career94"]`)).toBeTruthy();
+      for (const feature of copy.locale==="en" ? ["question 2","resume where you left off","A skipped question doesn’t","free report includes all six","seven-day plan"] : copy.locale==="zh-TW" ? ["從第 2 題繼續","恢復進度","跳過的題目則不計入","免費查看完整興趣報告","七天驗證計畫"] : ["从第 2 题继续", "跳过则不计入", "免费查看完整兴趣报告", "七天验证计划可按次解锁"]) {
+        expect(flow.textContent).toContain(feature);
+      }
+    }
+    {
+      const compare = root.querySelector("#sample-comparison")!;
+      expect(compare.querySelectorAll('table[aria-labelledby="decision-choice"] tbody tr')).toHaveLength(8);
+      expect(compare.querySelectorAll('#career-trial-jobs [data-variant="jobs"] > li')).toHaveLength(8);
+      expect(Array.from(compare.querySelectorAll("figure ol li"), li => li.getAttribute("data-task")).join("")).toBe("1220210210001002");
+      expect(compare.querySelector('a[href="/'+copy.locale+'/career/jobs/industrial-engineers#career-content-ai-impact"]')).not.toBeNull();
+    }
+    // Preserve the original scroll marker on the simplified Chinese page only.
+    expect(root.querySelectorAll("[data-career-scroll]")).toHaveLength(copy.locale === "zh" ? 1 : 0);
+    if (copy.locale !== "zh") {
+      expect([...root.querySelectorAll("#sample-comparison-4 article > a")].map(a=>a.getAttribute("href"))).toEqual([
+        "/tests/holland-career-interest-test-riasec", "/reports/samples/career94",
+        "/career-compare/occupational-therapists-vs-physical-therapists", "/tests/will-ai-replace-my-job",
+      ].map(path => "/" + copy.locale + path));
+    }
     const rails = [...root.querySelectorAll('[data-assessment-slot="03"] [data-flagship-dimension-rail]')];
     expect(rails.map(rail => [rail.getAttribute("data-flagship-dimension-rail"), rail.children.length])).toEqual([
       ["activities", 6], ["style", 5], ["conditions", 6],

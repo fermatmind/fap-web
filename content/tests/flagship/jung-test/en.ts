@@ -698,9 +698,9 @@ export const jung = {
     subtitle: " and their trade-offs.",
     subtitlePlacement: "inside",
     intro:
-      "Look at your everyday choices through four themes — stability, exploration, change and belonging — to see which roles you often take on and when a strength can work against you. Answer 48 self-report items without signing up. See all twelve scores and your leading roles for free. Each score uses a 0–100 scale with a midpoint of 50. You can also purchase a full report for this assessment.",
+      "Explore the roles you take on and when a strength can work against you. Answer 48 questions about stability, exploration, change and belonging. See all 12 scores and your leading roles for free. Each scale runs from 0 to 100 with a midpoint of 50. The full report is an optional one-time purchase.",
     secondaryCta: { label: "Explore all twelve archetypes", href: "#trio-exploration" },
-    trustBadges: ["About 10 minutes", "No signup or email", "All twelve scores free"],
+    trustBadges: ["All twelve scores free", "About 10 minutes", "No sign-up or email"],
   },
   examples,
   chapters: [
@@ -718,7 +718,7 @@ export const jung = {
       id: "what-is-jung",
       question: "What does this test measure?",
       title: "What are Jungian archetypes, and why twelve?",
-      lead: "This self-report questionnaire uses roles to explore everyday choices. FermatMind’s 48 items ask you to recall the past three months and rate how closely you identify with descriptions of twelve roles, including Hero, Sage and Caregiver.",
+      lead: "The 12 archetypes test is a self-report questionnaire about the roles you take on in everyday life. FermatMind’s 48 items ask you to recall the past three months and rate how closely you identify with descriptions of twelve roles, including Hero, Sage and Caregiver.",
       blocks: [plot("origins")],
     },
     {
@@ -772,13 +772,13 @@ export const jung = {
       number: "06",
       id: "history",
       question: "Historical figures and the twelve Jungian archetypes",
-      title: "Which role would you take first in the same situation?",
-      lead: "A colleague keeps working late. Would you cover a shift or change the rotation first? The Caregiver notices who needs help. The Ruler notices a problem with the way work is assigned. These four groups of stories draw on the documented actions of eight historical figures. You might do both things. Which do you usually do first? These comparisons are for your own reflection. They can’t identify a historical figure’s archetype.",
+      title: "Which archetype best describes your first instinct?",
+      lead: "A colleague has worked late all week. Would you offer to cover tonight’s shift or rethink how the team shares late shifts? The Caregiver looks for ways to help someone right away. The Ruler looks at how the team divides the work.",
       blocks: [
         { type: "portraits", layout: "archetypeCases", items: portraits },
         note(
           "If you do both, which step are you most likely to skip?",
-          "You’ve covered three shifts for a colleague without suggesting a schedule change. Next time ask whether they need help tonight, then agree to review the schedule tomorrow. One role handles the immediate need, the other helps prevent a repeat.",
+          "You’ve covered three shifts for a colleague without suggesting a schedule change. Next time ask whether they need help tonight, then agree to review the schedule tomorrow. One role addresses tonight’s problem. The other helps prevent it from happening again.",
         ),
       ],
     },
@@ -1103,7 +1103,7 @@ export const jung = {
     {
       question: "What does the Jungian 12 Archetypes Test measure?",
       answer:
-        "This 48-item self-report explores stability, exploration, change and belonging to help identify roles you’ve often taken in the past three months. A Sage might spot gaps in the evidence yet postpone action for one more source. Look for the cost of overusing a strength. Your answers can’t identify what Jung called the shadow.",
+        "The 48 questions ask about roles you’ve taken on over the past three months. They cover four themes of stability, exploration, change and belonging. A Sage might spot gaps in the evidence yet postpone action for one more source. Look for the cost of overusing a strength. Your answers can’t identify what Jung called the shadow.",
     },
     {
       question: "How long does it take? What’s free? Do I need a subscription?",
@@ -1111,19 +1111,19 @@ export const jung = {
         "Answer 48 items in about 10 minutes without registering or giving an email. You can see all twelve scores and the highest-ranking archetypes for free. For role combinations, risks of overuse and situational exercises, preview the public sample before deciding on a one-time purchase of the full report. No subscription is required. Neither version includes a clinical diagnosis.",
     },
     {
-      question: "How do archetypes differ from the eight orientations of Jung’s cognitive functions? Is this the official PMAI?",
+      question: "How do archetypes differ from Jung’s cognitive functions? Is this the official PMAI?",
       answer:
         "Jung’s cognitive functions describe how you take in information and make judgments. The twelve archetypes focus on recurring roles in your life. Jung developed archetype theory. Pearson and others later developed the twelve-role framework. FermatMind wrote the original 48-item questionnaire in Chinese. You’re viewing the English version. Its items and scoring differ from the official 72-item PMAI, whose research findings don’t transfer directly to this test.",
     },
     {
       question: "Why do scores add up to more than 100? Is 50 average?",
       answer:
-        "Each of the twelve archetypes can independently reach 100, so the sum can exceed 100. The scale midpoint is 50. Choosing the middle option on all four items or choosing 2, 3, 3 and 4 gives the same total of 12, which converts to 50. This number alone reveals neither your population standing nor where you identify especially strongly with the role.",
+        "Each of the twelve archetypes can independently reach 100, so the sum can exceed 100. The scale midpoint is 50. Choosing the middle option on all four items or choosing 2, 3, 3 and 4 gives the same total of 12, which converts to 50. The score alone can’t tell you how you compare with other people. Review each answer to see when you identify most strongly with the role.",
     },
     {
       question: "What if two roles tie for first or all twelve scores are close?",
       answer:
-        "Compare the highest and lowest first. If the gap is at most 6.25, the report names no primary archetype. Start with something you did voluntarily recently. With a wider spread and two tied leaders, keep both interpretations. For a Sage–Explorer tie, recall having a reliable answer but still wanting to try for yourself.",
+        "Compare the highest and lowest first. If the gap is at most 6.25, the report names no primary archetype. Think of a time you recently took the initiative. With a wider spread and two tied leaders, keep both interpretations. For a Sage–Explorer tie, recall having a reliable answer but still wanting to try for yourself.",
     },
     {
       question: "Can my MBTI type tell me my main archetype?",
@@ -1143,7 +1143,7 @@ export const jung = {
   ],
   closing: {
     title: "See which role you tend to take on and when it can get in your way",
-    subtitle: "Answer 48 items in about 10 minutes and see your twelve-archetype profile free.",
+    subtitle: "Think back over the past three months. In about 10 minutes, answer 48 questions and see all twelve scores for free. Find out which roles come up most often together.",
     trustBadges: ["About 10 minutes", "No signup or email", "All twelve scores free"],
   },
 } as const satisfies ArchetypeLandingContent;

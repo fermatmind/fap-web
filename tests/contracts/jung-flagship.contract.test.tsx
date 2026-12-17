@@ -22,17 +22,27 @@ describe("Jung 48 simplified Chinese flagship", () => {
       "archetypes",
       "trio-insight-heading",
       "assessment-faq",
+      "trio-faq-heading",
     ]) {
       expect(doc.querySelectorAll("#" + id)).toHaveLength(1);
     }
     expect(doc.querySelectorAll("h1")).toHaveLength(1);
-    expect(doc.querySelectorAll("h2")).toHaveLength(13);
+    expect(doc.querySelectorAll("h2")).toHaveLength(15);
     const links = Array.from(doc.querySelectorAll("[data-assessment-slot-nav] li a"));
-    expect(links).toHaveLength(13);
-    expect(doc.querySelectorAll("[data-assessment-slot-nav] > ol > li")).toHaveLength(13);
-    expect(doc.querySelector("[data-assessment-slot-nav] > strong")?.textContent).toBe("本页导览13 个章节");
-    for (const a of links)
-      expect(doc.querySelector(a.getAttribute("href") + " h2")?.textContent).toBe(a.textContent);
+    expect(links).toHaveLength(15);
+    expect(doc.querySelectorAll("[data-assessment-slot-nav] > ol > li")).toHaveLength(15);
+    expect(doc.querySelector("[data-assessment-slot-nav] > strong")?.textContent).toBe("本页导览 15 个章节");
+    expect(links.map(a => a.getAttribute("href"))).toEqual(
+      Array.from(doc.querySelectorAll("[data-assessment-slot]"), section => "#" + section.id),
+    );
+    expect(links.every(a => /^.{1,18}$/u.test(a.textContent ?? ""))).toBe(true);
+    const first = doc.querySelector("#trio-results")!;
+    expect(first.querySelectorAll("ul li strong")).toHaveLength(4);
+    expect(first.querySelectorAll("figure svg circle")).toHaveLength(12);
+    expect(first.querySelectorAll("aside,details")).toHaveLength(0);
+    expect(Array.from(first.querySelectorAll("a"), a => a.getAttribute("href"))).toEqual([
+      "#choose-version", "#trio-exploration", "#trio-method", "/zh/reports/samples/archetypes",
+    ]);
     const people = [...doc.querySelectorAll("#history [data-flagship-portrait]")];
     expect(people).toHaveLength(8);
     expect(people.map((card) => card.querySelector("small")?.textContent)).toEqual(
@@ -124,7 +134,9 @@ describe("Jung 48 simplified Chinese flagship", () => {
         .sort((a, b) => b.score - a.score)
         .map(({ name, score }) => [name, score + " 分"]),
     );
-    expect(doc.querySelectorAll("#why-choose ul li")).toHaveLength(3);
+    expect(Array.from(doc.querySelectorAll("#why-choose dl > div > dt"), el=>el.textContent)).toEqual(["内部一致性","重测信度","构念效度"]);
+    expect(doc.querySelectorAll("#why-choose figure")).toHaveLength(2);
+    expect(doc.querySelectorAll("#why-choose figure button[aria-pressed]")).toHaveLength(3);
     const step = doc.querySelector("#why-choose figure")!;
     expect(step.querySelector('[data-point="from"]')?.textContent).toBe("75");
     expect(step.querySelector('[data-point="to"]')?.textContent).toBe("81.25");
@@ -141,7 +153,8 @@ describe("Jung 48 simplified Chinese flagship", () => {
     expect(doc.querySelectorAll("#jung-evidence figure, [data-check-role], [data-observation]")).toHaveLength(
       0,
     );
-    const retestCards = Array.from(doc.querySelectorAll("#contexts [data-variant='scoreReadings'] h3"));
+    const retestCards = Array.from(doc.querySelectorAll("#contexts [data-role-readings] button"));
+    expect(retestCards.filter(el=>el.getAttribute("aria-pressed")==="true")).toHaveLength(1);
     expect(retestCards.map((card) => card.lastChild?.textContent).sort()).toEqual([...names].sort());
     const pairs = retestCards.map((card) => card.querySelector("b")!.textContent!.split(" → ").map(Number));
     expect(
@@ -159,7 +172,7 @@ describe("Jung 48 simplified Chinese flagship", () => {
     expect(doc.querySelector("#history")?.innerHTML).not.toMatch(
       /li-shizhen|du-fu|sima-qian|li-bai|charles-darwin|shen-kuo|ban-zhao|benjamin-franklin/,
     );
-    expect(doc.querySelectorAll("#faq details[open]")).toHaveLength(3);
+    expect(doc.querySelectorAll("#faq details[open]")).toHaveLength(2);
     expect(doc.querySelectorAll("#faq details")).toHaveLength(8);
     expect(doc.querySelectorAll('a[href="' + take + '"]').length).toBeGreaterThanOrEqual(3);
   });
@@ -193,7 +206,7 @@ describe("Jung flagship locale parity", () => {
       renderToStaticMarkup(<ArchetypeFlagshipLanding locale={locale} />),
       "text/html",
     );
-  const reference = render("zh");
+  const reference = render("zh-TW");
   const structure = (d: Document) =>
     Array.from(d.body.querySelectorAll("*"), (e) => [e.tagName, e.id, e.hasAttribute("open")]);
   const links = (d: Document) =>
@@ -215,13 +228,78 @@ describe("Jung flagship locale parity", () => {
       return [names[index], row];
     }));
     expect(shape({ ...asset, retest })).toEqual(shape(archetypeContent.zh));
-    expect(structure(doc)).toEqual(structure(reference));
-    expect(links(doc)).toEqual(links(reference));
+    if (locale !== "zh") {
+      const nav = Array.from(doc.querySelectorAll("[data-assessment-slot-nav] a"),a=>a.getAttribute("href"));
+      expect(new Set(nav).size).toBe(15);
+      expect(nav).toEqual(Array.from(doc.querySelectorAll("[data-assessment-slot]"),s=>"#"+s.id));
+      expect(doc.querySelector("header:has(h1) a[href$='/jung-cognitive-functions-test']")).toBeNull();
+      expect(doc.querySelector("#reading-choice a[href$='/jung-cognitive-functions-test']")).not.toBeNull();
+      expect(doc.querySelectorAll("#what-is-jung figure article dl dd")).toHaveLength(4);
+      expect(doc.querySelector("#what-is-jung a[href='#profiles']")?.parentElement?.textContent).toContain("87.5");
+      const groups = doc.querySelector("#trio-insight")!;
+      expect(groups.querySelectorAll("table tbody tr")).toHaveLength(8);
+      expect(groups.querySelectorAll("[data-career-group] li h3")).toHaveLength(12);
+      expect(groups.querySelectorAll("#trio-explorer-panel")).toHaveLength(1);
+      for (const score of ["87.5", "75", "18.75"]) expect(groups.textContent).toContain(score);
+      expect(structure(doc)).toEqual(structure(reference));
+      expect(links(doc)).toEqual(links(reference));
+    } else {
+      for (const {id} of jung.chapters) {
+        expect(doc.querySelectorAll("#" + id)).toHaveLength(1);
+        if (["trio-results", "faq"].includes(id)) continue;
+        const section = doc.getElementById(id)!;
+        const original = reference.getElementById(id)!;
+        const expectedLinks = Array.from(original.querySelectorAll("a"), a => a.getAttribute("href")?.replace(/^\/zh-TW\//, "/"));
+        if(id==="profiles"){expect(expectedLinks).toEqual(["#trio-method","/reports/samples/archetypes"]);expect(section.querySelectorAll("figure ol li")).toHaveLength(36);expect(section.querySelectorAll("button[aria-pressed]")).toHaveLength(3);}
+        if (id === "why-choose") {
+          expect(expectedLinks).toEqual([
+            "/reports/samples/archetypes", "#trio-method", "#profiles",
+            "https://assets.website-files.com/5fc7fbb375805cc285353295/65d8ffa286160b97014347f7_PMAI_Manual_2021-1.pdf#page=22",
+            "https://www.testingstandards.net/open-access-files.html", "#contexts", "/tests/jung-archetypes/take",
+          ]);
+          expect(original.querySelectorAll("figure")).toHaveLength(2);
+          expect(original.querySelectorAll("figure button[aria-pressed]")).toHaveLength(3);
+          expect(original.querySelectorAll("dl dt")).toHaveLength(3);
+        }
+        if (id === "trio-insight") {
+          expect(expectedLinks).toEqual([archetypeContent.zh.sources[2].href, "#jung-evidence", "#trio-exploration", "/reports/samples/archetypes", "#profiles", "#trio-method"]);
+          expect(section.querySelectorAll("table tbody tr")).toHaveLength(8);
+          expect(section.textContent).toContain("18.75 分");
+        }
+        if (id === "jung-application") {
+          expect(expectedLinks).toEqual([
+            "#profiles", "#trio-method", "/tests/enneagram-personality-test-nine-types",
+            "/tests/big-five-personality-test-ocean-model", "/tests/mbti-personality-test-16-personality-types",
+            "/tests/holland-career-interest-test-riasec", "/tests/career-planning-and-work-style-test",
+            "/reports/samples/archetypes", "/tests/holland-career-interest-test-riasec", "/tests/career-planning-and-work-style-test",
+          ]);
+          expect(original.querySelectorAll("figure button[aria-pressed]")).toHaveLength(6);
+          expect(section.querySelectorAll("figure button[aria-pressed]")).toHaveLength(6);
+        }
+        if (id === "history") {
+          expect(expectedLinks).toEqual([
+            ...["zhuge-liang", "florence-nightingale", "xu-xiake", "marie-curie", "galileo-galilei", "rosa-parks", "li-qingzhao", "nelson-mandela"]
+              .map(person => `/tests/explore/global-history-quiz/results/${person}#${person === "xu-xiake" ? "e2" : "e1"}`),
+            "#trio-insight", "#trio-exploration", "#jung-application", "#profiles", "#trio-method", "#contexts",
+          ]);
+          expect(section.querySelectorAll("nav h4")).toHaveLength(6);
+          expect(section.querySelectorAll("[data-flagship-portrait] header h3")).toHaveLength(8);
+        }
+        if (id === "what-is-jung") {
+          expect(expectedLinks.at(-1)).toBe("#profiles");
+          expect(section.querySelectorAll("figure article dl dd")).toHaveLength(4);
+          expect(section.querySelector('a[href="#profiles"]')?.parentElement?.textContent).toContain("87.5");
+        }
+        expect(Array.from(section.querySelectorAll("a"), a => a.getAttribute("href")?.replace(/^\/zh\//, "/")))
+          .toEqual(expectedLinks);
+      }
+    }
     expect(doc.querySelectorAll("#faq details")).toHaveLength(8);
+    expect(doc.querySelectorAll("#faq details a")).toHaveLength(8);
     expect([...doc.querySelectorAll("#faq details")].map((e) => e.hasAttribute("open"))).toEqual([
       true,
       true,
-      true,
+      false,
       false,
       false,
       false,

@@ -1,3 +1,4 @@
+import { Career94PublicSample } from "@/components/tests/Career94PublicSample";
 import { traditionalPath } from "@/lib/i18n/traditionalRoutes";
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
@@ -8,6 +9,31 @@ vi.mock("@/lib/analytics", () => ({ trackEvent: vi.fn() }));
 vi.mock("next/navigation", () => ({ useRouter: () => ({ push: vi.fn() }) }));
 
 describe("Career94 landing page", () => {
+  it.each(["zh-TW", "en"] as const)("keeps the four-point overview on the landing page and both trials in the %s report", locale => {
+    const landing = render(<FreeAssessmentLanding assessment="career" locale={locale} />);
+    const chapter = landing.container.querySelector("#career-results-title")!;
+    expect(chapter.querySelectorAll("li strong")).toHaveLength(4);
+    expect(chapter.querySelectorAll("li[data-letter] b")).toHaveLength(6);
+    expect(chapter.querySelector("li:nth-child(4) a")).toHaveAttribute("href", `/${locale}/reports/samples/career94`);
+    expect(chapter.querySelector("details,aside,[data-career-trials]")).toBeNull();
+    {
+      const scoring = landing.container.querySelector("#career-scoring")!;
+      expect(scoring.querySelectorAll("h3")).toHaveLength(2);
+      expect(scoring.querySelectorAll("dt")).toHaveLength(3);
+      expect(Array.from(scoring.querySelectorAll("[data-career-coverage] li strong"),node=>node.textContent)).toEqual(["3","743","1,046"]);
+      expect(scoring.querySelectorAll("[data-career-scoring-graphics] svg")).toHaveLength(2);
+      expect(scoring.querySelector("a")).toHaveAttribute("href", "/"+locale+"/reports/samples/career94");
+    }
+    landing.unmount();
+    const report = render(<Career94PublicSample locale={locale} />);
+    expect(report.container.querySelectorAll("[data-career-trials] li")).toHaveLength(2);
+    const overview = report.container.querySelector("[data-career-result-overview]")!;
+    expect(overview.querySelectorAll("li[data-letter]")).toHaveLength(6);
+    expect(overview.querySelector("[data-career-deep-preview]")).toBeTruthy();
+    expect(overview.querySelector("a[href$='/reports/samples/career94']")).toBeNull();
+    report.unmount();
+  });
+
   it("carries a Taiwan first answer across the document boundary without creating a draft", async () => {
     sessionStorage.clear();
     const before = await import("@/lib/career/career94Draft");
@@ -20,10 +46,45 @@ describe("Career94 landing page", () => {
     expect(after.hasCareer94Draft()).toBe(false);
   });
 
+  it("compares equal workloads with different uninterrupted periods in the Chinese definition", () => {
+    const { container } = render(<FreeAssessmentLanding assessment="career" locale="zh" />);
+    const section = container.querySelector("#career-definition")!;
+    expect(section.querySelectorAll("figure ol li")).toHaveLength(6);
+    const schedules = section.querySelectorAll("figure article");
+    expect(schedules).toHaveLength(2);
+    for (const article of schedules) {
+      expect(article.querySelectorAll("[data-meeting]")).toHaveLength(8);
+      expect(article.querySelectorAll('[data-meeting="true"]')).toHaveLength(2);
+    }
+    expect(schedules[0]).toHaveTextContent("90 分钟");
+    expect(schedules[1]).toHaveTextContent("30 分钟");
+    expect(section.querySelectorAll("aside")).toHaveLength(1);
+    expect(section.querySelectorAll("p a[href^='#career-']")).toHaveLength(2);
+  });
+
+  it("ends the Chinese first chapter with four benefits and a single report figure", () => {
+    const { container } = render(<FreeAssessmentLanding assessment="career" locale="zh" />);
+    const main = container.querySelector("#career-results-title")!;
+    const overview = main.querySelector("[data-career-result-overview]")!;
+    expect(overview.children).toHaveLength(1);
+    expect(overview.parentElement?.children).toHaveLength(1);
+    expect(main.querySelector("details, summary, aside, [data-career-trials], [data-career-deep-preview]")).toBeNull();
+    expect(overview.querySelectorAll("figure")).toHaveLength(1);
+    const links = overview.querySelectorAll("li a");
+    expect(links).toHaveLength(4);
+    expect(links[0]).toHaveAttribute("href", "#career-start");
+    expect(links[3]).toHaveAttribute("href", "/zh/reports/samples/career94");
+    expect(links[3]).toHaveTextContent("查看完整报告样张");
+    expect(overview).toHaveTextContent("避开固定夜班");
+    expect(Array.from(overview.querySelectorAll("figure ul:last-of-type b"), b => b.textContent)).toEqual(["100", "100"]);
+    const scores = Array.from(main.querySelectorAll("[data-career-result-overview] li[data-letter]"), li => li.querySelector("b")?.textContent);
+    expect(scores).toEqual(["75", "100", "50", "25", "25", "50"]);
+  });
+
   it("keeps the mainland CTA, chapter order, clean links, first item and FAQ in the public HTML", () => {
     const { container } = render(<FreeAssessmentLanding assessment="career" locale="zh" />);
     const main = container.querySelector("main")!;
-    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("免费职业测试：测职业兴趣、工作方式和现实条件");
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("免费职业测试我适合什么工作？");
     const start = screen.getByTestId("free-assessment-start");
     for (const cta of [start, screen.getByTestId("free-assessment-start-mid"), screen.getByTestId("free-assessment-start-closing")]) {
       expect(cta).toHaveAttribute("href", "/zh/career/assessment/take");
@@ -45,7 +106,7 @@ describe("Career94 landing page", () => {
     expect(report).toHaveTextContent("深度报告展开（可选）");
     expect(hero.querySelector("h1")?.previousElementSibling).toBeNull();
     const trust = within(hero).getByText("约 12–15 分钟").parentElement!;
-    expect(Array.from(trust.children, item => item.textContent)).toEqual(["约 12–15 分钟", "无需注册", "完整兴趣报告免费"]);
+    expect(Array.from(trust.children, item => item.textContent)).toEqual(["完整兴趣报告免费", "约 12–15 分钟", "免注册"]);
     expect(hero.querySelector("svg[data-holland-radar]")).not.toBeInTheDocument();
     expect(hero).not.toContainElement(first);
     expect(hero.nextElementSibling).toBe(first);
@@ -56,7 +117,7 @@ describe("Career94 landing page", () => {
     expect(first).not.toHaveTextContent("不确定或跳过");
 
     const headings = Array.from(main.querySelectorAll("[data-assessment-slot] h2"));
-    expect(headings).toHaveLength(13);
+    expect(headings).toHaveLength(15);
     const toc = within(screen.getByRole("navigation", { name: "本页导览" })).getAllByRole("link");
     expect(toc.map(link => link.getAttribute("href"))).toEqual(headings.map(heading => `#${heading.closest("section")?.id}`));
     expect(main.querySelectorAll("[data-career-scroll]")).toHaveLength(1);
@@ -66,7 +127,15 @@ describe("Career94 landing page", () => {
     expect(main.querySelectorAll("[data-career-funnel] ol > li")).toHaveLength(3);
     expect(main.querySelector("[data-career-formula]")).toHaveTextContent("6 − 1 = 5");
     expect(main.querySelector("[data-career-formula]")).toHaveTextContent("有效均值 4.0轴分 75");
-    expect(main.querySelectorAll('[data-variant="steps"] > li')).toHaveLength(4);
+    const journey=main.querySelector("#career-start")!;
+    expect(journey.querySelectorAll("ol > li")).toHaveLength(3);
+    expect(journey).toHaveTextContent("从第 2 题继续");
+    expect(journey).toHaveTextContent("跳过则不计入");
+    expect(journey).toHaveTextContent("免费查看完整兴趣报告");
+    expect(journey).toHaveTextContent("七天验证计划可按次解锁");
+    expect(journey.querySelectorAll("button[aria-pressed]")).toHaveLength(2);
+    expect(journey.querySelector("a[href='#career-scoring']")).toBeTruthy();
+    expect(journey.querySelector("a[href='/zh/reports/samples/career94']")).toBeTruthy();
     expect(main.querySelectorAll('#career-jobs [data-flagship-portrait]')).toHaveLength(8);
     expect(main.querySelectorAll('#sample-comparison [data-variant="jobs"] > li')).toHaveLength(8);
     expect(main.querySelectorAll('[data-career-condition-grid] li')).toHaveLength(6);
@@ -77,15 +146,6 @@ describe("Career94 landing page", () => {
     const internal = Array.from(main.querySelectorAll<HTMLAnchorElement>('a[href^="/"]'), a => a.getAttribute("href")!);
     expect(internal.every(href => href === "/" || href.startsWith("/zh/") && !href.includes("?"))).toBe(true);
     expect(new Set(internal).size).toBeLessThanOrEqual(30);
-    const scores = Array.from(main.querySelectorAll("[data-career-result-overview] li[data-letter]"), li => li.querySelector("b")?.textContent);
-    expect(scores).toEqual(["75", "100", "50", "25", "25", "50"]);
-    const deep = main.querySelector("[data-career-deep-preview]");
-    expect(deep?.querySelectorAll("ul:first-of-type li")).toHaveLength(12);
-    expect(main.querySelector("[data-career-trials]")).toHaveTextContent("运筹分析师");
-    expect(main.querySelector("[data-career-trials]")).toHaveTextContent("工业工程师");
-    for (const text of ["方法自主75", "任务切换25", "工时可预期 100", "收入稳定 100", "避开固定夜班", "行动计划预览"]) {
-      expect(deep).toHaveTextContent(text);
-    }
     expect(Array.from(main.querySelectorAll("[data-career-interest-code]"), badge => badge.textContent)).toEqual(
       ["C·I·R", "I·C", "C·E·I", "I·C", "C·A·I", "E·C·S", "S·I", "S·I·R"],
     );
@@ -95,13 +155,24 @@ describe("Career94 landing page", () => {
     expect(main.querySelector("#career-start a[href='#career-faq-8']")).not.toBeInTheDocument();
 
     const closing = screen.getByTestId("free-assessment-start-closing").parentElement!;
-    expect(Array.from(closing.children, element => element.tagName)).toEqual(["H3", "P", "A", "UL"]);
+    expect(Array.from(closing.children, element => element.tagName)).toEqual(["svg", "H3", "P", "A", "UL"]);
     expect(closing.querySelector("p")).toHaveTextContent("94 道题，约 12–15 分钟");
 
     const structuredFaq = JSON.parse(container.querySelector("#free-assessment-faq")!.textContent!);
-    const visibleFaq = Array.from(container.querySelectorAll("details"));
+    const matrix = main.querySelector("#career-matrix-title")!;
+    const methods = matrix.querySelector("details")!;
+    expect(methods.open).toBe(false);
+    expect(methods.querySelector('a[href="#career-scoring"]')).toHaveTextContent("94 题计分说明");
+    expect(matrix.querySelectorAll("button[aria-pressed]")).toHaveLength(6);
+    expect(matrix.querySelector('button[aria-pressed="true"]')).toHaveTextContent("I · 研究型 · 100 分");
+    const visibleFaq = Array.from(container.querySelectorAll<HTMLDetailsElement>("#assessment-faq details"));
+    const shift = main.querySelector<HTMLDetailsElement>("#career-seven-days details")!;
+    expect(shift.open).toBe(false);
+    expect(shift.querySelector("summary")).toHaveTextContent("查看排班示例与复核方法");
+    expect(shift).toHaveTextContent("15 点至 16 点只有小周在岗");
+    expect(Array.from(container.querySelectorAll("details"))).toEqual([methods, shift, ...visibleFaq]);
     expect(visibleFaq).toHaveLength(8);
-    expect(visibleFaq.map(detail => detail.open)).toEqual([true, true, true, false, false, false, false, false]);
+    expect(visibleFaq.map(detail => detail.open)).toEqual([true, true, false, false, false, false, false, false]);
     expect(structuredFaq.mainEntity).toEqual(visibleFaq.map(detail => ({
       "@type": "Question",
       name: detail.querySelector("summary")?.textContent,

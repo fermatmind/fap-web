@@ -1,0 +1,46 @@
+.steps,.end {--accent:#155d4e;--soft:color-mix(in srgb,var(--accent) 8%,white);--muted:#465870;--line:color-mix(in srgb,var(--accent) 18%,white)}
+[data-reading-order="9"][data-assessment-slot]:has(.steps)>div:first-child {
+  width:min(100% - 2.5rem,72rem);
+  &>div:first-child {max-width:48rem;margin-inline:auto}
+  @media(max-width:550px){width:calc(100% - 1.5rem)}
+}
+.steps.steps {
+  & li {min-width:0}
+  & li h3 span {background:var(--accent);color:white}
+  & li>div {background:linear-gradient(145deg,var(--soft),#fcfdfd)}
+  & li>a,& li>div b,& li>div svg {color:var(--accent)}
+  & li>div i {background:color-mix(in srgb,var(--accent) 14%,white)}
+  & li>div i i {background:var(--accent)}
+  & .practice>div {flex-wrap:wrap;align-items:stretch}
+  & button {background:white;color:var(--accent);border:1px solid var(--line);min-height:44px;border-radius:.6rem;flex:1 0 4em;cursor:pointer;font-weight:600;padding:.35rem}
+  & button[aria-pressed=true] {background:var(--accent);color:white}
+  & button:focus-visible {outline:2px solid var(--accent);outline-offset:2px}
+}
+.end.end>a {background:#f8c38e;color:#24271d;border-radius:.6rem;padding:.85rem 1.25rem;display:inline-flex;align-items:center;gap:.6rem;font-weight:700}
+[data-iq-master="holland"] .steps {--accent:#116b55}
+[data-iq-master="holland"] .steps li:last-child>div>div:nth-of-type(1) i i {background:#2563c9}
+[data-iq-master="holland"] .steps li:last-child>div>div:nth-of-type(2) i i {background:#7944db}
+[data-iq-master="holland"] .steps li:last-child>div>div:nth-of-type(3) i i {background:#b66b06}
+[data-iq-master] [data-reading-order="9"][data-assessment-slot]:has(.steps)>div>div:first-child {
+  text-align:center;
+  & > span::after {content:none}
+}
+[data-iq-master="cognitive"] .steps {--accent:#106054}
+[data-iq-master="big5"] .steps {--accent:#155344}
+[data-iq-master="enneagram"] [data-reading-order="9"][data-assessment-slot]:has(.steps) {
+  background:#f0f5fa;color:#171b2b;
+  & .steps {--accent:#133e62}
+  &>div>div:first-child>span::after {content:none}
+  & .end [data-start-note] {color:#465870}
+}
+[data-iq-master="eq"] .steps {--accent:#105443}
+[data-iq-master="archetypes"] .steps {--accent:#225646}
+.steps.steps {
+  & details h4 {font-weight:700;margin-top:1rem}
+  & details {color:var(--muted);font-size:.9rem}
+  & summary {color:var(--accent);cursor:pointer;font-weight:600}
+  & details p {margin-top:1rem}
+}
+[data-iq-master="disc"] .steps {--accent:#176352}
+[data-iq-master="job"] .steps {--accent:#1658a7}
+[data-iq-master="job"] .end a {background:#1658a7;color:white}

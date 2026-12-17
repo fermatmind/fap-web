@@ -156,7 +156,9 @@ export function validateCareer94(copy: Career94FlagshipContent) {
   cards(rules[0].items, 2);
   if (coverage) {
     cards(coverage.items, 3);
-    check(coverage.items.map(i => i.count).join() === "339,743,1046" && filled(coverage.scaleLabel), "coverage counts");
+    // Only simplified Chinese uses the curated pool. Other previews show up to three matches.
+    const expectedCounts = locale === "zh" ? "339,743,1046" : "3,743,1046";
+    check(coverage.items.map(i => i.count).join() === expectedCounts && filled(coverage.scaleLabel), "coverage counts");
   } else cards(rules[1].items, 3);
   validateTrend(required(8, "trend"));
   cards(required(8, "cards", "darkAccent").items, 2, 3);
@@ -180,7 +182,7 @@ export function validateCareer94(copy: Career94FlagshipContent) {
     research[0].visual?.kind === "bars" && research[1].visual?.kind === "bars" && research[0].visual.maximum === research[1].visual.maximum &&
     distinct(research.map(c => c.link?.href ?? "")), "two sourced research graphics");
   cards(required(12, "cards", "days").items, 4, 3);
-  cards(required(12, "cards", "workshop").items, locale === "zh" ? 1 : 2, 3);
+  cards(required(12, "cards", "workshop").items, 2, 3);
   check(chapters[12].blocks.length === 0 && faq.length > 0 && distinct(faq.map(f => f.question)) &&
     faq.every(f => filled(f.answer)), "complete FAQ");
 }

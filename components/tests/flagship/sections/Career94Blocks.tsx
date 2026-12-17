@@ -1,3 +1,6 @@
+import opening from "@/content/tests/iq-master/opening.zh.json";
+import layout from "../../master/opening.module.css";
+import {Value} from "../../master/Opening";
 import { ArrowRight, CalendarDays, TriangleAlert } from "lucide-react";
 import type { FlagshipBlock, Career94FlagshipContent } from "@/content/tests/flagship/schema";
 import { FlagshipTextLink as TextLink } from "../FlagshipHero";
@@ -63,7 +66,9 @@ function DeepPreview({ preview }: { preview: Extract<FlagshipBlock, { type: "sam
 
 type CareerBlock = Extract<FlagshipBlock, { type: "spectra" | "conditions" | "formula" | "sample" }>;
 
-export function Career94Blocks({ block, copy }: { block: CareerBlock; copy: Career94FlagshipContent }) {
+type CareerOverview = Pick<typeof opening.career, "intro" | "points" | "caption" | "source" | "interest" | "free" | "conditions" | "optional" | "conditionText">;
+
+export function Career94Blocks({ block, copy, overview }: { block: CareerBlock; copy: Career94FlagshipContent; overview?: CareerOverview }) {
   switch (block.type) {
     case "spectra": {
       const { style } = career94SyntheticProfile().axes;
@@ -117,7 +122,7 @@ export function Career94Blocks({ block, copy }: { block: CareerBlock; copy: Care
           </div>
           <div>
             <strong>{graphics.profileTitle}</strong>
-            <ProfileOverlay axes={sample.map(({ axis }) => axis)}
+            <ProfileOverlay bottomInset={copy.locale==="zh" ? 0 : 6} axes={sample.map(({ axis }) => axis)}
               series={[normalized(sample.map(({ score }) => score)), normalized(occupations.careers[graphics.compareSlug].interestVector)]}
               labels={graphics.profileLabels} />
             <p>{graphics.profileNote}</p>
@@ -128,6 +133,34 @@ export function Career94Blocks({ block, copy }: { block: CareerBlock; copy: Care
     }
     case "sample": {
       const { scores, code, tie } = career94SyntheticInterest();
+      if (copy.locale === "zh" || overview) {
+        const { axes, context } = career94SyntheticProfile();
+        const entry = overview ?? opening.career;
+        const conditions = block.deep.conditions.axes.filter(({ axis }) =>
+          axis === "predictable_hours" || axis === "stable_income");
+        return <div data-career-result-overview>
+        <Value copy={entry}>
+          <figure className={layout.careerChoice}>
+            <figcaption>{entry.caption}<small>{entry.source}</small></figcaption>
+            <h3>{entry.interest}<small>{entry.free}</small></h3>
+            <ul>{scores.map(({axis, score}, index) =>
+              <li key={axis} data-letter={axis}>
+                <span>{axis} · {copy.sampleLabels[index]}</span>
+                <span aria-hidden="true"><i style={{width: score + "%"}} /></span><b>{score}</b>
+              </li>)}</ul>
+            <h3>{entry.conditions}<small>{entry.optional}</small></h3>
+            <ul>{conditions.map(({axis,label}) => {
+              const {score} = axes.value[axis];
+              return <li key={axis}><span>{label}</span>
+                <span aria-hidden="true"><i style={{width: score + "%"}} /></span><b>{score}</b>
+              </li>;
+            })}</ul>
+            {context.night_shifts === "cannot" && <strong><TriangleAlert size={16} aria-hidden />{block.deep.conditions.constraint}</strong>}
+            <p>{entry.conditionText}</p>
+          </figure>
+        </Value>
+      </div>;
+      }
       return <div data-career-result-overview>
         <p className={local.sampleIdentity}>{copy.samplePreview.example} · {copy.sampleCaption}</p>
         <div className={local.grid} data-columns="2">

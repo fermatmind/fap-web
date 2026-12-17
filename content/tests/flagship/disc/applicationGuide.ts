@@ -110,7 +110,7 @@ export const discApplication = {
       [
         "同一個分歧反覆出現",
         "確認決策條件",
-        "「哪條資訊一旦確認，我們就能定下來？」"
+        "「還缺什麼資料才能定案？」"
       ],
       [
         "會上沒人提出異議",
@@ -187,7 +187,7 @@ export const discApplication = {
     ],
     "toolsTitle": "團隊溝通用 DISC，什麼時候選其他測驗？",
     "toolsIntro": "如果你想改進下一次會議，先看自己過去三個月常做什麼。若你關心的是長期性格、動機或職業選擇，可以換一個問題來選測驗。",
-    "cta": "怎樣完成 60 題 DISC 測試"
+    "cta": "如何完成 60 題 DISC 測驗"
   },
   "en": {
     "opening": "Pick one habit of your own to adjust.",

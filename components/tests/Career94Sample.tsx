@@ -67,7 +67,7 @@ export function Career94Sample({ data, headingLevel = 2 }: { data: Career94HeroS
                   {sample.candidates.map(([name, task]) => <li key={name}><b>{name}</b><span>{task}</span></li>)}
                 </ul>
                 <p className={zh.sampleLabel}>{labels.top}</p>
-                <ul className={zh.scoreList} aria-label={`${labels.top}， 0–100`}>
+                <ul className={zh.scoreList} aria-label={`${labels.top}${data.locale === "en" ? "," : "，"} 0–100`}>
                   {sample.scores.slice(0, 3).map(([axis, score]) => <li data-code={axis} key={axis}>
                     <span className={styles.badge}>{axis}</span><span>{axisLabels[axis][0]}</span>
                     <span className={styles.track} aria-hidden><span style={{ width: `${score}%` }} /></span><b>{score}</b>

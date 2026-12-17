@@ -53,6 +53,6 @@ export function IqSampleFigure({ locale = "zh", score }: { locale?: IqAnLocale; 
     {[55,70,85,100,115,130,145].map(v => <text key={v} x={x(v)} y="332" fontSize="18" textAnchor="middle" fill="#545b70">{v}</text>)}
     </svg>
     <figcaption>
-      {t("据", "According to ", "據")}<a href="https://www.ncbi.nlm.nih.gov/books/NBK597487/" target="_blank" rel="noopener noreferrer">{t("美国国家医学图书馆收录的文献", "a review hosted by the US National Library of Medicine", "美國國家醫學圖書館收錄的文獻")}</a>{t("，约 68% 的人智商在", ", about 68% of scores fall in the range ", "，約 68% 的人智商在")} <strong>{lo}–{hi}</strong>{t(" 之间。", ".", "之間。")}</figcaption>
+      {t("据", "According to ", "據")}<a href="https://www.ncbi.nlm.nih.gov/books/NBK597487/" target="_blank" rel="noopener noreferrer">{t("美国国家医学图书馆收录的文献", "a review hosted by the US National Library of Medicine", "美國國家醫學圖書館收錄的文獻")}</a>{t("，约 68% 的人智商在", ", about 68% of scores on a normal IQ scale fall in the range ", "，在理論常態分布下，約 68% 的 IQ 分數落在")} <strong>{lo}–{hi}</strong>{t(" 之间。", ".", " 之間。")}</figcaption>
   </figure>;
 }
