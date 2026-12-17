@@ -245,7 +245,7 @@ rollback_active_release() {
   fi
 
   if [[ "$rollback_revision" =~ ^[0-9a-f]{40}$ ]]; then
-    if APP_DIR="$APP_DIR" DEPLOY_SHA="$rollback_revision" \
+    if PM2_LKG_RESTORE=1 APP_DIR="$APP_DIR" DEPLOY_SHA="$rollback_revision" \
        ROLLING_RELOAD_SCRIPT="$ROLLING_RELOAD_SCRIPT" \
        REQUIRE_THIRD_PARTY_ANALYTICS_BOOTSTRAP="$REQUIRE_THIRD_PARTY_ANALYTICS_BOOTSTRAP" \
        REQUIRE_CAREER_RENDERER_REVISION="$REQUIRE_CAREER_RENDERER_REVISION" \
@@ -255,7 +255,7 @@ rollback_active_release() {
       return 0
     fi
     if [[ "$REQUIRE_THIRD_PARTY_ANALYTICS_BOOTSTRAP" == "0" ]] \
-      && APP_DIR="$APP_DIR" DEPLOY_SHA="$rollback_revision" \
+      && PM2_LKG_RESTORE=1 APP_DIR="$APP_DIR" DEPLOY_SHA="$rollback_revision" \
          ROLLING_RELOAD_SCRIPT="$ROLLING_RELOAD_SCRIPT" \
          REQUIRE_THIRD_PARTY_ANALYTICS_BOOTSTRAP="1" \
          REQUIRE_CAREER_RENDERER_REVISION="$REQUIRE_CAREER_RENDERER_REVISION" \

@@ -610,7 +610,7 @@ if [[ "$APP_MANAGER" == "pm2" ]]; then
   if [[ -f "$STANDALONE_DIR/.tracking-runtime.json" ]]; then
     "$EXPECTED_NODE_BIN" "${TRACKING_RUNTIME_HELPER:?}" guard-pm2 "$STANDALONE_DIR/.tracking-runtime.json"
   fi
-  APP_DIR="$APP_DIR" PM2_BIN="pm2" PM2_CONFIG="${APP_DIR}/ecosystem.config.cjs" "$ROLLING_RELOAD_SCRIPT" "$APP_NAME"
+  DEPLOY_SHA="$DEPLOY_SHA" APP_DIR="$APP_DIR" PM2_BIN="pm2" PM2_CONFIG="${APP_DIR}/ecosystem.config.cjs" "$ROLLING_RELOAD_SCRIPT" "$APP_NAME"
   if [[ -f "$STANDALONE_DIR/.tracking-runtime.json" ]]; then
     "$EXPECTED_NODE_BIN" "${TRACKING_RUNTIME_HELPER:?}" guard-pm2 "$STANDALONE_DIR/.tracking-runtime.json"
     (umask 077; pm2 save)
@@ -632,12 +632,6 @@ else
   systemctl show "$SYSTEMD_SERVICE" --no-pager --property=ActiveState,SubState,MainPID
 fi
 wait_for_local_app_ready
-if [[ "$APP_MANAGER" == "pm2" ]]; then
-  log "complete PM2 restart to retire prior release workers: ${APP_NAME}"
-  # Reload the active release environment when retiring the remaining old workers.
-  pm2 restart "${APP_DIR}/ecosystem.config.cjs" --only "$APP_NAME" --update-env >/dev/null
-  wait_for_local_app_ready
-fi
 require_tracking_runtime_readback "http://${APP_HOST}:${APP_PORT}"
 if [[ "$REQUIRE_CAREER_RENDERER_REVISION" == "1" ]]; then
   require_career_renderer_revision "http://${APP_HOST}:${APP_PORT}" "local"
