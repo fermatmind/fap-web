@@ -120,6 +120,16 @@ function normalizeSearch(value: string) {
 }
 
 function coreIdentity(item: HubTestCardItem) {
+  if (item.key === "will-ai-replace-my-job") {
+    return {
+      code: "AI",
+      label: { zh: item.outputLabel, "zh-TW": item.outputLabel, en: item.outputLabel },
+      description: { zh: item.description, "zh-TW": item.description, en: item.description },
+      purpose: { zh: "我的工作会被 AI 取代吗", "zh-TW": "我的工作會被 AI 取代嗎", en: "AI job replacement" },
+      className: "ai-job",
+      titleZh: undefined,
+    };
+  }
   if (item.key === "career-assessment") {
     return {
       code: "Career94",
@@ -148,7 +158,7 @@ function coreIdentity(item: HubTestCardItem) {
       label: { zh: "费马原创结构化自评", "zh-TW": "費馬原創結構化自評", en: "Original FermatMind self-assessment" },
       description: { zh: item.description, "zh-TW": item.description, en: item.description },
       purpose: { zh: "了解性格", "zh-TW": "了解性格", en: "Personality" },
-      className: "jung",
+      className: archetypes ? "archetypes" : "jung",
       titleZh: undefined,
     };
   }
@@ -199,7 +209,7 @@ export function resolveTaiwanCoreCardLanguage(href: string): {
   }
 
   const relativePath = pathname.slice("/zh-TW".length);
-  if (relativePath === DISC_LANDING_PATH || relativePath === CAREER_ASSESSMENT_LANDING_PATH) {
+  if (relativePath === "/tests/will-ai-replace-my-job" || relativePath === DISC_LANDING_PATH || relativePath === CAREER_ASSESSMENT_LANDING_PATH) {
     return { hrefLang: "zh-TW", state: "zh-TW" };
   }
   const testMatch = /^\/tests\/([a-z0-9_-]+)(?:\/take)?$/iu.exec(relativePath);
@@ -401,7 +411,7 @@ export function TestDirectory({
                 <div className="catalog-core-grid">
                   {filteredCore.map((item) => {
                     const identity = coreIdentity(item);
-                    const isStandaloneLanding = identity.className === "disc" || identity.className === "career";
+                    const isStandaloneLanding = identity.className === "disc" || identity.className === "career" || identity.className === "ai-job";
                     const targetHref = item.detailsHref ?? item.href;
                     const taiwanLanguage = taiwan ? resolveTaiwanCoreCardLanguage(targetHref) : null;
                     const taiwanSuffix = taiwanLanguage?.state === "zh-CN-fallback" ? "（簡體中文）" : "";
@@ -436,10 +446,10 @@ export function TestDirectory({
                             {identity.label[locale]}
                           </span>
                         </div>
-                        {identity.className !== "jung" && !isStandaloneLanding && <AssessmentStructureArt
+                        <AssessmentStructureArt
                           kind={identity.className}
                           locale={locale}
-                        />}
+                        />
                         <p className="catalog-core-description">
                           {identity.description[locale]}
                         </p>
@@ -448,10 +458,12 @@ export function TestDirectory({
                             <ListChecks size={14} aria-hidden="true" />
                             {item.questionsLabel}
                           </span>
-                          <span>
-                            <Clock3 size={14} aria-hidden="true" />
-                            {item.durationLabel}
-                          </span>
+                          {item.durationLabel && (
+                            <span>
+                              <Clock3 size={14} aria-hidden="true" />
+                              {item.durationLabel}
+                            </span>
+                          )}
                         </div>
                         <Link
                           className="catalog-core-start"

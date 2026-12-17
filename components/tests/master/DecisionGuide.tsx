@@ -16,7 +16,7 @@ export function DecisionGuide({intro,cards,children,choice,reason,columns,rows,s
     <p>{intro}</p>
     <div className={iq.mensaGuide}>
       <div className={iq.thresholdGrid}>
-        {cards.map(([value,title,body,note])=><article key={value}>
+        {cards.map(([value,title,body,note])=><article key={typeof title === "string" ? title : value}>
           <strong>{value}</strong><h3>{title}</h3><p>{body}</p><span>{note}</span>
         </article>)}
       </div>

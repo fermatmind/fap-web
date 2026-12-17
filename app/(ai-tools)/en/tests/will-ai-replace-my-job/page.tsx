@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import {JobScienceEn} from "@/components/ai-suite/job45/LocalizedJobScience";
 import {JobReasons} from "@/components/ai-suite/job45/JobReasons";
 import {JobAccuracy} from "@/components/ai-suite/job45/JobAccuracy";
@@ -134,14 +135,14 @@ export default function Page(){
       signals:<JobScienceEn/>,
       read:<JobPracticeEn/>,
       try:<ReportGuide locale="en" summary={[
-        ["Time by task","Could you save 90% of your week?","Processing and drafting 90%","Communication 10%",<>Matching receipts, reconciling accounts and drafting month-end reports take up <a href="#mix">90% of the week</a>. Analysis and review get 0% as a separate category, yet reconciliation still involves checking original records. Some of those hours will still be necessary.</>],
-        ["Support and review","Why do the scores add up to more than 100?","AI support 83","Human input 33",<>The report <a href="#basis">scores each measure separately</a>. A tool can flag possible duplicate payments while a person checks whether two entries refer to the same transaction. A task can score on both measures. Subtracting one from the other tells you nothing about your odds of losing your job.</>]
+        ["Time by task","Could you save 90% of your week?","Processing and drafting 90%","Communication 10%",<Fragment key="tasks">Matching receipts, reconciling accounts and drafting month-end reports take up <a href="#mix">90% of the week</a>. Analysis and review get 0% as a separate category, yet reconciliation still involves checking original records. Some of those hours will still be necessary.</Fragment>],
+        ["Support and review","Why do the scores add up to more than 100?","AI support 83","Human input 33",<Fragment key="review">The report <a href="#basis">scores each measure separately</a>. A tool can flag possible duplicate payments while a person checks whether two entries refer to the same transaction. A task can score on both measures. Subtracting one from the other tells you nothing about your odds of losing your job.</Fragment>]
       ]} title="Check the units first" hint="The first two comparisons use the accounting example. The third shows how to track time on a different task." scale="Share of weekly hours · %"
       pairs={[
         {label:"Two tasks",question:"Which takes up more of the week?",rows:[["Matching receipts","Weekly hours","40%",40],["Bank reconciliation","Weekly hours","30%",30]],title:"Time shares show where the hours go",note:"Drafting month-end reports and discussing discrepancies account for the remaining 30%. To test a tool, pick a discrepancy you’ve already resolved and see if it can flag the relevant transactions."},
         {label:"Two scores",question:"Can a tool that flags an error correct the books?",scale:"Each score runs from 0 to 100",rows:[["AI support","Help from a tool","83",83],["Human input","Oversight","33",33]],title:"Flagging an entry and approving a change are separate steps",note:"Ask the tool to list the relevant receipts. The person responsible then checks whether the refund has cleared. The scores alone can’t tell you which entry to reverse."},
         {label:"Time trial",question:"If drafting takes five minutes, how much time do you save?",scale:"Meeting minutes · 0–30 min",rows:[["By hand","Original process","30 min",100],["With AI","Including review","27 min",90]],title:"The saving is just three minutes",note:"Suppose drafting takes five minutes, checking the source takes 18 and adding missing details takes four. Verify who agreed to do what, deadlines and open questions. If a key commitment slipped through, revise the checks first."}
-      ]} end={["What could you try next week?",<>From the report’s weekly actions, pick a task with a known answer. Use de-identified material in an approved workspace. Record where the first error occurred, then repeat the <a href="#read">same checks</a> on a different example.</>]}
+      ]} end={["What could you try next week?",<Fragment key="next">From the report’s weekly actions, pick a task with a known answer. Use de-identified material in an approved workspace. Record where the first error occurred, then repeat the <a href="#read">same checks</a> on a different example.</Fragment>]}
       sample={<JobExampleLink href="#try" label="View the full accounting sample report ↗"/>}/>,
     }}/>;
 }

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, type ReactNode } from "react";
+import { createContext, useEffect, useState, type ReactNode } from "react";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { displayNavigationPath } from "@/lib/i18n/traditionalRoutes";
 import styles from "./AssessmentTake.module.css";
@@ -13,6 +13,8 @@ import { FOCUSED_ASSESSMENT_SLUGS } from "@/lib/quiz/assessmentTakeUi";
 import { isImmersiveSingleFlowEnabled } from "@/lib/quiz/uxFlags";
 import { parseQuestionnaireTakePath } from "@/lib/questionnaires/takePath";
 
+export const InlineTakeContext = createContext<(taking: boolean) => void>(() => {});
+
 export function AssessmentSiteFrame({ children, header, footer, locale }: {
   children: ReactNode;
   header: ReactNode;
@@ -20,6 +22,7 @@ export function AssessmentSiteFrame({ children, header, footer, locale }: {
   locale: DisplayLocale;
 }) {
   const pathname = usePathname();
+  const [inlineTake, setInlineTake] = useState(false);
   useEffect(() => {
     const changed = (event: StorageEvent) => {
       if (event.key === "fm_account_session_v1" && event.oldValue !== event.newValue) window.location.reload();
@@ -38,6 +41,26 @@ export function AssessmentSiteFrame({ children, header, footer, locale }: {
 
   if (pathname === withLocale("/account")) return <>{children}</>;
 
+  const compactFooter = (
+      <footer className={styles.siteFooter}>
+        <span>FermatMind</span>
+        <nav aria-label={taiwan ? "測驗相關資訊" : locale === "zh" ? "测评相关信息" : "Assessment information"}>
+          <Link href={withLocale("/science")} target="_blank" rel="noopener noreferrer">{taiwan ? "測評科學" : locale === "zh" ? "测评科学" : "Assessment science"}</Link>
+          <Link href={withLocale("/privacy")} target="_blank" rel="noopener noreferrer">{taiwan ? "隱私保護" : locale === "zh" ? "隐私保护" : "Privacy"}</Link>
+        </nav>
+      </footer>
+  );
+
+  if (pathname === withLocale("/tests/will-ai-replace-my-job")) {
+    return (
+      <InlineTakeContext.Provider value={setInlineTake}>
+        <div className={`fm-page-background min-h-screen text-[var(--fm-text)] ${styles.pageChrome}`}>
+          {header}{children}{inlineTake ? compactFooter : footer}
+        </div>
+      </InlineTakeContext.Provider>
+    );
+  }
+
   if (!focused) {
     return <div className={`fm-page-background min-h-screen text-[var(--fm-text)] ${styles.pageChrome}`}>{header}{children}{footer}</div>;
   }
@@ -51,13 +74,7 @@ export function AssessmentSiteFrame({ children, header, footer, locale }: {
         </Link>
       </div>}
       {children}
-      <footer className={styles.siteFooter}>
-        <span>FermatMind</span>
-        <nav aria-label={taiwan ? "測驗相關資訊" : locale === "zh" ? "测评相关信息" : "Assessment information"}>
-          <Link href={withLocale("/science")} target="_blank" rel="noopener noreferrer">{taiwan ? "測評科學" : locale === "zh" ? "测评科学" : "Assessment science"}</Link>
-          <Link href={withLocale("/privacy")} target="_blank" rel="noopener noreferrer">{taiwan ? "隱私保護" : locale === "zh" ? "隐私保护" : "Privacy"}</Link>
-        </nav>
-      </footer>
+      {compactFooter}
     </div>
   );
 }

@@ -16,6 +16,74 @@ export function AssessmentStructureArt({
   return (
     <div className={`assessment-art assessment-art-${kind}`} aria-hidden="true">
       <svg viewBox="0 0 360 150" fill="none" focusable="false">
+        {kind === "jung" && (
+          <g stroke="currentColor">
+            <path d="M60 48H300M60 102H300" strokeOpacity=".25" strokeWidth="2" />
+            {["Ni", "Si", "Ti", "Fi", "Ne", "Se", "Te", "Fe"].map((fn, i) => (
+              <g key={fn} transform={`translate(${60 + (i % 4) * 80} ${i < 4 ? 48 : 102})`}>
+                <rect x="-30" y="-21" width="60" height="42" rx="13" fill="white" strokeOpacity=".18" />
+                {i < 4 && <rect x="-25" y="-16" width="50" height="32" rx="9" fill="currentColor" opacity=".1" stroke="none" />}
+                <text y="7" fontSize="21" fontWeight="600" textAnchor="middle" fill="currentColor" stroke="none">{fn}</text>
+              </g>
+            ))}
+          </g>
+        )}
+        {kind === "archetypes" && (
+          <g transform="translate(180 75)" stroke="currentColor">
+            <path d="M-134 0h50m168 0h50" strokeOpacity=".22" />
+            {[-84, 84].map(x => <path key={x} transform={`translate(${x} 0)`} d="M0-7 4 0 0 7-4 0Z" fill="currentColor" opacity=".45" />)}
+            {Array.from({ length: 12 }, (_, i) => (
+              <g key={i} transform={`rotate(${i * 30})`}>
+                <path d="M0-65Q23-48 0-22Q-23-48 0-65Z" fill="white" strokeOpacity=".35" />
+                <circle cy="-47" r="4" fill="currentColor" opacity={i % 3 ? ".35" : ".85"} />
+              </g>
+            ))}
+            <circle r="20" fill="white" strokeOpacity=".24" />
+            <path d="M0-15Q2-2 13 0Q2 2 0 15Q-2 2-13 0Q-2-2 0-15" fill="currentColor" opacity=".8" />
+          </g>
+        )}
+        {kind === "disc" && (
+          <g transform="translate(180 75)">
+            {["D", "I", "S", "C"].map((letter, i) => (
+              <g key={letter} transform={`rotate(${i * 90 - 90})`} color={["#bb535b", "#a86c1b", "#357e68", "#496bb2"][i]}>
+                <path d="M3-62A62 62 0 0 1 62-3H3Z" fill="white" stroke="currentColor" strokeOpacity=".22" />
+                <path d="M9-55A56 56 0 0 1 55-9H9Z" fill="currentColor" opacity=".11" />
+                <text transform={`translate(27 -27) rotate(${90 - i * 90})`} y="8" textAnchor="middle" fontSize="23" fontWeight="600" fill="currentColor">{letter}</text>
+              </g>
+            ))}
+          </g>
+        )}
+        {kind === "career" && (
+          <g stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M70 48V35Q70 25 80 25H108Q118 25 118 35V48" />
+            <rect x="39" y="45" width="110" height="77" rx="15" fill="white" strokeOpacity=".35" />
+            <path d="M39 63Q94 97 149 63V106Q149 122 133 122H55Q39 122 39 106Z" fill="currentColor" fillOpacity=".1" strokeOpacity=".55" />
+            <rect x="88" y="72" width="12" height="16" rx="3" fill="currentColor" />
+            <path d="M165 75H282M192 75C227 75 211 32 247 32H266M192 75C227 75 211 118 247 118H266" opacity=".45" />
+            {[32, 75, 118].map(y => (
+              <g key={y} transform={`translate(${y === 75 ? 302 : 281} ${y})`}>
+                <circle r="16" fill="white" strokeOpacity=".25" />
+                <path d="M-6 0H6M1-5 6 0 1 5" />
+              </g>
+            ))}
+          </g>
+        )}
+        {kind === "ai-job" && (
+          <g stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+            <rect x="49" y="36" width="78" height="78" rx="16" fill="white" strokeOpacity=".4" />
+            {[0, 90, 180, 270].map(angle => <path key={angle} transform={`rotate(${angle} 88 75)`} d="M70 25v11M88 25v11M106 25v11" opacity=".5" />)}
+            <rect x="60" y="47" width="56" height="56" rx="10" fill="currentColor" opacity=".1" />
+            <text x="88" y="84" stroke="none" fill="currentColor" fontSize="26" fontWeight="600" textAnchor="middle">AI</text>
+            <path d="M157 75h45l-9-9m9 9-9 9" opacity=".6" />
+            <rect x="226" y="25" width="87" height="100" rx="14" fill="white" strokeOpacity=".3" />
+            {[51, 75, 99].map(y => (
+              <g key={y} transform={`translate(243 ${y})`}>
+                <path d="M0 0l5 5 10-11" />
+                <path d="M26 0h26" strokeWidth="5" opacity=".28" />
+              </g>
+            ))}
+          </g>
+        )}
         {kind === "mbti" && (
           <>
             {[

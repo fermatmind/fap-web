@@ -1,1 +1,96 @@
 .landing :global(#job-find) { scroll-margin-top: 6rem; }
+
+.landing .banner {
+  --serif: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  background: radial-gradient(ellipse at 79% 58%, #254f88, transparent 55%), linear-gradient(115deg,#0a1d3b,#112f58);
+  color: white;
+  min-height: 0;
+  font: 400 1rem/1.7 var(--serif);
+  text-align: left;
+}
+.banner nav { flex-wrap: wrap; }
+.landing .banner nav, .landing .banner h1 + p, .landing .banner button + button,
+.landing .banner div:has(> span > svg) { color: #d8e6fc; }
+.banner nav a { color: inherit; text-decoration: none; }
+.banner nav a:hover, .banner button + button:hover { text-decoration: underline; }
+.landing .banner h1 { color: white; text-wrap: balance; }
+.landing .banner h1 span { color: #ffd17c; }
+.landing .banner button { display: inline-flex; align-items: center; gap: .5rem; font-weight: 650; cursor: pointer; }
+.landing .banner button:first-child { background: #ffd17c; color: #102949; }
+.landing .banner button:first-child:hover { background: #ffe1a9; }
+.banner button:disabled { opacity: .6; }
+.banner :focus-visible { outline: 3px solid #ffcf74; outline-offset: 5px; }
+@media (max-width: 520px) {
+  .landing .banner { padding-block: 1rem 2rem; }
+}
+
+.landing .banner h1 span { font-size: .86em; margin-top: .15em; }
+@media (max-width: 520px) {
+  .landing .banner h1 + p { line-height: 1.65; }
+  .landing .banner button:first-child { padding: .7rem .9rem; }
+  .banner div:has(> button) { gap: .6rem 1rem; }
+}
+
+.flow {
+  container-type: inline-size;
+  min-width: 0;
+  margin: 0;
+  padding: clamp(.75rem, 2vw, 1.55rem);
+  color: #f6faff;
+  background: linear-gradient(120deg, #ffffff09, #16386357), #0a234667;
+  border: 1px solid #adceff3d;
+  border-radius: 1.4rem;
+  box-shadow: inset 0 1px #ffffff0d, 0 16px 42px #04132c26;
+}
+.flow figcaption {
+  font-size: clamp(1rem, 4.1cqi, 1.32rem);
+  line-height: 1.4;
+  font-weight: 650;
+  text-align: center;
+  text-wrap: balance;
+}
+.flow ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  list-style: none;
+  margin: 1.35rem 0 .5rem;
+  padding: 0;
+}
+.flow li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
+  font: 600 clamp(.82rem, 3.3cqi, 1.1rem)/1.4 system-ui, sans-serif;
+}
+.flow li svg { width: clamp(1.65rem, 6.7cqi, 2.3rem); color: #64e4c3; }
+.flow li:nth-child(2) svg { color: #ffac83; }
+.flow li:last-child svg { color: #80baff; }
+.streams { display: block; width: 100%; height: 2.6rem; margin-bottom: .45rem; }
+.flow table {
+  table-layout: fixed;
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+  font-size: clamp(.82rem, 2.95cqi, .98rem);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.flow th, .flow td { padding: .73rem 1.4cqi; text-align: left; }
+.flow th:first-child { width: 24%; }
+.flow thead th { background: #071e3d80; color: #c8dcf8; }
+.flow thead th:first-child { border-radius: .6rem 0 0 .6rem; }
+.flow thead th:nth-child(2) { color: #7df2d3; }
+.flow thead th:last-child { color: #ffd17c; border-radius: 0 .6rem .6rem 0; }
+.flow tbody th { font-weight: 600; }
+.flow tbody th svg { display: inline-block; vertical-align: middle; color: #a3caff; margin-right: .45rem; }
+.flow tbody tr + tr { border-top: 1px solid #aacbf42b; }
+.flow tbody td { color: #e2edff; }
+.flow tbody tr:hover { background: #ffffff0a; }
+@container (max-width: 445px) {
+  .flow li { flex-direction: column; gap: .3rem; }
+  .flow tbody th svg { display: none; }
+  .flow th, .flow td { padding-block: .6rem; }
+  .flow th:first-child { width: 23%; }
+  .streams { height: 2rem; }
+}

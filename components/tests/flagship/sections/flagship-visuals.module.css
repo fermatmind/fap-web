@@ -133,10 +133,10 @@
 .discProfile footer {display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:#b8d0ca;gap:.5rem}
 .discProfile footer a {display:inline-flex;align-items:center;min-height:38px;font-weight:700;white-space:nowrap}
 @media(max-width:540px){.discReadout strong{font-size:.82rem}.discProfile .discTabs button{font-size:.78rem}.discProfile footer{font-size:.74rem}}
-:global([data-disc-landing]) header:where(:not([data-iq-opening])):has(.discProfile) h1 {max-width:none;letter-spacing:-.045em;font-size:clamp(38px,4.05vw,70px);line-height:1.22;text-wrap:balance}
+:global([data-disc-landing]) header:where(:not([data-iq-opening])):has(.discProfile) h1 {max-width:none;letter-spacing:-.045em;font-size:calc(clamp(38px,4.05vw,70px) * var(--hero-copy-scale, 1));line-height:1.22;text-wrap:balance}
 :global([data-disc-landing]) header:where(:not([data-iq-opening])):has(.discProfile) h1 > span:last-child {display:block;color:#fbc488;font:inherit;letter-spacing:inherit;margin:0}
-:global([data-disc-landing]) header:where(:not([data-iq-opening])):has(.discProfile) h1+p {font-size:clamp(16px,1.1vw,19px);line-height:1.85;margin:1.2rem 0}
-@media(max-width:700px){:global([data-disc-landing]) header:where(:not([data-iq-opening])):has(.discProfile) h1 {font-size:clamp(29px,7.9vw,42px);line-height:1.24}}
+:global([data-disc-landing]) header:where(:not([data-iq-opening])):has(.discProfile) h1+p {font-size:calc(clamp(16px,1.1vw,19px) * var(--hero-copy-scale, 1));line-height:1.85;margin:1.2rem 0}
+@media(max-width:700px){:global([data-disc-landing]) header:where(:not([data-iq-opening])):has(.discProfile) h1 {font-size:calc(clamp(29px,7.9vw,42px) * var(--hero-copy-scale, 1));line-height:1.24}}
 :global([data-disc-landing]) header:where(:not([data-iq-opening])):has(.discProfile) h1 > span:first-of-type:not(:last-child) {display:block;color:inherit;font:inherit;letter-spacing:inherit}
 :global([data-disc-landing]) header:where(:not([data-iq-opening])):has(.discProfile) h1 > span {text-wrap:balance}
 .discProfile[data-view="scene"] {padding:0;border:0;box-shadow:none;background:transparent}

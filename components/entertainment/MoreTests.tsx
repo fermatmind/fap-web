@@ -1,3 +1,5 @@
+import aiDirectory from "@/content/ai-suite/directory.json";
+import { buildToolPath } from "@/lib/ai-suite/registry/tools";
 import { photoCards, popularQuizzes, quickCards } from "./popularQuizzes";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { buildItemListJsonLd } from "@/lib/seo/generateSchema";
@@ -71,6 +73,26 @@ const taiwanToolMeta: Record<string, string> = {
   "ten-key-test": "3 種輸入模式 · 每輪 60 秒 · 全部免費",
 };
 
+
+function aiJobCard(locale: DisplayLocale): HubTestCardItem {
+  const slug = "will-ai-replace-my-job";
+  const entry = aiDirectory[locale].entries.find(([key]) => key === slug);
+  if (!entry) throw new Error(`Missing AI job directory entry for ${locale}`);
+  const copy = {
+    zh: ["AI 职业替代测试", "工作任务与自动化风险", "最多 16 题", "查看 AI 职业替代测试"],
+    "zh-TW": ["AI 職業取代測驗", "工作任務與自動化風險", "最多 16 題", "查看 AI 職業取代測驗"],
+    en: ["Will AI Replace My Job?", "Job tasks and automation risk", "Up to 16 questions", "View AI job risk test"],
+  };
+  const [title, outputLabel, questionsLabel, primaryLabel] = copy[locale];
+  return {
+    key: slug,
+    href: buildToolPath(locale, slug),
+    title, outputLabel, questionsLabel, primaryLabel,
+    description: entry[2],
+    durationLabel: "",
+    previewVariant: "summary",
+  };
+}
 
 export function MoreTests({
   locale,
@@ -154,7 +176,7 @@ export function MoreTests({
       items={items}
       categories={FUN_CATEGORIES}
       locale={locale}
-      coreTests={coreTests.map((item) => ({
+      coreTests={[...coreTests, aiJobCard(locale)].map((item) => ({
         ...item,
         primaryLabel: getFreeTestPrimaryLabel(item, locale),
       }))}

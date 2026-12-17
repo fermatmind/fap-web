@@ -171,3 +171,10 @@
   .roles[data-labels="en"] .bars>div {grid-template-columns:1fr 5ch;gap:0 .5rem}
   .roles[data-labels="en"] .bars span {grid-column:1/-1}
 }
+
+/* Full-width reading blocks only. Keep chart labels and grid items independent. */
+.section :is(.body, .roleRead, .discRead, [data-disc-guide]) > p,
+.section :is(.body, .roleRead, [data-disc-guide]) > details > p,
+.section .body > :is([data-career-spectra], [data-career-condition-grid]) > p {
+  max-width: none;
+}

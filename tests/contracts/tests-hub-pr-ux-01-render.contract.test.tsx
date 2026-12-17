@@ -51,6 +51,22 @@ describe("tests hub PR-UX-01 render contract", () => {
     );
   });
 
+  it.each(["en", "zh", "zh-TW"] as const)("lists AI job risk once after Career94 and makes it searchable in %s", async locale => {
+    const content = await getTestsHubContent(locale === "en" ? "en" : "zh");
+    const { container } = render(<TestsHubExperience locale={locale} content={content} />);
+    const grid = container.querySelector("#core-tests .catalog-core-grid")!;
+    const selector = `a[href="/${locale}/tests/will-ai-replace-my-job"]`;
+    expect(grid.querySelectorAll(selector)).toHaveLength(1);
+    const card = grid.querySelector(".catalog-core-career + .catalog-core-ai-job")!;
+    expect(card.querySelector(selector)).not.toBeNull();
+    expect(card).toHaveTextContent("16");
+    if (locale === "zh-TW") expect(card.querySelector(selector)).toHaveAttribute("hreflang", "zh-TW");
+    const search = within(container.querySelector(".catalog-workspace") as HTMLElement).getByRole("searchbox");
+    fireEvent.change(search, { target: { value: card.querySelector("h3")!.textContent } });
+    expect(grid.querySelectorAll("article")).toHaveLength(1);
+    expect(grid.querySelector(selector)).not.toBeNull();
+  });
+
   it.each(["en", "zh", "zh-TW"] as const)("features four photo tools and twelve quizzes without changing the %s catalog", async locale => {
     const content = await getTestsHubContent(locale === "en" ? "en" : "zh");
     const { container } = render(<TestsHubExperience locale={locale} content={content} />);

@@ -28,7 +28,7 @@
 }
 .hero nav { flex-wrap: wrap; }
 .hero .heroCopy h1 {
-  font-size: clamp(2.25rem, 4.5vw, 4.25rem);
+  font-size: calc(clamp(2.25rem, 4.5vw, 4.25rem) * var(--hero-copy-scale, 1));
   line-height: 1.12;
   letter-spacing: -.055em;
   text-wrap: balance;
@@ -36,7 +36,7 @@
 .hero .heroCopy .heroSubtitle {
   color: #b9dfcd;
   font-family: system-ui, sans-serif;
-  font-size: clamp(1.09rem, 2vw, 1.65rem);
+  font-size: calc(clamp(1.09rem, 2vw, 1.65rem) * var(--hero-copy-scale, 1));
   line-height: 1.35;
   letter-spacing: -.025em;
   margin-block-start: .8rem;
@@ -586,7 +586,7 @@
 }
 @media (max-width: 560px) {
   .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-profile-landing], [data-eq-flagship]) .hero { padding-top: 1rem; }
-  .hero .heroCopy h1 { font-size: clamp(1.95rem, 9vw, 2.65rem); }
+  .hero .heroCopy h1 { font-size: calc(clamp(1.95rem, 9vw, 2.65rem) * var(--hero-copy-scale, 1)); }
   .hero .heroCopy > p { margin-bottom: .65rem; }
   .heroLink, .primary { padding-inline: .72rem; font-size: .9rem; }
   .pair, .triple, .jobGrid, .formulaCard, .pool { grid-template-columns: minmax(0,1fr); }
@@ -1360,9 +1360,9 @@ body:has(.page:is([data-holland-flagship], [data-career94-landing], [data-big5-f
   .hero nav { gap: .22rem .45rem; font-size: .75rem; }
   .hero nav a { display: inline-flex; align-items: center; min-height: 44px; }
   .hero nav + div { gap: 1.12rem; padding-top: .7rem; }
-  .hero .heroCopy h1 { margin-bottom: .6rem; font-size: clamp(1.85rem, 8.7vw, 2.15rem); line-height: 1.13; }
-  .hero .heroCopy .heroSubtitle { margin-block-start: .55rem; font-size: 1.05rem; }
-  .hero .heroCopy > p { margin-block: .65rem .8rem; font-size: .95rem; line-height: 1.57; }
+  .hero .heroCopy h1 { margin-bottom: .6rem; font-size: calc(clamp(1.85rem, 8.7vw, 2.15rem) * var(--hero-copy-scale, 1)); line-height: 1.13; }
+  .hero .heroCopy .heroSubtitle { margin-block-start: .55rem; font-size: calc(1.05rem * var(--hero-copy-scale, 1)); }
+  .hero .heroCopy > p { margin-block: .65rem .8rem; font-size: calc(.95rem * var(--hero-copy-scale, 1)); line-height: 1.57; }
   .hero .actions {
     display: grid;
     grid-template-columns: minmax(0, 1.13fr) minmax(0, 1fr);

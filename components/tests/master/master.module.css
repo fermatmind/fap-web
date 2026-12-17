@@ -94,11 +94,11 @@
 .shared .hero:has([data-heading-layout="subtitle"]) > div {width:min(100% - 2.5rem,76.5rem)}
 .shared .hero [data-heading-layout="subtitle"] > div:first-child {container-type:inline-size}
 .shared .hero .title {
- font:700 min(10.8cqi,4.25rem)/1.14 "Noto Serif SC","Source Han Serif SC","Songti SC","Noto Serif CJK SC",Georgia,serif;
+ font:700 calc(min(10.8cqi,4.25rem) * var(--hero-copy-scale, 1))/1.14 "Noto Serif SC","Source Han Serif SC","Songti SC","Noto Serif CJK SC",Georgia,serif;
  letter-spacing:-.055em;margin:0 0 1.2rem;
 }
 .shared .hero .title .subtitle {
- font:700 min(4.45cqi,1.65rem)/1.4 system-ui,sans-serif;
+ font:700 calc(min(4.45cqi,1.65rem) * var(--hero-copy-scale, 1))/1.4 system-ui,sans-serif;
  letter-spacing:-.025em;margin-block-start:.85rem;
 }
 .shared[data-iq-master="holland"] .hero {
