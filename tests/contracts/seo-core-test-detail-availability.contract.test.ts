@@ -382,8 +382,10 @@ describe("SEO core test detail availability", () => {
     const root = await renderLanding(tree);
     const links = [...root.querySelectorAll<HTMLAnchorElement>('a[data-testid^="test-detail-landing-cta-"]')];
     expect(links).toHaveLength(1);
+    const accuracy = root.querySelectorAll<HTMLAnchorElement>('a[data-testid="enneagram-accuracy-start"]');
+    expect(accuracy).toHaveLength(1);
     const forms: string[] = [];
-    for (const link of links) {
+    for (const link of [...links, ...accuracy]) {
       const href = new URL(link.getAttribute("href")!, "https://fermatmind.com");
       expect(href.pathname).toBe(`/${locale}/tests/${SCALE_CANONICAL_SLUG_MAP.ENNEAGRAM}/take`);
       for (const key of ["utm_source", "utm_medium", "utm_campaign"] as const) {
@@ -411,7 +413,7 @@ describe("SEO core test detail availability", () => {
       }
       forms.push(href.searchParams.get("form")!);
     }
-    expect(forms).toEqual(["enneagram_likert_105"]);
+    expect(forms).toEqual(["enneagram_likert_105", "enneagram_likert_105"]);
   });
 
   it.each(CORE_ROUTE_MATRIX)(
@@ -593,27 +595,27 @@ describe("SEO core test detail availability", () => {
         expect(root.textContent).not.toMatch(/另有 40 题|30 题 · 约 20 分钟/u);
         expect(details).toBeNull();
       } else if (slug === SCALE_CANONICAL_SLUG_MAP.EQ_60) {
-        expect(root.querySelectorAll("[data-assessment-slot-nav] a")).toHaveLength(13);
+        expect(root.querySelectorAll("[data-assessment-slot-nav] a")).toHaveLength(15);
         expect(root.querySelectorAll("#faq details")).toHaveLength(8);
         expect(root.querySelector("#eq-scoring")).toBeTruthy();
         expect(root.querySelectorAll("#eq-stories a[href*='global-history-quiz']")).toHaveLength(8);
         expect(root.querySelector("#trio-insight")).toBeTruthy();
         expect(root.querySelector(`a[href="/${locale}/tests/${slug}/take"]`)).toBeTruthy();
       } else if (slug === SCALE_CANONICAL_SLUG_MAP.ENNEAGRAM) {
-        expect(root.querySelectorAll("[data-assessment-slot-nav] a")).toHaveLength(13);
+        expect(root.querySelectorAll("[data-assessment-slot-nav] a")).toHaveLength(15);
         expect(root.querySelector("#enneagram-model")).toBeTruthy();
         expect(root.querySelectorAll("#faq details")).toHaveLength(8);
         expect(root.querySelector(`a[href="/${locale}/tests/${slug}/take?form=enneagram_likert_105"]`)).toBeTruthy();
         expect(root.querySelector(`a[href="/${locale}/reports/samples/enneagram"]`)).toBeTruthy();
         expect(details).toBeNull();
       } else if (slug === SCALE_CANONICAL_SLUG_MAP.BIG5_OCEAN) {
-        expect(root.querySelectorAll("[data-assessment-slot-nav] a")).toHaveLength(13);
+        expect(root.querySelectorAll("[data-assessment-slot-nav] a")).toHaveLength(15);
         expect(root.querySelectorAll("#big5-model [data-measurement-hierarchy] li")).toHaveLength(3);
         expect(root.querySelectorAll("#faq details")).toHaveLength(8);
         expect(root.querySelector(`a[href="/${locale}/tests/${slug}/take?form=big5_90"]`)).toBeTruthy();
         expect(details).toBeNull();
       } else if (slug === SCALE_CANONICAL_SLUG_MAP.RIASEC) {
-        expect(root.querySelectorAll("[data-assessment-slot-nav] a")).toHaveLength(13);
+        expect(root.querySelectorAll("[data-assessment-slot-nav] a")).toHaveLength(15);
         expect(root.querySelector("#holland-method")).toBeTruthy();
         expect(root.querySelector("#holland-measurement-evidence")).toBeTruthy();
         expect(root.querySelectorAll("#holland-faq details")).toHaveLength(5);

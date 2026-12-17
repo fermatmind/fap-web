@@ -21,6 +21,7 @@ import { archetypeContent } from "@/content/tests/flagship/jung-test";
 import { RoleGroups } from "../../master/RoleGroups";
 import matrix from "../../master/dimensions.module.css";
 import { CareerMatrix } from "../../master/CareerMatrix";
+import careerOpening from "@/content/tests/iq-master/opening.zh.json";
 import openingLayout from "../../master/opening.module.css";
 
 import { CareerDefinition, LocalizedCareerDefinition } from "../../master/CareerDefinition";
@@ -211,7 +212,7 @@ function ChapterBlock({ block, copy, id, primaryCta, renderProfile }: {
   }
 }
 
-type ChapterProps = { primaryCta: FlagshipPrimaryCta; blockIds?: readonly string[] } & (
+type ChapterProps = { careerLanding?: boolean; primaryCta: FlagshipPrimaryCta; blockIds?: readonly string[] } & (
   | { chapter: ArchetypeChapter; copy: ArchetypeLandingContent; renderPlot: (plot: ArchetypePlot,readings?:React.ReactNode) => React.ReactNode; renderProfile?: never }
   | { chapter: SelfReportChapter; copy: ReportCopy; renderProfile?: never }
   | { chapter: DiscChapter; copy: DiscFlagshipContent; renderProfile?: never }
@@ -243,6 +244,9 @@ export function StructuredChapter(props: ChapterProps | FrequencyChapterProps) {
   }
   if(copy.locale==="zh" && chapter.id==="career-matrix-title")return <CareerMatrix lead={chapter.lead} blocks={(chapter as Chapter).blocks} />;
   const blocks = chapter.blocks.map((block, index) => {
+      if (props.careerLanding && copy.locale === "zh" && block.type === "sample" && "heroSample" in copy) {
+        return <Career94Blocks key={index} block={block} copy={copy} overview={careerOpening.career} />;
+      }
       if (block.type === "archetypePlot") {
         if (!("renderPlot" in props)) throw new Error("Missing archetype plot renderer");
         return <div key={block.view} data-flagship-chart={block.view}>{props.renderPlot(block)}</div>;
@@ -250,9 +254,12 @@ export function StructuredChapter(props: ChapterProps | FrequencyChapterProps) {
       return <ChapterBlock key={index} renderProfile={renderProfile} block={block} copy={copy}
         id={props.blockIds?.[index] ?? `${chapter.id}-${index}`} primaryCta={primaryCta} />;
   });
-  if(copy.locale==="en" && chapter.id==="career-seven-days")return <CareerPracticeEn days={blocks[1]}/>;
-  if(copy.locale==="zh-TW" && chapter.id==="career-seven-days")return <CareerPracticeTw days={blocks[1]}/>;
-  if(copy.locale==="zh" && chapter.id==="career-seven-days")return <CareerPractice days={blocks[1]}/>;
+  if (props.careerLanding && chapter.id === "career-seven-days") {
+    const days = blocks[chapter.blocks.findIndex(block => block.type === "cards" && block.variant === "days")];
+    if (!days) throw new Error("Missing Career94 trial plan");
+    const Practice = copy.locale === "en" ? CareerPracticeEn : copy.locale === "zh-TW" ? CareerPracticeTw : CareerPractice;
+    return <Practice days={days}/>;
+  }
   if(chapter.id==="career-evidence")return <CareerAccuracy locale={copy.locale} ruler={blocks[0]} action={<FlagshipPrimaryLink cta={{...primaryCta,testId:"career-accuracy-start"}}/>}/>;
   if(chapter.id==="contexts" && "renderPlot" in props) {
     const {sources,retest}=archetypeContent[copy.locale];
