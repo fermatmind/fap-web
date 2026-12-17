@@ -48,3 +48,40 @@ it("keeps the final call to action and adds one contextual test link", () => {
   expect(html.split('href="' + path + '"')).toHaveLength(3);
   expect(html).toContain("查看结果");
 });
+
+it("links each illustrated reading in the eleven missing hub locales without duplicating existing guides", () => {
+  const locales = ["en", "zh", "zh-TW", "es", "pt", "de", "fr", "it", "id", "tr", "pl"];
+  for (const lang of Object.keys(assets.pride.labels)) {
+    const path = `/${lang}/tests/explore/seven-sins-virtues-test/results/`;
+    const headings = sins.map((sin, i) =>
+      <h3 key={sin}>{`${i + 1}. ${assets[sin].labels[lang as keyof typeof assets.pride.labels]}`}</h3>);
+    const first = path + assets.pride.profileId;
+    const html = renderToStaticMarkup(withSinsArt([...headings, <a key="existing" href={"https://fermatmind.com" + first}>Pride</a>],
+      "seven-deadly-sins-and-seven-virtues", lang));
+    expect(html.split(path).length - 1).toBe(locales.includes(lang) ? 7 : 1);
+    expect(html.split(first)).toHaveLength(2);
+    expect(html.match(/data-pair=/g)).toHaveLength(7);
+  }
+});
+
+it("adds one matching guide before the closing test link on five articles in three languages", () => {
+  for (const lang of ["en", "zh", "zh-TW"]) {
+    const path = `/${lang}/tests/explore/seven-sins-virtues-test`;
+    for (const [slug, id] of [
+      ["diligence-vs-sloth", "starting-rest-reading"],
+      ["sloth-vs-burnout-acedia-seven-deadly-sins", "starting-rest-reading"],
+      ["generosity-vs-greed-gifts-with-strings-attached", "resources-reading"],
+      ["greed-vs-ambition", "resources-reading"],
+      ["pride-vs-vanity-hubris-seven-deadly-sins", "recognition-reading"],
+    ]) {
+      const target = path + "/results/" + id;
+      const body = [<h2 key="section">Example</h2>, <p key="cta"><a href={path}>Test</a></p>];
+      const render = (nodes: typeof body) => renderToStaticMarkup(withSinsArt(nodes, slug, lang));
+      const html = render(body);
+      expect(html.split(target)).toHaveLength(2);
+      expect(html.indexOf(target)).toBeLessThan(html.lastIndexOf('href="' + path + '"'));
+      expect(render([<a key="existing" href={target}>Guide</a>, ...body]).split(target)).toHaveLength(2);
+      expect(withSinsArt(body, slug, "it")).toBe(body);
+    }
+  }
+});
