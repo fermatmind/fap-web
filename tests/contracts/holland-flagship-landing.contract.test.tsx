@@ -108,7 +108,7 @@ describe("Holland 60 flagship", () => {
     expect(faq.querySelectorAll("details a")).toHaveLength(5);
     if (locale === "zh-TW") {
       expect(items[0].querySelector("summary")?.textContent)
-        .toBe("Holland 六型人格測驗（霍蘭德職業興趣測驗）在測什麼？");
+        .toBe("Holland 六型人格測驗免費看哪些結果？測的是興趣嗎？");
     }
     expect(container.querySelectorAll("[data-holland-scoring] tbody tr")).toHaveLength(4);
     expect(container.querySelectorAll("#holland-history [data-holland-history-scope] article")).toHaveLength(2);

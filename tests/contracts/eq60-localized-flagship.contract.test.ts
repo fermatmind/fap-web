@@ -25,7 +25,17 @@ function compareFlagshipFields(source: unknown, target: unknown, lang: "zh" | "e
   if (lang === "en" && /\p{Script=Han}/u.test(target)) throw Error(key);
   if (lang === "zh-TW" && /测|调|评|绪|题|说|觉|样|导|标|维|应|发|练|问|择|反馈|樣張|默認|質量|視頻|軟件|鏈接/.test(target)) throw Error(key);
   const numbers = (text: string) => text.match(/\d+(?:\.\d+)?%?/g)?.sort() ?? [];
-  expect(numbers(target), key).toEqual(numbers(source));
+  // English states the item count in the intro. Localized leads name EQ60.
+  if (key === "landing.hero.titleSuffix.text" && lang === "en") {
+    expect(target).toBe("— How do you handle");
+    expect(numbers(source)).toEqual(["60"]);
+  } else if (key === "landing.chapters.1.lead" && lang !== "zh") {
+    expect(target).toContain("EQ60");
+    expect(numbers(target)).toEqual(["60"]);
+    expect(numbers(source)).toEqual([]);
+  } else {
+    expect(numbers(target), key).toEqual(numbers(source));
+  }
   for (const symbol of ["÷", "×", "−", "≈", "=", "SMD", "MSCEIT", "TEIQue"])
     expect(target.split(symbol).length, key).toBe(source.split(symbol).length);
 }
@@ -109,7 +119,10 @@ it.each(["zh", "zh-TW", "en"] as const)("renders the complete %s edition without
   if (locale === "en") expect(text).not.toMatch(/[、，。]|\p{Script=Han}/u);
   if (locale === "zh-TW") expect(text).not.toMatch(/[测态标图语维绪觉应评题写调见选间]/u);
   expect(doc.querySelectorAll("h1")).toHaveLength(1);
-  if (locale === "en") expect(doc.querySelector("h1")?.textContent).toBe("Free EQ Test 60-item self-report How do you react?");
+  if (locale === "en") {
+    expect(doc.querySelector("h1")?.textContent).toBe("Free EQ Test — How do you handle emotions under pressure?");
+    expect(text).toContain("60-question emotional intelligence test");
+  }
   const count = 15;
   expect(doc.querySelectorAll("h2")).toHaveLength(count);
   const toc = Array.from(doc.querySelectorAll("[data-assessment-slot-nav] a"));
