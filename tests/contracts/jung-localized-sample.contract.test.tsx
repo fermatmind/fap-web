@@ -38,7 +38,7 @@ describe("Jung public sample and landing", () => {
       expect(
         page.querySelectorAll(`a[href="/${locale}/reports/samples/archetypes"]`)
           .length,
-      ).toBe(6);
+      ).toBe(10);
     });
   }
 });

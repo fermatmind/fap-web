@@ -1,4 +1,4 @@
-import opening from "@/content/tests/iq-master/opening.zh.json";
+import type opening from "@/content/tests/iq-master/opening.zh.json";
 import layout from "../../master/opening.module.css";
 import {Value} from "../../master/Opening";
 import { ArrowRight, CalendarDays, TriangleAlert } from "lucide-react";
@@ -133,9 +133,9 @@ export function Career94Blocks({ block, copy, overview }: { block: CareerBlock; 
     }
     case "sample": {
       const { scores, code, tie } = career94SyntheticInterest();
-      if (copy.locale === "zh" || overview) {
+      if (overview) {
         const { axes, context } = career94SyntheticProfile();
-        const entry = overview ?? opening.career;
+        const entry = overview;
         const conditions = block.deep.conditions.axes.filter(({ axis }) =>
           axis === "predictable_hours" || axis === "stable_income");
         return <div data-career-result-overview>

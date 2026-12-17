@@ -102,7 +102,7 @@ export const Career94FlagshipLanding = defineFlagshipLanding(function configure(
         const entry = english ? enEntry.career : twEntry.career;
         const section = (chapter: Career94FlagshipContent["chapters"][number]) => ({
           title: chapter.title, question: chapter.label, tone: chapter.tone,
-          body: <StructuredChapter chapter={chapter} copy={copy} primaryCta={primaryCta}
+          body: <StructuredChapter careerLanding chapter={chapter} copy={copy} primaryCta={primaryCta}
             blockIds={chapter.variant==="toolsCompare"
               ? chapter.blocks.map(block=>`${tools.id}-${tools.blocks.indexOf(block)}`)
               : undefined}/>,
@@ -140,7 +140,7 @@ export const Career94FlagshipLanding = defineFlagshipLanding(function configure(
     ],
     renderChapters: closing => Object.fromEntries(copy.chapters.map(chapter => [chapter.id, chapter.variant === "faq"
       ? <div className={local.chapter}><p className={local.lead}>{chapter.lead}</p>{closing}</div>
-      : <StructuredChapter chapter={chapter} copy={copy} primaryCta={primaryCta} />])),
+      : <StructuredChapter careerLanding chapter={chapter} copy={copy} primaryCta={primaryCta} />])),
     faq: copy.locale==="zh"?catalog.zh.products.career.faq:copy.faq, faqAnchorPrefix: "career-faq", closing: copy.closing, closingCtaTestId: "free-assessment-start-closing",
   };
 });

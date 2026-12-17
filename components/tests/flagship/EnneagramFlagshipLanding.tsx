@@ -176,7 +176,7 @@ export const EnneagramFlagshipLanding = defineFlagshipLanding(function configure
               chapter.variant === "contextComparison" ? <EnneagramContexts locale={locale} /> :
               chapter.id === "enneagram-application" ? <EnneagramApplication locale={locale} /> :
               chapter.variant === "start" ? <EnneagramTakingFlow locale={locale} primaryCta={primaryCta} /> :
-              chapter.variant === "rawGapBands" ? <EnneagramAccuracy locale={locale} action={<FlagshipPrimaryLink cta={primaryCta}/>}/> :
+              chapter.variant === "rawGapBands" ? <EnneagramAccuracy locale={locale} action={<FlagshipPrimaryLink cta={{...primaryCta, testId: "enneagram-accuracy-start"}}/>}/> :
               chapter.variant === "evidenceScope" && locale==="zh-TW" ? <EnneagramTwDecision/> :
               chapter.variant === "evidenceScope" && locale==="en" ? <EnneagramEnDecision/> :
               chapter.variant === "evidenceScope" ? <EnneagramResearch locale={locale} /> :
