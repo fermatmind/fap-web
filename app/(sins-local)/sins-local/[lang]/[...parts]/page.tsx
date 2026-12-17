@@ -4,6 +4,7 @@ import { cache } from "react";
 import type { Metadata } from "next";
 import { isConfiguredStagingSiteUrl } from "@/lib/site";
 import {
+  type Lang,
   match,
   test,
   article,
@@ -56,6 +57,16 @@ async function resolve(props: Props) {
   const { lang, parts } = await props.params;
   return get("/" + lang + "/" + parts.join("/"));
 }
+// Keep the quiz document and Open Graph titles on the original copy.
+const landingTitles: Partial<Record<Lang, string>> = {
+  it: italianLandingTitle,
+  ru: "Тест на 7 смертных грехов и 7 добродетелей бесплатно",
+  pt: "Teste dos 7 pecados capitais e das 7 virtudes | Grátis",
+  ja: "七つの大罪診断｜七つの美徳もわかる無料28問・登録不要",
+  pl: "Bezpłatny test 7 grzechów głównych i 7 cnót",
+  fr: "Test gratuit des 7 péchés capitaux et des 7 vertus",
+};
+
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const {
     data: { copy, lang },
@@ -72,7 +83,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     (pair ? pair.sin + " · " + pair.virtue + " — " + pair.title : copy.title);
   const hidden = take || params || isConfiguredStagingSiteUrl();
   return {
-    title: lang === "it" && suffix === test ? italianLandingTitle : title,
+    title: suffix === test ? (landingTitles[lang] ?? title) : title,
     description: post?.description ?? pair?.hook ?? copy.description,
     alternates: {
       canonical,
