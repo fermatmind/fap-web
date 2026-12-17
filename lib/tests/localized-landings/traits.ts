@@ -124,7 +124,7 @@ export const traitProfiles: Record<"en" | "zh-TW", Record<"big5" | "iq" | "ennea
       h1: "Free Enneagram Test: 105 Questions",
       subheading: "Explore what drives your everyday choices",
       seoTitle: "Free Enneagram Personality Test: 105 Questions and Nine Scores",
-      seoDescription: "Rate 105 statements in about 12 minutes. See scores for all nine Enneagram types and your leading candidates for free.",
+      seoDescription: "Take a free Enneagram quiz with no email required. In about 12 minutes, answer 105 questions and compare all nine scores, including close matches.",
       startLabel: "Start the free 105-question test",
       entryNote: "No sign-up or email needed. See all nine scores and your leading candidates for free.",
       facts: [["Current test", "105 questions"], ["Time", "About 12 minutes"], ["Free results", "All nine scores"]],

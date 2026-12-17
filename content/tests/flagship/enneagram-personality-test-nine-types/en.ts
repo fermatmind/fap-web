@@ -129,11 +129,11 @@ export const enneagramEn = {
     eyebrow: null,
     primaryLabel: "Start the free 105-question test",
     title: "Free Enneagram Test —",
-    titleSuffix: { prefix: "", text: "Discover Your Complete" },
-    subtitle: "9-Type Motivation Profile.",
+    titleSuffix: { prefix: "", text: "What drives" },
+    subtitle: "your choices?",
     subtitlePlacement: "inside",
     intro:
-      "What drives your choices at work, in relationships and under stress? Rate 105 statements on a five-point scale to explore nine motivations and their underlying fears. Each score runs from 0 to 100, with 50 as the neutral midpoint. See your top types and compare close scores for free. The full report is an optional one-time purchase.",
+      "This free Enneagram quiz gives you nine separate scores. Rate 105 statements and compare the motivations behind your closest matches. The full report is an optional one-time purchase.",
     secondaryCta: { label: "Explore the nine types", href: "#trio-exploration" },
     trustBadges: ["All nine scores free", "About 12 minutes", "No sign-up or email"],
   },
@@ -162,10 +162,10 @@ export const enneagramEn = {
     {
       id: "what-it-is",
       label: "Why ask about motivation?",
-      title: "What is an Enneagram test?",
+      title: "How does an Enneagram test tell two motivations apart?",
       tone: "warm",
       aliases: ["how-it-works", "trio-insight", "trio-insight-heading", "trio-explorer-panel"],
-      lead: "An Enneagram test is a self-report questionnaire about the concerns that shape your decisions. The traditional model groups nine types into three centers. The Gut center focuses on autonomy and boundaries, the Heart on connection and worth, and the Head on safety and uncertainty. FermatMind uses 105 five-point ratings to score each type separately so you can compare explanations against your experience.",
+      lead: "Two people offer to help. One wants to feel needed. The other worries that no one will take responsibility. An Enneagram test asks which concerns guide your choices. The nine types fall into three centers. Gut focuses on autonomy and boundaries, Heart on connection and worth, and Head on safety and uncertainty.",
       variant: "allocation",
       blocks: [
         { type: "allocation", counts, labels: names,
@@ -642,7 +642,7 @@ export const enneagramEn = {
       answer: "It measures how strongly you endorse statements about nine possible motivations. Traditional theory groups them into the Gut (Body), Heart and Head centers. The same silence might protect a relationship, give you time to think or help you avoid a mistake. Your scores offer starting points for comparing those explanations with your experience.",
     },
     {
-      question: "How long does the Enneagram test take, and which results are free?",
+      question: "How long does the Enneagram test take? Can I see my scores free without giving my email?",
       answer: "Most people should allow about 12 minutes for 105 ratings. You can start without an account or email address. All nine scores, leading candidates and close-score guidance are free. The optional full report compares your top three across relationships, work and stress, with exercises. It’s a one-time purchase with no subscription.",
     },
     {
@@ -654,7 +654,7 @@ export const enneagramEn = {
       answer: "Each type has its own 0–100 scale, so the scores don’t have to add up to 100. The midpoint is 50. In the sample, Type 5 scores 58.30, or 8.30 points above the midpoint. That tells you how responses combined on this scale. It gives neither a share of your personality nor a population ranking.",
     },
     {
-      question: "What if two scores are close, or almost all nine are alike?",
+      question: "Which Enneagram type fits me if two scores are close or all nine look alike?",
       answer: "Both patterns are possible. For a raw intensity margin below 0.15, read the top two together. If all nine cluster, you might recognize several motivations, picture different settings or tend to agree with statements. Pick one decision with a real trade-off and look for an example that challenges each explanation.",
     },
     {
