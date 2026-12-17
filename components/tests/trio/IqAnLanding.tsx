@@ -654,7 +654,7 @@ function IqReasons({ locale, question, samplePath }: { locale: IqAnLocale; quest
       <div>
         <article>
           <Puzzle size={23} aria-hidden/>
-          <div><h3>{t("除了找图形规律，还测什么？", "How does a matrix reasoning test differ from a rotation task?", "除了找圖形規律，還測什麼？")}</h3>
+          <div><h3>{t("这套智力测试除了找图形规律，还考什么？", "How does a matrix reasoning test differ from a rotation task?", "除了找圖形規律，還測什麼？")}</h3>
             <p>{t("42 道核心题涵盖图形规律、视觉空间、数字规律、逻辑推理和语言推理。另有 10 道题考察工作记忆、规划和注意力。", "42 core questions cover visual patterns, spatial reasoning, number series, logic and verbal reasoning. Ten more explore working memory, planning and attention.", "42 道核心題涵蓋圖形規律、視覺空間、數字規律、邏輯推理和語文推理。另外 10 題測的是工作記憶、規劃和注意力。")}</p>
             <p>{t("同样是看图，你可能很快就能发现图案的变化规律，却需要多花一点时间想象物体旋转后的样子。报告会分开列出这两类题的表现。", "Pattern recognition helps you spot a rule across a grid. Spatial reasoning helps you picture a shape after a turn.", "同樣是看圖，你可能很快就能發現圖案的變化規律，卻需要多花一點時間想像物體旋轉後的樣子。報告會分開列出這兩類題的表現。")}</p>
             <a href="#science-frameworks">{t("了解这些任务背后的测量方法", "Explore the science behind these tasks", "了解這些任務背後的測量方法")}</a>
