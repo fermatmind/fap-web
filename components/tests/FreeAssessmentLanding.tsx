@@ -26,7 +26,7 @@ const jungSearch = {
   },
   en: {
     h1: "Free Jungian 12 Archetypes Test (48 Questions)",
-    seoTitle: "Free Jungian 12 Archetypes Test (48 Questions) | See Your Profile",
+    seoTitle: "Free Archetype Test: 12 Jungian Archetypes in 48 Questions",
     seoDescription: "Complete 48 self-report items in about 10 minutes and see all twelve archetype scores free. A full interpretation of your roles and motives is available for purchase.",
   },
 };
