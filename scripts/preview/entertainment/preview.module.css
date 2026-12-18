@@ -1,0 +1,258 @@
+.bar,
+.bar strong,
+.bar div,
+.note,
+.count,
+.options button {
+  display: flex;
+  align-items: center;
+}
+.bar {
+  font: 16px system-ui;
+  color: #132448;
+  justify-content: space-between;
+  padding: 14px max(5%, (100% - 1150px)/2);
+  gap: 12px;
+  background: white;
+}
+.bar strong {
+  gap: 9px;
+  font-size: 21px;
+  letter-spacing: -0.04em;
+}
+.bar div {
+  background: #f1f3f7;
+  border-radius: 32px;
+  padding: 4px;
+  gap: 2px;
+}
+.bar button,
+.bar select,
+.runner button {
+  color: inherit;
+  background: none;
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+}
+.bar button,
+.bar select {
+  border-radius: 24px;
+  padding: 9px 18px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.bar button[aria-pressed="true"] {
+  background: white;
+  box-shadow: 0 2px 6px #14274719;
+}
+.bar select {
+  border: 1px solid #dce1e8;
+}
+.poster {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  padding: 18px 12px;
+  min-height: 340px;
+  background: #ffdee7;
+  border-radius: 19px;
+  color: #55213a;
+}
+.poster[data-art="flower"] {
+  color: #285042;
+  background: #eff3dd;
+}
+.poster span {
+  font-weight: 850;
+  font-size: 26px;
+  letter-spacing: -0.035em;
+}
+.poster img {
+  height: 178px;
+  width: 100%;
+  object-fit: contain;
+}
+.poster strong,
+.bars strong {
+  font-size: 21px;
+  letter-spacing: -0.02em;
+}
+.poster small {
+  font-size: 14px;
+  margin-top: 6px;
+  max-width: 93%;
+  line-height: 1.45;
+}
+.bars {
+  padding: 22px 17px;
+  text-align: start;
+}
+.bars div {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 26px;
+  gap: 8px;
+  align-items: center;
+  font-size: 14px;
+  line-height: 1.35;
+  margin-top: 15px;
+}
+.bars meter {
+  width: 100%;
+  height: 16px;
+}
+.bars meter::-webkit-meter-optimum-value {
+  background: #4f65c7;
+}
+.runner:focus {
+  outline: none;
+}
+.count {
+  gap: 18px;
+  font-variant-numeric: tabular-nums;
+  font-size: 15px;
+  margin-bottom: 22px;
+}
+.count progress {
+  flex: 1;
+  min-width: 0;
+  height: 10px;
+  accent-color: var(--ink);
+}
+.runner h2 {
+  font-size: clamp(21px, 2vw, 28px);
+}
+.options {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+.options[data-long="true"] {
+  grid-template-columns: 1fr 1fr;
+}
+.options button {
+  background: var(--paper);
+  padding: 16px 12px;
+  gap: 10px;
+  text-align: start;
+  line-height: 1.5;
+  font-size: 16px;
+  border-radius: 14px;
+  border: 1px solid var(--rule);
+}
+.options button:hover,
+.options button:focus-visible {
+  border-color: var(--ink);
+  background: #fff6d8;
+}
+.options b {
+  border-radius: 50%;
+  text-align: center;
+  background: var(--ink);
+  color: white;
+  min-width: 28px;
+  font-size: 13px;
+  line-height: 28px;
+}
+.options button:nth-child(6) {
+  grid-column: 1/-1;
+}
+.note {
+  gap: 14px;
+  margin-top: 18px;
+  color: #58677b;
+  font-size: 14px;
+}
+.runner > button,
+.note button {
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  padding: 8px 14px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+@media (max-width: 960px) {
+  .options {
+    grid-template-columns: 1fr 1fr;
+  }
+  .bar {
+    flex-wrap: wrap;
+  }
+  .bar div {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+  .bar button {
+    padding: 9px 10px;
+    flex: auto;
+  }
+  .bar select {
+    padding: 8px;
+  }
+  .bar strong {
+    font-size: 18px;
+  }
+}
+@media (max-width: 660px) {
+  .options,
+  .options[data-long="true"] {
+    grid-template-columns: 1fr;
+  }
+  .poster {
+    min-height: 258px;
+    padding: 10px;
+  }
+  .poster img {
+    height: 126px;
+  }
+  .poster strong {
+    font-size: 19px;
+  }
+  .bar button {
+    font-size: 13px;
+    padding: 9px 6px;
+  }
+  .bar {
+    padding: 10px 4%;
+  }
+  .options button {
+    padding: 14px;
+  }
+  .bars {
+    padding: 14px 10px;
+  }
+  .bars div {
+    grid-template-columns: 1fr 32% 24px;
+  }
+  .count {
+    gap: 8px;
+  }
+}
+.guess {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.guess button {
+  background: var(--sun);
+  border-radius: 30px;
+  border: 0;
+  padding: 10px 20px;
+  color: inherit;
+}
+.poster[data-art="flower"] img {
+  width: 154px;
+  height: 154px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 10px 0;
+  box-shadow: 0 0 0 5px #fff9;
+}
+@media (max-width: 660px) {
+  .poster[data-art="flower"] img {
+    width: 115px;
+    height: 115px;
+  }
+}
