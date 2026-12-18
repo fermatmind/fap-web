@@ -68,7 +68,7 @@ export function stageDeniedChoice(
     return false;
   try {
     const entFirst = { path, version, question: q.id, index, expires: Date.now() + 60000 };
-    history.pushState({ entFirst }, "", path + "#continue");
+    history.pushState({ entFirst, entReload: path }, "", path + "#continue");
     choice(path, version, q).clear();
     return true;
   } catch {
@@ -109,4 +109,27 @@ export function takeChoice(slug: string, version: string, q: First) {
   }
   const [id] = choice(location.pathname, version, q).consume();
   if (q.options.some((o) => o.id === id)) return id;
+}
+
+// pushState followed by reload can leave the two entries in a single traversal
+// group. Never hydrate a landing document as a runner (or the reverse).
+export function watchChoiceTraversal(slug: string, runner: boolean) {
+  const source = location.pathname;
+  const landing = runner ? source.slice(0, -5) : source;
+  const take = landing + "/take";
+  if (
+    !collectionPath(take) ||
+    !landing.endsWith("/tests/explore/" + slug) ||
+    (runner && (source !== take || history.state?.entReload !== take))
+  ) return;
+
+  const onTraverse = (event: PopStateEvent) => {
+    if (runner ? location.pathname !== landing :
+      location.pathname !== take || event.state?.entReload !== take) return;
+    event.stopImmediatePropagation();
+    window.removeEventListener("popstate", onTraverse, true);
+    location.reload();
+  };
+  window.addEventListener("popstate", onTraverse, true);
+  return () => window.removeEventListener("popstate", onTraverse, true);
 }
