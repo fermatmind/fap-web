@@ -258,7 +258,10 @@ async function main() {
   initial.sort((a,b) => Number(healthy.has(a.pid)) - Number(healthy.has(b.pid)) ||
     Number(cwd(a.pid) === release) - Number(cwd(b.pid) === release));
   const replaced = new Map();
+  // Give the first replacement time to warm under traffic on a limit change.
+  const changingLimit = initial.some(r => r.pm2_env.max_memory_restart !== limitBytes);
   for (const slot of initial) {
+    if (changingLimit && !restoring && replaced.size === 1) await sleep(20000);
     const current = workers();
     const peer = current.find(r => r.pm_id !== slot.pm_id &&
       (replaced.size ? replaced.get(r.pm_id) === r.pid : healthy.has(r.pid)));

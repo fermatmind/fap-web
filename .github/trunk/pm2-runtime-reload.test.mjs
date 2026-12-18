@@ -89,9 +89,15 @@ const fs = require('node:fs');
 const { EventEmitter } = require('node:events');
 const dir = process.env.APP_DIR, active = fs.realpathSync(dir + '/.next/standalone');
 const bad = process.env.BAD;
+const timers = require('node:timers/promises');
+const sleep = timers.setTimeout;
+timers.setTimeout = async ms => {
+  if(ms !== 20000) return sleep(ms);
+  fs.appendFileSync(dir+'/actions', 'warm\\n');
+};
 const rows = [0,1].map(id => ({
   pm_id:id, pid:id+10, name:'fap-web',
-  pm2_env:{exec_mode:'cluster_mode', status:bad.includes(String(id)) ? 'errored' : 'online',
+  pm2_env:{max_memory_restart:1200*1048576,exec_mode:'cluster_mode', status:bad.includes(String(id)) ? 'errored' : 'online',
     pm_exec_path:dir+'/.next/standalone/server.js'}
 }));
 const read = fs.readFileSync, link = fs.readlinkSync, list = fs.readdirSync;
@@ -131,7 +137,7 @@ require('node:child_process').spawnSync = (_,args,opts) => {
     };
     const file = path.join(active, '.content-release-runtime.json');
     writeConfig(file, { [KEYS[0]]:'fixture-active-signing-secret', [KEYS[1]]:'https://redis.example.test', [KEYS[2]]:'fixture-token' });
-    exercise('', '0', '', 0, '0:fixture\n1:fixture\n');
+    exercise('', '0', '', 0, '0:fixture\nwarm\n1:fixture\n');
     exercise('', '0', 'yes', 1, '0:fixture\n');
     exercise('', '0', 'stale', 1, '0:fixture\n');
     unlinkSync(file);
