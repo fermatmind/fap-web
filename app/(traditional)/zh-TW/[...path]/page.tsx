@@ -1,3 +1,4 @@
+import { hasInlineChoice } from "@/components/entertainment/landing/firstChoice";
 import { ResourceGuide } from "@/components/questionnaires/ResourceGuide";
 import { PortfolioFlagshipLanding, hasPortfolioFlagship } from "@/components/tests/PortfolioFlagshipLanding";
 import { preparePortfolioLanding } from "@/components/tests/PortfolioLandingPreview";
@@ -110,6 +111,7 @@ export default async function TraditionalPage(props: Props) {
   const landing = async (content: ReactNode, getQuiz?: () => Promise<import("@/lib/questionnaires/types").Questionnaire | null | undefined>) => {
     if (!landingSlug) return guide ? <>{content}<ArchiveGuideShare slug={guide[1]} id={guide[2]} locale="zh-TW" /></> : content;
     const quiz = hasPortfolioLanding(landingSlug) ? await getQuiz?.() : null;
+    if (quiz && hasInlineChoice(landingSlug)) return (await import("@/components/entertainment/landing/LiveLanding")).liveLanding(quiz, "zh-TW");
     if (quiz && hasPortfolioFlagship(landingSlug)) return <PortfolioFlagshipLanding quiz={quiz} locale="zh-TW" />;
     return <ExploreTestShell slug={landingSlug} category={category} preview={quiz ? await preparePortfolioLanding(landingSlug, "zh-TW", quiz) : null}>{content}</ExploreTestShell>;
   };

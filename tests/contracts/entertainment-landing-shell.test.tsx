@@ -30,7 +30,6 @@ const page: EntertainmentPage = {
         id: "rose",
         name: "Rose",
         detail: "Care",
-        guide: "/en/tests/explore/fixture/results/rose",
       },
     ],
   },
@@ -51,10 +50,12 @@ describe("entertainment public landing", () => {
     const root = render();
     expect(root.querySelectorAll('a[href$="/take"]')).toHaveLength(2);
     expect(root.querySelector("th[scope=row] a")?.getAttribute("href")).toBe(
-      page.profiles.rows[0].guide,
+      "#result-rose",
     );
-    expect(root.querySelectorAll("script")).toHaveLength(1);
-    const schema = JSON.parse(root.querySelector("script")!.textContent!);
+    expect(root.querySelectorAll("script")).toHaveLength(2);
+    const schema = JSON.parse(
+      root.querySelector("#entertainment-faq")!.textContent!,
+    );
     expect(schema.mainEntity[0].acceptedAnswer.text).toBe(
       root.querySelector("details p")?.textContent,
     );

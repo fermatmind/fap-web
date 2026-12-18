@@ -1,14 +1,19 @@
+import { Atlas } from "./Atlas";
+import type { AtlasRow } from "./product";
+import { Master } from "./Master";
+import type { EntryKind, Definition } from "./registry";
 import type { ReactNode } from "react";
 import { JsonLd } from "@/components/seo/JsonLd";
 import styles from "./landing.module.css";
 
 type Action = { href: string; label: string };
 type Section = { title: string; body: ReactNode };
-type ResultRow = { id: string; name: string; detail: string; guide?: string };
+type ResultRow = AtlasRow;
 export type EntertainmentPage = {
+  editorial?: import("./products/model").PageData["editorial"];
   slug: string;
   lang: string;
-  theme: "midnight" | "garden" | "ocean";
+  theme: Definition["theme"];
   hero: {
     title: string;
     hook: string;
@@ -19,12 +24,14 @@ export type EntertainmentPage = {
   sample: ReactNode;
   entry:
     | { kind: "quiz"; firstQuestion: ReactNode }
-    | { kind: "challenge" | "tool"; launch: ReactNode }
+    | { kind: Exclude<EntryKind, "quiz"> | "tool"; launch: ReactNode }
     | { kind: "link" };
   summary: Section;
   method: Section & { origin?: ReactNode };
+  atlas?: string | null;
   profiles: {
     kind: "bands" | "dimensions" | "types";
+    fold?: boolean;
     title: string;
     columns: readonly [string, string];
     rows: readonly ResultRow[];
@@ -65,9 +72,7 @@ function Results({
       <tbody>
         {data.rows.map((r) => (
           <tr key={r.id}>
-            <th scope="row">
-              {r.guide ? <a href={r.guide}>{r.name}</a> : r.name}
-            </th>
+            <th scope="row">{r.name}</th>
             <td>{r.detail}</td>
           </tr>
         ))}
@@ -95,91 +100,138 @@ export function EntertainmentLanding({ page: p }: { page: EntertainmentPage }) {
         </>
       ),
     },
-    profiles: { title: p.profiles.title, body: <Results data={p.profiles} /> },
-    interpretation: p.interpretation,
-    related: p.related,
-    comparison: p.comparison && {
-      title: p.comparison.title,
-      body: <Results data={p.comparison} />,
+    profiles: {
+      title: p.profiles.title,
+      body:
+        p.atlas === undefined ? (
+          <Atlas {...p.profiles} />
+        ) : p.atlas ? (
+          <a href={p.atlas}>{p.profiles.title}</a>
+        ) : (
+          <Results data={p.profiles} />
+        ),
     },
+    interpretation: p.editorial
+      ? { title: "", body: p.editorial.interpretation }
+      : p.interpretation,
+    related: p.editorial?.related ?? p.related,
+    comparison:
+      p.editorial?.comparison ??
+      (p.comparison && {
+        title: p.comparison.title,
+        body: <Results data={p.comparison} />,
+      }),
     reference: {
       title: faq.title,
-      body: faq.items.map(([q, a], i) => (
-        <details key={q} open={i < 3}>
-          <summary>{q}</summary>
-          <p>{a}</p>
-        </details>
-      )),
+      body: (
+        <>
+          {faq.items.map(([q, a], i) => (
+            <details data-ent-faq key={q} open={i < 3}>
+              <summary>{q}</summary>
+              <p>{a}</p>
+            </details>
+          ))}
+          {p.editorial?.note}
+          {p.editorial?.boundary}
+        </>
+      ),
     },
   };
   return (
-    <main
-      className={styles.page}
+    <Master
+      slug={p.slug}
+      definition={p}
       lang={p.lang}
-      data-theme={p.theme}
-      data-product={p.slug}
-      data-profile-kind={p.profiles.kind}
-    >
-      <JsonLd
-        id="entertainment-faq"
-        data={{
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: faq.items.map(([name, text]) => ({
-            "@type": "Question",
-            name,
-            acceptedAnswer: { "@type": "Answer", text },
-          })),
-        }}
-      />
-      <header data-ent-module="hero" className={styles.sky}>
-        <div className={styles.hero}>
-          <div>
-            <h1>
-              {hero.title}
-              <em>{hero.hook}</em>
-            </h1>
-            <p>{hero.description}</p>
-            <div className={styles.actions}>
-              {start}
-              <a href="#profiles">{p.profiles.title} ↓</a>
+      attributes={{
+        className: styles.page,
+        ...{
+          "data-flagship-entry": p.editorial ? p.slug : undefined,
+          "data-product": p.slug,
+          "data-profile-kind": p.profiles.kind,
+        },
+      }}
+      slots={{
+        schema: (
+          <JsonLd
+            id="entertainment-faq"
+            data={{
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              mainEntity: faq.items.map(([name, text]) => ({
+                "@type": "Question",
+                name,
+                acceptedAnswer: { "@type": "Answer", text },
+              })),
+            }}
+          />
+        ),
+        hero: (
+          <header data-ent-module="hero" className={styles.sky}>
+            <div className={styles.hero}>
+              <div>
+                <h1>
+                  {hero.title}
+                  <em>{hero.hook}</em>
+                </h1>
+                <p>{hero.description}</p>
+
+                <div className={styles.actions}>
+                  {start}
+                  <a href="#profiles">{p.profiles.title} ↓</a>
+                </div>
+                <ul>
+                  {hero.facts.map((f) => (
+                    <li key={f}>{f}</li>
+                  ))}
+                </ul>
+              </div>
+              {p.sample}
             </div>
-            <ul>
-              {hero.facts.map((f) => (
-                <li key={f}>{f}</li>
-              ))}
-            </ul>
+          </header>
+        ),
+        start: (
+          <div className={styles.content}>
+            {entry.kind !== "link" && (
+              <div className={styles.entry} id="play" data-entry={entry.kind}>
+                {entry.kind === "quiz" ? entry.firstQuestion : entry.launch}
+              </div>
+            )}
           </div>
-          {p.sample}
-        </div>
-      </header>
-      <div className={styles.content}>
-        {entry.kind !== "link" && (
-          <div className={styles.entry} id="play" data-entry={entry.kind}>
-            {entry.kind === "quiz" ? entry.firstQuestion : entry.launch}
+        ),
+        contents: (
+          <div className={styles.content}>
+            <nav aria-label={p.contentsLabel}>
+              {Object.entries(sections).map(
+                ([id, s]) =>
+                  s && (
+                    <a key={id} href={"#" + id}>
+                      {s.title}
+                    </a>
+                  ),
+              )}
+            </nav>
           </div>
-        )}
-        <nav aria-label={p.contentsLabel}>
-          {Object.entries(sections).map(
-            ([id, s]) =>
-              s && (
-                <a key={id} href={"#" + id}>
-                  {s.title}
-                </a>
-              ),
-          )}
-        </nav>
-        {Object.entries(sections).map(
-          ([id, s]) =>
-            s && (
-              <section key={id} id={id} data-ent-module={id}>
-                <h2>{s.title}</h2>
-                {s.body}
-              </section>
-            ),
-        )}
-        <footer>{start}</footer>
-      </div>
-    </main>
+        ),
+        sections: (
+          <div className={styles.content}>
+            {Object.entries(sections).map(
+              ([id, s]) =>
+                s && (
+                  <section key={id} id={id} data-ent-module={id}>
+                    {s.title && <h2>{s.title}</h2>}
+                    {s.body}
+                  </section>
+                ),
+            )}
+          </div>
+        ),
+        questions: null,
+        closing: (
+          <div className={styles.content}>
+            <footer>{start}</footer>
+          </div>
+        ),
+      }}
+    />
   );
 }

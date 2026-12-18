@@ -18,6 +18,7 @@ import { selectedChoiceIds } from "@/lib/questionnaires/orderedChoices";
 import takeStyles from "@/components/quiz/AssessmentTake.module.css";
 import sessionStyles from "./QuestionnaireTake.module.css";
 
+import { hasInlineChoice, takeChoice } from "@/components/entertainment/landing/firstChoice";
 import { questionnaireTrackingPayload } from "@/lib/questionnaires/tracking";
 import { QuestionnaireWelcome, questionnaireButtonClass as button } from "./QuestionnaireWelcome";
 import { QuestionnaireResultReading } from "./QuestionnaireResultReading";
@@ -202,6 +203,11 @@ export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, loca
       try { const saved = readQuestionnaireDraft(quiz, sessionStorage.getItem(key)); if (!saved) throw new Error("expired"); next = saved; }
       catch { clear(); setMessage(zh ? displayText("已存进度已过期或不可用，请开始新作答。") : "Saved progress expired or is unavailable. Start a new attempt."); return; }
     } else clear();
+    if (standalone && stage === "welcome" && hasInlineChoice(quiz.slug)) {
+      const q = quiz.questions[0];
+      const id = takeChoice(quiz.slug, quiz.version, q);
+      if (id !== undefined) next = { [q.id]: id };
+    }
     const first = quiz.questions.findIndex(q => !next[q.id]);
     submitted.current = false; viewed.current = false;
     setLoadedStimulusId(null); setAnswers(next); setPosition(first < 0 ? quiz.questions.length - 1 : first); setSaving(resume && !standalone);
