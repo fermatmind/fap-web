@@ -5,14 +5,21 @@ import type { Questionnaire } from "@/lib/questionnaires/types";
 import Image from "next/image";
 import catalog from "./mental122/catalog.json";
 import spec from "./mental122/spec.json";
+import { Page as MentalLanding } from "@/components/entertainment/landing/products/mental";
+import { mainUrl, supportingPages } from "@/components/entertainment/landing/product";
+import { pilots } from "@/components/entertainment/landing/registry";
 import { Mental122 } from "./mental122/Mental122";
 
 
 
-export function MentalAgeClassicPage({quiz,locale,take=false,guide=false, traditionalCopy }:{quiz:Questionnaire;locale:Locale;take?:boolean;guide?:boolean; traditionalCopy?: (text: string) => string }) {
+export function MentalAgeClassicPage({quiz,locale,take=false,guide=false, atlas, traditionalCopy }:{quiz:Questionnaire;locale:Locale;take?:boolean;guide?:boolean; atlas?: React.ReactNode; traditionalCopy?: (text: string) => string }) {
   const displayLocale = traditionalCopy ? "zh-TW" : locale;
 
  const path=`/${displayLocale}/tests/explore/mental-age`,profile=quiz.profiles[0];
+ if(!guide && !take && (displayLocale==="zh"||displayLocale==="zh-TW"||displayLocale==="en")){
+   const link=supportingPages("mental-age",displayLocale,pilots["mental-age"]).find(x=>x.kind==="legacy");
+   return <MentalLanding data={{live:true,lang:displayLocale,take:false,guide:link?.href??null,canonical:mainUrl(displayLocale,quiz.slug),slug:quiz.slug,version:quiz.version,kind:quiz.kind,code:quiz.code,source:{formCode:quiz.source.formCode}}}/>;
+ }
  if(!guide) return <Mental122 locale={displayLocale} take={take} tracking={{slug:quiz.slug,version:quiz.version,kind:quiz.kind,code:quiz.code,source:{formCode:quiz.source.formCode}}} />;
  const index = displayLocale === "en" ? 2 : displayLocale === "zh-TW" ? 1 : 0;
  const t = (text:string) => text.split("|")[index];
@@ -53,6 +60,7 @@ export function MentalAgeClassicPage({quiz,locale,take=false,guide=false, tradit
        <dl className="mt-4 grid grid-cols-3 gap-2 sm:grid-cols-5">{anchors.map(([points,age])=><div className="rounded-lg bg-white p-2 text-center" key={points}><dt className="text-sm">{points}{t(" 分| 分| pts")}</dt><dd className="font-bold text-blue-800">{age}{t(" 岁| 歲| yrs")}</dd></div>)}</dl>
      </div>}
    </section>)}
+   {atlas}
    <div className="flex flex-wrap items-center gap-5"><Link href={path+"/take"} className="rounded-full bg-amber-300 px-6 py-3 font-semibold">{t("免费开始 30 题测试|免費開始 30 題測驗|Start the free test")} →</Link><Link className="underline" href={path+"#cards1"}>{t("浏览全部 122 张动物卡|瀏覽全部 122 張動物圖卡|Explore all 122 cards")}</Link></div>
    <JsonLd id="mental-age-classic-faq" data={{"@context":"https://schema.org","@type":"FAQPage",mainEntity:faq.map(([,q,a])=>({"@type":"Question",name:t(q),acceptedAnswer:{"@type":"Answer",text:t(a)}}))}}/>
  </main>;

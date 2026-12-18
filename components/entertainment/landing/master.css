@@ -1,0 +1,175 @@
+[data-ent-master]:not([data-mental-age-classic-public]) {
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+[data-ent-master]:not([data-mental-age-classic-public])
+  :where(button, a, th, td, p, li) {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+[data-ent-master]:not([data-mental-age-classic-public])
+  :is(.taste, [data-entry]) {
+  isolation: isolate;
+  scroll-margin-block-start: 5rem;
+}
+[data-ent-master]:not([data-mental-age-classic-public])
+  :is(button, input, select) {
+  max-inline-size: 100%;
+}
+[data-ent-master]:not([data-mental-age-classic-public]) [data-entry] {
+  min-block-size: 13rem;
+}
+[data-ent-master]:not([data-mental-age-classic-public]) [data-entry] button {
+  padding: 0.65rem 1rem;
+  border-radius: 1rem;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid currentColor;
+  min-block-size: 44px;
+}
+[data-ent-master]:not([data-mental-age-classic-public])
+  [data-entry]
+  button:hover {
+  background: var(--sun);
+}
+[data-ent-master]:not([data-mental-age-classic-public])
+  [data-entry]
+  :is(input, select) {
+  padding: 0.6rem;
+  border: 1px solid currentColor;
+  border-radius: 0.65rem;
+}
+[data-ent-master]:not([data-mental-age-classic-public]) [data-entry] progress {
+  inline-size: 100%;
+  accent-color: var(--ink);
+}
+[data-ent-master]:not([data-mental-age-classic-public]) [data-entry] form,
+[data-ent-master] [data-entry] article {
+  display: grid;
+  gap: 12px;
+}
+[data-ent-master]:not([data-mental-age-classic-public])
+  [data-entry]
+  article
+  > * {
+  min-inline-size: 0;
+}
+[data-ent-master]:not([data-mental-age-classic-public]) [data-entry] h2 {
+  font-size: clamp(1.2rem, 2vw, 1.55rem);
+  line-height: 1.4;
+}
+[data-ent-master]:not([data-mental-age-classic-public]) figure {
+  margin: 0;
+  padding: 1rem;
+}
+[data-ent-master]:not([data-mental-age-classic-public]) figure :is(img, svg) {
+  margin-inline: auto;
+  max-inline-size: 100%;
+  height: auto;
+  display: block;
+}
+[data-ent-master]:not([data-mental-age-classic-public]) figcaption {
+  font-weight: 700;
+}
+[data-ent-master]:dir(rtl) .go svg {
+  transform: scaleX(-1);
+}
+/* Keep the baseline scripts' original line rhythm; allow longer translations to reflow. */
+[data-ent-master][data-mental-age-classic-public]:not(:lang(zh), :lang(en))
+  :is(h1, .agePrompt, button, summary, th, td, a) {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  block-size: auto;
+}
+[data-ent-master][data-mental-age-classic-public]:not(:lang(zh), :lang(en))
+  :is(
+    .choices,
+    .choices > *,
+    .switch,
+    .jumpBar,
+    .heroLinks,
+    .trust,
+    .deck,
+    .lead
+  ) {
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  flex-wrap: wrap;
+}
+[data-ent-master][data-mental-age-classic-public]:not(:lang(zh), :lang(en))
+  table {
+  table-layout: fixed;
+  inline-size: 100%;
+}
+[data-ent-master][data-mental-age-classic-public]:not(:lang(zh), :lang(en))
+  button {
+  padding-inline: 0.4rem;
+}
+[data-ent-master]:dir(rtl) .go svg {
+  transform: scaleX(-1);
+}
+[data-atlas] tr {
+  scroll-margin-block-start: 6rem;
+}
+[data-atlas] tr:target {
+  background: #fff0b7;
+  color: #132448;
+}
+.ent-guide {
+  margin-block: 2rem;
+  overflow-wrap: anywhere;
+  color: #132448;
+}
+.ent-guide h2 {
+  font-size: 1.5rem;
+  font-weight: 750;
+}
+.ent-guide nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-block: 1rem;
+}
+.ent-guide nav a {
+  border-radius: 2rem;
+  background: #132448;
+  color: white;
+  padding: 0.5rem 1rem;
+}
+.ent-guide table {
+  inline-size: 100%;
+  text-align: start;
+}
+.ent-guide :is(th, td) {
+  padding: 0.8rem;
+  border-block-end: 1px solid #dce1e9;
+  text-align: start;
+}
+.ent-guide th {
+  inline-size: 36%;
+}
+.ent-guide thead {
+  background: #132448;
+  color: white;
+}
+.ent-guide tbody a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+[data-ent-master] [data-entry] a[data-choice] {
+  display: block;
+  padding: 0.75rem 1rem;
+  margin-block: 0.5rem;
+  border: 1px solid currentColor;
+  border-radius: 1rem;
+  color: var(--ink);
+  background: var(--paper);
+  text-decoration: none;
+  min-block-size: 44px;
+}
+[data-ent-master] [data-entry] a[data-choice]:is(:focus-visible, :hover) {
+  background: var(--sun);
+}

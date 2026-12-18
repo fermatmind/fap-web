@@ -1,0 +1,349 @@
+.page {
+  --ink: #132448;
+  --sun: #ffdb6b;
+  --paper: #fffcf6;
+  --rule: #17274822;
+  color: var(--ink);
+  background: var(--paper);
+  font:
+    17px/1.66 system-ui,
+    sans-serif;
+  overflow-wrap: anywhere;
+}
+.page[data-theme="garden"] {
+  --ink: #113f38;
+  --sun: #ffdc91;
+  --paper: #fffcf6;
+}
+.page[data-theme="ocean"] {
+  --ink: #222852;
+  --sun: #98eddb;
+  --paper: #f8f9ff;
+}
+.page * {
+  box-sizing: border-box;
+}
+.page :is(h1, h2, h3, p, ul) {
+  margin: 0;
+}
+.page a {
+  color: inherit;
+  text-underline-offset: 0.25em;
+}
+.page button {
+  font: inherit;
+  cursor: pointer;
+}
+.page :focus-visible {
+  outline: 3px solid #e87539;
+  outline-offset: 3px;
+}
+.sky {
+  background: var(--ink);
+  color: white;
+}
+.hero {
+  width: min(90%, 1150px);
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.28fr 1fr;
+  gap: 6%;
+  align-items: center;
+  padding: 50px 0 68px;
+}
+.hero h1 {
+  font-size: clamp(38px, 4vw, 60px);
+  line-height: 1.17;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.hero em {
+  display: block;
+  font-style: normal;
+  color: var(--sun);
+  font-size: 0.83em;
+  margin-top: 0.2em;
+}
+.hero p {
+  max-width: 32em;
+  margin: 22px 0 28px;
+  font-size: clamp(17px, 1.35vw, 20px);
+  line-height: 1.75;
+}
+.actions,
+.hero ul,
+.switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 22px;
+  align-items: center;
+}
+.actions a {
+  text-decoration: none;
+  font-weight: 650;
+}
+.page .start {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  border-radius: 40px;
+  padding: 11px 25px;
+  background: var(--sun);
+  color: var(--ink);
+  font-weight: 800;
+  text-decoration: none;
+  min-height: 52px;
+}
+.start span {
+  font-size: 24px;
+  line-height: 1;
+}
+.start:hover {
+  filter: brightness(1.06);
+}
+.hero ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  font-size: 14px;
+  gap: 8px 16px;
+}
+.hero li:before {
+  content: "✓";
+  color: var(--sun);
+  margin-inline-end: 6px;
+  font-weight: 800;
+}
+.deck {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 24px;
+  min-width: 0;
+  isolation: isolate;
+}
+.card {
+  position: relative;
+  width: min(88%, 334px);
+  background: #fff;
+  border: 6px solid white;
+  border-radius: 24px;
+  color: var(--ink);
+  box-shadow: 0 10px 30px #0002;
+  text-align: center;
+}
+.card:before,
+.card:after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  border-radius: 20px;
+  transform: rotate(-7deg);
+  background: var(--sun);
+  z-index: -1;
+}
+.card:after {
+  transform: rotate(6deg);
+  background: #a4d8d2;
+  z-index: -2;
+}
+.switcher {
+  justify-content: center;
+  gap: 7px;
+  font-size: 14px;
+}
+.switcher button {
+  border-radius: 24px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 5px 13px;
+  color: white;
+  border: 1px solid #ffffff57;
+  background: transparent;
+}
+.switcher button[aria-pressed="true"] {
+  color: var(--ink);
+  background: white;
+  font-weight: 700;
+}
+.content {
+  width: min(92%, 1000px);
+  margin: auto;
+}
+.entry {
+  position: relative;
+  margin-top: -26px;
+  background: white;
+  border: 1px solid var(--rule);
+  border-radius: 24px;
+  box-shadow: 0 10px 34px #1b244509;
+  padding: clamp(18px, 3vw, 36px);
+  scroll-margin: 24px;
+}
+.page nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  font-size: 15px;
+  padding: 32px 0;
+}
+.content section {
+  border-top: 1px solid var(--rule);
+  padding: 40px 0;
+  scroll-margin-top: 10px;
+}
+.page h2 {
+  font-size: clamp(23px, 2.35vw, 34px);
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+  margin-bottom: 18px;
+  text-wrap: pretty;
+}
+.page table {
+  border-spacing: 0;
+  border: 1px solid var(--rule);
+  border-radius: 16px;
+  overflow: hidden;
+  background: white;
+  width: 100%;
+  text-align: start;
+}
+.page :is(th, td) {
+  text-align: start;
+  vertical-align: top;
+  padding: 15px;
+  border-bottom: 1px solid var(--rule);
+}
+.page thead {
+  background: var(--ink);
+  color: white;
+}
+.page th:first-child {
+  width: 30%;
+}
+.page tbody tr:last-child > * {
+  border-bottom: 0;
+}
+.page summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 14px 0;
+}
+.page details {
+  border-bottom: 1px solid var(--rule);
+}
+.page details p {
+  padding: 0 0 15px;
+}
+.page footer {
+  text-align: center;
+  padding-bottom: 60px;
+}
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 34px 0 54px;
+  }
+  .hero p {
+    margin: 14px 0 20px;
+  }
+  .page {
+    font-size: 16px;
+  }
+  .actions {
+    font-size: 15px;
+    gap: 15px;
+  }
+  .page .start {
+    gap: 10px;
+    padding: 10px 18px;
+  }
+  .hero ul {
+    margin-top: 14px;
+    gap: 5px 11px;
+    font-size: 13px;
+  }
+  .card {
+    width: min(78%, 290px);
+  }
+  .page :is(th, td) {
+    padding: 11px;
+  }
+  .content section {
+    padding: 28px 4px;
+  }
+}
+.page :is(h1, h2) {
+  font-weight: 750;
+}
+.page .hero h1 {
+  font-size: clamp(30px, 3.55vw, 54px);
+}
+.page .hero em {
+  font-size: 0.92em;
+}
+.page .hero p {
+  font-size: clamp(16px, 1.3vw, 20px);
+}
+.page .hero > * {
+  min-inline-size: 0;
+}
+.page :is(h1, h2, button, td, th) {
+  overflow-wrap: anywhere;
+}
+.page :dir(rtl) .start span {
+  transform: scaleX(-1);
+}
+.page .entry progress {
+  block-size: 6px;
+  border: 0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.page .entry progress::-webkit-progress-bar {
+  background: var(--rule);
+}
+.page .entry progress::-webkit-progress-value {
+  background: var(--ink);
+}
+@media (max-width: 760px) {
+  .page .hero {
+    text-align: center;
+    padding-block: 23px 48px;
+    gap: 28px;
+  }
+  .page .hero :is(.actions, ul) {
+    justify-content: center;
+  }
+  .page .hero h1 {
+    font-size: clamp(24px, 7vw, 32px);
+  }
+  .page .hero p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .page .card figure {
+    padding: 0.6rem;
+    font-size: 14px;
+  }
+  .page .card figure :is(img, svg) {
+    max-block-size: 168px;
+    object-fit: contain;
+  }
+  .page .switcher button {
+    padding-inline: 10px;
+  }
+  .page .hero .deck {
+    gap: 18px;
+  }
+}
+.page[data-ent-master="friendship-quiz"] .sky .actions > a:not(.start) {
+  color: var(--sun);
+  text-decoration: underline;
+}
+.page[data-ent-master="friendship-quiz"] .sky .actions > .start {
+  color: var(--ink);
+  text-decoration: none;
+}

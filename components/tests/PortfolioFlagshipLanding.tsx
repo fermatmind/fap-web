@@ -555,7 +555,7 @@ const entryCopyUpdates: Record<string, { sections: readonly string[]; current: (
 
 const relatedPaths = ["/tests/big-five-personality-test-ocean-model", "/tests/eq-test-emotional-intelligence-assessment", "/tests/mbti-personality-test-16-personality-types"];
 
-export function PortfolioFlagshipLanding({ quiz, locale }: { quiz: Questionnaire; locale: DisplayLocale }) {
+export function PortfolioFlagshipLanding({ quiz, locale, template: Template = TestExploreTemplate }: { quiz: Questionnaire; locale: DisplayLocale; template?: typeof TestExploreTemplate }) {
   const config = catalog[quiz.slug];
   const edit = config.copy[locale];
   const text = { ...ui[locale], ...config.presentation?.[locale] };
@@ -727,8 +727,8 @@ export function PortfolioFlagshipLanding({ quiz, locale }: { quiz: Questionnaire
     </section>
   );
   return <>
-    <ExploreLandingSchema id={`${quiz.slug}-landing-schema`} title={title} description={edit.facts} path={entry} locale={locale} faq={faq} freeAccessDescription={scopeOfFreeAccess} />
-    <TestExploreTemplate slot={config.slot} rootAttributes={{ "data-flagship-entry": quiz.slug }}
+    {Template === TestExploreTemplate && <ExploreLandingSchema id={`${quiz.slug}-landing-schema`} title={title} description={edit.facts} path={entry} locale={locale} faq={faq} freeAccessDescription={scopeOfFreeAccess} />}
+    <Template slot={config.slot} rootAttributes={{ "data-flagship-entry": quiz.slug }}
       copy={{ ...text, title, description: englishDere
           ? "A friend says they’re looking forward to seeing you. How would you show you feel the same?"
           : edit.intro, facts: edit.facts, formula: edit.formula, faq,

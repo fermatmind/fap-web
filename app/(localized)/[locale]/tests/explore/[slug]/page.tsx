@@ -1,3 +1,4 @@
+import { hasInlineChoice } from "@/components/entertainment/landing/firstChoice";
 import { PortfolioFlagshipLanding, hasPortfolioFlagship } from "@/components/tests/PortfolioFlagshipLanding";
 import { loadQuestionnaire } from "@/lib/questionnaires/loaders";
 import { isQuestionnaireConfigurationValid } from "@/lib/questionnaires/scoring";
@@ -38,6 +39,7 @@ export default async function ExplorePage(props: Props) {
   if (hasPortfolioFlagship(slug)) {
     const quiz = await loadQuestionnaire(slug);
     if (!quiz || !isQuestionnaireConfigurationValid(quiz)) notFound();
+    if (hasInlineChoice(slug)) return (await import("@/components/entertainment/landing/LiveLanding")).liveLanding(quiz, resolveLocale(locale));
     return <PortfolioFlagshipLanding quiz={quiz} locale={resolveLocale(locale)} />;
   }
   return (

@@ -112,7 +112,11 @@ function JumpLinks({ t }) {
   </div>;
 }
 
-function ScoringExample({ l, t }) {
+function guidePath(l, guide) {
+  if (guide === undefined) return entry(l).replace("https://fermatmind.com","") + "/results/understanding-your-playful-age";
+  return guide ? new URL(guide).pathname : undefined;
+}
+function ScoringExample({ l, t, guide }) {
   const { t: pace, u: other, age } = score(Array(30).fill("2"));
   return <section className="width demoScore" id="scoring" aria-labelledby="questionnaire-method">
     <div>
@@ -124,7 +128,7 @@ function ScoringExample({ l, t }) {
         <div className="scoreLabels"><span>0</span><b>60 → {age}{t(" 岁| 歲| years")}</b><span>120</span></div>
       </div>
       <p>{mentalMethod[langs[l]]}</p>
-      <a className="readMore" href={entry(l).replace("https://fermatmind.com","") + "/results/understanding-your-playful-age"}>{t("查看完整计分与读分指南|查看完整計分與結果說明|See the scoring and results guide")} →</a>
+      {guide !== null && <a className="readMore" href={guidePath(l, guide)}>{t("查看完整计分与读分指南|查看完整計分與結果說明|See the scoring and results guide")} →</a>}
     </div>
     <figure><Picture age={age} l={l} /><figcaption>{t("全选中立|全選中立|All neutral")} · {info(age,l)[0]}</figcaption></figure>
   </section>;
@@ -146,7 +150,10 @@ function GuessExample({ l, t }) {
   </section>;
 }
 
-function Guide({ l, t }) {
+function recommendation(seo, href) {
+  return !seo?.recommendations || seo.recommendations.includes(href) ? href : undefined;
+}
+function Guide({ l, t, seo, renderBands }) {
   const themes = [
     [
       "01 · 02",
@@ -290,8 +297,11 @@ function Guide({ l, t }) {
           ))}
         </div>
       </section>
-      <ScoringExample l={l} t={t} />
+      <ScoringExample l={l} t={t} guide={seo?.guide} />
       <section className="width bands" id="bands">
+        {renderBands?.(bands.map(([n, r, h, p]) => ({
+          id: "age-" + n, name: r + t(" 岁| 歲|") + t(h), detail: t(p),
+        })))}
         <h2>
           {t(
             "1–122 岁心理年龄分段图鉴：不同阶段是什么状态？|1–122 歲心理年齡分段圖鑑：不同階段是什麼狀態？|Mental Age Chart: Explore the 5 Stages from Age 1 to 122",
@@ -316,7 +326,7 @@ function Guide({ l, t }) {
           </thead>
           <tbody>
             {bands.map(([n, r, h, p]) => (
-              <tr key={n}>
+              <tr key={n} id={renderBands ? "result-age-" + n : undefined}>
                 <th scope="row">
                   {r}
                   {t(" 岁| 歲|")}
@@ -396,7 +406,7 @@ function Guide({ l, t }) {
           {t(
             "想知道自己在过去四周里怎么处理日常问题？试试|想回顧過去四週處理日常問題的習慣？可以做|Unlike timed brain age games, this quiz asks about habits. It doesn’t measure intellectual age. To reflect on your behavior over the past four weeks, try the ",
           )}
-          <a href={site(l) + "/tests/explore/maturity-test"}>
+          <a href={recommendation(seo, site(l) + "/tests/explore/maturity-test")}>
             {t("成熟度测试|成熟度測試|Maturity Test")} ↗
           </a>
           {t(
@@ -421,7 +431,7 @@ function Guide({ l, t }) {
               <tr key={n}>
                 <th scope="row">
                   {slug ? (
-                    <a href={site(l) + "/tests/" + slug}>{t(h)} ↗</a>
+                    <a href={recommendation(seo, site(l) + "/tests/" + slug)}>{t(h)} ↗</a>
                   ) : (
                     t(h)
                   )}
@@ -442,11 +452,11 @@ function Guide({ l, t }) {
     </div>
   );
 }
-function Landing({ t, l, start }) {
+function Landing({ t, l, start, renderMaster, resume, seo, renderBands }) {
   const [inline, setInline] = useState([]);
   function continueStarted(event) {
     if (!inline.length || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    if (continueInline(start, inline)) event.preventDefault();
+    if (resume(start, inline)) event.preventDefault();
   }
   const [example, E] = useState(58),
     [secret, hide] = useState(false),
@@ -507,8 +517,9 @@ function Landing({ t, l, start }) {
   const fact = t(
     "免费心理年龄测试（30 题经典版）约需 4 分钟。每道日常偏好题都有 5 个选项。免注册，不用留邮箱，答完立即免费看 1–122 岁的趣味心理年龄、答题解读和专属动物卡。实际年龄选填，想比较时再填，不填也能保存完整结果。|免費心理年齡測驗（30 題經典版）約需 4 分鐘。每道生活偏好題都有 5 個選項。免註冊，不用留電子信箱，答完就能免費查看 1–122 歲的趣味心理年齡、作答解讀與專屬動物圖卡。實際年齡選填，想比較時再填，留白也能儲存完整結果。|This free mental age quiz takes about four minutes. Each of the 30 questions gives you five choices about everyday life. You’ll get an age from 1 to 122, an explanation based on your choices and a matching animal card. Get instant results with no sign-up or email required. Enter your real age only if you want to see the difference.",
   );
-  return (
-    <main id="take-test" className="launch" data-mental-age-classic-public>
+  const attributes = { id: "take-test", className: "launch", "data-mental-age-classic-public": true };
+  const slots = {
+    schema: (<>
       <script type="application/ld+json">
         {JSON.stringify({
           "@context": "https://schema.org",
@@ -548,6 +559,8 @@ function Landing({ t, l, start }) {
           offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
         })}
       </script>
+    </>),
+    hero: (<>
       <header className="sky">
         <div className="width intro">
           <div className="lead">
@@ -610,8 +623,14 @@ function Landing({ t, l, start }) {
           </div>
         </div>
       </header>
-      <InlineStart l={l} t={t} start={start} answers={inline} setAnswers={setInline} />
+    </>),
+    start: (<>
+      <InlineStart l={l} t={t} start={start} answers={inline} setAnswers={setInline} resume={resume} />
+    </>),
+    contents: (<>
       <JumpLinks t={t} />
+    </>),
+    sections: (<>
       <section className="width benefits" id="benefits">
         <h2>
           {t(
@@ -657,7 +676,9 @@ function Landing({ t, l, start }) {
           <Icon name="arrow" />
         </a>
       </section>
-      <Guide l={l} t={t} />
+      <Guide l={l} t={t} seo={seo} renderBands={renderBands} />
+    </>),
+    questions: (<>
       <section className={`questions ${iq.page}`} id="questions" aria-labelledby="mental-faq-title">
         <div className={iq.heading}>
           <span>{t("常见问题|常見問題|Frequently asked questions")}</span>
@@ -672,7 +693,8 @@ function Landing({ t, l, start }) {
           ))}
         </div>
       </section>
-
+    </>),
+    closing: (<>
       <section className="closing">
         <h2>
           {t(
@@ -706,6 +728,12 @@ function Landing({ t, l, start }) {
           {go}
         </div>
       )}
+    </>),
+  };
+  if (renderMaster) return renderMaster({ slots, attributes });
+  return (
+    <main {...attributes}>
+      {slots.schema}{slots.hero}{slots.start}{slots.contents}{slots.sections}{slots.questions}{slots.closing}
     </main>
   );
 }
@@ -735,7 +763,7 @@ function Icon({ name }) {
     </svg>
   );
 }
-function Result({ t, l, a, reset, share }) {
+function Result({ t, l, a, reset, share, seo }) {
   const { age, t: x, u: y } = score(a),
     words = ui[langs[l]],
     item = info(age, l),
@@ -790,8 +818,7 @@ function Result({ t, l, a, reset, share }) {
           result + "\n" + quote + "\n" + invite,
         ])[channel] +
     "\n" +
-    url +
-    "mental-age";
+    (seo?.shareTarget ?? entry(l));
   useEffect(() => {
     const id = requestAnimationFrame(() => S(""));
     return () => cancelAnimationFrame(id);
@@ -1067,9 +1094,9 @@ function Result({ t, l, a, reset, share }) {
                   0–10 → 1　30 → 17　45 → 26　60 → 40　75 → 62　90 → 84　110–120
                   → 122
                 </p>
-                <a href={entry(l).replace("https://fermatmind.com","") + "/results/understanding-your-playful-age"} target="_blank" rel="noreferrer">
+                {seo?.guide !== null && <a href={guidePath(l, seo?.guide)} target="_blank" rel="noreferrer">
                   {t("阅读计分指南|閱讀計分說明|Read the scoring guide")} ↗
-                </a>
+                </a>}
               </details>
             </ResultSection>
         </div>}
@@ -1085,13 +1112,13 @@ function Result({ t, l, a, reset, share }) {
           </div>
           <h2>{t("接着和朋友玩|接著和朋友玩|Play with friends")}</h2>
           <div className="relatedTests">
-          <a href={url + "friendship-quiz"} target="_blank" rel="noreferrer">
+          <a href={recommendation(seo, url + "friendship-quiz")} target="_blank" rel="noreferrer">
             {t(
               "友情测试 · 谁更了解你？|友情測驗 · 誰更了解你？|Friendship quiz",
             )}
             <Icon name="arrow" />
           </a>
-          <a href={url + "tsundere-dere-type"} target="_blank" rel="noreferrer">
+          <a href={recommendation(seo, url + "tsundere-dere-type")} target="_blank" rel="noreferrer">
             {t(
               "傲娇测试 · 你是哪种属性？|傲嬌測驗 · 你是哪種屬性？|Which dere type are you?",
             )}
@@ -1222,7 +1249,8 @@ function Gallery({ l, t, leave, first: target }) {
   );
 }
 
-export function Mental122({ locale, take = false, tracking }) {
+/** @param {{locale:string, take?:boolean, tracking:any, renderBands?:(rows:any[])=>React.ReactNode, renderMaster?:(props:any)=>React.ReactNode, resume?:typeof continueInline, initialAnswers?:string[]|null}} props */
+export function Mental122({ locale, take = false, tracking, renderMaster, renderBands, resume = continueInline, initialAnswers = null }) {
   const l = langs.indexOf(locale),
     t = (x) => x.split("|")[l];
   const [gallery, G] = useState(0);
@@ -1238,7 +1266,7 @@ export function Mental122({ locale, take = false, tracking }) {
     window.addEventListener("hashchange", sync);
     return () => window.removeEventListener("hashchange", sync);
   }, [take]);
-  if (take) return <Session locale={locale} tracking={tracking} />;
+  if (take) return <Session locale={locale} tracking={tracking} initialAnswers={initialAnswers} />;
   return (
     <div className="fm-mental122">
       <div className={gallery ? "wrap" : "wrap front"}>
@@ -1254,6 +1282,9 @@ export function Mental122({ locale, take = false, tracking }) {
           />
         ) : (
           <Landing
+            seo={tracking}
+            renderMaster={renderMaster} renderBands={renderBands}
+            resume={resume}
             t={t}
             l={l}
             start={"/" + locale + "/tests/explore/mental-age/take"}
@@ -1263,7 +1294,7 @@ export function Mental122({ locale, take = false, tracking }) {
     </div>
   );
 }
-function Session({ locale, tracking }) {
+function Session({ locale, tracking, initialAnswers }) {
   const router = useRouter();
   const [n, N] = useState(0),
     [a, A] = useState([]);
@@ -1282,7 +1313,7 @@ function Session({ locale, tracking }) {
     let active = true;
     queueMicrotask(() => {
       if (!active) return;
-      const answers = consumeInlineAnswers();
+      const answers = initialAnswers ?? consumeInlineAnswers();
       setResumed(true);
       if (answers.length) {
         A(answers);
@@ -1290,7 +1321,7 @@ function Session({ locale, tracking }) {
       }
     });
     return () => { active = false; };
-  }, []);
+  }, [initialAnswers]);
   const started = useRef(false),
     done = useRef(false);
   const { slug, version } = tracking;
@@ -1336,6 +1367,7 @@ function Session({ locale, tracking }) {
     <div className="fm-mental122" data-stage="result">
       <div className="wrap studio">
         <Result
+          seo={tracking}
           l={l}
           t={t}
           a={a}
