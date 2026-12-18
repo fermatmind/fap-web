@@ -169,10 +169,10 @@ export function EntertainmentLanding({ page: p }: { page: EntertainmentPage }) {
           <header data-ent-module="hero" className={styles.sky}>
             <div className={styles.hero}>
               <div>
-                <h1>
-                  {hero.title}
+                <h1>{hero.title}</h1>
+                <div className={styles.hook}>
                   <em>{hero.hook}</em>
-                </h1>
+                </div>
                 <p>{hero.description}</p>
 
                 <div className={styles.actions}>
@@ -190,7 +190,7 @@ export function EntertainmentLanding({ page: p }: { page: EntertainmentPage }) {
           </header>
         ),
         start: (
-          <div className={styles.content}>
+          <div id="take-test" className={styles.content}>
             {entry.kind !== "link" && (
               <div className={styles.entry} id="play" data-entry={entry.kind}>
                 {entry.kind === "quiz" ? entry.firstQuestion : entry.launch}

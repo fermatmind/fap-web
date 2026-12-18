@@ -26,7 +26,7 @@ export function Atlas({
       </thead>
       <tbody>
         {rows.map((row) => (
-          <tr key={row.id} id={anchor(row.id)}>
+          <tr key={row.id} id={anchor(row.id)} data-ent-result-id={row.id}>
             <th scope="row">
               <a href={"#" + anchor(row.id)}>{row.name}</a>
             </th>

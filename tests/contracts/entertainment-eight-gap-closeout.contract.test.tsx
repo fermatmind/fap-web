@@ -19,7 +19,16 @@ describe('285-product closeout: specific remaining editorial and explanation reg
       for(const section of completionGapEditorial[slug].sections) for(const p of section.paragraphs) expect(dom.textContent).toContain(p[locale]);
       for(const f of completionGapEditorial[slug].faq) expect(dom.textContent).toContain(f.answer[locale]);
     }
-    for(const p of quiz.profiles) expect(dom.querySelector(`a[href="/${locale}/tests/explore/${slug}/results/${p.id}"]`)).not.toBeNull();
+    for (const p of quiz.profiles) {
+      const legacy = dom.querySelector(`a[href="/${locale}/tests/explore/${slug}/results/${p.id}"]`);
+      if (slug === "flower") {
+        const row = dom.querySelector(`[data-atlas] tr#result-${p.id}[data-ent-result-id="${p.id}"]`);
+        expect(row?.querySelector(`a[href="#result-${p.id}"]`)?.textContent).toBe(p.title[locale]);
+        expect(legacy).toBeNull();
+      } else {
+        expect(legacy).not.toBeNull();
+      }
+    }
     expect(dom.querySelector('#take-test')).not.toBeNull();
     expect(dom.querySelector('#take-test input[required]')).toBeNull();
   });
