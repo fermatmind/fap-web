@@ -1,6 +1,7 @@
 import { afterEach, describe, it, expect, vi } from "vitest";
 import {
   saveChoice,
+  stageDeniedChoice,
   takeChoice,
   hasInlineChoice,
 } from "@/components/entertainment/landing/firstChoice";
@@ -42,5 +43,44 @@ describe("public first choice to private runner", () => {
     expect(saveChoice(path, "1", q, "first")).toBe(false);
     history.replaceState(null, "", path + "#continue");
     expect(takeChoice("difficult-person-test", "1", q)).toBe("first");
+  });
+});
+
+describe("collection handoff across a document reload without storage", () => {
+  const slug = "aesthetic-core-test";
+  const path = "/zh/tests/explore/" + slug + "/take";
+  function stage() {
+    history.replaceState(null, "", path.slice(0, -5));
+    vi.spyOn(Storage.prototype, "setItem").mockImplementation(() => {
+      throw new Error("blocked");
+    });
+    expect(saveChoice(path, "v1", q, "second")).toBe(false);
+    expect(stageDeniedChoice(path, "v1", q, "second")).toBe(true);
+    expect(location.pathname + location.search + location.hash).toBe(path + "#continue");
+  }
+  it("consumes once, preserving unrelated history fields", () => {
+    stage();
+    history.replaceState({ ...history.state, other: 1 }, "");
+    expect(takeChoice(slug, "v1", q)).toBe("second");
+    expect(history.state).toEqual({ other: 1 });
+    expect(location.hash).toBe("");
+    history.replaceState(history.state, "", path + "#continue");
+    expect(takeChoice(slug, "v1", q)).toBeUndefined();
+  });
+  it.each([
+    { path: "/other" }, { version: "old" }, { question: "two" },
+    { index: -1 }, { index: 2 }, { index: 0.1 }, { expires: 0 },
+    { expires: Number.MAX_SAFE_INTEGER },
+  ])("discards invalid state %o", (change) => {
+    stage();
+    history.replaceState({ entFirst: { ...history.state.entFirst, ...change } }, "");
+    expect(takeChoice(slug, "v1", q)).toBeUndefined();
+    expect(history.state.entFirst).toBeUndefined();
+    expect(location.hash).toBe("");
+  });
+  it("does not cross products or opt earlier pilots into the fallback", () => {
+    expect(stageDeniedChoice(path, "v1", q, "second")).toBe(false);
+    history.replaceState(null, "", "/zh/tests/explore/flower");
+    expect(stageDeniedChoice(location.pathname + "/take", "v1", q, "first")).toBe(false);
   });
 });

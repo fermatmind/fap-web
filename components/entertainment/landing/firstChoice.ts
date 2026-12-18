@@ -46,6 +46,36 @@ export function saveChoice(
 ) {
   return choice(path, version, q).save([value]);
 }
+// A production /take rewrite can replace the document even for a Next Link.
+// Only the new collection uses this single-entry fallback after storage denial.
+function collectionPath(path: string) {
+  const slug = path.split("/")[4];
+  return (
+    /^\/(?:en|zh|zh-TW)\/tests\/explore\/[^/]+\/take$/.test(path) &&
+    !hasInlineChoice(slug) &&
+    canResumeChoice(slug)
+  );
+}
+
+export function stageDeniedChoice(
+  path: string,
+  version: string,
+  q: First,
+  id: string,
+) {
+  const index = q.options.findIndex((o) => o.id === id);
+  if (!collectionPath(path) || path !== location.pathname + "/take" || index < 0)
+    return false;
+  try {
+    const entFirst = { path, version, question: q.id, index, expires: Date.now() + 60000 };
+    history.pushState({ entFirst }, "", path + "#continue");
+    choice(path, version, q).clear();
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 export function takeChoice(slug: string, version: string, q: First) {
   if (
     !canResumeChoice(slug) ||
@@ -53,7 +83,30 @@ export function takeChoice(slug: string, version: string, q: First) {
     !location.pathname.endsWith("/tests/explore/" + slug + "/take")
   )
     return;
-  history.replaceState(history.state, "", location.pathname + location.search);
+  const { entFirst, ...state } = history.state ?? {};
+  try {
+    history.replaceState(state, "", location.pathname + location.search);
+  } catch {
+    choice(location.pathname, version, q).clear();
+    return;
+  }
+  if (entFirst !== undefined) {
+    choice(location.pathname, version, q).clear();
+    const now = Date.now();
+    if (
+      !collectionPath(location.pathname) ||
+      entFirst?.path !== location.pathname ||
+      entFirst.version !== version ||
+      entFirst.question !== q.id ||
+      !Number.isInteger(entFirst.index) ||
+      entFirst.index < 0 ||
+      entFirst.index >= q.options.length ||
+      !Number.isSafeInteger(entFirst.expires) ||
+      entFirst.expires <= now ||
+      entFirst.expires > now + 60000
+    ) return;
+    return q.options[entFirst.index].id;
+  }
   const [id] = choice(location.pathname, version, q).consume();
   if (q.options.some((o) => o.id === id)) return id;
 }

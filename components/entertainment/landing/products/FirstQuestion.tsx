@@ -3,7 +3,7 @@ import { useInteractive } from "@/components/entertainment/landing/useInteractiv
 import Link from "next/link";
 import { useState } from "react";
 import type { PageData } from "./model";
-import { saveChoice } from "../firstChoice";
+import { saveChoice, stageDeniedChoice } from "../firstChoice";
 
 export function FirstQuestion({
   d,
@@ -25,6 +25,9 @@ export function FirstQuestion({
     if (saved) {
       e.preventDefault();
       location.assign(path + "#continue");
+    } else if (stageDeniedChoice(path, d.version, q, id)) {
+      e.preventDefault();
+      location.reload();
     }
   }
   return (
