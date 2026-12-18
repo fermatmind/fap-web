@@ -1,3 +1,5 @@
+import {scoreExample} from "@/components/entertainment/landing/scoreExample";
+import {reflection} from "@/components/entertainment/landing/reflection";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -111,6 +113,9 @@ export function Gta6Landing({ locale, invite }: { locale: DisplayLocale; invite?
   const edit = gta6LandingContent[locale];
   const { guide, faq: fullFaq } = editorial[locale];
   const mainFaq = [0, 3, 6, 4, 7, 9].map(index => fullFaq[index] as [string, string]);
+  const exampleFAQ = reflection("gta-6-character-quiz",locale);
+  const score=scoreExample("gta-6-character-quiz",locale)!;
+  if(exampleFAQ) mainFaq.splice(2,0,[...score],[...exampleFAQ]);
   const moreFaq = fullFaq.filter((_, index) => ![0, 3, 6, 4, 7, 9].includes(index));
   const links = gta6AssessmentPaths.map(path => displayNavigationPath(path, locale));
   const cards = gta6Profiles.map(role => {
@@ -144,7 +149,7 @@ export function Gta6Landing({ locale, invite }: { locale: DisplayLocale; invite?
       start={gta6TakePath(locale, invitedRole?.id)} guideHref={solo.link.href} profilesId="characters" profiles={cards}
       exploreLinks={links} compareLinks={[null, ...links]}
       sample={<CharacterLandingSamples tone="neon" label={edit.sample} profiles={samples.map(profile => ({ ...profile, link: { ...profile.link, label: guideLabel } }))} />}
-      heroLinks={<nav className={styles.anchors} aria-label={{ en: "Examples and language", zh: "组队示例和语言", "zh-TW": "組隊範例與語言" }[locale]}>
+      heroLinks={!invitedRole ? <a href="#examples">{text.examplesLink}</a> : <nav className={styles.anchors} aria-label={{ en: "Examples and language", zh: "组队示例和语言", "zh-TW": "組隊範例與語言" }[locale]}>
         <a href="#examples">{text.examplesLink}</a>
         {(["en", "zh", "zh-TW"] as const).map(lang => {
           const label = { en: "English", zh: "简体中文", "zh-TW": "繁體中文" }[lang];
@@ -153,7 +158,7 @@ export function Gta6Landing({ locale, invite }: { locale: DisplayLocale; invite?
             : <Link key={lang} href={invitedRole ? `${gta6LandingPath(lang)}?with=${invitedRole.id}` : gta6LandingPath(lang)} lang={lang} prefetch={false}>{label}</Link>;
         })}
       </nav>}
-      insight={<><div><h2>{text.overview}</h2><p>{text.overviewText}</p><p>{edit.formula}</p></div>
+      insight={<><div><h2>{text.overview}</h2><p>{text.overviewText}</p><p data-ent-formula>{edit.formula}</p></div>
         <ExploreChoicePreview label={edit.quizSample} prompt={question.prompt[locale]}
           options={question.options.map(option => option.label[locale])}
           notes={question.options.map(option => edit.explainVote(gta6Profile(option.role)?.name ?? option.role))} /></>}

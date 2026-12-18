@@ -1,4 +1,5 @@
 "use client";
+import { VisualHero } from "@/components/entertainment/landing/VisualHero";
 import volume from "../rounds/board.json";
 import { titleScore } from "../rounds/story";
 import { Report } from "../rounds/Report";
@@ -71,6 +72,115 @@ export function Arena({ locale: initial }: { locale: L }) {
   const isMixed = !!result && result.ties > 1;
   const pairTag =
     isMixed && index >= 0 && a === index ? manual + " · " + mixed : manual;
+  const titleNode = (
+    <>
+      {locale === "en" ? (
+        m.H1
+      ) : (
+        <>
+          {m.H1.split("，")[0]}，<wbr />
+          {m.H1.split("，")[1]}
+        </>
+      )}
+    </>
+  );
+  const lead = (
+    <div>
+      {!done ? (
+        <>
+          <p>{m.Hero}</p>
+          <button className={s.primary} onClick={start}>
+            {m.CTA.split(" · ")[0]}　→
+          </button>
+          <small>{m.CTA.split(" · ").slice(1).join(" · ")}</small>
+          <a href="#duo">
+            {t(
+              "Already have two titles? Compare them",
+              "已有两个称号？直接对照",
+              "已有兩個稱號？直接比一比",
+            )}{" "}
+            ↘
+          </a>
+        </>
+      ) : (
+        <>
+          <small>
+            {isMixed
+              ? mixed + " · " + result?.ties
+              : t("Your playstyle", "本局打法", "本局棋風")}
+          </small>
+          <h2>{p ? p.name : t("Even spread", "均衡打法", "均衡棋風")}</h2>
+          {p ? (
+            <>
+              <p>{p.line}</p>
+              <small>
+                {t("Next closest", "第二称号", "第二稱號")} ·{" "}
+                {name(result!.second)}
+              </small>
+              <p>
+                ＋ {p.pro}　− {p.con}
+              </p>
+              <p>
+                {t("Exit", "出局镜头", "出局鏡頭")} · {p.out}
+              </p>
+              <div className={s.row}>
+                {hint.map((n, i) => (
+                  <button
+                    key={n}
+                    onClick={() => {
+                      setA(index);
+                      setB(n);
+                      document.getElementById("duo")?.scrollIntoView();
+                    }}
+                  >
+                    {i ? rival : duo} · {name(n)} ↘
+                  </button>
+                ))}
+              </div>
+            </>
+          ) : (
+            <p>{c.faq[3][1]}</p>
+          )}
+          <a href="#duo">
+            {t("Pick a friend’s title", "选朋友称号", "選朋友稱號")} ↘
+          </a>
+        </>
+      )}
+    </div>
+  );
+  const deck = (
+    <div className={s.console}>
+      {!done && (
+        <div className={s.row}>
+          <small>{t("Sample", "示例", "範例")}</small>
+          {[0, 9, 1].map((i) => (
+            <button
+              key={i}
+              aria-pressed={i === sample}
+              onClick={() => setSample(i)}
+            >
+              {ids[i]}
+            </button>
+          ))}
+        </div>
+      )}
+      {p && (
+        <h3>
+          <span
+            className={s.badge}
+            style={{ transform: "rotate(" + index * 36 + "deg)" }}
+          >
+            <b style={{ transform: "rotate(-" + index * 36 + "deg)" }}>
+              {ids[index]}
+            </b>
+          </span>
+          {p.name}
+        </h3>
+      )}
+      <Radar values={v} labels={c.axes} />
+      {p && <a href={"#style-" + ids[index]}>{p.line} ↘</a>}
+    </div>
+  );
   return (
     <>
       <div
@@ -79,16 +189,7 @@ export function Arena({ locale: initial }: { locale: L }) {
         ref={area}
         tabIndex={-1}
       >
-        <h1 hidden={step >= 0}>
-          {locale === "en" ? (
-            m.H1
-          ) : (
-            <>
-              {m.H1.split("，")[0]}，<wbr />
-              {m.H1.split("，")[1]}
-            </>
-          )}
-        </h1>
+        {step >= 0 && <h1 hidden>{titleNode}</h1>}
         {step >= 0 && !done ? (
           <div className={s.question} key={step}>
             <div className={s.row}>
@@ -130,108 +231,26 @@ export function Arena({ locale: initial }: { locale: L }) {
               )}
             </small>
           </div>
-        ) : (
+        ) : done ? (
           <div className={s.hero}>
-            <div>
-              {!done ? (
-                <>
-                  <p>{m.Hero}</p>
-                  <button className={s.primary} onClick={start}>
-                    {m.CTA.split(" · ")[0]}　→
-                  </button>
-                  <small>{m.CTA.split(" · ").slice(1).join(" · ")}</small>
-                  <a href="#duo">
-                    {t(
-                      "Already have two titles? Compare them",
-                      "已有两个称号？直接对照",
-                      "已有兩個稱號？直接比一比",
-                    )}{" "}
-                    ↘
-                  </a>
-                </>
-              ) : (
-                <>
-                  <small>
-                    {isMixed
-                      ? mixed + " · " + result?.ties
-                      : t("Your playstyle", "本局打法", "本局棋風")}
-                  </small>
-                  <h2>
-                    {p ? p.name : t("Even spread", "均衡打法", "均衡棋風")}
-                  </h2>
-                  {p ? (
-                    <>
-                      <p>{p.line}</p>
-                      <small>
-                        {t("Next closest", "第二称号", "第二稱號")} ·{" "}
-                        {name(result!.second)}
-                      </small>
-                      <p>
-                        ＋ {p.pro}　− {p.con}
-                      </p>
-                      <p>
-                        {t("Exit", "出局镜头", "出局鏡頭")} · {p.out}
-                      </p>
-                      <div className={s.row}>
-                        {hint.map((n, i) => (
-                          <button
-                            key={n}
-                            onClick={() => {
-                              setA(index);
-                              setB(n);
-                              document.getElementById("duo")?.scrollIntoView();
-                            }}
-                          >
-                            {i ? rival : duo} · {name(n)} ↘
-                          </button>
-                        ))}
-                      </div>
-                    </>
-                  ) : (
-                    <p>{c.faq[3][1]}</p>
-                  )}
-                  <a href="#duo">
-                    {t("Pick a friend’s title", "选朋友称号", "選朋友稱號")} ↘
-                  </a>
-                </>
-              )}
-            </div>
-            <div className={s.console}>
-              {!done && (
-                <div className={s.row}>
-                  <small>{t("Sample", "示例", "範例")}</small>
-                  {[0, 9, 1].map((i) => (
-                    <button
-                      key={i}
-                      aria-pressed={i === sample}
-                      onClick={() => setSample(i)}
-                    >
-                      {ids[i]}
-                    </button>
-                  ))}
-                </div>
-              )}
-              {p && (
-                <h3>
-                  <span
-                    className={s.badge}
-                    style={{ transform: "rotate(" + index * 36 + "deg)" }}
-                  >
-                    <b style={{ transform: "rotate(-" + index * 36 + "deg)" }}>
-                      {ids[index]}
-                    </b>
-                  </span>
-                  {p.name}
-                </h3>
-              )}
-              <Radar values={v} labels={c.axes} />
-              {p && <a href={"#style-" + ids[index]}>{p.line} ↘</a>}
-            </div>
+            {lead}
+            {deck}
           </div>
+        ) : (
+          <VisualHero
+            lead={
+              <>
+                <h1>{titleNode}</h1>
+                {lead}
+              </>
+            }
+            deck={deck}
+          />
         )}
         {result && (
           <>
-            <Report book={volume}
+            <Report
+              book={volume}
               key={locale}
               l={locale}
               m={board(result)}

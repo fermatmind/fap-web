@@ -1,3 +1,6 @@
+import { VisualFAQ, VisualQuestion, VisualFinish } from "@/components/entertainment/landing/VisualSections";
+import { VisualHero } from "@/components/entertainment/landing/VisualHero";
+import { CollectionLayout } from "@/components/entertainment/landing/CollectionLayout";
 import { scoreMiniVirtuesQuestionnaire } from "@/lib/questionnaires/miniVirtues";
 import source from "@/lib/questionnaires/data/seven-sins-virtues-test.json";
 import { guides, article, origin } from "@/lib/sevenSinsLocal/registry";
@@ -37,9 +40,14 @@ export function Landing({
     </a>
   );
   return (
-    <main data-ent-landing data-ent-slot="B">
-      <section data-ent-module="hero" className={s.hero}>
-        <div>
+    <CollectionLayout slug="seven-sins-virtues-test" lang={lang} attributes={{"data-ent-landing":true,"data-ent-slot":"B"}}
+    columns={[u[7],u[8]]} rows={copy.pairs.map((p, i) => ({
+      id: guides[i].split("/").pop()!,
+      name: p.sin + " · " + p.virtue,
+      detail: roles[i][3],
+    }))}
+    hero={
+      <VisualHero moduleName="hero" lead={<>
           <p className={s.facts}>{u[1]}</p>
           <h1>{lang === "it" ? italianLandingTitle : copy.h1}</h1>
           <p>{copy.feature.intro}</p>
@@ -49,10 +57,9 @@ export function Landing({
               {copy.feature.jump} ↓
             </a>
           }
-        </div>
-        <Samples rtl={lang === "ar"} copy={copy} u={u} samples={examples} />
-      </section>
-      <section data-ent-module="summary">
+      </>} deck={<Samples rtl={lang === "ar"} copy={copy} u={u} samples={examples} />} />
+    }
+    sections={<>       <section data-ent-module="summary">
         <p data-ent-summary>{copy.summary}</p>
         <div className={s.grid}>
           {["14 · " + u[40], "7 · " + u[7], u[39] + " · PNG"].map((t) => (
@@ -160,12 +167,11 @@ export function Landing({
           </tbody>
         </table>
       </section>
-      <section data-ent-module="reference">
-        <h2>{u[27]}</h2>
+    </>}
+    questions={<>       <section data-ent-module="reference">
+        <VisualFAQ id="sins-faq" caption={u[27]} title={copy.h1+" · "+u[27]}>
         {copy.faq.map(({ q, a }, i) => (
-          <details data-ent-faq key={i} open={i < 3}>
-            <summary>{q}</summary>
-            <p data-ent-faq-answer>
+          <VisualQuestion marker key={i} question={q} open={i < 3}>
               {lang === "ar"
                 ? a.split(/(1080 × 1440)/).map((part, k) =>
                     k % 2 ? (
@@ -177,9 +183,9 @@ export function Landing({
                     ),
                   )
                 : a}
-            </p>
-          </details>
+          </VisualQuestion>
         ))}
+        </VisualFAQ>
         <details data-ent-boundary>
           <summary>{u[28]}</summary>
           <p>{u[29]}</p>
@@ -192,7 +198,7 @@ export function Landing({
             </p>
           }
         </details>
-        {cta}
+        <VisualFinish title={copy.feature.jump} intro={copy.feature.intro} action={cta} facts={u[1].split(/\s*[·•]\s*/u)} />
       </section>
       {
         <Sticky
@@ -245,6 +251,7 @@ export function Landing({
           ],
         }}
       />
-    </main>
+    </>}
+    />
   );
 }

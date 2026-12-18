@@ -11,12 +11,14 @@ type Slots = {
   closing: ReactNode;
 };
 export function Master({
+  as: Tag = "main",
   slots,
   definition,
   lang,
   slug,
   attributes,
 }: {
+  as?: "main" | "div";
   slots: Slots;
   definition: Pick<Definition, "theme">;
   lang: string;
@@ -25,7 +27,7 @@ export function Master({
 }) {
   const [ink, sun, paper] = themes[definition.theme];
   return (
-    <main
+    <Tag
       {...attributes}
       data-ent-master={slug}
       lang={lang}
@@ -41,6 +43,6 @@ export function Master({
       {slots.sections}
       {slots.questions}
       {slots.closing}
-    </main>
+    </Tag>
   );
 }

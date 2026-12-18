@@ -35,8 +35,18 @@ function checkFlagshipLanding(markup: string, slug: string, where: string) {
     "hero", "summary", "method", "profiles", "interpretation", "related", "comparison", "reference",
   ]);
   expect(landing!.querySelectorAll("h1"), where).toHaveLength(1);
+  if (landing!.hasAttribute("data-ent-family")) {
+    const lead = landing!.querySelector("[data-visual-lead]");
+    expect(lead?.firstElementChild?.tagName, where).toBe("H1");
+    expect(lead?.querySelector("nav [lang]"), where).toBeNull();
+    expect(lead?.querySelectorAll("[data-hero-facts] > span").length, where).toBeGreaterThan(0);
+    const answers = landing!.querySelector("[data-faq-panel]")?.textContent;
+    if (slug === "social-battery-test") expect(answers, where).toContain("9 ÷ 3 = 3");
+    if (slug === "abstract-reasoning") expect(answers, where).toContain("BCA");
+    if (slug === "response-color") expect(answers, where).toContain(where.startsWith("/en/") ? "7, 7, 5 and 5" : "7、7、5、5");
+  }
   const englishDere = where === "/en/tests/explore/tsundere-dere-type";
-  expect(landing!.querySelectorAll("[data-ent-faq]"), where).toHaveLength(englishDere ? 9 : 6);
+  expect(landing!.querySelectorAll("[data-ent-faq]"), where).toHaveLength(englishDere ? 9 : landing!.hasAttribute("data-ent-family") ? 8 : 6);
   if (englishDere) {
     const preview = landing!.querySelector("#dere-result-preview");
     expect(preview?.textContent).toContain("Example result");

@@ -1,4 +1,6 @@
 "use client";
+import { VisualFAQ, VisualQuestion, VisualFinish } from "@/components/entertainment/landing/VisualSections";
+import { VisualHero } from "@/components/entertainment/landing/VisualHero";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 import React, { useState, useRef, useEffect, useLayoutEffect } from "react";
@@ -17,7 +19,7 @@ import { draw, ui } from "./draw";
 import { score } from "./score";
 import catalog from "./catalog.json";
 import { meta, mentalMethod, languages as langs } from "./metadata";
-import iq from "@/components/tests/trio/iq-an-landing.module.css";
+
 import "./mental122.css";
 const { qs, art, rows } = catalog;
 function info(age, l) {
@@ -561,9 +563,7 @@ function Landing({ t, l, start, renderMaster, resume, seo, renderBands }) {
       </script>
     </>),
     hero: (<>
-      <header className="sky">
-        <div className="width intro">
-          <div className="lead">
+      <VisualHero classic lead={<>
             <h1>{headline}</h1>
             <div className="agePrompt">
               {t("你心里住着|你心裡住著|How old do you ")}
@@ -588,8 +588,7 @@ function Landing({ t, l, start, renderMaster, resume, seo, renderBands }) {
               {t("结果与图卡免费/约 4 分钟/免注册/年龄选填|結果與圖卡免費/約 4 分鐘/免註冊/年齡選填|Free results/4 min/No sign-up/Age optional")
                 .split("/").map(label => <span key={label}>{label}</span>)}
             </div>
-          </div>
-          <div className="deck">
+      </>} deck={<>
             <div className="paper">
               <span className="glint">✦</span>
               <div className="face" key={example + "-" + secret}>
@@ -620,9 +619,7 @@ function Landing({ t, l, start, renderMaster, resume, seo, renderBands }) {
                 ? t("揭晓样张|揭曉範例|Reveal sample")
                 : t("试试让朋友猜|試試讓朋友猜|Try the guessing card")}
             </button>
-          </div>
-        </div>
-      </header>
+      </>} />
     </>),
     start: (<>
       <InlineStart l={l} t={t} start={start} answers={inline} setAnswers={setInline} resume={resume} />
@@ -679,49 +676,31 @@ function Landing({ t, l, start, renderMaster, resume, seo, renderBands }) {
       <Guide l={l} t={t} seo={seo} renderBands={renderBands} />
     </>),
     questions: (<>
-      <section className={`questions ${iq.page}`} id="questions" aria-labelledby="mental-faq-title">
-        <div className={iq.heading}>
-          <span>{t("常见问题|常見問題|Frequently asked questions")}</span>
-          <h2 id="mental-faq-title">{t("费马心理年龄测试常见问题|費馬心理年齡測驗常見問題|FermatMind Mental Age Test FAQ")}</h2>
-        </div>
-        <div className={iq.iqQuestions}>
+      <VisualFAQ classic sectionId="questions" id="mental-faq-title"
+        caption={t("常见问题|常見問題|Frequently asked questions")}
+        title={t("费马心理年龄测试常见问题|費馬心理年齡測驗常見問題|FermatMind Mental Age Test FAQ")}>
           {questions.map(([x, y], i) => (
-            <details key={x} open={i < 3}>
-              <summary>{x}</summary>
-              <p>{y}</p>
-            </details>
+            <VisualQuestion key={x} question={x} open={i < 3}>{y}</VisualQuestion>
           ))}
-        </div>
-      </section>
+      </VisualFAQ>
     </>),
     closing: (<>
-      <section className="closing">
-        <h2>
-          {t(
+      <VisualFinish classic
+        title={t(
             "你会拿到哪一张动物卡？|你會拿到哪一張動物卡？|Which animal card will you get?",
           )}
-        </h2>
-        <p>
-          {t(
+        intro={t(
             "跟着第一感觉答完 30 题，再把年龄藏起来，看看哪个朋友最懂你。|跟著直覺答完 30 題，再把年齡藏起來，看看哪個朋友最懂你。|Go with your first instinct on 30 questions. Then hide your age and see who guesses it right.",
           )}
-        </p>
-        <a className="go" href={start} onClick={continueStarted}>
+        action={<a className="go" href={start} onClick={continueStarted}>
           {t(
             inline.length ? "继续答题|繼續作答|Continue test" : "免费开始 30 题测试|免費開始 30 題測驗|Start the free 30-question test",
           )}
-          <Icon name="arrow" />
-        </a>
-        <div>
-          {[
-            t("免注册|免註冊|No sign-up"),
+          <Icon name="arrow" /></a>}
+        facts={[t("免注册|免註冊|No sign-up"),
             t("约 4 分钟|約 4 分鐘|About 4 minutes"),
-            t("高清图卡免费保存|免費儲存高畫質圖卡|Free HD downloads"),
-          ].map((x) => (
-            <span key={x}>{x}</span>
-          ))}
-        </div>
-      </section>
+            t("高清图卡免费保存|免費儲存高畫質圖卡|Free HD downloads"),]}
+      />
       {sticky && (
         <div className="dock">
           <strong>{t("心理年龄测试|心理年齡測驗|Mental Age Test")}</strong>

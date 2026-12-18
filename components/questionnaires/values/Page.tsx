@@ -1,3 +1,6 @@
+import { VisualFAQ, VisualFinish, faqCaption } from "@/components/entertainment/landing/VisualSections";
+import { VisualHero } from "@/components/entertainment/landing/VisualHero";
+import { CollectionLayout } from "@/components/entertainment/landing/CollectionLayout";
 import { Gallery } from "./Gallery";
 import { Chart, Pair, Spectrum, Bands, Compare } from "./Sections";
 import { guideSections } from "./Guides";
@@ -608,9 +611,9 @@ export async function valuesPage(locale: string, take: boolean) {
       </details>
     </>,
     <>
-      <div className="vFaqList">
+      <VisualFAQ id="values-questions" title={t("8values 常见问题","8values 常見問題","8values FAQ")} caption={faqCaption(lang)}>
         {faq.map(([q, a, target, label], i) => (
-          <details data-ent-faq key={q} open={i < 4}>
+          <details data-ent-faq key={q} open={i < 3}>
             <summary>{q}</summary>
             <p>{a}</p>
             {target && (
@@ -620,26 +623,23 @@ export async function valuesPage(locale: string, take: boolean) {
             )}
           </details>
         ))}
-      </div>
-      <div className="vFinish">
-        <h2>{t("你的四条轴，会在哪里分开？", "你的四條軸，會在哪裡分開？", "Where will your four markers land?")}</h2>
-        <p>
-          {t(
+      </VisualFAQ>
+      <VisualFinish title={t("你的四条轴，会在哪里分开？", "你的四條軸，會在哪裡分開？", "Where will your four markers land?")} intro={t(
             "用 70 道题，看看哪些选择彼此呼应，哪些刚好相抵。",
             "用 70 題看看哪些選擇互相呼應，哪些剛好抵銷。",
             "See which of your answers reinforce each other and which cancel out.",
-          )}
-        </p>
-        {start}
-      </div>
+          )} action={start} facts={[t("免注册","免註冊","No sign-up"),t("约 15 分钟","約 15 分鐘","About 15 min"),t("完整结果免费","完整結果免費","Free results")]} />
     </>,
   ];
   return (
-    <main className="vPage" data-flagship-entry={form.slug}>
+    <CollectionLayout slug={form.slug} lang={lang} attributes={{className:"vPage","data-flagship-entry":form.slug}}
+    schema={
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(graph).replace(/</g, "\\u003c") }}
       />
+    }
+    hero={
       <div className="vHero">
         <div className="vWrap">
           <nav>
@@ -653,8 +653,7 @@ export async function valuesPage(locale: string, take: boolean) {
               ),
             )}
           </nav>
-          <div className="vLead">
-            <div>
+          <VisualHero lead={<>
               <h1>{t("免费 8values 中文测试", "免費 8values 繁體中文測驗", "Free 8values Political Test")}</h1>
               <em className="vSubtitle">
                 {t("你的政治价值观，偏向哪一端？", "你的政治價值觀偏向哪一端？", "What shapes your political views?")}
@@ -677,14 +676,18 @@ export async function valuesPage(locale: string, take: boolean) {
                   "✓ No sign-up　 ✓ About 15 min　 ✓ Free results",
                 )}
               </p>
-            </div>
+          </>} deck={
             <div className="vPoster">
               <Poster text={text} scores={scores} demo />
             </div>
-          </div>
+          } />
         </div>
       </div>
+    }
+    start={
       <Quiz text={text} inline />
+    }
+    contents={
       <nav className="vWrap vIndex">
         {headings.map((h, i) => (
           <a href={"#" + ids[i]} key={h}>
@@ -692,7 +695,8 @@ export async function valuesPage(locale: string, take: boolean) {
           </a>
         ))}
       </nav>
-      {headings.map((h, i) => (
+    }
+    sections={<>       {headings.map((h, i) => (
         <section className="vChapter" key={h} id={ids[i]}>
           <div className="vWrap">
             <span className="vChapterLead">
@@ -752,11 +756,12 @@ export async function valuesPage(locale: string, take: boolean) {
                 ][i]
               }
             </span>
-            <h2>{h}</h2>
+            {ids[i]!=="faq" && <h2>{h}</h2>}
             {body[i]}
           </div>
         </section>
       ))}
-    </main>
+    </>}
+    />
   );
 }

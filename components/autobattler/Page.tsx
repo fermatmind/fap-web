@@ -1,3 +1,6 @@
+import { VisualFAQ, faqTitle, faqCaption } from "@/components/entertainment/landing/VisualSections";
+import { CollectionFinish } from "@/components/entertainment/landing/CollectionFinish";
+import { CollectionLayout } from "@/components/entertainment/landing/CollectionLayout";
 import { Reading } from "../rounds/Guide";
 import { GuideAd } from "@/components/quickplay/GuideAd";
 import model from "./model.json";
@@ -83,19 +86,23 @@ export function ToolPage({ locale, adSlot }: { locale: string; adSlot?: string }
     ],
   };
   return (
-    <main className={s.page}>
+    <CollectionLayout slug={slug} lang={l} attributes={{ className: s.page }}
+    schema={
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(schema).replace(/</g, "\\u003c"),
         }}
       />
+    }
+    hero={
       <div className={s.wrap}>
         <div className={s.crumb}>
           <a href={"/" + l + "/tests"}>{home}</a>　/　{m.H1}
         </div>
-        <Arena locale={l} />
-        <article className={s.guide}>
+        <div id="ent-arena"><Arena locale={l} /></div>
+    </div>}
+    sections={<div className={s.wrap}>        <article className={s.guide}>
           <h2>{m.H2}</h2>
           <p>{m.Summary}</p>
           <div className={s.insights}>
@@ -198,13 +205,14 @@ export function ToolPage({ locale, adSlot }: { locale: string; adSlot?: string }
               ))}
             </tbody>
           </table>
-          <h2>{t("Common questions", "常见问题", "常見問題")}</h2>
+          <VisualFAQ id="arena-faq" title={faqTitle(l,m.H1)} caption={faqCaption(l)}>
           {c.faq.map(([q, a], i) => (
             <details key={q} open={i < 3}>
               <summary>{q}</summary>
               <p>{a}</p>
             </details>
           ))}
+          </VisualFAQ>
           <p>
             {t(
               "Original unofficial quiz for fun. No publisher affiliation, rank prediction or psychological diagnosis.",
@@ -214,7 +222,10 @@ export function ToolPage({ locale, adSlot }: { locale: string; adSlot?: string }
           </p>
         </article>
       </div>
-      <Reading l={l} product={slug} />
-    </main>
+    }
+    closing={
+      <><Reading l={l} product={slug} /><CollectionFinish slug={slug} lang={l}/></>
+    }
+    />
   );
 }

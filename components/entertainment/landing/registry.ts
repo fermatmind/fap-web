@@ -18,6 +18,7 @@ export const themes = {
   plum: ["#482247", "#ffd290", "#fff7f2"],
   lunar: ["#182146", "#ffdc8d", "#f7f8ff"],
 } as const;
+export type Theme = keyof typeof themes;
 export type EntryKind =
   | "quiz"
   | "challenge"
@@ -116,3 +117,5 @@ export function resolveGuide(
   if (pruned.has(key) || !verified.has(key)) return;
   return key;
 }
+
+export { collectionEntry, groups, expandedLanguages } from "./collection";

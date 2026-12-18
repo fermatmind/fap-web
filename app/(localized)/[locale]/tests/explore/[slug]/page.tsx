@@ -1,3 +1,4 @@
+import { groups } from "@/components/entertainment/landing/collection";
 import { hasInlineChoice } from "@/components/entertainment/landing/firstChoice";
 import { PortfolioFlagshipLanding, hasPortfolioFlagship } from "@/components/tests/PortfolioFlagshipLanding";
 import { loadQuestionnaire } from "@/lib/questionnaires/loaders";
@@ -42,8 +43,9 @@ export default async function ExplorePage(props: Props) {
     if (hasInlineChoice(slug)) return (await import("@/components/entertainment/landing/LiveLanding")).liveLanding(quiz, resolveLocale(locale));
     return <PortfolioFlagshipLanding quiz={quiz} locale={resolveLocale(locale)} />;
   }
+  const native = [...groups.archetype,...groups.questionnaire].some(s=>s===slug) ? await loadQuestionnaire(slug) : null;
   return (
-    <ExploreTestShell
+    <ExploreTestShell native={native?{quiz:native,lang:resolveLocale(locale)}:undefined}
       slug={slug}
       preview={await preparePortfolioLanding(slug, resolveLocale(locale))}
       category={catalog.find((quiz) => quiz.slug === slug)?.category}

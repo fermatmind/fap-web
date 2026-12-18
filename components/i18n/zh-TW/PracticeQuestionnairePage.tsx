@@ -1,3 +1,4 @@
+import { NativeFAQ } from "@/components/entertainment/landing/VisualSections";
 import { TraditionalGuide } from "./TraditionalGuide";
 import { usesEditorialGuide } from "@/lib/questionnaires/editorialGuides";
 import { isModeABatchFour } from "@/lib/entertainment/modeABatchFour";
@@ -110,13 +111,15 @@ export async function PracticeQuestionnairePage({ slug, take, profile }: Practic
       <h2 className="text-2xl font-semibold">計分方法與使用範圍</h2>
       <PracticeSections sections={quiz.guide} />
     </section>
-    <section className="space-y-4 leading-8">
+    <NativeFAQ slug={quiz.slug} lang={"zh-TW"} name={quiz.title["zh"]}>
+<section className="space-y-4 leading-8">
       <h2 className="text-2xl font-semibold">常見問題</h2>
       {[...quiz.faq, ...faq].map(item => <div key={item.question.zh}>
         <h3 className="text-xl font-semibold">{item.question.zh}</h3>
         <p>{item.answer.zh}</p>
       </div>)}
     </section>
+</NativeFAQ>
     {references.length ? <section className="space-y-3">
       <h2 className="text-2xl font-semibold">參考資料</h2>
       <ul>{references.map(item => <li key={item.url}>

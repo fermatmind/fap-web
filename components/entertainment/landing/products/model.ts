@@ -9,8 +9,8 @@ export type Question = {
   options: { id: string; text: string }[];
 };
 export type Row = AtlasRow;
-export type PageData = {
-  slug: Pilot;
+export type PageData<S extends string = Pilot> = {
+  slug: S;
   lang: Language;
   canonical: string;
   take: boolean;

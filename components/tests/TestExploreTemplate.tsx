@@ -1,3 +1,7 @@
+import { VisualFAQ, VisualQuestion, VisualFinish, faqTitle, faqCaption } from "@/components/entertainment/landing/VisualSections";
+import { VisualHero } from "@/components/entertainment/landing/VisualHero";
+import { CollectionLayout } from "@/components/entertainment/landing/CollectionLayout";
+import { collectionEntry } from "@/components/entertainment/landing/collection";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import Image from "next/image";
@@ -30,6 +34,7 @@ type ExploreCopy = {
 };
 
 type ExploreTemplateProps = {
+  inlineStart?: ReactNode;
   copy: ExploreCopy;
   start: string;
   guideHref: string;
@@ -60,28 +65,41 @@ export function TestExploreMethod({ children, mark, supplement }: { children: Re
 }
 
 export function TestExploreTemplate({
-  copy, start, guideHref, sample, insight, afterProfiles, profilesIntro, rules, profilesId, profiles, exploreLinks, compareLinks, rootAttributes, characterSlot, heading, endStartLabel, heroLinks, methodSupplement, relatedSupplement, slot,
+  inlineStart, copy, start, guideHref, sample, insight, afterProfiles, profilesIntro, rules, profilesId, profiles, exploreLinks, compareLinks, rootAttributes, characterSlot, heading, endStartLabel, heroLinks, methodSupplement, relatedSupplement, slot,
 }: ExploreTemplateProps) {
   const activeSlot = slot ?? (characterSlot ? "C" : undefined);
   const contractMarker = (name: string) => activeSlot ? name : undefined;
-  return <main className={styles.page} data-test-explore-template data-ent-landing={contractMarker("")} data-ent-slot={activeSlot} {...rootAttributes}>
-    <section className={styles.hero} data-ent-module={contractMarker("hero")}>
-      <div className={styles.heroInner}>
-        <div>
-          {copy.headline && <p className={styles.eyebrow}>{copy.headline}</p>}
+  const route = /^\/(en|zh|zh-TW)\/tests\/explore\/([a-z0-9-]+)\/take(?:[?#]|$)/.exec(start);
+  const [,lang,slug] = route ?? ["","",""];
+  const entry = collectionEntry(slug,lang);
+  const t=(en:string,zh:string,tw:string)=>lang==="en"?en:lang==="zh-TW"?tw:zh;
+  const finishTitle = entry?.family==="practice" ? t("Which questions will make you pause?","哪一道题会让你多想一下？","哪一道題會讓你多想一下？")
+    : entry?.family==="dimensions"||entry?.family==="scale"||entry?.family==="typing" ? t("Which part of your result will surprise you?","哪一项结果会让你意外？","哪一項結果會讓你意外？")
+    : slug==="aura-color"?t("Which colors will you get?","你的光环会是哪几种颜色？","你的光環會是哪幾種顏色？")
+    :t("Can you predict your match?","你能猜中自己的结果吗？","你能猜中自己的結果嗎？");
+  const lead = <>
+          {!entry && copy.headline && <p className={styles.eyebrow}>{copy.headline}</p>}
           <h1>{heading ?? copy.title}</h1>
           <p className={styles.lead}>{copy.description}</p>
+          {entry && slug==="my-little-pony-character-quiz" && lang==="en" && <p>In this My Little Pony test, your choices between friends shape your pony match.</p>}
+          {entry && slug==="hogwarts-house-quiz" && lang==="zh-TW" && <p>這份哈利波特學院分類測驗會保留所有並列最高的學院。</p>}
           <div id="take-test" className={styles.actions} data-questionnaire-take-entry>
             <StartTestButton href={start} className={styles.primary} characterLanding={Boolean(activeSlot)}>{copy.start}<span aria-hidden> →</span></StartTestButton>
             <a href={`#${profilesId}`}>{copy.stylesLink}<span aria-hidden> ↓</span></a>
           </div>
-          <p className={styles.trust}>{copy.trust}</p>
+          {entry ? <div data-hero-facts="">
+            {copy.trust.split(/\s*[·•✓]\s*/u).filter(Boolean).map((fact, i) => <span key={i}>{fact}</span>)}
+          </div> : <p className={styles.trust}>{copy.trust}</p>}
           {heroLinks}
-        </div>
-        {sample}
-      </div>
+  </>;
+  const hero = entry ? (
+    <VisualHero moduleName={contractMarker("hero")} lead={lead} deck={sample} />
+  ) : (
+    <section className={styles.hero} data-ent-module={contractMarker("hero")}>
+      <div className={styles.heroInner}><div>{lead}</div>{sample}</div>
     </section>
-
+  );
+  const sections = <>
     <section className={styles.section} data-ent-module={contractMarker("summary")}>
       <h2>{copy.benefitsTitle}</h2>
       <p className={styles.facts} data-ent-summary={contractMarker("")}>{copy.facts}</p>
@@ -90,7 +108,12 @@ export function TestExploreTemplate({
       )}</div>
     </section>
 
-    <TestExploreMethod mark={Boolean(activeSlot)} supplement={methodSupplement}>{insight}</TestExploreMethod>
+    <TestExploreMethod mark={Boolean(activeSlot)} supplement={methodSupplement}>{insight}
+      {entry && <div id="questionnaire-method">
+        {!characterSlot && <p className={styles.formula} data-ent-formula={contractMarker("")}>{copy.formula}</p>}
+        {copy.headline && /IPIP|MFQ|SECS|PPS|同人|粉絲|非官方|fan (edition|quiz)|unofficial|adult|成年|18\+/i.test(copy.headline) && <p>{copy.headline}</p>}
+        {rules}</div>}
+    </TestExploreMethod>
 
     <section id={profilesId} className={styles.section} data-ent-module={contractMarker("profiles")}>
       <h2>{copy.stylesTitle}</h2>
@@ -141,12 +164,25 @@ export function TestExploreTemplate({
         })}</tbody>
       </table>
     </section>
-
+  </>;
+  const actions = (
+          <div className={styles.actions}>
+            <StartTestButton href={start} className={styles.primary}>{endStartLabel ?? copy.start}<span aria-hidden> →</span></StartTestButton>
+            <Link href={guideHref}>{copy.guide}<span aria-hidden> →</span></Link>
+          </div>
+  );
+  const questions = entry ? (
+    <div data-test-explore-reference data-ent-module={contractMarker("reference")}>
+      <VisualFAQ id="questionnaire-faq" caption={faqCaption(lang)} title={copy.faqTitle===faqCaption(lang)?faqTitle(lang,copy.title):copy.faqTitle}>
+        {copy.faq.map(([question,answer],i)=><VisualQuestion key={question} marker={contractMarker("")} open={i<3} question={question}>{answer}</VisualQuestion>)}
+      </VisualFAQ>
+    </div>
+  ) : (
     <div data-test-explore-reference data-ent-module={contractMarker("reference")}>
       <section className={styles.section}>
         <h2 id="questionnaire-faq">{copy.faqTitle}</h2>
         <div className={styles.faq}>{copy.faq.map(([question, answer], index) =>
-          <details key={question} open={index < 3} data-ent-faq={contractMarker("")}><summary>{question}</summary><p data-ent-faq-answer={contractMarker("")}>{answer}</p></details>
+          <VisualQuestion key={question} marker={contractMarker("")} open={index < 3} question={question}>{answer}</VisualQuestion>
         )}</div>
       </section>
 
@@ -155,12 +191,25 @@ export function TestExploreTemplate({
           <h2 id="questionnaire-method">{copy.method}</h2>
           <p className={styles.formula} data-ent-formula={contractMarker("")}>{copy.formula}</p>
           {rules}
-          <div className={styles.actions}>
-            <StartTestButton href={start} className={styles.primary}>{endStartLabel ?? copy.start}<span aria-hidden> →</span></StartTestButton>
-            <Link href={guideHref}>{copy.guide}<span aria-hidden> →</span></Link>
-          </div>
+          {actions}
         </div>
       </section>
     </div>
-  </main>;
+  );
+  if(!entry) return <main className={styles.page} data-test-explore-template data-ent-landing={contractMarker("")} data-ent-slot={activeSlot} {...rootAttributes}>{hero}{sections}{questions}</main>;
+  // Keep all combinations in the authored section. Summarize just the five base traits.
+  const traits = slug === "likable-person-test";
+  const summary = traits ? profiles.filter(({id}) => id && ["warmth", "follow-through", "lightness", "curiosity", "boundaries"].includes(id)) : profiles;
+  const rows=summary.map(({id,title,range,lead},index)=>({
+    id:id ?? "profile-"+(index+1), name: range || title, detail:lead || title
+  }));
+  return <CollectionLayout slug={slug} lang={lang}
+    attributes={{className:styles.page,"data-test-explore-template":true,"data-ent-landing":contractMarker(""),"data-ent-slot":activeSlot,...rootAttributes}}
+    hero={hero} start={inlineStart} sections={<>{sections}<div className={styles.section}><Link href={guideHref}>{copy.guide} →</Link></div></>} questions={questions}
+    closing={<VisualFinish title={finishTitle} intro={slug==="aura-color"?t("Choose your response to 21 everyday moments and see which colors share the lead.","凭直觉选完 21 个日常场景，看看哪几种颜色最能代表你的表达方式。","憑直覺選完 21 個日常情境，看看哪幾種顏色最能代表你的表達方式。"):copy.title+" · "+copy.compare[0][3]}
+      action={<StartTestButton href={start} className={styles.primary}>{endStartLabel??copy.start} →</StartTestButton>}
+      facts={copy.trust.split(/\s*[·•✓]\s*/u).filter(Boolean)} />}
+    links={[[profilesId,copy.stylesLink],["test-explore-compare",copy.compareTitle],["questionnaire-faq",copy.faqTitle]]}
+    columns={traits ? (lang === "en" ? ["Traits", "At a glance"] : lang === "zh-TW" ? ["特質", "快速查閱"] : ["特质", "快速查阅"]) : undefined}
+    rows={rows} />;
 }
