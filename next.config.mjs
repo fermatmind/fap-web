@@ -202,6 +202,9 @@ const nextConfig = {
       "./eslint.config.mjs",
       "./fap-web-homepage-local.png",
       "./hooks/**/*",
+      // Standalone runs the compiled .next/server hook, never its TypeScript sources.
+      "./instrumentation.ts",
+      "./instrumentation.node.ts",
       "./lib/**/*",
       "./next-sitemap.config.js",
       "./next.config.mjs",
