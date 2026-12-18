@@ -1367,6 +1367,20 @@ function QuizTakeInner({
 
   // Use the normal first-selection path only after checking the delivered bank and draft.
   useEffect(() => {
+    if (isMbtiScaleCode(scaleCode) &&
+        slug === "mbti-personality-test-16-personality-types" && (formCode === "mbti_144" || formCode === "mbti_93")) {
+      if (!draftReady || questionsLoading || loadError || !questions.length) return;
+      let active = true;
+      void import("@/lib/quiz/mbtiFirst").then(({ consumeMbtiAnswer }) => {
+        if (!active) return;
+        const busy = Boolean(attemptId || currentIndex || answeredCount || forceNewAttemptRequested);
+        const code = consumeMbtiAnswer(anonId, questions, busy, formCode, displayLocale);
+        if (!code) return;
+        handleAnswerSelection(questions[0].id, code);
+        jump(1, questions.length);
+      }, () => { /* The normal question remains available if the handoff chunk fails. */ });
+      return () => { active = false; };
+    }
     const cognitive = scaleCode === "JUNG_COGNITIVE_FUNCTIONS" && slug === "jung-cognitive-functions-test" && formCode === cognitiveForm;
     if ((!cognitive && (scaleCode !== "JUNG_ARCHETYPES" || slug !== "jung-archetypes" || formCode !== jungForm)) || !draftReady || questionsLoading || loadError || !questions.length) return;
     const code = (cognitive ? consumeCognitiveAnswer : consumeJungAnswer)(anonId, questions, Boolean(attemptId || currentIndex || answeredCount || forceNewAttemptRequested), displayLocale);

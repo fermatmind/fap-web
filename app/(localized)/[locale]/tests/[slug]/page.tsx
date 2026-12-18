@@ -801,10 +801,15 @@ export default async function TestLandingPage({
   params,
   searchParams,
 }: {
-  params: Promise<{ locale: string; slug: string }>;
+  params: Promise<{
+    locale: string;
+    slug: string;
+    // Only the dedicated MBTI route imports its renderer and styles.
+    mbtiRenderer?: typeof import("@/components/tests/mbti/Landing").MbtiLanding;
+  }>;
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
-  const { locale: localeParam, slug: requestedSlug } = await params;
+  const { locale: localeParam, slug: requestedSlug, mbtiRenderer: MbtiLanding } = await params;
   const query = await searchParams;
 
   const locale = resolveLocale(localeParam);
@@ -1568,6 +1573,15 @@ export default async function TestLandingPage({
   const big5Start = trioKind === "big5" && canRenderStartCta && !testDisabled
     ? flagshipVariantChoices.find(choice => choice.key === DEFAULT_BIG5_FORM_CODE) : undefined;
   const localizedKind = assessmentLandingKind(test.slug);
+  if (MbtiLanding && isMbtiLanding && hasFreeFullReportAuthority && showsMbtiActions) {
+    return <main data-assessment-editorial="mbti" data-test-landing-read-source={landingData.source}
+      data-test-landing-cms-source={landingData.cmsSource}>
+      {entryBridge}
+      <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
+      <MbtiLanding lang={displayLocale} schemaAllowed={coreSchemaAllowed}
+        choices={canRenderStartCta && !testDisabled ? mbtiEntryVariantChoices : []} />
+    </main>;
+  }
   if (useIqAnLanding) {
     const start = !testDisabled && canRenderStartCta ? displayChoices(iqBankChoices)[0] : undefined;
     return <main data-test-landing-read-source={landingData.source}>
