@@ -1,4 +1,5 @@
 import { apiClient } from "@/lib/api-client";
+import { sampleCareerRead } from "./readDiagnostics";
 import { randomUuid } from "@/lib/browser/compat";
 import { toApiLocale, type Locale } from "@/lib/i18n/locales";
 import type { CareerJobBundleResponseRaw, CareerJobSeoAuthorityResponseRaw } from "@/lib/career/api/types";
@@ -166,6 +167,7 @@ async function readCareerJobBundle(
   trace: boolean,
 ): Promise<CareerJobBundleResponseRaw | null> {
   try {
+    const sample = sampleCareerRead(requestId);
     const freshRead = { ...bundleCacheOptions() };
     const bundle = await apiClient.getPublic<CareerJobBundleResponseRaw>(
       `/v0.5/career/jobs/${encodeURIComponent(normalizedSlug)}${buildQuery(input.locale)}`,
@@ -182,6 +184,7 @@ async function readCareerJobBundle(
           ...(trace ? { "X-Fermat-Career-Timing": "1" } : {}),
         },
         onReadTiming: (timing) => {
+          sample?.(timing);
           if (!trace) return;
           const { serverTiming, ...measurement } = timing;
           const apiTiming = serverTiming?.match(/\bcareer_(?:php|read|encode);dur=\d+(?:\.\d+)?/g) ?? [];
