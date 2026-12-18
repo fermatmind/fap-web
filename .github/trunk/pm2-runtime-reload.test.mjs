@@ -112,10 +112,10 @@ require('node:http').get = (options, receive) => {
 require('node:child_process').spawnSync = (_,args,opts) => {
   if(args[0]==='jlist') return {status:0,stdout:JSON.stringify(rows)};
   const row=rows[Number(args[1])];
-  if(!row || args.join(' ')!=='reload '+row.pm_id+' --update-env') throw Error('unexpected mutation');
+  if(!row || args.join(' ')!=='reload '+row.pm_id+' --update-env --max-memory-restart 2000M') throw Error('unexpected mutation');
   fs.appendFileSync(dir+'/actions', row.pm_id + ':' + (opts.env.CONTENT_RELEASE_REVALIDATE_SECRET === 'fixture-active-signing-secret' ? 'fixture' : opts.env.CONTENT_RELEASE_REVALIDATE_SECRET === '' ? 'cleared' : 'invalid') + '\\n');
   row.pid+=10;
-  Object.assign(row.pm2_env,opts.env,{env:opts.env,status:process.env.FAIL ? 'errored':'online'});
+  Object.assign(row.pm2_env,opts.env,{env:opts.env,max_memory_restart:(process.env.FAIL==="stale"?1200:2000)*1048576,status:process.env.FAIL==="yes" ? 'errored':'online'});
   return {status:0};
 };
 `);
@@ -133,6 +133,7 @@ require('node:child_process').spawnSync = (_,args,opts) => {
     writeConfig(file, { [KEYS[0]]:'fixture-active-signing-secret', [KEYS[1]]:'https://redis.example.test', [KEYS[2]]:'fixture-token' });
     exercise('', '0', '', 0, '0:fixture\n1:fixture\n');
     exercise('', '0', 'yes', 1, '0:fixture\n');
+    exercise('', '0', 'stale', 1, '0:fixture\n');
     unlinkSync(file);
     exercise('1', '1', '', 0, '1:cleared\n0:cleared\n');
     exercise('01', '0', '', 1, '');

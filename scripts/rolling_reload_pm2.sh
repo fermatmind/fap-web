@@ -169,6 +169,9 @@ const active = dir + '/.next/standalone';
 const release = fs.realpathSync(active);
 const app = require(config).apps.find(a => a.name === name);
 const port = Number(app.env.PORT);
+const limit = app.max_memory_restart;
+requireState(/^[1-9][0-9]*M$/.test(limit), 'invalid PM2 memory threshold');
+const limitBytes = parseInt(limit, 10) * 1024 * 1024;
 function requireState(ok, message) {
   if (!ok) throw new Error(message);
 }
@@ -229,6 +232,7 @@ async function ready(row, target) {
   if (!(pid > 0) || env.status !== 'online') return false;
   const path = cwd(pid);
   if (!path || (target && path !== release)) return false;
+  if (target && env.max_memory_restart !== limitBytes) return false;
   if (target && !Object.entries(app.env).every(([k,v]) => env[k] === v && env.env[k] === v)) return false;
   let expected;
   try { expected = fs.readFileSync(path + '/REVISION', 'utf8').trim(); }
@@ -272,7 +276,7 @@ async function main() {
     for (const key of ['HOME', 'PATH', 'USER', 'PM2_HOME']) {
       if (process.env[key]) env[key] = process.env[key];
     }
-    run(['reload', String(slot.pm_id), '--update-env'], env);
+    run(['reload', String(slot.pm_id), '--update-env', '--max-memory-restart', limit], env);
     const next = workers().find(r => r.pm_id === slot.pm_id);
     requireState(next && next.pid !== old.pid && await ready(next, true), 'replacement not ready');
     requireState(!old.pid || !fs.existsSync('/proc/' + old.pid), 'previous worker still present');
