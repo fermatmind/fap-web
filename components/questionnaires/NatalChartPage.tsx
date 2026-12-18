@@ -1,3 +1,6 @@
+import { NativeFAQ } from "@/components/entertainment/landing/VisualSections";
+import { CollectionFinish } from "@/components/entertainment/landing/CollectionFinish";
+import { CollectionLayout } from "@/components/entertainment/landing/CollectionLayout";
 import { EditorialGuide, GuideLinks } from "./EditorialGuide";
 import type { Questionnaire } from "@/lib/questionnaires/types";
 import { TraditionalQuestionnaireCopy } from "./TraditionalQuestionnaireCopy";
@@ -24,7 +27,8 @@ export function NatalChartPage({ quiz, locale, traditionalCopy, localizedEditori
   const referenceCopy = localizedEditorial?.extraReferences ?? natalLandingReferences;
   const zh = locale === "zh", path = questionnairePath(displayLocale, quiz.slug);
   const engine = <NatalChartClient quiz={quiz} readingProfiles={quiz.profiles.map(profile => ({ ...profile, ...(readings?.find(item => item.id === profile.id) ?? prepareResultProfile(quiz.slug, profile)), id: profile.id }))} locale={locale} />;
-  return <main className="bg-slate-50 py-10 text-slate-950 [overflow-wrap:anywhere]"><Container className="max-w-3xl">
+  return <CollectionLayout slug={quiz.slug} lang={displayLocale} attributes={{className:"bg-slate-50 py-10 text-slate-950 [overflow-wrap:anywhere]"}}
+    hero={<Container className="max-w-3xl">
     <JsonLd id="questionnaire-breadcrumb" data={buildBreadcrumbJsonLd([{ name: "FermatMind", path: `/${displayLocale}` }, { name: zh ? displayText("全部测试") : "All tests", path: `/${displayLocale}/tests` }, { name: quiz.title[locale], path }])} />
     <JsonLd id="questionnaire-page" data={buildWebPageJsonLd({ path, title: quiz.title[locale], description: quiz.description[locale], locale: displayLocale })} />
     <ExploreTestIntro slug={quiz.slug} locale={displayLocale} entryLink>
@@ -34,7 +38,11 @@ export function NatalChartPage({ quiz, locale, traditionalCopy, localizedEditori
     </ExploreTestIntro>
     <section className="my-8 space-y-4 leading-8" aria-labelledby="natal-purpose"><h2 id="natal-purpose" className="text-2xl font-semibold">{zh ? displayText("出生星盘的计算条件与阅读顺序") : "Birth chart inputs and reading order"}</h2><p>{quiz.introduction[locale]}</p><p>{quiz.instructions[locale]}</p></section>
 
-    {traditionalCopy ? <TraditionalQuestionnaireCopy>{engine}</TraditionalQuestionnaireCopy> : engine}
+    </Container>}
+    start={<div id="ent-calculator"><Container className="max-w-3xl">    {traditionalCopy ? <TraditionalQuestionnaireCopy>{engine}</TraditionalQuestionnaireCopy> : engine}</Container></div>}
+    rows={quiz.profiles.map(({id,title,headline})=>({id,name:title[locale],detail:headline[locale]}))}
+    closing={<CollectionFinish slug={quiz.slug} lang={displayLocale} />}
+    sections={<Container className="max-w-3xl">
     <NatalAspectGuide quiz={quiz} locale={locale} displayCopy={traditionalCopy} />
     <NatalMotionGuide quiz={quiz} locale={locale} />
     <NatalAnglesGuide quiz={quiz} locale={locale} displayCopy={traditionalCopy} />
@@ -46,11 +54,13 @@ export function NatalChartPage({ quiz, locale, traditionalCopy, localizedEditori
       </section>
     </section>
     <section aria-labelledby="natal-guides" className="my-8"><h2 id="natal-guides" className="text-2xl font-semibold">{zh ? displayText("十二星座完整公开解释") : "Twelve complete public sign readings"}</h2><p className="my-4 leading-8">{zh ? displayText("无需出生信息即可阅读。每份均区分太阳、月亮、上升与其他天体角色，并提供日常例子和反思；不是十二份人格测量结果。") : "No birth information is needed. Each reading distinguishes Sun, Moon, rising and other-body roles, with ordinary scenes and reflections. These are not twelve measured personality outcomes."}</p><ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{quiz.profiles.map(profile => <li key={profile.id} className="rounded-lg border border-slate-200 bg-white p-5"><Link prefetch={false} className="inline-block min-h-11 py-2 text-lg font-semibold underline" href={questionnaireGuidePath(displayLocale, quiz.slug, profile.id)}>{profile.title[locale]}</Link><p className="mt-2 leading-8">{profile.summary[locale]}</p></li>)}</ul></section>
-    <section aria-labelledby="natal-faq" className="my-8 space-y-5"><h2 id="natal-faq" className="text-2xl font-semibold">{zh ? displayText("出生星盘计算常见问题") : "Birth chart calculator FAQ"}</h2>{[...quiz.faq, ...faqCopy].map((item, index) => <div key={index}><h3 className="font-semibold">{item.question[locale]}</h3><p className="mt-2 leading-8">{item.answer[locale]}</p></div>)}</section>
+    <NativeFAQ slug={quiz.slug} lang={displayLocale} name={quiz.title[locale]}>
+<section aria-labelledby="natal-faq" className="my-8 space-y-5"><h2 id="natal-faq" className="text-2xl font-semibold">{zh ? displayText("出生星盘计算常见问题") : "Birth chart calculator FAQ"}</h2>{[...quiz.faq, ...faqCopy].map((item, index) => <div key={index}><h3 className="font-semibold">{item.question[locale]}</h3><p className="mt-2 leading-8">{item.answer[locale]}</p></div>)}</section>
+</NativeFAQ>
     <section className="explore-reading-library" aria-labelledby="natal-reading"><h2 id="natal-reading" className="text-2xl font-semibold">{zh ? displayText("出生星盘完整读法：时间、坐标、宫位与符号解释") : "Birth charts in depth: time, coordinates, houses and symbols"}</h2><div className="explore-reading-sections">{sectionCopy.map(section=><section key={section.id} className="explore-reading-section"><h3>{section.title[locale]}</h3><div>{section.paragraphs.map((p,i)=><p key={i}><DiscCitations text={p[locale]} locale={locale} referencePrefix="natal-editorial" /></p>)}</div></section>)}</div></section>
     <section className="my-8 leading-8" aria-labelledby="natal-additional-sources"><h2 id="natal-additional-sources" className="text-xl font-semibold">{zh ? displayText("计算与读图补充来源") : "Additional calculation and reading sources"}</h2><ul className="mt-3 space-y-2">{referenceCopy.map((ref,i)=><li id={`natal-editorial-reference-${i+1}`} key={ref.url}><a className="underline" href={ref.url}>[{i+1}] {ref.title[locale]}</a></li>)}</ul></section>
     <NatalChartAttribution quiz={quiz} locale={locale} displayCopy={traditionalCopy} />
-  </Container></main>;
+  </Container>} />;
 }
 
 export function NatalChartGuidePage({ quiz, profile, locale, traditionalCopy }: { quiz: NatalChartQuestionnaire; profile: NatalSignProfile; locale: Locale; traditionalCopy?: (text: string) => string }) {

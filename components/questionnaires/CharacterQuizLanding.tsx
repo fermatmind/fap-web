@@ -1,4 +1,6 @@
-import Link from "next/link";
+import {worked} from "@/components/entertainment/landing/scoreExample";
+import {reflection} from "@/components/entertainment/landing/reflection";
+import { InlineChoice } from "@/components/entertainment/landing/InlineChoice";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { displayNavigationPath } from "@/lib/i18n/traditionalRoutes";
 import { questionnaireGuidePath, questionnairePath } from "@/lib/questionnaires/paths";
@@ -179,6 +181,11 @@ export function CharacterQuizLanding({ quiz, slug, locale, copyTraditional = tex
       "zh-TW": "本版未收錄《電馭叛客 2077》遊戲或動畫第二季的專屬角色。",
     }[locale]}`,
   ] as const : allFaq[index]);
+  const exampleFAQ = reflection(slug,locale);
+  if(exampleFAQ){
+    const score=worked(quiz,locale,profiles);
+    faq.splice(2,0,[score[0],score[1]],[exampleFAQ[0],exampleFAQ[1]]);
+  }
   const moreFaq = allFaq.filter((_, index) => !faqIndices.includes(index));
   const question = quiz.questions[0];
   const exampleQuiz = locale === "zh-TW" && slug === "chiikawa" ? {
@@ -199,6 +206,8 @@ export function CharacterQuizLanding({ quiz, slug, locale, copyTraditional = tex
   return <>
     <ExploreLandingSchema id={`${slug}-landing-schema`} title={title} description={edit.facts} path={path} locale={locale} faq={faq} />
     <TestExploreTemplate characterSlot
+      inlineStart={<InlineChoice quiz={quiz} lang={locale} read={read} label={text.start} />}
+
       rootAttributes={{ "data-profile-theme": edge || chapter ? "edgerunners" : bleach ? "bleach" : "chiikawa" }}
       copy={{ ...text, headline, title, description, trust: text.trust(quiz.questions.length, quiz.minutes), facts: edit.facts,
         stylesLink: resultsLink, stylesTitle: text.guides, compare: [[title, ...text.current], ...text.compare], faq }}
@@ -206,14 +215,7 @@ export function CharacterQuizLanding({ quiz, slug, locale, copyTraditional = tex
       profilesId="questionnaire-results" profiles={profiles} exploreLinks={links} compareLinks={[null, ...links]}
       endStartLabel={endStartLabel}
       sample={<CharacterLandingSamples tone={edge || bleach || chapter ? "night" : "plum"} label={text.samples} profiles={samples} />}
-      heroLinks={(!story || locale === "zh-TW") && <nav aria-label={locale === "en" ? "Quiz examples and languages" : locale === "zh" ? "示例与语言" : "範例與語言"} className="mt-3 flex flex-wrap gap-4 text-sm">
-        {!story && <a href={edge ? "#edgerunners-examples" : bleach ? "#bleach-examples" : "#chiikawa-examples"}>{examplesLink}</a>}
-        {locale === "zh-TW" && <>
-          <span aria-current="page">繁體中文</span>
-          <Link href={questionnairePath("zh", slug)} lang="zh-CN">简体中文</Link>
-          <Link href={questionnairePath("en", slug)} lang="en">English</Link>
-        </>}
-      </nav>}
+      heroLinks={!story && <a href={edge ? "#edgerunners-examples" : bleach ? "#bleach-examples" : "#chiikawa-examples"}>{examplesLink}</a>}
       insight={<><div><h2>{text.method}</h2><p data-ent-formula>{text.formula}</p><p>{readMethod(quiz.instructions ?? quiz.introduction)}</p></div>
         <ExploreChoicePreview label={text.sampleQuestion} prompt={read(question.prompt)} options={question.options.map(option => read(option.label))}
           notes={question.options.map(option => text.vote(profiles.find(profile => profile.id === option.directionId)!.range))} /></>}

@@ -1,3 +1,8 @@
+import { clarifyAnswer } from "@/components/entertainment/landing/faqExamples";
+import { collectionEntry } from "@/components/entertainment/landing/collection";
+import {worked} from "@/components/entertainment/landing/scoreExample";
+import {reflection} from "@/components/entertainment/landing/reflection";
+import { InlineChoice } from "@/components/entertainment/landing/InlineChoice";
 import { QuizArticleLink } from "@/components/tests/QuizArticleLink";
 import { DereExample } from "./DereExample";
 import Link from "next/link";
@@ -698,7 +703,14 @@ export function PortfolioFlagshipLanding({ quiz, locale, template: Template = Te
         };
       })} />;
   const title = locale === "zh-TW" && quiz.slug === "moral-alignment" ? "道德陣營測驗" : quiz.title[localeKey];
-  const faq = edit.faq.map(([question, answer]) => [question, answer] as const);
+  const collection = collectionEntry(quiz.slug, locale);
+  const faq = edit.faq.map(([question, answer]) =>
+    [question, collection ? clarifyAnswer(quiz.slug, locale, question, answer) : answer] as const);
+  const exampleFAQ = reflection(quiz.slug,locale);
+  if(exampleFAQ){
+    const score=worked(quiz,locale,profiles);
+    faq.splice(2,0,[score[0],score[1]],[exampleFAQ[0],exampleFAQ[1]]);
+  }
   const questions = config.slot === "B" && "paired" in config && config.paired === "eight-values"
     ? quiz.questions.filter(question => question.id === "E8_006")
     : config.slot === "B" && "facets" in config
@@ -728,7 +740,9 @@ export function PortfolioFlagshipLanding({ quiz, locale, template: Template = Te
   );
   return <>
     {Template === TestExploreTemplate && <ExploreLandingSchema id={`${quiz.slug}-landing-schema`} title={title} description={edit.facts} path={entry} locale={locale} faq={faq} freeAccessDescription={scopeOfFreeAccess} />}
-    <Template slot={config.slot} rootAttributes={{ "data-flagship-entry": quiz.slug }}
+    <Template slot={config.slot}
+      inlineStart={<InlineChoice quiz={quiz} lang={locale} read={value=>value[localeKey]} label={text.start} />}
+      rootAttributes={{ "data-flagship-entry": quiz.slug }}
       copy={{ ...text, title, description: englishDere
           ? "A friend says they’re looking forward to seeing you. How would you show you feel the same?"
           : edit.intro, facts: edit.facts, formula: edit.formula, faq,
@@ -788,13 +802,14 @@ export function PortfolioFlagshipLanding({ quiz, locale, template: Template = Te
           <a className="underline underline-offset-4" href="#dere-result-preview">Preview a result</a>
         </div>
       </>}{scopeOfFreeAccess && <p className="mt-3 text-sm">{scopeOfFreeAccess}</p>}
-        {config.notice && <p className="mt-3 text-sm">{config.notice[locale]}</p>}<nav aria-label={locale === "en" ? "Quiz languages" : locale === "zh" ? "测评语言" : "測驗語言"} className="mt-3 flex flex-wrap gap-4 text-sm">
+        {config.notice && <p className="mt-3 text-sm">{config.notice[locale]}</p>}
+        {collection ? (workedExampleId && <a href={`#${workedExampleId}`}>{text.sampleLink}</a>) : <nav aria-label={locale === "en" ? "Quiz languages" : locale === "zh" ? "测评语言" : "測驗語言"} className="mt-3 flex flex-wrap gap-4 text-sm">
         {workedExampleId && <a href={`#${workedExampleId}`}>{text.sampleLink}</a>}
         {([["zh", "zh-CN", "简体中文"], ["zh-TW", "zh-TW", "繁體中文"], ["en", "en", "English"]] as const).map(([language, lang, label]) =>
           language === locale ? <span key={language} lang={lang} aria-current="page">{label}</span>
             : <Link key={language} href={questionnairePath(language, quiz.slug)} lang={lang}>{label}</Link>,
         )}
-      </nav></>}
+      </nav>}</>}
       relatedSupplement={<>{quiz.slug === "8-values-political" && <p><a className="underline" href={`/${locale}/tests/explore/political-coordinates`}>{locale==="en"?"Prefer a two-axis chart? Take the 36-question Political Coordinates Test.":locale==="zh-TW"?"想看兩軸四象限？試試 36 題政治座標測試。":"想看两轴四象限？试试 36 题政治坐标测试。"}</a></p>}<p className="mt-4">{text.guideFree}</p><QuizCrossLinks slug={quiz.slug} locale={locale} /><QuizArticleLink slug={quiz.slug} locale={locale} /></>}
       rules={<><details data-ent-boundary className={quiz.slug === "moral-alignment" ? "[overflow-wrap:anywhere]" : undefined}><summary>{text.boundary}</summary><p>{edit.boundary}</p>
         {guideSections.filter(section => !config.visibleGuideIds?.includes(section.id)).map(guideSection)}

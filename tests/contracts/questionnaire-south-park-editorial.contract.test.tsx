@@ -29,7 +29,7 @@ describe("individual South Park group-participation editorial",()=>{
     for(const locale of ["zh","en"] as const){
       const dom=document.createElement("div");dom.innerHTML=renderToStaticMarkup(await entry.default({params:Promise.resolve({slug:quiz.slug,locale})}));
       expect(dom.querySelectorAll('#questionnaire-results article[data-ent-result-id]')).toHaveLength(7);
-      expect(dom.querySelectorAll('[data-ent-faq]')).toHaveLength(6);
+      expect(dom.querySelectorAll('[data-ent-faq]')).toHaveLength(8);
       expect(dom.querySelectorAll('[data-ent-faq][open]')).toHaveLength(3);
       const normalize=(s:string)=>s.replace(/\[\d+\]/g,"").replace(/\s+/g," ").trim();const body=normalize(dom.textContent??"");
       for(const faq of [...quiz.faq,...southParkLandingFaq])expect(body).toContain(normalize(faq.answer[locale]));

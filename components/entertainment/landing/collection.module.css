@@ -1,0 +1,250 @@
+.collection {
+  --ent-edge: color-mix(in srgb, var(--ink) 16%, transparent);
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+.collection :is(section, details, tr)[id] {
+  scroll-margin-block-start: 5rem;
+}
+.collection {
+  background: var(--paper);
+  counter-reset: chapter;
+}
+.collection .entry {
+  width: min(94%, 860px);
+  margin: clamp(20px, 4vw, 44px) auto;
+  border: 1px solid var(--ent-edge);
+  border-radius: 24px;
+  padding: clamp(16px, 3vw, 32px);
+  color: var(--ink);
+  background: #fff;
+  box-shadow: 0 12px 38px #1422450c;
+  box-sizing: border-box;
+}
+.collection .entry article {
+  display: block;
+  text-align: start;
+  padding: 0;
+  margin: auto;
+  color: var(--ink);
+}
+.collection .entry h2 {
+  font: 750 clamp(19px, 2vw, 26px) / 1.4 system-ui;
+  color: var(--ink);
+  margin: 20px 0;
+}
+.collection .entry progress {
+  display: block;
+  inline-size: 100%;
+  height: 7px;
+  margin-block-start: 10px;
+  accent-color: var(--ink);
+}
+.collection [data-entry].entry a[data-choice] {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+  border: 1px solid var(--ent-edge);
+  font: 550 1rem/1.5 system-ui;
+  min-height: 52px;
+}
+.collection [data-entry].entry a[data-choice]::before {
+  content: "";
+  border: 2px solid var(--ink);
+  border-radius: 100%;
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+.collection [data-entry].entry a[data-choice]:is(:hover, :focus-visible) {
+  background: var(--sun);
+}
+.collection .index {
+  justify-content: center;
+}
+.collection .index a {
+  font-weight: 650;
+  background: white;
+}
+.collection
+  :is(
+    [data-ent-module="summary"],
+    [data-ent-module="profiles"],
+    [data-ent-module="reference"] > section:first-child,
+    section:has(> #test-explore-compare),
+    section:has(> h2[id])
+  ):not([data-entry]) {
+  scroll-margin-top: 80px;
+}
+.collection > section[data-ent-module]:not([data-ent-module="hero"]),
+.collection > [data-test-explore-reference] > section:first-child {
+  padding-block: clamp(28px, 4vw, 58px);
+  border-top: 1px solid var(--ent-edge);
+}
+.collection > section[data-ent-module] > h2,
+.collection [data-test-explore-reference] > section > h2,
+.collection :global(.my-8) > h2,
+.collection :global(.pcArticle) section h2,
+.collection :global(.vWrap) > h2 {
+  color: var(--ink);
+  font: 800 clamp(24px, 2.6vw, 38px) / 1.23 system-ui;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+  margin: 0 0 20px;
+}
+.collection > section[data-ent-module] > h2:first-of-type::before,
+.collection [data-test-explore-reference] > section > h2::before,
+.collection :global(.my-8) > h2:first-of-type::before {
+  counter-increment: chapter;
+  content: counter(chapter, decimal-leading-zero);
+  display: block;
+  width: fit-content;
+  border-radius: 20px;
+  margin-block-end: 12px;
+  background: var(--sun);
+  color: var(--ink);
+  font: 800 14px/1 system-ui;
+  letter-spacing: 0.06em;
+  padding: 7px 14px;
+}
+.collection [data-ent-deliverable] {
+  background: white;
+  color: var(--ink);
+  border: 1px solid var(--ent-edge);
+  border-radius: 20px;
+  padding: 22px;
+}
+.collection
+  :is(
+    [data-ent-faq],
+    section:global(.my-8) details,
+    [data-ent-module="reference"] details
+  ) {
+  background: white;
+  border: 1px solid var(--ent-edge);
+  border-radius: 16px;
+  padding: 16px 20px;
+  margin: 10px 0;
+  color: var(--ink);
+}
+.collection :is([data-ent-faq], [data-ent-module="reference"] details) summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--ink);
+}
+.collection :is([data-ent-faq], [data-ent-module="reference"] details)[open] {
+  border-color: var(--ink);
+}
+.collection
+  :is([data-ent-faq], [data-ent-module="reference"] details)
+  summary::marker {
+  color: var(--ink);
+}
+.collection :is(#test-explore-compare, [data-ent-module="compare"]) table {
+  border-radius: 18px;
+  overflow: hidden;
+  background: white;
+}
+.collection :is(#test-explore-compare, [data-ent-module="compare"]) thead th {
+  color: white;
+  background: var(--ink);
+}
+.collection
+  [aria-labelledby="questionnaire-method"]
+  button[data-explore-start] {
+  background: var(--sun);
+  color: var(--ink);
+  border-radius: 18px;
+  padding: 14px 26px;
+  box-shadow: 0 4px #0003;
+}
+@media (max-width: 520px) {
+  .collection .quick :is(th, td) {
+    padding: 0.65rem;
+    font-size: 0.92rem;
+  }
+  .collection .index a {
+    padding: 0.5rem 0.85rem;
+  }
+}
+.collection .index,
+.collection .quick {
+  inline-size: min(68rem, 92%);
+  margin: 24px auto;
+  color: var(--ink);
+  font: 500 1rem/1.55 system-ui;
+}
+.collection .index {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 12px;
+}
+.collection .index a {
+  border: 1px solid var(--ent-edge);
+  border-radius: 2rem;
+  padding: 0.55rem 1rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+.collection .index a:is(:hover, :focus-visible) {
+  background: var(--sun);
+}
+.collection .quick details {
+  background: white;
+  border-radius: 1.1rem;
+  border: 1px solid var(--ent-edge);
+  overflow: clip;
+  padding: 0;
+  margin: 0;
+}
+.collection .quick summary {
+  cursor: pointer;
+  padding: 1rem 1.25rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 700;
+}
+.collection .quick summary::marker {
+  color: var(--sun);
+}
+.collection .quick table {
+  inline-size: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  margin: 0;
+}
+.collection .quick :is(th, td) {
+  text-align: start;
+  padding: clamp(0.6rem, 1.6vw, 1rem);
+  vertical-align: top;
+  border-block-end: 1px solid var(--ent-edge);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  color: var(--ink);
+}
+.collection .quick tr > :first-child {
+  inline-size: 32%;
+}
+.collection .quick a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+.collection .quick tr:target {
+  background: color-mix(in srgb, var(--sun) 42%, var(--paper));
+}
+
+.collection p.reading {
+  max-inline-size: min(68rem, 92%);
+  margin: 1.5rem auto 1rem;
+  border-inline-start: 3px solid var(--ink);
+  padding-inline: 1rem;
+  color: var(--ink);
+  font: 500 1rem/1.7 system-ui, sans-serif;
+  text-align: start;
+  text-wrap: pretty;
+}

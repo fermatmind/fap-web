@@ -5,9 +5,11 @@ export function Atlas({
   title,
   columns,
   fold = false,
+  compact = false,
   kind = "types",
 }: {
   fold?: boolean;
+  compact?: boolean;
   kind?: "bands" | "dimensions" | "types";
   rows: readonly AtlasRow[];
   title: string;
@@ -26,7 +28,11 @@ export function Atlas({
       </thead>
       <tbody>
         {rows.map((row) => (
-          <tr key={row.id} id={anchor(row.id)} data-ent-result-id={row.id}>
+          <tr
+            key={row.id}
+            id={anchor(row.id)}
+            data-ent-result-id={compact ? undefined : row.id}
+          >
             <th scope="row">
               <a href={"#" + anchor(row.id)}>{row.name}</a>
             </th>
@@ -40,7 +46,7 @@ export function Atlas({
     <>
       <JsonLd id="ent-result-list" data={itemList(rows)} />
       {fold ? (
-        <details data-result-details open>
+        <details data-result-details open={!compact}>
           <summary>
             {columns.join(" · ")} ({rows.length})
           </summary>

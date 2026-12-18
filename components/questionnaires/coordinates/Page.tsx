@@ -1,3 +1,6 @@
+import {VisualFAQ, VisualFinish, faqCaption} from "@/components/entertainment/landing/VisualSections";
+import { VisualHero } from "@/components/entertainment/landing/VisualHero";
+import { CollectionLayout } from "@/components/entertainment/landing/CollectionLayout";
 import { ResourceGuide } from "../ResourceGuide";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -137,13 +140,42 @@ export function coordinatePage(language: string, stage: string) {
       </ResourceGuide>
     );
   }
+  // Keep the localized HTML, including its original poster canvas and sticky link.
+  const opening = copy[l].before;
+  // The static article owns the translated anchors and examples. Split only its final chapter.
+  const [article, tail] = copy[l].after.split('<section class="chapter " id="faq">');
+  const heading=tail?.match(/<h2>(.*?)<\/h2>/)?.[1];
+  const questions=Array.from(tail?.matchAll(/<details[^>]*><summary[^>]*>(.*?)<\/summary>([\s\S]*?)<\/details>/g)??[]);
+  const endCopy=tail?.match(/<h3 id="endtitle">(.*?)<\/h3><p id="endtext">(.*?)<\/p><a [^>]*href="([^"]+)">(.*?)<\/a>/);
+  const facts=Array.from(tail?.matchAll(/<li>(.*?)<\/li>/g)??[],m=>m[1]);
+  if(!heading||questions.length!==bank.faq.length||!endCopy||!facts.length)throw Error("Invalid coordinates FAQ or closing copy");
+
+  const grid = '<div class="herogrid">';
+  const poster = '<div class="pcHeroPoster"';
+  const [prefix, body] = opening.split(grid);
+  const split = body?.indexOf(poster) ?? -1;
+  const end = body?.lastIndexOf("</div></div></div>") ?? -1;
+  if (!body || split < 0 || end <= split) throw Error("Unexpected political coordinates hero");
   return (
-    <div lang={lang} data-flagship-entry="political-coordinates">
-      {ld}
-      <div className="pcArticle" dangerouslySetInnerHTML={{ __html: copy[l].before }} />
+    <CollectionLayout slug="political-coordinates" lang={l} attributes={{"data-flagship-entry":"political-coordinates"}}
+    schema={ld} hero={
+      <div className="pcArticle">
+        <div dangerouslySetInnerHTML={{ __html: prefix + "</div></div>" }} />
+        <VisualHero lead={<div dangerouslySetInnerHTML={{__html:body.slice(0,split)}} />}
+          deck={<div dangerouslySetInnerHTML={{__html:body.slice(split,end)}} />} />
+        <div dangerouslySetInnerHTML={{__html:body.slice(end + "</div></div></div>".length)}} />
+      </div>
+    }
+    start={
       <CoordinatesQuiz locale={l} inline />
-      <div className="pcArticle" dangerouslySetInnerHTML={{ __html: copy[l].after }} />
+    }
+    sections={<>       <div className="pcArticle" dangerouslySetInnerHTML={{ __html: article }} />
       <Illustrations locale={l} />
-    </div>
+    </>}
+    questions={<section className="chapter" id="faq"><VisualFAQ id="pc-faq-heading" caption={faqCaption(l)} title={heading}>
+      {questions.map(([,q,answer],i)=><details key={q} open={i<3}><summary>{q}</summary><div dangerouslySetInnerHTML={{__html:answer}} /></details>)}
+    </VisualFAQ></section>}
+    closing={<VisualFinish titleId="endtitle" introId="endtext" title={endCopy[1]} intro={endCopy[2]} action={<a href={endCopy[3]}>{endCopy[4]}</a>} facts={facts}/>}
+    />
   );
 }

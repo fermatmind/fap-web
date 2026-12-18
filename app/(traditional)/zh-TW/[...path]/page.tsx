@@ -1,3 +1,4 @@
+import { groups } from "@/components/entertainment/landing/collection";
 import { hasInlineChoice } from "@/components/entertainment/landing/firstChoice";
 import { ResourceGuide } from "@/components/questionnaires/ResourceGuide";
 import { PortfolioFlagshipLanding, hasPortfolioFlagship } from "@/components/tests/PortfolioFlagshipLanding";
@@ -110,10 +111,11 @@ export default async function TraditionalPage(props: Props) {
   const guide = /^\/zh-TW\/tests\/explore\/([^/]+)\/results\/([^/]+)$/u.exec(path);
   const landing = async (content: ReactNode, getQuiz?: () => Promise<import("@/lib/questionnaires/types").Questionnaire | null | undefined>) => {
     if (!landingSlug) return guide ? <>{content}<ArchiveGuideShare slug={guide[1]} id={guide[2]} locale="zh-TW" /></> : content;
-    const quiz = hasPortfolioLanding(landingSlug) ? await getQuiz?.() : null;
+    const native = [...groups.archetype,...groups.questionnaire].some(s=>s===landingSlug);
+    const quiz = native || hasPortfolioLanding(landingSlug) ? await getQuiz?.() : null;
     if (quiz && hasInlineChoice(landingSlug)) return (await import("@/components/entertainment/landing/LiveLanding")).liveLanding(quiz, "zh-TW");
     if (quiz && hasPortfolioFlagship(landingSlug)) return <PortfolioFlagshipLanding quiz={quiz} locale="zh-TW" />;
-    return <ExploreTestShell slug={landingSlug} category={category} preview={quiz ? await preparePortfolioLanding(landingSlug, "zh-TW", quiz) : null}>{content}</ExploreTestShell>;
+    return <ExploreTestShell native={native && quiz ? {quiz,lang:"zh-TW"}:undefined} slug={landingSlug} category={category} preview={quiz ? await preparePortfolioLanding(landingSlug, "zh-TW", quiz) : null}>{content}</ExploreTestShell>;
   };
   const mixed = traditionalMixedQuestionnaireRoute(path.slice("/zh-TW".length));
   if (mixed) {

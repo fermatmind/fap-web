@@ -15,11 +15,12 @@ export async function liveLanding(quiz: Questionnaire, lang: Language) {
   const { slug, version, minutes } = quiz;
   if (!hasInlineChoice(slug)) throw Error("Unregistered pilot");
   const key = lang === "en" ? "en" : "zh";
-  const { Page } = await (slug === "flower"
-    ? import("./products/flower")
-    : slug === "moon-phase"
-      ? import("./products/moon")
-      : import("./products/difficult"));
+  const loaders = {
+    flower: () => import("./products/flower"),
+    "moon-phase": () => import("./products/moon"),
+    "difficult-person-test": () => import("./products/difficult"),
+  };
+  const { Page } = await loaders[slug]();
   const ui: Record<string, string> = { ...(await labels[lang]()).default };
   delete ui.local;
   const q = quiz.questions[0];

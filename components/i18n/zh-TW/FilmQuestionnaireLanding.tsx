@@ -1,3 +1,4 @@
+import { NativeFAQ } from "@/components/entertainment/landing/VisualSections";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { barbieLandingFaq, barbieLandingSections } from "@/components/questionnaires/BarbieLandingEditorial";
@@ -211,7 +212,8 @@ export function FilmQuestionnaireLanding({ quiz, overviewCopy }: { quiz: Questio
         {section.paragraphs.map((paragraph, index) => <p key={index}><FilmCopy text={paragraph.zh} slug={slug} /></p>)}
       </section>)}
     </section>
-    <section className="space-y-4 leading-8">
+    <NativeFAQ slug={quiz.slug} lang={"zh-TW"} name={quiz.title["zh"]}>
+<section className="space-y-4 leading-8">
       <h2 className="text-2xl font-semibold">常見問題</h2>
       {faq.map((item, index) => <div key={index}>
         <h3 className="text-xl font-semibold">{item.question.zh}</h3>
@@ -219,6 +221,7 @@ export function FilmQuestionnaireLanding({ quiz, overviewCopy }: { quiz: Questio
           ? archetypePrivacyAnswer(slug) : item.answer.zh} slug={slug} /></p>
       </div>)}
     </section>
+</NativeFAQ>
     {references?.length ? <section className="space-y-3 leading-8">
       <h2 className="text-2xl font-semibold">來源與補充說明</h2>
       <ol>{references.map((item, index) => <li key={item.url} id={`${slug}-reference-${index + 1}`}>

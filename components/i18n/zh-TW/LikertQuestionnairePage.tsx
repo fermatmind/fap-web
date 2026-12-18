@@ -1,3 +1,4 @@
+import { NativeFAQ } from "@/components/entertainment/landing/VisualSections";
 import { TraditionalGuide } from "./TraditionalGuide";
 import { usesEditorialGuide } from "@/lib/questionnaires/editorialGuides";
 import { QuizArticleLink } from "@/components/tests/QuizArticleLink";
@@ -379,13 +380,15 @@ export async function LikertQuestionnairePage({ slug, take, profile }: Stage) {
         {section.paragraphs.map((paragraph, offset) => <p key={offset}><CitedCopy text={paragraph.zh} slug={slug} /></p>)}
       </section>)}
     </section>
-    <section className="space-y-4 leading-8">
+    <NativeFAQ slug={quiz.slug} lang={"zh-TW"} name={quiz.title["zh"]}>
+<section className="space-y-4 leading-8">
       <h2 className="text-2xl font-semibold">常見問題</h2>
       {[...quiz.faq, ...faq].map((item, index) => <div key={index}>
         <h3 className="text-xl font-semibold">{item.question.zh}</h3>
         <p><CitedCopy text={item.answer.zh} slug={slug} /></p>
       </div>)}
     </section>
+</NativeFAQ>
     {slug === "character-strengths" && <QuestionnaireCharacterSource locale="zh" traditional />}
     {slug === "work-traits-reflection" && <WorkTraitsContext locale="zh" traditional />}
     {slug === "work-activity-interests" && <WorkActivityContext locale="zh" displayLocale="zh-TW" />}

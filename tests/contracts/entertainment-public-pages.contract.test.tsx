@@ -52,7 +52,15 @@ describe("complete bilingual entertainment entry rendering", () => {
           if (index) expect(metadata.alternates?.languages).toMatchObject({ en: `https://fermatmind.com/en/tests/explore/${quiz.slug}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/${quiz.slug}` });
           else expect(metadata.alternates?.languages).toBeUndefined();
           expect(metadata.robots).toMatchObject({ index, follow: true });
-          const schemas = [...dom.querySelectorAll('script[type="application/ld+json"]')];
+          const schemas = [...dom.querySelectorAll('script[type="application/ld+json"]')].filter(node => !node.closest("#ent-quick"));
+          const atlas=dom.querySelector("#ent-quick");
+          if(atlas){
+            const lists=atlas.querySelectorAll('script[type="application/ld+json"]');
+            expect(lists).toHaveLength(1);
+            const list=JSON.parse(lists[0].textContent!);
+            expect(list["@type"]).toBe("ItemList");
+            expect(list.itemListElement.map((i:{url:string})=>i.url)).toEqual([...atlas.querySelectorAll("tbody tr")].map(row=>"#"+row.id));
+          }
           const flagship = dom.querySelector(`main[data-flagship-entry="${quiz.slug}"]`);
           if (flagship) {
             expect(schemas).toHaveLength(1);
@@ -63,7 +71,7 @@ describe("complete bilingual entertainment entry rendering", () => {
               name: node.querySelector("summary")?.textContent,
               acceptedAnswer: { "@type": "Answer", text: node.querySelector("[data-ent-faq-answer]")?.textContent },
             }));
-            expect(visibleFaq).toHaveLength(6);
+            expect(visibleFaq).toHaveLength(flagship.hasAttribute("data-ent-family") ? 8 : 6);
             expect(faq?.mainEntity).toEqual(visibleFaq);
           } else {
             expect(schemas).toHaveLength(2);

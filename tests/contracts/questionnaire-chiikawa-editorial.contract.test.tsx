@@ -31,7 +31,7 @@ describe("individual six-character editorial", () => {
       expect(new Set(summaries).size).toBe(6);
       for (const summary of summaries) expect(dom.textContent).toContain(summary);
       expect(dom.querySelectorAll('#questionnaire-results article[data-ent-result-id]')).toHaveLength(6);
-      expect(dom.querySelectorAll('[data-ent-faq]')).toHaveLength(6);
+      expect(dom.querySelectorAll('[data-ent-faq]')).toHaveLength(8);
       expect(dom.querySelectorAll('[data-ent-faq][open]')).toHaveLength(3);
       const normalize = (text: string) => text.replace(/\[\d+\]/g, "").replace(/\s+/g, " ").trim();
       const body = normalize(dom.textContent ?? "");
