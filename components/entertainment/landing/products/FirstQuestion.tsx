@@ -1,9 +1,9 @@
 "use client";
 import { useInteractive } from "@/components/entertainment/landing/useInteractive";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { PageData } from "./model";
-import { saveChoice, stageDeniedChoice } from "../firstChoice";
+import { saveChoice, stageDeniedChoice, watchChoiceTraversal } from "../firstChoice";
 
 export function FirstQuestion({
   d,
@@ -17,6 +17,7 @@ export function FirstQuestion({
   const [busy, setBusy] = useState(false);
   const q = d.questions[0];
   const path = new URL(d.canonical).pathname + "/take";
+  useEffect(() => watchChoiceTraversal(path.split("/")[4], false), [path]);
   function choose(e: React.MouseEvent<HTMLAnchorElement>, id: string) {
     if (busy) return e.preventDefault();
     setBusy(true);

@@ -2,6 +2,7 @@ import { afterEach, describe, it, expect, vi } from "vitest";
 import {
   saveChoice,
   stageDeniedChoice,
+  watchChoiceTraversal,
   takeChoice,
   hasInlineChoice,
 } from "@/components/entertainment/landing/firstChoice";
@@ -62,7 +63,7 @@ describe("collection handoff across a document reload without storage", () => {
     stage();
     history.replaceState({ ...history.state, other: 1 }, "");
     expect(takeChoice(slug, "v1", q)).toBe("second");
-    expect(history.state).toEqual({ other: 1 });
+    expect(history.state).toEqual({ other: 1, entReload: path });
     expect(location.hash).toBe("");
     history.replaceState(history.state, "", path + "#continue");
     expect(takeChoice(slug, "v1", q)).toBeUndefined();
@@ -77,6 +78,29 @@ describe("collection handoff across a document reload without storage", () => {
     expect(takeChoice(slug, "v1", q)).toBeUndefined();
     expect(history.state.entFirst).toBeUndefined();
     expect(location.hash).toBe("");
+  });
+  it("scopes traversal to marked entries and detaches the capture handler", () => {
+    history.replaceState({}, "", path);
+    expect(watchChoiceTraversal(slug, true)).toBeUndefined();
+    history.replaceState({ entReload: path }, "", path);
+    expect(watchChoiceTraversal("flower", true)).toBeUndefined();
+    const stop = watchChoiceTraversal(slug, true);
+    expect(stop).toBeTypeOf("function");
+    stop?.();
+    history.replaceState(null, "", path.slice(0, -5));
+    const detach = watchChoiceTraversal(slug, false);
+    const observe = vi.fn();
+    window.addEventListener("popstate", observe);
+    try {
+      history.replaceState({}, "", path);
+      window.dispatchEvent(new PopStateEvent("popstate", { state: {} }));
+      detach?.();
+      window.dispatchEvent(new PopStateEvent("popstate", { state: { entReload: path } }));
+      expect(observe).toHaveBeenCalledTimes(2);
+    } finally {
+      detach?.();
+      window.removeEventListener("popstate", observe);
+    }
   });
   it("does not cross products or opt earlier pilots into the fallback", () => {
     expect(stageDeniedChoice(path, "v1", q, "second")).toBe(false);

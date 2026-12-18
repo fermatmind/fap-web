@@ -18,7 +18,7 @@ import { selectedChoiceIds } from "@/lib/questionnaires/orderedChoices";
 import takeStyles from "@/components/quiz/AssessmentTake.module.css";
 import sessionStyles from "./QuestionnaireTake.module.css";
 
-import { canResumeChoice, takeChoice } from "@/components/entertainment/landing/firstChoice";
+import { canResumeChoice, takeChoice, watchChoiceTraversal } from "@/components/entertainment/landing/firstChoice";
 import { questionnaireTrackingPayload } from "@/lib/questionnaires/tracking";
 import { QuestionnaireWelcome, questionnaireButtonClass as button } from "./QuestionnaireWelcome";
 import { QuestionnaireResultReading } from "./QuestionnaireResultReading";
@@ -83,6 +83,9 @@ export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, loca
   const archiveHint = getArchiveExperience(quiz.slug)?.startHint[archiveLocale];
   const traditionalEntryShare = traditional && ((!traditionalArchetype && !traditionalDirectional) || quiz.slug === "euphoria-character-quiz" || quiz.slug === "values-assessment");
   const standalone = useQuestionnaireTake();
+  useEffect(() => {
+    if (standalone && canResumeChoice(quiz.slug)) return watchChoiceTraversal(quiz.slug, true);
+  }, [standalone, quiz.slug]);
   const readQuestionnaireDraft = useCallback((value: Questionnaire, raw: string | null) => readQuestionnaireDraftWithScorer(value, raw, scoreQuestionnaire), [scoreQuestionnaire]);
   const ready = useSyncExternalStore(subscribeReady, () => true, () => false);
   const zh = locale === "zh", key = `fm_questionnaire_draft:${quiz.slug}`;
