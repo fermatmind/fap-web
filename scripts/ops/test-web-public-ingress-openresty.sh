@@ -29,10 +29,16 @@ container_id="$(docker run --rm -d -p 127.0.0.1::443 \
       -e "s#/www/sites/fermatmind.com/ssl/fullchain.pem#/tmp/probe/test.crt#g" \
       -e "s#/www/sites/fermatmind.com/ssl/privkey.pem#/tmp/test.key#g" \
       -e "s#/var/log/nginx/access.log#/tmp/probe/site-access.log#g" \
+      -e "s#/var/log/nginx/fm-shadow.log#/tmp/probe/shadow.log#g" \
+      -e "s/verified_until { default [0-9]*/verified_until { default 4102444800/" \
+      -e "/location @fm_rate_response/i\    location = /fixture-429 { error_page 418 = @fm_rate_response; return 418; }" \
       /tmp/source.conf > /tmp/candidate.conf
     cat > /tmp/nginx.conf <<EOF
 events {}
 http {
+  # Synthetic peers for this disposable loopback fixture only.
+  set_real_ip_from 0.0.0.0/0;
+  real_ip_header X-Fixture-IP;
   proxy_cache_path /tmp/fap-web-ingress-cache keys_zone=fermatmind_public:1m;
   include /tmp/candidate.conf;
   server {
@@ -50,6 +56,7 @@ http {
       if (!-f /tmp/asset-recovered) { return 502; }
       return 200 "/* recovered */";
     }
+    location /en/career/ { return 200 "observed upstream"; }
     location / { return 404; }
   }
 }
@@ -126,3 +133,42 @@ digest="$(last_uv_digest)"
 [[ "$(probe /zh/results/private --cookie "fm_uv_consent=1; fm_uv_daily=$browser_id")" == 200 && "$(last_uv_digest)" == "-" ]]
 ! grep -qi '^Set-Cookie: fm_uv_daily=' "$probe_dir/headers" || exit 1
 printf 'ingress syntax, verified TLS, static cache recovery, and consented daily browser identity passed\n'
+
+# Exercise the response template separately. No production route invokes it during observation.
+grep -Fq 'limit_req_dry_run on;' "$CONFIG"
+assert_response /fixture-429 429 no-store
+grep -qi '^Retry-After: 60' "$probe_dir/headers"
+shadow="$probe_dir/shadow.log"
+check_shadow() {
+  local expected="$1"
+  shift
+  [[ "$(probe "$@")" == 200 ]]
+  tail -1 "$shadow" | grep -F "$expected" || { tail -1 "$shadow"; exit 1; }
+}
+base=/en/career/example
+check_shadow 'unverified_probe document' "$base" -A FermatMind-SEO-Platform-test -H 'X-Forwarded-For: 139.224.130.204' -H 'X-Fixture-IP: 192.0.2.4'
+ads_ip="$(awk '/^geo .fm_net_ads /{found=1} found && /^  [0-9]+[.]/ {split($1,a,"/");print a[1];exit}' "$CONFIG")"
+[[ -n "$ads_ip" ]]
+for agent in Mediapartners-Google AdsBot-Google; do
+  check_shadow 'ads trusted' "$base" -A "$agent" -H "X-Fixture-IP: $ads_ip"
+done
+check_shadow 'unverified_ads document' "$base" -A AdsBot-Google -H 'X-Fixture-IP: 192.0.2.4'
+check_shadow 'probe trusted' "$base" -A FermatMind-SEO-Platform-test -H 'X-Fixture-IP: 139.224.130.204'
+check_shadow 'prefetch unknown flight' "$base" -H 'Next-Router-Prefetch: 1'
+check_shadow 'rsc unknown flight' "$base?_rsc=fixture"
+check_shadow 'would403_eleven' "$base" -A ElevenLabsCrawler
+check_shadow 'social document' "$base" -A facebookexternalhit
+check_shadow 'unknown meta' "$base" -A Meta-ExternalAgent
+for i in {1..10}; do
+  [[ "$(probe "$base" -A Parallel.ai -H "X-Fixture-IP: 192.0.2.$i")" == 200 ]]
+done
+grep -q 'parallel none REJECTED_DRY_RUN 200' "$shadow"
+for i in {1..101}; do
+  [[ "$(probe "/en/career/test-$i" -H 'X-Fixture-IP: 192.0.2.150')" == 200 ]]
+done
+grep -q 'document none REJECTED_DRY_RUN 200' "$shadow"
+tail -1 "$shadow" | grep -q 'slow scan'
+[[ "$(probe /zzprobea7f3c91e2b8d4056)" == 404 ]]
+tail -1 "$shadow" | grep -q 'would403_probe'
+! grep -Eq 'fixture|192\.0\.2\.|/en/|incomplete' "$shadow" || exit 1
+printf 'Shadow classification, aggregation, sliding scan and pass-through passed\n'
