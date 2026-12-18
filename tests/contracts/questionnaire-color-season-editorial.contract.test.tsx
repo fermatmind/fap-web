@@ -39,7 +39,7 @@ describe("individual visible palette editorial",()=>{
     for(const locale of ["zh","en"] as const){
       const dom=document.createElement("div");dom.innerHTML=renderToStaticMarkup(await entry.default({params:Promise.resolve({slug:quiz.slug,locale})}));
       expect(dom.querySelector("#questionnaire-purpose")?.textContent).toBe(locale==="zh"?"色彩季节测试探索什么？可见配色与偏好范围":"What does this Color Analysis Quiz explore? Visible palettes and preference scope");
-      expect(dom.querySelectorAll('[aria-labelledby="questionnaire-faq"] > section')).toHaveLength(14);
+      expect(dom.querySelectorAll('[aria-labelledby="questionnaire-faq"] details > summary')).toHaveLength(14);
       expect(dom.querySelectorAll('[aria-labelledby="questionnaire-results"] > ul > li')).toHaveLength(4);
       const normalize=(s:string)=>s.replace(/\[\d+\]/g,"").replace(/\s+/g," ").trim();const body=normalize(dom.textContent??"");
       for(const section of [...quiz.guide,...colorSeasonLandingSections])for(const paragraph of section.paragraphs)expect(body).toContain(normalize(paragraph[locale]));

@@ -145,7 +145,8 @@ describe("T130 original six-role anime-story quiz", () => {
         const html = renderToStaticMarkup(await entry.default(props)), metadata = await entry.generateMetadata(props);
         expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${path}`); expect(metadata.title).toBe(quiz.seoTitle[locale]);
         expect(html).toContain(quiz.instructions![locale]);
-        expect(html).toContain(locale === "zh" ? "原创故事角色测试" : "An original story-role quiz");
+        expect(html).toContain('data-visual-lead=""><h1');
+        expect(html).toContain('data-hero-facts=""');
         expect(quiz.resultHeading?.[locale]).toBeTruthy();
         for (const section of quiz.guide.slice(0, 3)) expect(html).toContain(standaloneStoryLandingCopy(section.paragraphs[0][locale], locale));
         const hub = renderToStaticMarkup(<MoreTests locale={locale} />); expect(hub).toContain(`href="${path}"`); expect(hub).not.toContain("/tests/play/anime-character-archetype-test");

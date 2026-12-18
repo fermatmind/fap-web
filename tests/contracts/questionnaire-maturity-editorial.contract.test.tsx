@@ -41,7 +41,7 @@ describe("individual four-practice maturity editorial", () => {
       for (const summary of summaries) expect(dom.textContent).toContain(summary);
       expect(dom.querySelectorAll('[aria-labelledby="questionnaire-results"] > ul > li')).toHaveLength(4);
       expect(dom.querySelector("#questionnaire-results")?.textContent).toContain(locale === "zh" ? "四部分完整" : "four complete");
-      expect(dom.querySelectorAll('[aria-labelledby="questionnaire-faq"] > section')).toHaveLength(14);
+      expect(dom.querySelectorAll('[aria-labelledby="questionnaire-faq"] details > summary')).toHaveLength(14);
       const normalize = (text: string) => text.replace(/\[\d+\]/g, "").replace(/\s+/g, " ").trim();
       const body = normalize(dom.textContent ?? "");
       for (const faq of maturityLandingFaq) expect(body).toContain(normalize(faq.answer[locale]));

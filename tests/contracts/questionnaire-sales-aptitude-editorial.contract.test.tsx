@@ -37,7 +37,7 @@ describe("individual sales practice practice editorial",()=>{
       const dom=document.createElement("div");dom.innerHTML=renderToStaticMarkup(await entry.default({params:Promise.resolve({slug:quiz.slug,locale})}));
       expect(dom.querySelectorAll('[aria-labelledby="questionnaire-results"] > ul > li')).toHaveLength(4);
       expect(dom.querySelector("#questionnaire-purpose")?.textContent).toBe(locale==="zh"?"销售能力测试练什么？四组情境与算术任务":"What does this Sales Aptitude Test practise? Four scenario and maths groups");
-      expect(dom.querySelectorAll('[aria-labelledby="questionnaire-faq"] > section')).toHaveLength(14);
+      expect(dom.querySelectorAll('[aria-labelledby="questionnaire-faq"] details > summary')).toHaveLength(14);
       const normalize=(s:string)=>s.replace(/\[\d+\]/g,"").replace(/\s+/g," ").trim();const body=normalize(dom.textContent??"");
       for(const faq of [...quiz.faq,...salesAptitudeLandingFaq])expect(body).toContain(normalize(faq.answer[locale]));
       for(const section of [...quiz.guide,...salesAptitudeLandingSections])for(const paragraph of section.paragraphs)expect(body).toContain(normalize(paragraph[locale]));

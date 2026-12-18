@@ -96,7 +96,8 @@ describe("T165 original bilingual computer literacy practice", () => {
       const entryDom = document.createElement("div"); entryDom.innerHTML = html;
       expect(entryDom.querySelector("h1")?.textContent).toBe(quiz.title[locale]);
       expect(renderToStaticMarkup(<MoreTests locale={locale} />)).toContain(quiz.title[locale]); expect(renderToStaticMarkup(<MoreTests locale={locale} />)).toContain(`href="${path}"`);
-      expect(html).toContain(locale === "zh" ? "原创练习题" : "Original practice bank");
+      expect(html).toContain('data-visual-lead=""><h1');
+        expect(html).toContain('data-hero-facts=""');
       for (const profile of quiz.profiles) {
         const publicPath = `${path}/results/${profile.id}`, props = { params: Promise.resolve({ locale, slug: quiz.slug, profile: profile.id }) }, rendered = renderToStaticMarkup(await guide.default(props)), metadata = await guide.generateMetadata(props), dom = document.createElement("div"); dom.innerHTML = rendered;
         expect(dom.querySelector("h1")?.textContent).toBe(profile.title[locale]); for (const section of profile.sections) for (const text of section.paragraphs) expect(dom.textContent).toContain(text[locale]);
