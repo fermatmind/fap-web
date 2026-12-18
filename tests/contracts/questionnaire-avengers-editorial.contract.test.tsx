@@ -28,7 +28,7 @@ describe("individual Avengers handmade-display editorial",()=>{
     for(const locale of ["zh","en"] as const){
       const dom=document.createElement("div");dom.innerHTML=renderToStaticMarkup(await entry.default({params:Promise.resolve({slug:quiz.slug,locale})}));
       expect(dom.querySelectorAll('[aria-labelledby="questionnaire-results"] > ul > li')).toHaveLength(6);
-      expect(dom.querySelectorAll('[aria-labelledby="questionnaire-faq"] > section')).toHaveLength(14);
+      expect(dom.querySelectorAll('[aria-labelledby="questionnaire-faq"] details > summary')).toHaveLength(14);
       const normalize=(s:string)=>s.replace(/\[\d+\]/g,"").replace(/\s+/g," ").trim();const body=normalize(dom.textContent??"");
       for(const faq of [...quiz.faq,...avengersLandingFaq])expect(body).toContain(normalize(faq.answer[locale]));
       for(const section of [...quiz.guide,...avengersLandingSections])for(const paragraph of section.paragraphs)expect(body).toContain(normalize(paragraph[locale]));

@@ -135,7 +135,7 @@ describe("original adult age-context choices and all seven complete readings", (
       expect(dom.querySelector("h1")?.textContent).toBe(quiz.title[locale]); expect(dom.textContent).toContain(quiz.instructions![locale]);
       for (const id of ["raw-wins-explanation", "ties-explanation", "low-direction-explanation"]) {
         const text = quiz.guide.find(s => s.id === id)!.paragraphs[0][locale];
-        expect([...dom.querySelectorAll("#questionnaire-method ~ p, section[aria-labelledby='questionnaire-method'] p")].some(p => p.textContent === text)).toBe(true);
+        expect([...dom.querySelectorAll("#questionnaire-method p")].some(p => p.textContent === text)).toBe(true);
       }
       const meta = await entry.generateMetadata(props); expect(meta.title).toBe(quiz.seoTitle[locale]); expect(meta.description).toBe(quiz.description[locale]);
       const directory = document.createElement("div"); directory.innerHTML = renderToStaticMarkup(<MoreTests locale={locale}/>);

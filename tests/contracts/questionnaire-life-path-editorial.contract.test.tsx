@@ -13,7 +13,7 @@ describe("Life Path transparent symbolic calculator editorial", () => {
     for(const s of [...data.guide,...birthNumberSections]) for(const p of s.paragraphs) expect(text).toContain(p[locale]);
     for(const f of [...data.faq,...birthNumberFaq]) expect(text).toContain(f.answer[locale]);
     expect(dom.querySelectorAll('[aria-labelledby="birth-number-public-guides"] li')).toHaveLength(12);
-    expect(dom.querySelectorAll('[aria-labelledby="birth-number-faq"] h3')).toHaveLength(14);
+    expect(dom.querySelectorAll('[aria-labelledby="birth-number-faq"] details > summary')).toHaveLength(14);
     expect(dom.querySelectorAll('input[type="checkbox"][required],input[type="checkbox"][checked]')).toHaveLength(0);
     expect(dom.querySelectorAll('[data-entertainment-activity-opt-in]')).toHaveLength(1);
     expect(dom.querySelectorAll('#birth-number-year,#birth-number-month,#birth-number-day')).toHaveLength(3);

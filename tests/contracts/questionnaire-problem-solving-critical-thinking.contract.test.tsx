@@ -116,7 +116,8 @@ describe("T170 original bilingual bounded problem-solving practice", () => {
     try { for (const locale of ["en", "zh"] as const) {
       const path = `/${locale}/tests/explore/problem-solving-critical-thinking`, props = { params: Promise.resolve({ locale, slug: quiz.slug }) }, html = renderToStaticMarkup(await entry.default(props)), meta = await entry.generateMetadata(props);
       expect(meta.title).toBe(quiz.seoTitle[locale]); expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${path}`); expect(html).toContain(quiz.instructions![locale]); expect(renderToStaticMarkup(<MoreTests locale={locale} />)).toContain(`href="${path}"`);
-      expect(html).toContain(locale === "zh" ? "原创练习题" : "Original practice bank");
+      expect(html).toContain('data-visual-lead=""><h1');
+        expect(html).toContain('data-hero-facts=""');
       for (const profile of quiz.profiles) {
         const publicPath = `${path}/results/${profile.id}`, props = { params: Promise.resolve({ locale, slug: quiz.slug, profile: profile.id }) }, rendered = renderToStaticMarkup(await guide.default(props)), metadata = await guide.generateMetadata(props), dom = document.createElement("div"); dom.innerHTML = rendered;
         expect(dom.querySelector("h1")?.textContent).toBe(profile.title[locale]); for (const section of profile.sections) for (const text of section.paragraphs) expect(dom.textContent).toContain(text[locale]);

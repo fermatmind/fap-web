@@ -31,7 +31,7 @@ describe("individual English grammar practice editorial",()=>{
       const dom=document.createElement("div");dom.innerHTML=renderToStaticMarkup(await entry.default({params:Promise.resolve({slug:quiz.slug,locale})}));
       expect(dom.querySelectorAll('[aria-labelledby="questionnaire-results"] > ul > li')).toHaveLength(4);
       expect(dom.querySelector("#questionnaire-purpose")?.textContent).toBe(locale==="zh"?"英语语法测试练什么？四类书面结构与明确条件":"What does this English Grammar Test practise? Four written task groups");
-      expect(dom.querySelectorAll('[aria-labelledby="questionnaire-faq"] > section')).toHaveLength(14);
+      expect(dom.querySelectorAll('[aria-labelledby="questionnaire-faq"] details > summary')).toHaveLength(14);
       const normalize=(s:string)=>s.replace(/\[\d+\]/g,"").replace(/\s+/g," ").trim();const body=normalize(dom.textContent??"");
       for(const faq of [...quiz.faq,...grammarLandingFaq])expect(body).toContain(normalize(faq.answer[locale]));
       for(const section of [...quiz.guide,...grammarLandingSections])for(const paragraph of section.paragraphs)expect(body).toContain(normalize(paragraph[locale]));

@@ -32,7 +32,7 @@ describe("individual seven-character editorial", () => {
       for (const summary of summaries) expect(dom.textContent).toContain(summary);
       expect(dom.querySelectorAll('[aria-labelledby="questionnaire-results"] > ul > li')).toHaveLength(7);
       expect(dom.querySelector("#questionnaire-results")?.textContent).toContain(locale === "zh" ? "七位三丽鸥角色" : "Seven Sanrio character");
-      expect(dom.querySelectorAll('[aria-labelledby="questionnaire-faq"] > section')).toHaveLength(14);
+      expect(dom.querySelectorAll('[aria-labelledby="questionnaire-faq"] details > summary')).toHaveLength(14);
       const normalize = (text: string) => text.replace(/\[\d+\]/g, "").replace(/\s+/g, " ").trim();
       const body = normalize(dom.textContent ?? "");
       for (const section of quiz.guide) for (const paragraph of section.paragraphs) expect(body).toContain(normalize(paragraph[locale]));

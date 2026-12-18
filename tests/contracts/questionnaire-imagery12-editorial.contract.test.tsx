@@ -22,7 +22,7 @@ describe("Imagery12 researched bilingual entry", () => {
     expect(root.textContent).toContain(quiz.imagery12.attribution[locale]);
     expect(root.textContent).toContain(quiz.imagery12.editionNotice[locale]);
     expect(root.querySelectorAll(".imagery12-public-grid li")).toHaveLength(4);
-    expect(root.querySelector(".explore-intro [data-explore-start]")).not.toBeNull();
+    expect(root.querySelector("[data-visual-hero] [data-explore-start]")).not.toBeNull();
     expect(root.querySelector("input[required]")).toBeNull();
     for (const r of quiz.references ?? []) expect(root.textContent).toContain(r.title[locale]);
   });

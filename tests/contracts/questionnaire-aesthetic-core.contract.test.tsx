@@ -127,7 +127,8 @@ describe("T022 original word-based visual aesthetic reflection", () => {
         const html = renderToStaticMarkup(await entry.default(props)), metadata = await entry.generateMetadata(props);
         expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${path}`); expect(metadata.title).toBe(quiz.seoTitle[locale]);
         expect(html).toContain(quiz.instructions![locale]);
-        expect(html).toContain(locale === "zh" ? "原创视觉偏好自评" : "Original aesthetic reflection");
+        expect(html).toContain('data-visual-lead=""><h1');
+        expect(html).toContain('data-hero-facts=""');
         expect(quiz.resultHeading?.[locale]).toBeTruthy();
         const entryDom = document.createElement("div"); entryDom.innerHTML = html;
         const normalize = (text: string) => text.replace(/\[\d+\]/g, "").replace(/\s+/g, " ").trim();
