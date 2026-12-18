@@ -51,7 +51,7 @@
   align-items: center;
   padding: 50px 0 68px;
 }
-.hero h1 {
+.hero :is(h1, .hook) {
   font-size: clamp(38px, 4vw, 60px);
   line-height: 1.17;
   letter-spacing: -0.035em;
@@ -278,7 +278,7 @@
 .page :is(h1, h2) {
   font-weight: 750;
 }
-.page .hero h1 {
+.page .hero :is(h1, .hook) {
   font-size: clamp(30px, 3.55vw, 54px);
 }
 .page .hero em {
@@ -317,7 +317,7 @@
   .page .hero :is(.actions, ul) {
     justify-content: center;
   }
-  .page .hero h1 {
+  .page .hero :is(h1, .hook) {
     font-size: clamp(24px, 7vw, 32px);
   }
   .page .hero p {
