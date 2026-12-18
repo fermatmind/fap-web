@@ -172,6 +172,8 @@ const nextConfig = {
   htmlLimitedBots: new RegExp(`${HTML_LIMITED_BOT_UA_RE.source}|Googlebot`, HTML_LIMITED_BOT_UA_RE.flags),
   agentRules: false,
   output: "standalone",
+  // Only warm the selected route modules in instrumentation.ts on standalone startup.
+  experimental: { preloadEntriesOnStart: false },
   // CI typechecks test sources separately; standalone builds check the application.
   typescript: { tsconfigPath: "tsconfig.build.json" },
   outputFileTracingIncludes: {
