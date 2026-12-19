@@ -25,6 +25,11 @@ export type CareerJobBundleResponseRaw = {
   shortlist_contract?: unknown;
   conversion_closure?: unknown;
   display_surface_v1?: unknown;
+  alternate_index_v1?: unknown;
+  publish_status?: unknown;
+  ai_link_eligible?: unknown;
+  verified_locales?: unknown;
+  qualification_binding?: unknown;
 };
 
 export type CareerJobSeoAuthorityResponseRaw = {

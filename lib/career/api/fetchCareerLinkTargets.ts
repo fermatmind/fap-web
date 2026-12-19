@@ -1,5 +1,5 @@
 import { unstable_cache } from "next/cache";
-import { buildApiUrl } from "@/lib/api-base";
+import { resolveCareerPublicApiTransport } from "./careerInternalTransport";
 import { parseCareerCurrentInventory } from "@/scripts/ops/career-current-inventory.mjs";
 
 const CONTRACT = "career.navigation.links.v1";
@@ -7,7 +7,8 @@ const CONTRACT = "career.navigation.links.v1";
 const readInventory = unstable_cache(
   async (): Promise<string[]> => {
     const query = new URLSearchParams({ projection_contract: CONTRACT });
-    const response = await fetch(buildApiUrl(`/v0.5/seo/sitemap-source?${query}`), {
+    const transport = resolveCareerPublicApiTransport(`/v0.5/seo/sitemap-source?${query}`);
+    const response = await fetch(transport.url, {
       headers: { Accept: "application/json" },
       signal: AbortSignal.timeout(3000),
     });

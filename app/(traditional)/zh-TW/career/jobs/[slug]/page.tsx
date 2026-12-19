@@ -11,6 +11,7 @@ import { CareerDisplaySurface } from "@/components/career/display/CareerDisplayS
 import { fetchCareerJobBundle } from "@/lib/career/api/fetchCareerJobBundle";
 import { fetchCareerLinkTargets } from "@/lib/career/api/fetchCareerLinkTargets";
 import { careerPageHasPublicBody, normalizeCareerPage, validateCareerPageAuthority } from "@/lib/career/careerPage";
+import { normalizeCareerPublicGovernance } from "@/lib/career/publicGovernance";
 import { CAREER_DETAIL_REQUEST_HEADER, CAREER_RENDERER_RELEASE } from "@/lib/career/detailRuntime";
 import { buildCareerDisplayCtaHref } from "@/lib/career/displaySurface";
 import { buildCareerPageDisplaySurface, careerDisplayIdentity } from "@/lib/career/pageDisplay";
@@ -41,7 +42,12 @@ const loadPage = cache(async (slug: string) => {
   }
   validateCareerPageAuthority(raw, page, "zh-TW", slug);
   const seoContract = raw.seo_contract as { index_eligible: boolean };
-  return { page, identity: careerDisplayIdentity(slug, raw.ontology), indexEligible: seoContract.index_eligible };
+  const governance = normalizeCareerPublicGovernance(raw as Record<string, unknown>, {
+    entityId: slug,
+    locale: "zh-TW",
+    contentFingerprint: page.content.sourceContentSha256,
+  });
+  return { page, identity: careerDisplayIdentity(slug, raw.ontology), indexEligible: seoContract.index_eligible, governance };
 });
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

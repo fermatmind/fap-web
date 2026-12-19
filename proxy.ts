@@ -305,6 +305,7 @@ async function prepareCareerDetail(
       ? identity.canonical_slug
       : null;
     const isCurrentIdentity = raw.bundle_version === "career.detail.page.v1" ||
+      raw.bundle_version === "career.detail.page.v2" ||
       raw.bundle_version === "career.detail.presence.v1";
     if (isSafeCareerJobSlug(canonicalSlug) && canonicalSlug !== probe.slug &&
         (!isCurrentIdentity || canonicalSlug === normalizeCareerJobSlug(probe.slug))) {
@@ -312,7 +313,7 @@ async function prepareCareerDetail(
       target.pathname = `/${probe.locale}/career/jobs/${canonicalSlug}`;
       return NextResponse.redirect(target, 308);
     }
-    if (raw.bundle_version === "career.detail.page.v1" || Object.hasOwn(raw, "career_page")) {
+    if (raw.bundle_version === "career.detail.page.v1" || raw.bundle_version === "career.detail.page.v2" || Object.hasOwn(raw, "career_page")) {
       keepCareerRequestRead(pageRequestId, { ...probe, result: { payload } });
     }
   } catch (error) {
