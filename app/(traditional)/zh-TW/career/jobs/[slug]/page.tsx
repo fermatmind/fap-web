@@ -10,8 +10,7 @@ import { loadTraditionalAssessmentText } from "@/lib/tests/traditionalAssessment
 import { CareerDisplaySurface } from "@/components/career/display/CareerDisplaySurface";
 import { fetchCareerJobBundle } from "@/lib/career/api/fetchCareerJobBundle";
 import { fetchCareerLinkTargets } from "@/lib/career/api/fetchCareerLinkTargets";
-import { careerPageHasPublicBody, normalizeCareerPage, validateCareerPageAuthority } from "@/lib/career/careerPage";
-import { normalizeCareerPublicGovernance } from "@/lib/career/publicGovernance";
+import { careerPageHasPublicBody, careerDetailGovernance, normalizeCareerPage, validateCareerPageAuthority } from "@/lib/career/careerPage";
 import { CAREER_DETAIL_REQUEST_HEADER, CAREER_RENDERER_RELEASE } from "@/lib/career/detailRuntime";
 import { buildCareerDisplayCtaHref } from "@/lib/career/displaySurface";
 import { buildCareerPageDisplaySurface, careerDisplayIdentity } from "@/lib/career/pageDisplay";
@@ -42,11 +41,7 @@ const loadPage = cache(async (slug: string) => {
   }
   validateCareerPageAuthority(raw, page, "zh-TW", slug);
   const seoContract = raw.seo_contract as { index_eligible: boolean };
-  const governance = normalizeCareerPublicGovernance(raw as Record<string, unknown>, {
-    entityId: slug,
-    locale: "zh-TW",
-    contentFingerprint: page.content.sourceContentSha256,
-  });
+  const governance = careerDetailGovernance(raw, page);
   return { page, identity: careerDisplayIdentity(slug, raw.ontology), indexEligible: seoContract.index_eligible, governance };
 });
 
@@ -77,7 +72,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function TraditionalCareerJobPage({ params, searchParams }: Props) {
   const { slug } = await params;
-  const { page, identity } = await loadPage(slug);
+  const { page, identity, governance } = await loadPage(slug);
   const path = `/career/jobs/${slug}`;
   const landingPath = `/zh-TW${path}`;
   const breadcrumbItems = [
@@ -91,7 +86,7 @@ export default async function TraditionalCareerJobPage({ params, searchParams }:
     landingPath,
     attributionParams: extractAttributionParamsFromRecord(await searchParams ?? {}),
   });
-  const surface = buildCareerPageDisplaySurface(page, identity, ctaHref);
+  const surface = buildCareerPageDisplaySurface(page, identity, ctaHref, governance.aiLinkEligible);
   surface.cta.href = ctaHref.replace(/^\/zh\//u, "/zh-TW/");
   const [careerLinks, traditionalCopy] = await Promise.all([fetchCareerLinkTargets(), loadTraditionalAssessmentText()]);
   surface.careerLinkPaths = careerLinks;
@@ -114,7 +109,7 @@ export default async function TraditionalCareerJobPage({ params, searchParams }:
         rendererRelease={CAREER_RENDERER_RELEASE}
         breadcrumbItems={breadcrumbItems}
       />
-      {careerPageHasPublicBody(page) ? <CareerRiasecExploreLink locale="zh" traditionalCopy={traditionalCopy} careerName={page.content.subject.name} href={surface.cta.href} subjectSlug={slug} /> : null}
+      {careerPageHasPublicBody(page) ? <CareerRiasecExploreLink interestAlreadyShown={surface?.dossierRenderPlan?.source === "content_v3" && surface.componentOrder.includes("primary_cta")} locale="zh" traditionalCopy={traditionalCopy} careerName={page.content.subject.name} href={surface.cta.href} subjectSlug={slug} /> : null}
     </div>
   );
 }

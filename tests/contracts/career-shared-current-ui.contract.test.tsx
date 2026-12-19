@@ -167,6 +167,22 @@ describe('Current shared UI through the actual detail route', () => {
     }
   });
 
+  it.each([1, 2])('renders a %i-row profile exactly once when legacy body items are missing', async count => {
+    const raw = structuredClone(samples[0]);
+    const c = raw.display.components;
+    const system = c.career_quick_answers_block.items.find((item: {key:string}) => item.key === 'qa3');
+    system.table.rows = system.table.rows.slice(0, count);
+    const profile = raw.content.blocks.find((block: {id:string}) => block.id === 'profile');
+    profile.items = profile.items.filter((item: {copy_key:string}) =>
+      !['career.item.career-quick-answers-block', 'career.item.work-context-block'].includes(item.copy_key));
+    const root = readerRoot(await route(raw));
+    expect(root.querySelectorAll('[data-career-quick-answer-key]')).toHaveLength(3);
+    expect(root.querySelectorAll('[data-career-quick-answer-key="qa3"] tbody tr')).toHaveLength(count);
+    expect(root.querySelectorAll('[data-career-component-id="work_context_block"]')).toHaveLength(1);
+    expect(root.textContent).toContain(c.work_context_block);
+    expect(root.textContent).toContain(system.table.rows[count - 1].value);
+  });
+
   it.each(compactProfileSamples)('keeps published profile content visible for $locale/$subject.canonical_slug', async raw => {
     const root = readerRoot(await route(raw));
     const profile = root.querySelector('[data-career-v3-block-copy-key="career.block.profile"], [data-career-visual-group="profile"]');
@@ -282,7 +298,7 @@ describe('Current shared UI through the actual detail route', () => {
   });
 });
 
-it.skipIf(!process.env.CAREER_SHARED_UI_CORPUS)('selects the same actual route renderer for all 2092 real Current projections (no full SSR)', async () => {
+it.skipIf(!process.env.CAREER_SHARED_UI_CORPUS)('selects the same actual route renderer for all 2092 real Current projections', async () => {
   const seen = new Set<string>();
   const locales = new Map<string, number>();
   const pairs = new Map<string, Set<string>>();
@@ -297,22 +313,50 @@ it.skipIf(!process.env.CAREER_SHARED_UI_CORPUS)('selects the same actual route r
     locales.set(raw.locale, (locales.get(raw.locale) ?? 0) + 1);
     const routed = await route(raw).catch(error => { throw new Error(`${key}: ${error.message}`); });
     const c = raw.display.components;
+    const html = renderToStaticMarkup(routed);
     if (c.career_ai_description_block) expectOptionalProfileCopy(readerRoot(routed), raw);
     const locale = raw.locale === 'en' ? 'en' : 'zh';
-    const profile = readerRoot(<CareerDossierProfile definition={c.definition_block} responsibilities={c.responsibilities_block} workContext={c.work_context_block} quickAnswers={c.career_quick_answers_block} professionalBasis={c.onet_structured_fields_block} locale={locale} />);
-    const system = c.career_quick_answers_block.items.find((item: {key:string}) => item.key === 'qa3');
-    expect(profile.querySelector('h3')?.textContent, key).toBe(system.question);
-    const secondary = system.table.rows[2].secondary_value;
-    if (secondary) expect(profile.querySelector('[data-career-api-field$="rows[2].secondary_value"]')?.textContent, key).toBe(secondary);
-    expectResponsibilityCopy(profile, c.responsibilities_block, key);
-    const salary = readerRoot(<CareerDossierChinaSalary value={c.career_snapshot_primary_locale} locale={locale} />);
-    expectIndustryNotes(salary, c.career_snapshot_primary_locale);
-    c.career_snapshot_primary_locale.salary.bls_table.forEach((row: Record<string,string>, index: number) => {
-      const indicator = salary.querySelector(`[data-career-api-field="career_snapshot_primary_locale.salary.bls_table[${index}].指标"]`);
-      expect(indicator?.textContent, key).toBe(row['指标']);
-      expect(indicator?.parentElement?.textContent, key).toContain(row['数值']);
-      expect(indicator?.parentElement?.textContent, key).toContain(row['说明']);
-    });
+    const answers = c.career_quick_answers_block.items;
+    const system = answers.find((item: {key:string}) => item.key === 'qa3');
+    expect(system.table.rows.length, key).toBeGreaterThan(0);
+    if (system.table.rows.length < 3) {
+      const start = html.indexOf('data-career-api-component="career_quick_answers_block"');
+      expect(start, key).toBeGreaterThan(0);
+      const root = document.createElement('div');
+      root.innerHTML = html.slice(html.indexOf('>', start) + 1, html.indexOf('</section>', start));
+      expect(html.split('data-career-quick-answer-key=').length - 1, key).toBe(3);
+      for (const item of answers) {
+        const article = root.querySelector(`[data-career-quick-answer-key="${item.key}"]`);
+        expect(article?.querySelector('h3')?.textContent, key).toBe(item.question);
+        expect(article?.querySelector('p')?.textContent, key).toBe(item.answer);
+        for (const row of item.table.rows) expect(article?.textContent, key).toContain(row.value);
+      }
+      for (const value of c.responsibilities_block) {
+        expect(html.includes(renderToStaticMarkup(<span>{value}</span>).slice(6, -7)), key).toBe(true);
+      }
+    } else {
+      const profile = readerRoot(<CareerDossierProfile definition={c.definition_block} responsibilities={c.responsibilities_block} workContext={c.work_context_block} quickAnswers={c.career_quick_answers_block} professionalBasis={c.onet_structured_fields_block} locale={locale} />);
+      expect(profile.querySelector('h3')?.textContent, key).toBe(system.question);
+      const secondary = system.table.rows[2].secondary_value;
+      if (secondary) expect(profile.querySelector('[data-career-api-field$="rows[2].secondary_value"]')?.textContent, key).toBe(secondary);
+      expectResponsibilityCopy(profile, c.responsibilities_block, key);
+    }
+    if (!c.career_snapshot_primary_locale) {
+      expect(raw.locale, key).toBe('en');
+      expect(raw.hero.metrics, key).toContainEqual(expect.objectContaining({key:'china_pay', availability:'missing'}));
+      expect(raw.content.blocks, key).toContainEqual(expect.objectContaining({id:'china-salary', availability:'missing', items:[]}));
+      expect(c.career_snapshot_secondary_locale, key).toBeDefined();
+      expect(html.includes('data-testid="career-published-career_snapshot_secondary_locale"'), key).toBe(true);
+    } else {
+      const salary = readerRoot(<CareerDossierChinaSalary value={c.career_snapshot_primary_locale} locale={locale} />);
+      expectIndustryNotes(salary, c.career_snapshot_primary_locale);
+      c.career_snapshot_primary_locale.salary.bls_table.forEach((row: Record<string,string>, index: number) => {
+        const indicator = salary.querySelector(`[data-career-api-field="career_snapshot_primary_locale.salary.bls_table[${index}].指标"]`);
+        expect(indicator?.textContent, key).toBe(row['指标']);
+        expect(indicator?.parentElement?.textContent, key).toContain(row['数值']);
+        expect(indicator?.parentElement?.textContent, key).toContain(row['说明']);
+      });
+    }
 
     const links = readerRoot(<>
       <CareerDossierFitCenter value={c.personality_fit_block} riasec={c.riasec_fit_block} locale={locale} sectionLabel="Fit" sectionLabelId="fit-label" careerLinkPaths={canonicalPaths} primaryCtaHref={buildCareerDisplayCtaHref({locale,subjectSlug:raw.subject.canonical_slug,landingPath:`/${locale}/career/jobs/${raw.subject.canonical_slug}`})} />

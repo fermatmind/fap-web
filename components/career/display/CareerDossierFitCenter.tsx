@@ -1,4 +1,5 @@
 import { CareerJobAssessmentLink } from "@/components/career/CareerJobAssessmentLink";
+import { isCareerAssessmentUrl, testLabels, testPaths } from "@/lib/career/assessmentLinks";
 import Link from "next/link";
 import visual from "@/components/career/display/CareerProductionVisual.module.css";
 import type { CareerPublishedFitDecisionCenter } from "@/lib/career/publishedComponentContract";
@@ -11,6 +12,7 @@ type RiasecFit = {
 };
 
 type Props = {
+  interestInRail?: boolean;
   traditional?: boolean;
   interfaceLabels?: Record<string, string>;
   primaryCtaHref?: string;
@@ -125,8 +127,9 @@ export function supportsCareerDossierFitCenter(value: unknown): value is CareerP
     Array.isArray(candidate.source_links) && candidate.source_links.length >= 4;
 }
 
-export function CareerDossierFitCenter({ value, riasec, locale, sectionLabel, sectionLabelId, interfaceLabels, primaryCtaHref, careerLinkPaths, traditional = false }: Props) {
+export function CareerDossierFitCenter({ interestInRail, value, riasec, locale, sectionLabel, sectionLabelId, interfaceLabels, primaryCtaHref, careerLinkPaths, traditional = false }: Props) {
   const isZh = locale === "zh";
+  const language = traditional ? "zh-TW" : locale;
 
   return (
     <div className={visual.fitCenter} data-testid="career-dossier-fit-center" data-career-api-component="personality_fit_block">
@@ -190,14 +193,21 @@ export function CareerDossierFitCenter({ value, riasec, locale, sectionLabel, se
               <p className={visual.fitAssessmentWatchout} {...apiField(`personality_fit_block.assessments[${index}].watchout`)}>
                 <strong>{interfaceLabels?.["interface.fit.assessment_misuse_label"] ?? (isZh ? "别这样用：" : "Do not use it this way: ")}</strong>{assessment.watchout}
               </p>
-              <CareerJobAssessmentLink
-                href={assessment.id === "riasec" && primaryCtaHref ? attributedRiasecHref(assessment.cta_href, primaryCtaHref) : assessment.cta_href}
-                className={visual.fitAssessmentCta}
-                data-career-api-field={`personality_fit_block.assessments[${index}].cta_label`}
-                data-career-api-href={assessment.id === "riasec" && primaryCtaHref ? attributedRiasecHref(assessment.cta_href, primaryCtaHref) : assessment.cta_href}
-              >
-                {assessment.cta_label}<span aria-hidden="true">→</span>
-              </CareerJobAssessmentLink>
+              {assessment.id === "riasec" ? (
+                interestInRail ? <a href="#career-interest-test" className={visual.fitAssessmentCta}>
+                  {traditional ? "前往霍蘭德測驗入口" : isZh ? "前往霍兰德测试入口" : "Go to the Holland test link"} →
+                </a> : <CareerJobAssessmentLink
+                  href={primaryCtaHref ? attributedRiasecHref(assessment.cta_href, primaryCtaHref) : assessment.cta_href}
+                  className={visual.fitAssessmentCta}
+                >{assessment.cta_label} →</CareerJobAssessmentLink>
+              ) : (
+                <a href={`/${language}${testPaths[assessment.id]}`} className={visual.fitAssessmentCta}
+                  data-career-api-field={`personality_fit_block.assessments[${index}].cta_label`}
+                  data-career-api-href={`/${language}${testPaths[assessment.id]}`}>
+                  {assessment.cta_href === `/${language}${testPaths[assessment.id]}` ? assessment.cta_label : testLabels[language][assessment.id]}
+                  <span aria-hidden="true">→</span>
+                </a>
+              )}
             </article>
           ))}
         </div>
@@ -265,7 +275,9 @@ export function CareerDossierFitCenter({ value, riasec, locale, sectionLabel, se
       <footer className={visual.fitCenterFooter}>
         <p {...apiField("personality_fit_block.boundary")}>{value.boundary}</p>
         <div data-career-api-list="personality_fit_block.source_links">
-          {value.source_links.map((source, index) => (
+          {value.source_links.map((source, index) => isCareerAssessmentUrl(source.href) ? (
+            <span key={index}>{source.label}</span>
+          ) : (
             <a key={`${source.href}:${index}`} href={source.href ?? undefined} target="_blank" rel="noreferrer" title={source.usage ?? source.scope} data-career-api-field={`personality_fit_block.source_links[${index}].label`}>
               {source.label}
             </a>

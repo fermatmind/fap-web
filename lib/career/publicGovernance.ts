@@ -268,3 +268,28 @@ export function evaluateComparisonAiLinkEligible(input: {
   const bindingKey = `${spec.pairId}|${pubLocale}|${contentVersion}|${contentFingerprint}`;
   return verificationLedger.get(bindingKey) === "clean";
 }
+
+// Some older translations store keywords as a list instead of a phrase.
+export function comparisonTaskKeywords(value: unknown): string {
+  const terms = Array.isArray(value) ? value : [value];
+  return terms.length && terms.every(term => typeof term === "string" &&
+    !PLACEHOLDER_VALUES.has(term.trim().toLowerCase()) &&
+    !COMPARISON_DEFECT_PATTERNS.some(pattern => pattern.test(term)))
+    ? terms.map(term => term.trim()).join(" · ") : "";
+}
+
+// A self-assessment prompt compares the reader's own tasks. It is not an
+// editorial AI risk analysis. Never substitute it for a rejected AI analysis.
+export function supportsComparisonTaskPrompt(spec: ModularComparisonSpec): boolean {
+  const roles = [spec.hero?.roleA, spec.hero?.roleB];
+  const valid = (text: unknown): text is string => typeof text === "string" &&
+    !PLACEHOLDER_VALUES.has(text.trim().toLowerCase()) &&
+    !COMPARISON_DEFECT_PATTERNS.some(pattern => pattern.test(text));
+  if (!roles.every(role => valid(role?.badgeTitle) && comparisonTaskKeywords(role?.keywords)) ||
+      comparisonTaskKeywords(roles[0].keywords) === comparisonTaskKeywords(roles[1].keywords)) return false;
+  const rows = spec.matrix?.rows;
+  return Array.isArray(rows) && rows.filter(row =>
+    valid(row?.roleA) && valid(row?.roleB) && row.roleA.trim() !== row.roleB.trim() &&
+    Math.min(row.roleA.trim().length, row.roleB.trim().length) >= 10
+  ).length >= 2;
+}

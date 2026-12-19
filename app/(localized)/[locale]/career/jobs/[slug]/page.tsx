@@ -16,8 +16,8 @@ import type { CareerJobBundleAdapter } from '@/lib/career/adapters/types';
 import { fetchCareerJobBundle } from '@/lib/career/api/fetchCareerJobBundle';
 import { getCareerRequestRead } from '@/lib/career/requestHandoff';
 import { headers } from "next/headers";
-import { normalizeCareerPage, careerPageFaq, careerPageHasPublicBody, validateCareerPageAuthority, isCareerPageContractVersion } from '@/lib/career/careerPage';
-import { hasVerifiedReciprocalLocale, normalizeCareerPublicGovernance } from '@/lib/career/publicGovernance';
+import { careerDetailGovernance, normalizeCareerPage, careerPageFaq, careerPageHasPublicBody, validateCareerPageAuthority, isCareerPageContractVersion } from '@/lib/career/careerPage';
+import { hasVerifiedReciprocalLocale } from '@/lib/career/publicGovernance';
 import { CAREER_TRACKING_EVENTS, buildCareerAttributionPayload } from '@/lib/career/attribution';
 import { buildCareerDisplayCtaHref } from '@/lib/career/displaySurface';
 import { buildCareerJobFrontendUrl, normalizeCareerBundleCanonicalPath } from '@/lib/career/urls';
@@ -62,11 +62,7 @@ const loadCareerJobBundle = cache(async (locale: Locale, slug: string) => {
       ![buildCareerJobFrontendUrl(locale, job.slug), `https://fermatmind.com${buildCareerJobFrontendUrl(locale, job.slug)}`].includes(job.seoSurface.canonicalUrl ?? ''))) {
     throw new Error('CAREER_PAGE_SEO_PAIR_INVALID');
   }
-  const governance = normalizeCareerPublicGovernance(raw, {
-    entityId: job.slug,
-    locale,
-    contentFingerprint: page.content.sourceContentSha256,
-  });
+  const governance = careerDetailGovernance(raw, page);
   const alternateIndex = currentAuthority && typeof raw.alternate_index_v1 === 'boolean'
     ? raw.alternate_index_v1 : null;
   return {job, page, alternateIndex, governance, restoredIdentity:page.display !== undefined ? careerDisplayIdentity(job.slug, raw.ontology) : null};
@@ -190,7 +186,7 @@ export default async function CareerJobDetailPage({params, searchParams}: {param
   const attributionParams = extractAttributionParamsFromRecord(await searchParams ?? {});
   const ctaHref = buildCareerDisplayCtaHref({locale, subjectSlug: job.slug, landingPath, attributionParams});
   const restoredSurface = result.restoredIdentity
-    ? buildCareerPageDisplaySurface(page, result.restoredIdentity, ctaHref)
+    ? buildCareerPageDisplaySurface(page, result.restoredIdentity, ctaHref, result.governance.aiLinkEligible)
     : null;
   if (restoredSurface) restoredSurface.careerLinkPaths = await fetchCareerLinkTargets();
   const faq = restoredSurface?.faqItems ?? careerPageFaq(page);
@@ -201,6 +197,6 @@ export default async function CareerJobDetailPage({params, searchParams}: {param
     {faq.length ? <JsonLd id={`career-job-display-faq-${job.slug}`} data={buildFAQPageJsonLd(faq)} /> : null}
     {restoredSurface ? <CareerDisplaySurface surface={restoredSurface} rendererRelease={CAREER_RENDERER_RELEASE} ctaAttributionParams={attributionParams} ctaLandingPath={landingPath} breadcrumbItems={[{label:locale === 'zh' ? '首页' : 'Home',href:`/${locale}`},{label:locale === 'zh' ? '职业' : 'Career',href:`/${locale}/career`},{label:page.content.subject.name}]} /> : <CareerPageTemplate page={page} ctaHref={ctaHref} rendererRelease={CAREER_RENDERER_RELEASE} />}
     {careerPageHasPublicBody(page) ? <FixedComparisonPreviewEntry locale={locale} slug={job.slug} /> : null}
-    {careerPageHasPublicBody(page) ? <CareerRiasecExploreLink locale={locale} careerName={page.content.subject.name} href={ctaHref} subjectSlug={job.slug} /> : null}
+    {careerPageHasPublicBody(page) ? <CareerRiasecExploreLink interestAlreadyShown={restoredSurface?.dossierRenderPlan?.source === "content_v3" && restoredSurface.componentOrder.includes("primary_cta")} locale={locale} careerName={page.content.subject.name} href={ctaHref} subjectSlug={job.slug} /> : null}
   </main>;
 }

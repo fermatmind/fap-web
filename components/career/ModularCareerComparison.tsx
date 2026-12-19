@@ -1,3 +1,5 @@
+import { testLabels, testPaths } from "@/lib/career/assessmentLinks";
+import { comparisonTaskKeywords, supportsComparisonTaskPrompt } from "@/lib/career/publicGovernance";
 import Link from "next/link";
 import type { FixedComparisonLocale, FixedComparisonPair } from "@/lib/career/fixedComparisonPreview";
 import { fixedComparisonPath } from "@/lib/career/fixedComparisonPreview";
@@ -12,6 +14,7 @@ import { ModularComparisonMatrix } from "./ModularComparisonMatrix";
 import styles from "./ModularCareerComparison.module.css";
 
 type ModularCareerComparisonProps = {
+  aiLinkEligible?: boolean;
   spec: ModularComparisonSpec;
   locale: FixedComparisonLocale;
   pair: FixedComparisonPair;
@@ -413,7 +416,9 @@ export function ModularCareerComparison({
   pair,
   alternateLocales = ["zh", "en", "zh-TW"],
   pluginFlags,
+  aiLinkEligible = false,
 }: ModularCareerComparisonProps) {
+  const localHref = (href: string) => /^\/(?:career|tests)\//u.test(href) ? `/${locale}${href}` : href;
   const view = buildModularComparisonView(spec, pluginFlags);
 
   const { desktopExercise, matrix } = spec;
@@ -842,7 +847,7 @@ export function ModularCareerComparison({
                       <>
                         {matrix.hybridRoleNote.prefix}
                         <a
-                          href={matrix.hybridRoleNote.href}
+                          href={localHref(matrix.hybridRoleNote.href)}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="font-medium text-[var(--mc-role-a)] underline underline-offset-2"
@@ -929,7 +934,7 @@ export function ModularCareerComparison({
                         <strong className="text-[var(--mc-text)]">{ev.studyType}</strong>{ui.aiSubjectFormat(ev.subject)}
                         {ev.findingBoundary}{" "}
                         <a
-                          href={ev.href}
+                          href={localHref(ev.href)}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="font-medium text-[var(--mc-role-a)] underline underline-offset-2"
@@ -1143,7 +1148,7 @@ export function ModularCareerComparison({
                               {cert.officialLinks.map((link) => (
                                 <a
                                   key={link.href}
-                                  href={link.href}
+                                  href={localHref(link.href)}
                                   target="_blank"
                                   rel="noopener noreferrer"
                                   className="font-medium text-[var(--mc-role-a)] underline underline-offset-2"
@@ -1276,7 +1281,7 @@ export function ModularCareerComparison({
                     <span key={link.href}>
                       {idx > 0 && " · "}
                       <a
-                        href={link.href}
+                        href={localHref(link.href)}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="font-medium text-[var(--mc-role-a)] underline underline-offset-2"
@@ -1385,7 +1390,7 @@ export function ModularCareerComparison({
                 return (
                   <Link
                     key={card.id}
-                    href={publicRiasecLandingPath(card.href, locale) ?? card.href}
+                    href={publicRiasecLandingPath(card.href, locale) ?? localHref(card.href)}
                     className={`${styles.printKeep} group flex flex-col justify-between gap-3 rounded-2xl border border-[var(--mc-border)] bg-[var(--mc-card)] p-4 transition hover:border-[var(--mc-role-a)]`}
                   >
                     <div className="space-y-2">
@@ -1403,12 +1408,37 @@ export function ModularCareerComparison({
               })}
             </div>
 
+            <div className="space-y-3 rounded-xl border border-[var(--mc-border)] bg-[var(--mc-card)] p-4 text-sm leading-6" data-career-assessment-options>
+              {aiLinkEligible && supportsComparisonTaskPrompt(spec) && (
+                <div>
+                  <p className="font-semibold">{locale === "en" ? "Which tasks could AI help with?" : locale === "zh-TW" ? "哪些工作可以由 AI 協助？" : "哪些工作可以由 AI 协助？"}</p>
+                  <ul className="my-2 list-disc pl-5">
+                    {[spec.hero.roleA, spec.hero.roleB].map((role, index) => (
+                      <li key={index}><strong>{role.badgeTitle}</strong>{locale === "en" ? ": " : "："}{comparisonTaskKeywords(role.keywords)}</li>
+                    ))}
+                  </ul>
+                  <p>{locale === "en"
+                    ? "Pick one task from each role. Which steps could AI draft, and which decisions would you still need to check? Try one role at a time. This exercise does not predict job loss."
+                    : locale === "zh-TW"
+                      ? "兩個職務各挑一項工作。哪些步驟能請 AI 先擬稿？哪些決定仍須親自確認？每次選一個職務自評，結果不代表失業機率。"
+                      : "从两个岗位各选一项任务。哪些步骤可以让 AI 先起草？哪些决定仍需自己核实？每次选一个岗位自测，结果不代表失业概率。"}</p>
+                  <a className="inline-flex min-h-11 items-center font-semibold text-[var(--mc-role-a)] underline" href={`/${locale}${testPaths.ai}`}>{testLabels[locale].ai}</a>
+                </div>
+              )}
+              <p>{locale === "en" ? "Compare your preferences and habits with the work described above. A personality score cannot decide which role you qualify for." : locale === "zh-TW" ? "把自己的偏好和習慣與兩種工作方式對照。人格測驗不能判定任職資格。" : "把自己的偏好和习惯与两种工作方式对照。人格测试不能判定任职资格。"}</p>
+              <div className="flex flex-wrap gap-x-5">
+                {(["mbti", "big-five"] as const).map(id => (
+                  <a key={id} className="inline-flex min-h-11 items-center font-semibold text-[var(--mc-role-a)] underline" href={`/${locale}${testPaths[id]}`}>{testLabels[locale][id]}</a>
+                ))}
+              </div>
+            </div>
+
             <div className={`${styles.printKeep} flex flex-wrap items-center gap-x-4 gap-y-2 rounded-xl border border-[var(--mc-border)] bg-[var(--mc-card)] px-4 py-3 text-xs sm:text-sm`}>
               <span className="font-semibold text-[var(--mc-muted)]">{spec.tools.profileLinksLabel}</span>
               {spec.tools.profileLinks.map((link) => (
                 <Link
                   key={link.href}
-                  href={link.href}
+                  href={localHref(link.href)}
                   className="font-medium text-[var(--mc-role-a)] underline underline-offset-2"
                 >
                   {link.label}
@@ -1474,7 +1504,7 @@ export function ModularCareerComparison({
                     <span key={link.href}>
                       {idx > 0 && " · "}
                       <a
-                        href={link.href}
+                        href={localHref(link.href)}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-[var(--mc-role-a)] underline underline-offset-2"

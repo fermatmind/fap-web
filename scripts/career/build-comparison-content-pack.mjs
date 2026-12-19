@@ -204,6 +204,10 @@ function main() {
   // Full release build from authoring sources
   const jiti = require("jiti")(path.join(repoRoot, "package.json"), { alias: { "@": repoRoot } });
   const { listModularComparisonSpecs } = jiti("./lib/career/modularComparisons/registry.ts");
+  // The owner-approved snapshot is independent of the release being built.
+  // Any edited translation needs a new review, even under the same pair id.
+  const approvals = JSON.parse(fs.readFileSync(path.join(repoRoot, "scripts/career/comparison-assessment-approvals.v1.json"), "utf8"));
+  const { supportsComparisonTaskPrompt, evaluateComparisonAiLinkEligible } = jiti("./lib/career/publicGovernance.ts");
   const sourceSpecs = [...listModularComparisonSpecs()];
 
   // Optional single-spec override for isolated single-item release verification without rebuilding Web
@@ -256,6 +260,13 @@ function main() {
     totalBytes += buf.length;
 
     const key = `${spec.locale}/${spec.pairId}`;
+    const contentVersion = `career.comparison.pack.v1@${version}`;
+    const approved = approvals[key] === digest && supportsComparisonTaskPrompt(spec);
+    const aiEligible = approved && (!(spec.defaultPlugins.ai || spec.aiPlugin) ||
+      evaluateComparisonAiLinkEligible({
+        spec, publishStatus: "published", contentVersion, contentFingerprint: digest,
+        verificationLedger: new Map([[`${spec.pairId}|${spec.locale}|${contentVersion}|${digest}`, "clean"]]),
+      }));
     entries[key] = {
       pair_id: spec.pairId,
       locale: spec.locale,
@@ -267,12 +278,12 @@ function main() {
       sha256: digest,
       // Unified 3 reserved governance fields bound to version & content fingerprint
       publish_status: "published",
-      ai_link_eligible: false,
+      ai_link_eligible: aiEligible,
       verified_locales: verifiedLocales,
       qualification_binding: {
         entity_id: spec.pairId,
         locale: spec.locale,
-        content_version: `career.comparison.pack.v1@${version}`,
+        content_version: contentVersion,
         content_fingerprint: digest,
       },
     };
