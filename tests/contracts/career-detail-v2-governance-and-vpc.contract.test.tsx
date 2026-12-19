@@ -147,10 +147,18 @@ describe("AN-P3: Three mandatory public governance fields", () => {
           content_fingerprint: validSha,
         },
       },
-      { entityId: "actors", locale: "zh", contentFingerprint: validSha },
+      { entityId: "actors", locale: "zh", contentFingerprint: validSha, contentVersion: "career.detail.page.v2" },
     );
     expect(ok.publishStatus).toBe("published");
     expect(ok.aiLinkEligible).toBe(true);
+    const previous = {
+      publish_status: "published", ai_link_eligible: true,
+      qualification_binding: { entity_id: "actors", locale: "zh", content_version: "v1", content_fingerprint: validSha },
+    };
+    expect(normalizeCareerPublicGovernance(previous).aiLinkEligible).toBe(false);
+    expect(normalizeCareerPublicGovernance(previous, {
+      entityId: "actors", locale: "zh", contentFingerprint: validSha, contentVersion: "v2",
+    }).aiLinkEligible).toBe(false);
     expect(ok.verifiedLocales).toEqual(["en", "zh", "zh-TW"]);
 
     // Fingerprint drift forces aiLinkEligible to false

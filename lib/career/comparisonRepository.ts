@@ -395,6 +395,7 @@ export async function readComparisonShard(input: {
   const governance = normalizeCareerPublicGovernance(rawGovernance, {
     entityId: pairId,
     locale,
+    contentVersion: `career.comparison.pack.v1@${session.releaseVersion}`,
     contentFingerprint: actualSha,
   });
 

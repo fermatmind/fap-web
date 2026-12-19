@@ -50,6 +50,7 @@ function parseArgs(argv) {
     else if (arg === "--override-spec" && argv[i + 1]) opts.overrideSpec = path.resolve(argv[++i]);
     else if (arg === "--verify") opts.verify = true;
     else if (arg === "--generate-legacy-metadata") opts.generateLegacyMetadata = true;
+    else throw new Error(`Unknown or incomplete option: ${arg}`);
   }
   return opts;
 }
@@ -64,11 +65,13 @@ function atomicWriteJson(filePath, data) {
 function readExistingActive(packDir) {
   const activePath = path.join(packDir, "active.json");
   if (!fs.existsSync(activePath)) return null;
-  try {
-    return JSON.parse(fs.readFileSync(activePath, "utf8"));
-  } catch {
-    return null;
+  const active = JSON.parse(fs.readFileSync(activePath, "utf8"));
+  if (!active || active.schema_version !== "career.comparison.active.v1" ||
+      typeof active.active_version !== "string" || !SAFE_VERSION_RE.test(active.active_version) ||
+      !Array.isArray(active.withdrawn) || !Array.isArray(active.emergency_disabled)) {
+    throw new Error("Invalid active comparison pointer; refusing to discard withdrawals");
   }
+  return active;
 }
 
 function inferMarket(locale, regionLabel) {
@@ -92,6 +95,9 @@ function verifyReleaseDir(packDir, version) {
     throw new Error(`Unsupported pack_contract_version: ${manifest.pack_contract_version}`);
   }
   const entries = Object.values(manifest.entries || {});
+  if (manifest.release_version !== version || manifest.count !== entries.length) {
+    throw new Error("Release identity or count mismatch");
+  }
   if (entries.length === 0) {
     throw new Error("Release manifest has zero entries");
   }
@@ -217,6 +223,7 @@ function main() {
       throw new Error(`Invalid comparison spec identity: ${spec.locale}/${spec.pairId}`);
     }
     if (!localesByPair.has(spec.pairId)) localesByPair.set(spec.pairId, new Set());
+    if (localesByPair.get(spec.pairId).has(spec.locale)) throw new Error("Duplicate comparison identity");
     localesByPair.get(spec.pairId).add(spec.locale);
   }
 
@@ -227,6 +234,8 @@ function main() {
   }
 
   const releaseDir = path.join(opts.outDir, "releases", version);
+  fs.mkdirSync(path.dirname(releaseDir), { recursive: true });
+  fs.mkdirSync(releaseDir); // exclusive, never overwrite a published or partial version
   const shardsRoot = path.join(releaseDir, "shards");
   fs.mkdirSync(shardsRoot, { recursive: true });
 

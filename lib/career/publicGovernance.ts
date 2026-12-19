@@ -136,6 +136,7 @@ export function normalizeCareerPublicGovernance(
   expected?: {
     entityId?: string;
     locale?: DisplayLocale | string;
+    contentVersion?: string;
     contentFingerprint?: string | null;
   },
 ): CareerPublicGovernance {
@@ -150,8 +151,10 @@ export function normalizeCareerPublicGovernance(
     aiLinkEligible = false;
   }
 
-  if (aiLinkEligible && expected) {
-    if (!qualificationBinding) {
+  if (aiLinkEligible) {
+    if (!qualificationBinding || !expected?.entityId || !expected.locale ||
+        !expected.contentFingerprint || !expected.contentVersion ||
+        qualificationBinding.contentVersion !== expected.contentVersion) {
       aiLinkEligible = false;
     } else {
       if (expected.entityId && qualificationBinding.entityId !== expected.entityId) {
@@ -262,6 +265,6 @@ export function evaluateComparisonAiLinkEligible(input: {
   if (!verificationLedger) return false;
   const pubLocale = toPublicCareerLocale(spec.locale);
   if (!pubLocale) return false;
-  const bindingKey = `${spec.pairId}|${pubLocale}|${contentFingerprint}`;
+  const bindingKey = `${spec.pairId}|${pubLocale}|${contentVersion}|${contentFingerprint}`;
   return verificationLedger.get(bindingKey) === "clean";
 }

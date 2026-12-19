@@ -28,6 +28,14 @@ sync_dir() {
   cp -a "${source_dir}/." "$target_dir/"
 }
 
+# Ship a verified local bootstrap for deployments without a managed external pack.
+# Never publish to the runtime override from a build process.
+pack_stage="$(mktemp -d .next/comparison-stage.XXXXXXXX)"
+trap 'rm -rf "$pack_stage"' EXIT
+node scripts/career/build-comparison-content-pack.mjs --out-dir "$pack_stage"
+node scripts/career/build-comparison-content-pack.mjs --out-dir "$pack_stage" --verify
+sync_dir "$pack_stage" ".next/standalone/.career-comparison-pack"
+
 echo "sync standalone static assets"
 sync_dir "public" ".next/standalone/public"
 sync_dir ".next/static" ".next/standalone/.next/static"

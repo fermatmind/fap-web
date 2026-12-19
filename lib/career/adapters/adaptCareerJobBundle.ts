@@ -762,6 +762,7 @@ export function adaptCareerJobBundle(input: AdaptCareerJobBundleInput): CareerJo
     publicGovernance: normalizeCareerPublicGovernance(raw, {
       entityId: slug,
       locale: input.locale,
+      contentVersion: typeof raw.bundle_version === "string" ? raw.bundle_version : undefined,
       contentFingerprint: seoContract.metadataFingerprint,
     }),
   };
