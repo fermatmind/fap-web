@@ -2121,12 +2121,7 @@ export function renderTraditionalPersonalityRichSections(sections: CmsPersonalit
   });
 }
 
-export function renderPersonalitySections(
-  sections: CmsPersonalitySection[],
-  locale: Locale,
-  preserveBackendTitles = false,
-  sectionSupplements?: Partial<Record<string, ReactNode>>
-): ReactNode[] {
+export function renderPersonalitySections(sections: CmsPersonalitySection[], locale: Locale, preserveBackendTitles = false): ReactNode[] {
   const currentReader = preserveBackendTitles || sections.some((section) => section.sectionKey === "sources_and_method");
   return getRenderablePersonalitySections(sections)
     .map((section) => {
@@ -2173,8 +2168,7 @@ export function renderPersonalitySections(
         return null;
       }
 
-      const supplement = sectionSupplements?.[section.sectionKey];
-      return renderSectionCard(section.sectionKey, section.title, supplement ? <>{content}{supplement}</> : content, locale, {
+      return renderSectionCard(section.sectionKey, section.title, content, locale, {
         preserveBackendTitle: preserveBackendTitles || sections.some((item) => item.sectionKey === "sources_and_method") || MBTI64_PROMOTED_DETAIL_SECTION_KEYS.has(section.sectionKey),
         editorialPriority: isMbti64V85FirstClassSectionKey(section.sectionKey),
       });
