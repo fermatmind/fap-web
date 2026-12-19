@@ -7,7 +7,8 @@ import { TrackedCareerLink } from "@/components/analytics/TrackedCareerLink";
 import { CAREER_TRACKING_EVENTS, type CareerAttributionPayloadInput } from "@/lib/career/attribution";
 import type { Locale } from "@/lib/i18n/locales";
 
-export function CareerRiasecExploreLink({ locale, careerName, href, subjectSlug, traditionalCopy }: {
+export function CareerRiasecExploreLink({ interestAlreadyShown, locale, careerName, href, subjectSlug, traditionalCopy }: {
+  interestAlreadyShown?: boolean;
   locale: Locale;
   careerName: string;
   href: string;
@@ -88,7 +89,7 @@ export function CareerRiasecExploreLink({ locale, careerName, href, subjectSlug,
               <TrackedCareerLink href={step.path} className={linkClass} eventName={CAREER_TRACKING_EVENTS.jobDetailCtaClick} eventPayload={payload(step.action)} data-target-action={step.action}>
                 {text(step.label)}
               </TrackedCareerLink>
-              {index === 0 ? (
+              {index === 0 && !interestAlreadyShown ? (
                 <CareerJobAssessmentLink href={href} className={linkClass}
                   data-entry-surface="career_job_detail" data-source-page-type="career_job_detail" data-target-action="start_riasec_test" data-test-slug="holland-career-interest-test-riasec">
                   {traditionalCopy ? `霍蘭德職業興趣測驗：探索與${careerName}相關的活動` : zh ? `霍兰德职业兴趣测试：探索${careerName}相关活动` : `Holland Code career interest test: explore ${careerName} activities`}

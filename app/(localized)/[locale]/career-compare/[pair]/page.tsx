@@ -102,7 +102,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function FixedComparisonPreviewPage({ params, searchParams }: Props) {
   const { locale: input, pair: pairSlug } = await params;
-  const { draft, modularSpec, locale, pair, modularLocales } = await getPinnedComparisonPreview(input, pairSlug);
+  const { draft, modularSpec, locale, pair, modularLocales, governance } = await getPinnedComparisonPreview(input, pairSlug);
 
   if (modularSpec) {
     const requestedFlags = resolveModularPluginFlags(modularSpec.defaultPlugins, (await searchParams)?.plugins);
@@ -139,6 +139,7 @@ export default async function FixedComparisonPreviewPage({ params, searchParams 
           pair={pair}
           alternateLocales={modularLocales.length > 1 ? modularLocales : []}
           pluginFlags={effectiveFlags}
+          aiLinkEligible={governance.aiLinkEligible && governance.verifiedLocales.includes(locale)}
         />
       </>
     );

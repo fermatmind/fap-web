@@ -1,4 +1,6 @@
 import { careerSectionHref } from "./careerSectionHref";
+import { careerAssessmentEntry } from "@/lib/career/assessmentEntry";
+import { isCareerAssessmentUrl, testLabels, testPaths } from "@/lib/career/assessmentLinks";
 import { CareerJobAssessmentLink } from "@/components/career/CareerJobAssessmentLink";
 import { CareerAiScoreInfoLink } from './CareerAiAssessmentMethod';
 import type { ReactNode } from "react";
@@ -589,7 +591,7 @@ function SourceCard({ surface, embedded = false }: { surface: CareerDisplaySurfa
   const rawSignals = sourceCard.eeat_signals;
   const signals = rawSignals && typeof rawSignals === "object" && !Array.isArray(rawSignals) ? rawSignals : {};
   const secondaryLinks = Array.isArray(sourceCard.secondary_links)
-    ? sourceCard.secondary_links.filter((entry): entry is {label:string; href:string} => !!entry && typeof entry === 'object' && !Array.isArray(entry) && typeof entry.label === 'string' && typeof entry.href === 'string')
+    ? sourceCard.secondary_links.filter((entry): entry is {label:string; href:string} => !!entry && typeof entry === 'object' && !Array.isArray(entry) && typeof entry.label === 'string' && typeof entry.href === 'string' && !(surface.contentV3 && isCareerAssessmentUrl(entry.href)))
     : [];
   const sourceDetail = (value: string): { text: string; href: string | null; linkLabel: string } => {
     const match = value.match(/^(.*?)(https:\/\/\S+)$/u);
@@ -975,7 +977,7 @@ export function CareerProductionDisplaySurface({
     const aiImpact = publishedComponents.ai_impact_table;
     if (block.copyKey === "career.block.ai-impact" && declares("ai_impact_table") && aiImpact !== undefined && supportsCareerDossierAiImpact(aiImpact)) {
       return <ComponentFrame id="ai_impact_table" instanceKey={block.instanceKey}>
-        <CareerDossierAiImpact interfaceLabels={surface.interfaceLabels} value={aiImpact} locale={surface.locale} contentV3={surface.contentV3} />
+        <CareerDossierAiImpact aiLinkEligible={surface.aiLinkEligible} interfaceLabels={surface.interfaceLabels} value={aiImpact} locale={surface.locale} contentV3={surface.contentV3} />
       </ComponentFrame>;
     }
 
@@ -999,7 +1001,7 @@ export function CareerProductionDisplaySurface({
       return <>
         <ComponentFrame id="riasec_fit_block" instanceKey={block.instanceKey} hidden><span data-career-api-component="riasec_fit_block" /></ComponentFrame>
         <ComponentFrame id="personality_fit_block" instanceKey={block.instanceKey}>
-          <CareerDossierFitCenter traditional={surface.contentV3?.displayLocale === "zh-TW"} careerLinkPaths={surface.careerLinkPaths} primaryCtaHref={primaryCtaHref} interfaceLabels={surface.interfaceLabels} value={fitCenter as CareerPublishedFitDecisionCenter} riasec={riasec} locale={surface.locale} sectionLabel={block.title} sectionLabelId={`${block.anchorId}-title`} />
+          <CareerDossierFitCenter interestInRail={surface.componentOrder.includes("primary_cta")} traditional={surface.contentV3?.displayLocale === "zh-TW"} careerLinkPaths={surface.careerLinkPaths} primaryCtaHref={primaryCtaHref} interfaceLabels={surface.interfaceLabels} value={fitCenter as CareerPublishedFitDecisionCenter} riasec={riasec} locale={surface.locale} sectionLabel={block.title} sectionLabelId={`${block.anchorId}-title`} />
         </ComponentFrame>
       </>;
     }
@@ -1060,6 +1062,21 @@ export function CareerProductionDisplaySurface({
     }
 
     const components = block.declaredComponentIds.filter((componentId) => surface.componentOrder.includes(componentId) && !INTERNAL_COMPONENT_IDS.has(componentId));
+    // Older body lists can omit published fields when the profile uses short tables.
+    // Restore only unclaimed fields in the shared profile order, respecting explicit items.
+    const plan = surface.dossierRenderPlan;
+    if (block.copyKey === "career.block.profile" && plan?.source === "content_v3" &&
+        plan.blocks.find(candidate => candidate.copyKey === block.copyKey && candidate.renderable) === block) {
+      const order = CAREER_VISUAL_GROUPS.find(group => group.id === "profile")?.componentIds ?? [];
+      for (const id of order) {
+        const value = publishedComponents[id];
+        if (value == null || isPublishedComponentUnavailable(value) || !surface.componentOrder.includes(id)) continue;
+        if (plan.blocks.some(owner => owner.declaredComponentIds.includes(id) ||
+            (owner !== block && owner.directComponentIds?.includes(id)))) continue;
+        const next = components.findIndex(other => order.indexOf(other) > order.indexOf(id));
+        components.splice(next < 0 ? components.length : next, 0, id);
+      }
+    }
     if (components.length === 0 || components.some((componentId) => publishedComponents[componentId] === undefined)) return null;
     const nodes = components.map((componentId) => renderComponent(componentId));
     if (nodes.every((node) => node === null)) return null;
@@ -1073,6 +1090,26 @@ export function CareerProductionDisplaySurface({
     const copy = careerContentV3UiCopy(surface.locale);
     const breadcrumb = renderComponent("breadcrumb");
     const hero = renderComponent("hero");
+    const language = surface.contentV3?.displayLocale === "zh-TW" ? "zh-TW" : surface.locale;
+    const career = careerAssessmentEntry(language);
+    const assessmentOptions = (compact: boolean) => (
+      <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm" data-career-assessment-options>
+        <a className="inline-flex min-h-11 items-center font-semibold underline" href={career.href}>{career.label}</a>
+        {compact && (["mbti", "big-five", "enneagram", "iq", "eq"] as const).map(id =>
+          <a className="inline-flex min-h-11 items-center underline" href={`/${language}${testPaths[id]}`} key={id}>{testLabels[language][id]}</a>)}
+      </div>
+    );
+    const fitFallback = (
+      <>
+        <h2 className={visual.groupTitle}>{language === "en" ? "Explore your work preferences" : "探索你的工作偏好"}</h2>
+        <p>{language === "en"
+          ? "A role-specific assessment is unavailable. Use these self-assessments to reflect on your preferences, not to determine whether you qualify for this job."
+          : language === "zh-TW"
+            ? "目前沒有可用的職務適配分析。以下自評可協助你了解偏好，不能判定任職資格。"
+            : "当前没有可用的岗位适配分析。以下自测可帮助你了解偏好，不能判定任职资格。"}</p>
+        {assessmentOptions(true)}
+      </>
+    );
     const successfulBlocks = plan.blocks.filter((block) => block.visibleInToc);
     const shellClassName = (block: CareerDossierRenderPlanBlock, usesRegisteredRenderer: boolean): string => {
       if (!usesRegisteredRenderer) return `${visual.visualGroup} ${visual.compoundGroup}`;
@@ -1106,7 +1143,7 @@ export function CareerProductionDisplaySurface({
             data-content-block-id={block.id}
             key={block.instanceKey}
           >
-            <CareerV3Placeholder locale={surface.locale} />
+            {block.copyKey === "career.block.fit" ? fitFallback : <CareerV3Placeholder locale={surface.locale} />}
           </section>
         );
       }
@@ -1147,6 +1184,7 @@ export function CareerProductionDisplaySurface({
             {richContent ?? (registeredSemantic
               ? <CareerV3Placeholder locale={surface.locale} />
               : <CareerV3PrimitiveBlock block={block} content={plan.content} />)}
+            {block.copyKey === "career.block.fit" && assessmentOptions(!usesRegisteredRenderer)}
             {usesRegisteredRenderer ? missingItemPlaceholders(block) : null}
           </div>
         </section>
@@ -1177,7 +1215,7 @@ export function CareerProductionDisplaySurface({
                 ))}
               </nav>
             </div>
-            {surface.componentOrder.includes("primary_cta") ? <section className={visual.assessmentRail} data-testid="career-production-assessment-rail">
+            {surface.componentOrder.includes("primary_cta") ? <section id="career-interest-test" className={visual.assessmentRail} data-testid="career-production-assessment-rail">
               <CareerJobAssessmentLink href={primaryCtaHref} className={visual.assessmentRailCta}>{surface.interfaceLabels ? surface.cta.label : copy.startTest}<span aria-hidden="true">→</span></CareerJobAssessmentLink>
             </section> : null}
           </aside>
@@ -1340,7 +1378,7 @@ export function CareerProductionDisplaySurface({
       componentNodes = [
         <ComponentFrame key="ai_impact_table" id="ai_impact_table">
           {supportsCareerDossierAiImpact(aiImpact)
-            ? <CareerDossierAiImpact interfaceLabels={surface.interfaceLabels} value={aiImpact} locale={surface.locale} contentV3={surface.contentV3} />
+            ? <CareerDossierAiImpact aiLinkEligible={surface.aiLinkEligible} interfaceLabels={surface.interfaceLabels} value={aiImpact} locale={surface.locale} contentV3={surface.contentV3} />
             : renderComponent("ai_impact_table")}
         </ComponentFrame>,
       ];

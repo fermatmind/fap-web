@@ -23,7 +23,7 @@ export function careerDisplayIdentity(slug: string, ontology: unknown) {
   };
   return {slug, socCode:code('us_soc', /^\d{2}-\d{4}$/), onetCode:code('onet_soc_2019', /^\d{2}-\d{4}\.\d{2}$/)};
 }
-export function buildCareerPageDisplaySurface(page: CareerPage, identity: { slug: string; socCode?: string; onetCode?: string }, ctaHref: string): CareerDisplaySurfaceViewModel {
+export function buildCareerPageDisplaySurface(page: CareerPage, identity: { slug: string; socCode?: string; onetCode?: string }, ctaHref: string, aiLinkEligible = false): CareerDisplaySurfaceViewModel {
   const {content, display} = page;
   const locale = content.locale;
   if (identity.slug !== content.subject.canonicalSlug || !record(display) || display.contract_version !== 'career.detail.display.v1' ||
@@ -102,7 +102,7 @@ export function buildCareerPageDisplaySurface(page: CareerPage, identity: { slug
   return {
     surfaceVersion: 'display.surface.v1', assetType: 'career_job_public_display', assetRole: 'formal_pilot_master', status: 'ready_for_pilot', locale,
     subject: { canonicalSlug: identity.slug, path, title: content.subject.name, ...(identity.socCode ? {socCode:identity.socCode}:{}), ...(identity.onetCode ? {onetCode:identity.onetCode}:{}) },
-    componentOrder, publishedComponents, ...(interfaceLabels ? {interfaceLabels} : {}), sections: [], hero: {h1:content.subject.name, aiExposureLabel:page.hero.ai.label, quickAnswer:content.subject.summary ?? '',primaryCta:{label,href:ctaHref}}, faqItems,
+    aiLinkEligible, componentOrder, publishedComponents, ...(interfaceLabels ? {interfaceLabels} : {}), sections: [], hero: {h1:content.subject.name, aiExposureLabel:page.hero.ai.label, quickAnswer:content.subject.summary ?? '',primaryCta:{label,href:ctaHref}}, faqItems,
     sources: content.sources.map(s => ({key:s.id,label:s.name,url:s.url ?? undefined,usage:s.details})),
     relatedNextPages:null, boundaryNotice: [], reviewValidity:null,
     claimPermissions: { integrityState:'restricted',allowStrongClaim:false,allowAiStrategy:false,allowSalaryComparison:false,allowMarketSignal:false,allowLocalProxyWage:false,blockedClaims:[],warnings:[],evidenceBasis:{salary:'missing',aiExposure:'missing',marketSignal:'missing',crosswalk:'missing'} },

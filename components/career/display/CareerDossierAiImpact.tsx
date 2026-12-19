@@ -251,9 +251,132 @@ function SourceLink({ href, children, field, content }: { content: CareerContent
   );
 }
 
-export function CareerDossierAiImpact({ value, locale, contentV3 = null, interfaceLabels }: { value: CareerPublishedValue; locale: "zh" | "en"; contentV3?: CareerContentV3 | null; interfaceLabels?: Record<string, string> }) {
+// A grant cannot make visibly broken task data safe to promote. Semantic review
+// remains with the version-bound publisher ledger.
+const placeholder = /^(?:[-—]+|n\/?a|none|null|tbd|todo|暂无数据|暫無資料|no data available|数据待补充|資料待補充)$/iu;
+const editorialLeaks = [
+  /G01|AA96|K01|L01|A2B1|RW-V1|AT26-V1|QH-V1|Q1\s*=\s*5/iu,
+  /\bT[1-4]\b.*(?:材料表|維護|维护|V1|V2)|\bS[1-3]\b.*(?:檔案|档案|宣告|R2)/u,
+  /(?:虛構|虚构)(?:材料|學習需求|学习需求|任務面積|任务面积|文字記錄|文字记录|觀察|观察)/u,
+  /three fictional observations|fictional task areas|A\/B\s*(?:room|房)\s*1|1\s*<=\s*q\s*<\s*3/iu,
+  /甲乙丙?(?:評分草稿|评分草稿|交接|記錄分工|记录分工|製作公布|制作公布)/u,
+  /(?:编辑|編輯)(?:协作|協作|记录|記錄)?示例|editorial cooperation example/iu,
+  /(?:another|a different) occupation|editorial mechanism boundary|synthesized materials|residual class|39-3019\/43-3041/iu,
+  /\bV\s+lesson plan|V教案|45\/54|\bW\s+game paper cards|W(?:遊戲|游戏)(?:紙卡|纸卡)/iu,
+  /Read\s*>\s*quality audit|Check\s*>\s*reviewer field|Input\/Draft\/Review\/Handoff/iu,
+  /依(?:資料|资料)(?:類型|类型)整理|提示空白(?:欄位|栏位)/u,
+];
+
+// A single staff exercise may use mock cases when the task is training.
+// Other fictional inputs are checked separately against the task and its controls.
+function isTrainingExercise(row: ScalarRow): boolean {
+  if (/^(?:training and retrospective|训练与复盘|訓練與復盤)$/iu.test(row["工作方向"].trim())) {
+    return /^(?:practice .+ with fictional cases|用(?:虚构|虛構)案例(?:练习|練習).+)$/iu.test(row["任务"].trim()) &&
+      /retrospectives?|复盘|復盤/iu.test(row["当前变化"]) &&
+      /trainers? assess|培训人员评估|培訓人員評估/iu.test(row["人的控制点"]);
+  }
+  return /^(?:(?:employee|personnel) training|(?:员工|員工|人员|人員)(?:培训|培訓|训练|訓練))$/iu.test(row["工作方向"].trim()) &&
+    /^(?:fictional .+ (?:exercises?|practice)|(?:虚构|虛構).+(?:练习|練習))$/iu.test(row["任务"].trim()) &&
+    /Q&A|问答|問答/iu.test(row["当前变化"]);
+}
+
+// Stage labels recur in both generic worksheets and completed occupational tables.
+function hasDistinctWorkflowDetails(rows: ScalarRow[]): boolean {
+  const generic = /^(?:organize matching fields|group unfinished entries|mark mismatched rows|format an exception list|group material by type)[. ]*$/iu;
+  for (const field of ["当前变化", "人的控制点"]) {
+    const values = rows.map(row => row[field].trim().toLowerCase().replace(/\s+/gu, " "));
+    if (new Set(values).size !== rows.length ||
+        values.some((value, index) => generic.test(value) ||
+          value === rows[index]["任务"].trim().toLowerCase() ||
+          (value.match(/[a-z]+/gu)?.length ?? 0) < 3)) return false;
+  }
+  return true;
+}
+
+// A concrete document task may use simulated inputs. A bare sample name,
+// an editorial note or a matrix made mostly of examples is not a task analysis.
+function isSimulatedDocumentTask(row: ScalarRow): boolean {
+  const task = row["任务"].trim();
+  const action = /^(?:(?:organize|organise|generate|draft|identify|check|extract|turn|write|compile)\b|整理|生成|拟写|擬寫|辨认|辨認|检查|檢查|提取|把|汇总|彙總|按(?:时间|時間)整理)/iu;
+  const review = /^(?:fictional .+ review|(?:虚构|虛構).+(?:复核|複核))$/iu.test(task) &&
+    /compar|比对|比對/iu.test(row["当前变化"]);
+  const control = row["人的控制点"];
+  const humanCheck = /\b(?:verify|check|confirm|review|compare|retain|keep|authority|legal basis|without adding|no personal|no .+ contact details|record known facts)\b|核|权限|權限|許可權|保留|不|无|無|依据|依據|审查|審查|对照|對照/iu;
+  return (action.test(task) || review) && humanCheck.test(control) &&
+    !/fictional|虚构|虛構/iu.test(control);
+}
+
+function hasUsableAiTasks({ heading, answer, taskRows }: AiImpactContent): boolean {
+  const directions = taskRows.map(row => row["工作方向"].trim()).join("/");
+  if (/^(?:Input\/Draft\/Review\/Handoff|(?:输入|輸入)\/草稿\/(?:复核|複核)\/交接)$/iu.test(directions)) return false;
+
+  if (/^Intake\/Draft\/Review\/Handoff$/iu.test(directions) && !hasDistinctWorkflowDetails(taskRows)) return false;
+
+  const tasks = new Set<string>();
+  const changes = new Map<string, number>();
+  let hasTrainingExercise = false;
+  let simulatedTasks = 0;
+  for (const row of taskRows) {
+    const task = row["任务"].trim();
+    if (task === row["工作方向"].trim() || tasks.has(task)) return false;
+    if (/虛構|虚构|\bfictional\b/iu.test(task)) {
+      if (isTrainingExercise(row)) {
+        if (hasTrainingExercise) return false;
+        hasTrainingExercise = true;
+      } else {
+        if (!isSimulatedDocumentTask(row)) return false;
+        simulatedTasks++;
+      }
+    }
+    tasks.add(task);
+    const change = row["当前变化"].trim().toLowerCase();
+    changes.set(change, (changes.get(change) ?? 0) + 1);
+    if (/^(?:Read > quality audit|Check > reviewer field)$/iu.test(row["工作方向"].trim() + " > " + task)) return false;
+  }
+  if (simulatedTasks) {
+    if (hasTrainingExercise || simulatedTasks * 2 >= taskRows.length ||
+        new Set(taskRows.map(row => row["工作方向"].trim().toLowerCase())).size !== taskRows.length ||
+        new Set(taskRows.map(row => row["人的控制点"].trim().toLowerCase())).size !== taskRows.length) return false;
+  }
+  // A short category label can exceed 30 characters in English. Require
+  // distinct checks and a majority of distinct change descriptions as well.
+  for (const [change, count] of changes) {
+    if (change.length < 30 || count <= taskRows.length / 2) continue;
+    if (!simulatedTasks || change !== "editorial assistance suggestion" ||
+        changes.size * 2 <= taskRows.length) return false;
+  }
+  const cells = [heading, answer, ...taskRows.flatMap(row => Object.values(row))];
+  if (cells.some(cell => placeholder.test(cell.trim()))) return false;
+  const corpus = cells.join("\n");
+  // Multiple distinct worksheet identifiers (e.g. D1, D2, v2) indicate sample data.
+  // Only ignore qualification codes paired with their own catalogue names.
+  // Keep the original text for every other leak check, including bare IDs.
+  const markers = corpus
+    .replace(/(?:industrial boiler stoker G1|power station boiler stoker G2|boiler water treatment G3|G2 certification|quick-opening pressure vessels \(R1\)|filling mobile pressure vessels \(R2\)|oxygen chamber maintenance \(R3\))/gu, " ")
+    .replace(/(?:工[业業][锅鍋][炉爐]司[炉爐]G1|[电電]站[锅鍋][炉爐]司[炉爐]G2|[锅鍋][炉爐]水[处處]理G3|G2[认認]定限|快[开開][门門]式[压壓]力容器操作（R1）|移[动動]式[压壓]力容器充[装裝]（R2）|氧[舱艙][维維][护護]保[养養]（R3）)/gu, " ")
+    .match(/\b[A-Zv]\d{1,2}\b/gu);
+  if (markers && new Set(markers).size >= 2) return false;
+  return !editorialLeaks.some(pattern => pattern.test(corpus));
+}
+
+const assessmentLabel = {
+  en: "Take the AI job impact test",
+  zh: "做 AI 职业替代测试",
+  "zh-TW": "做 AI 職業取代測驗",
+};
+
+export function CareerDossierAiImpact({
+  value, locale, contentV3 = null, interfaceLabels, aiLinkEligible,
+}: {
+  value: CareerPublishedValue;
+  locale: "zh" | "en";
+  contentV3?: CareerContentV3 | null;
+  interfaceLabels?: Record<string, string>;
+  aiLinkEligible?: boolean;
+}) {
   const content = parseAiImpact(value);
   if (!content) return null;
+  const publicLocale = contentV3?.displayLocale === "zh-TW" ? "zh-TW" : locale;
 
   return (
     <section
@@ -417,6 +540,12 @@ export function CareerDossierAiImpact({ value, locale, contentV3 = null, interfa
       </aside>
 
       <p className={visual.aiImpactTransition} data-career-api-field="ai_impact_table.transition">{content.transition}</p>
+      {aiLinkEligible === true && contentV3 && hasUsableAiTasks(content) ? (
+        <a className="inline-block py-3 font-semibold text-indigo-700 underline underline-offset-4"
+          href={`/${publicLocale}/tests/will-ai-replace-my-job`}>
+          {assessmentLabel[publicLocale]}
+        </a>
+      ) : null}
     </section>
   );
 }

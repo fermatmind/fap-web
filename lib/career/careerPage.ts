@@ -1,3 +1,4 @@
+import { normalizeCareerPublicGovernance } from './publicGovernance';
 import { careerContentV3FaqItems, careerContentV3SourceLocale, normalizeCareerContentV3, type CareerContentV3, type CareerContentV3Fact } from './contentV3';
 import { PublicReadError } from '@/lib/public-content/readError';
 import type { DisplayLocale } from '@/lib/i18n/locales';
@@ -10,6 +11,7 @@ export function isCareerPageContractVersion(version: unknown): version is typeof
 export const CAREER_PAGE_SECTIONS = ['quick-decision', 'profile', 'direction-comparison', 'ai-impact', 'china-salary', 'us-salary', 'fit', 'risk', 'path', 'market-signals', 'sources'] as const;
 export type CareerPageMetric = { key: string; label: string; availability: 'available' | 'missing'; fact: CareerContentV3Fact | null };
 export type CareerPage = {
+  contractVersion?: typeof CAREER_PAGE_CONTRACT | typeof CAREER_PAGE_LIGHTWEIGHT_CONTRACT;
   content: CareerContentV3;
   displayLocale?: 'zh-TW';
   display?: unknown;
@@ -48,7 +50,7 @@ export function normalizeCareerPage(value: unknown, locale: DisplayLocale, slug:
     if (field.availability === 'available' && text(field.text)) seo[key] = field.text;
     else if (field.availability !== 'missing' || field.text !== null) return null;
   }
-  return {content, ...(locale === 'zh-TW' ? {displayLocale: locale} : {}), ...(value.display === undefined ? {} : {display:value.display}), hero: {badges: value.hero.badges as string[], metrics: metrics as CareerPageMetric[], ai}, seo};
+  return {contractVersion: value.contract_version, content, ...(locale === 'zh-TW' ? {displayLocale: locale} : {}), ...(value.display === undefined ? {} : {display:value.display}), hero: {badges: value.hero.badges as string[], metrics: metrics as CareerPageMetric[], ai}, seo};
 }
 
 export function careerPageFaq(page: CareerPage): Array<{question: string; answer: string}> {
@@ -78,4 +80,21 @@ export function validateCareerPageAuthority(raw: Record<string, unknown>, page: 
       ['index', 'indexable', 'indexed'].includes(String(seo.index_state)) !== seo.index_eligible) {
     throw new PublicReadError({kind: 'contract', errorCode: 'CAREER_PAGE_AUTHORITY_INVALID'});
   }
+}
+
+/** Bind the decision to the validated projection, never to the version claimed by the grant. */
+export function careerDetailGovernance(raw: Record<string, unknown>, page: CareerPage) {
+  const locale = page.displayLocale ?? page.content.locale;
+  const governance = normalizeCareerPublicGovernance(raw, {
+    entityId: page.content.subject.canonicalSlug,
+    locale,
+    contentVersion: page.contractVersion,
+    contentFingerprint: page.content.sourceContentSha256,
+  });
+  const aiLinkEligible = governance.aiLinkEligible && raw.publish_status === 'published' &&
+    raw.bundle_version === page.contractVersion &&
+    record(raw.seo_contract) && raw.seo_contract.index_eligible === true &&
+    Array.isArray(raw.verified_locales) && raw.verified_locales.every(text) &&
+    governance.verifiedLocales.includes(locale) && careerPageHasPublicBody(page);
+  return {...governance, aiLinkEligible};
 }
