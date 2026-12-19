@@ -2,6 +2,12 @@
 
 > This file is binding for any agent or Codex work in this repository and implements the Solo-Owner Engineering Operating Model.
 
+## Shared UI masters
+
+- For UI questions, briefs, implementation and review, consult the [shared UI master index](docs/architecture/shared-ui-masters.md). Identify the page family, visual reference, actual route, shared renderer, content source and activation conditions first. Reuse that family’s modules. Route missing capabilities to the authorized shared-layer owner. Propose a family design first if none exists.
+- 未经站主明确二次授权，禁止单独给页面搭建 UI。This includes template forks, page-only CSS, slug/locale layout overrides, embedded styles and one-off components. Record the owner’s explicit second authorization for the named page, locales, modules and differences before implementing an exception. A screenshot, optimization request or existing MBTI or seven-sins variant grants no exception. Preserve freezes and release boundaries.
+- Content briefs including WorkBuddy must specify the shared entry, permitted fields and asset paths, no UI code and where to report gaps. Ordinary content mapping needs no new UI approval. Verify the active render path and desktop/mobile module parity, including affected siblings for shared changes.
+
 ## Trunk-based zero-touch delivery
 
 - Start ordinary work in a clean isolated worktree created from the latest `origin/main`; never edit, clean, switch, or reuse the operator's existing workspace or uncommitted files.
