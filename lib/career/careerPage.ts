@@ -3,6 +3,10 @@ import { PublicReadError } from '@/lib/public-content/readError';
 import type { DisplayLocale } from '@/lib/i18n/locales';
 
 export const CAREER_PAGE_CONTRACT = 'career.detail.page.v1';
+export const CAREER_PAGE_LIGHTWEIGHT_CONTRACT = 'career.detail.page.v2';
+export function isCareerPageContractVersion(version: unknown): version is typeof CAREER_PAGE_CONTRACT | typeof CAREER_PAGE_LIGHTWEIGHT_CONTRACT {
+  return version === CAREER_PAGE_CONTRACT || version === CAREER_PAGE_LIGHTWEIGHT_CONTRACT;
+}
 export const CAREER_PAGE_SECTIONS = ['quick-decision', 'profile', 'direction-comparison', 'ai-impact', 'china-salary', 'us-salary', 'fit', 'risk', 'path', 'market-signals', 'sources'] as const;
 export type CareerPageMetric = { key: string; label: string; availability: 'available' | 'missing'; fact: CareerContentV3Fact | null };
 export type CareerPage = {
@@ -16,8 +20,9 @@ const record = (v: unknown): v is Record<string, unknown> => typeof v === 'objec
 const text = (v: unknown): v is string => typeof v === 'string' && v.trim().length > 0;
 
 export function normalizeCareerPage(value: unknown, locale: DisplayLocale, slug: string): CareerPage | null {
-  if (!record(value) || value.contract_version !== CAREER_PAGE_CONTRACT || !record(value.content) || !record(value.hero) || !record(value.seo)) return null;
-  const content = normalizeCareerContentV3(value.content, locale, true);
+  if (!record(value) || !isCareerPageContractVersion(value.contract_version) || !record(value.content) || !record(value.hero) || !record(value.seo)) return null;
+  const allowProjectedStubs = value.contract_version === CAREER_PAGE_LIGHTWEIGHT_CONTRACT && record(value.display);
+  const content = normalizeCareerContentV3(value.content, locale, true, allowProjectedStubs);
   if (!content || content.subject.canonicalSlug !== slug || value.locale !== careerContentV3SourceLocale(locale) ||
       value.source_content_sha256 !== content.sourceContentSha256 || !record(value.subject) ||
       value.subject.canonical_slug !== slug || value.subject.name !== content.subject.name) return null;

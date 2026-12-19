@@ -86,6 +86,25 @@ afterEach(() => {
 });
 
 describe("immutable standalone release artifact", () => {
+  it("packages comparison runtime JSON only and checksums every shard", () => {
+    const root = tempDirectory();
+    const source = createStandalone(root);
+    const pack = ".career-comparison-pack";
+    const shard = "releases/pack-1/shards/zh-TW/first-vs-second.json";
+    for (const file of ["active.json", "releases/pack-1/manifest.json", shard]) {
+      const target = path.join(source, pack, file);
+      fs.mkdirSync(path.dirname(target), { recursive: true });
+      fs.writeFileSync(target, "{}");
+    }
+    const output = path.join(root, "accepted");
+    packageArtifact(source, output);
+    expect(verifyArtifact(output).status).toBe(0);
+    fs.writeFileSync(path.join(output, pack, shard), "changed");
+    expect(verifyArtifact(output).status).not.toBe(0);
+    fs.writeFileSync(path.join(source, pack, "review-ledger.json"), "{}");
+    expect(() => packageArtifact(source, path.join(root, "rejected"))).toThrow();
+  });
+
   it("packages only runtime comparison Markdown, rejecting editorial sidecars", () => {
     const root = tempDirectory();
     const source = createStandalone(root);

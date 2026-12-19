@@ -6,7 +6,10 @@ import { getModularComparisonSpec, listModularComparisonSpecs } from "@/lib/care
 import { legacyModularComparisonSpecs } from "@/lib/career/modularComparisons/legacy";
 import { wave3ComparisonSpecs } from "@/lib/career/modularComparisons/wave3";
 import manifest from "@/content/career-comparisons/manifest.json";
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { mkdtempSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { afterAll, beforeAll, beforeEach, afterEach, describe, expect, it, vi } from "vitest";
 import { resolveLocaleSwitchHref, resolveTraditionalSwitchHref } from "@/components/i18n/useLocaleSwitchHref";
 
 import { comparisonDisplayMarkdown, isFixedComparisonPreviewEnabled } from "@/lib/career/fixedComparisonPreview";
@@ -15,7 +18,13 @@ vi.mock("@/lib/career/fixedComparisonDraft", () => ({
   readFixedComparisonDraft: () => ({ title: "Markdown title", description: "Markdown description" }),
 }));
 
+const isolatedPack = mkdtempSync(join(tmpdir(), "fixed-comparison-language-"));
+beforeAll(() => {
+  execFileSync(process.execPath, ["scripts/career/build-comparison-content-pack.mjs", "--out-dir", isolatedPack]);
+}, 60000);
+beforeEach(() => { vi.stubEnv("FERMAT_CAREER_COMPARISON_PACK_DIR", isolatedPack); });
 afterEach(() => vi.unstubAllEnvs());
+afterAll(() => rmSync(isolatedPack, { recursive: true, force: true }));
 
 describe("Fixed comparison preview language identity", () => {
   it.each(["production", "development"])("opens the released reader by default in %s", environment => {

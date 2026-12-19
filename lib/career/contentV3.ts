@@ -548,7 +548,32 @@ export function careerContentV3SourceLocale(locale: DisplayLocale): "en" | "zh-C
   return locale === "zh" ? "zh-CN" : locale;
 }
 
-export function normalizeCareerContentV3(value: unknown, displayLocale: DisplayLocale, allowEmpty = false): CareerContentV3 | null {
+function isProjectedStubData(data: Record<string, unknown>): boolean {
+  return exactKeys(data, ["_projected_in_display"]) && data._projected_in_display === true;
+}
+
+function containsUnresolvedFactToken(node: unknown): boolean {
+  if (typeof node === "string") return node.includes("{{fact:");
+  if (Array.isArray(node)) {
+    for (let i = 0; i < node.length; i += 1) {
+      if (containsUnresolvedFactToken(node[i])) return true;
+    }
+    return false;
+  }
+  if (node && typeof node === "object") {
+    for (const val of Object.values(node as Record<string, unknown>)) {
+      if (containsUnresolvedFactToken(val)) return true;
+    }
+  }
+  return false;
+}
+
+export function normalizeCareerContentV3(
+  value: unknown,
+  displayLocale: DisplayLocale,
+  allowEmpty = false,
+  allowProjectedStubs = false,
+): CareerContentV3 | null {
   const locale = displayLocale === "zh-TW" ? "zh" : displayLocale;
   if (!isRecord(value) || !exactKeysWithOptional(
     value,
@@ -567,7 +592,7 @@ export function normalizeCareerContentV3(value: unknown, displayLocale: DisplayL
   const name = string(value.subject.name);
   const summary = value.subject.summary === null ? null : string(value.subject.summary);
   if (!canonicalSlug || !name || (value.subject.summary !== null && !summary)) return null;
-  if (JSON.stringify(value).includes("{{fact:")) return null;
+  if (containsUnresolvedFactToken(value)) return null;
   const blocks = value.blocks.map(normalizeBlock);
   const seen = new Set<string>();
   const seenItems = new Set<string>();
@@ -579,7 +604,12 @@ export function normalizeCareerContentV3(value: unknown, displayLocale: DisplayL
       localItems.add(item.id);
       return duplicate;
     });
-    const invalidItem = block.items.some((item) => !canRenderCareerContentV3Item(item, locale, name));
+    const invalidItem = block.items.some((item) => {
+      if (allowProjectedStubs && item.availability === "available" && isProjectedStubData(item.data)) {
+        return false;
+      }
+      return !canRenderCareerContentV3Item(item, locale, name);
+    });
     if (seen.has(block.id) || duplicateItem || invalidItem) {
       blocks[index] = invalidBlock(value.blocks[index], index);
     } else {

@@ -1,4 +1,5 @@
 import { apiClient } from "@/lib/api-client";
+import { resolveCareerPublicApiTransport, sanitizeCareerTransportMessage } from "./careerInternalTransport";
 import { sampleCareerRead } from "./readDiagnostics";
 import { randomUuid } from "@/lib/browser/compat";
 import { toApiLocale, type Locale } from "@/lib/i18n/locales";
@@ -11,12 +12,24 @@ type FetchCareerJobBundleInput = {
   slug: string;
   includeSeoAuthority?: boolean;
   pageRequestId?: string;
+  projectionContract?: "career.detail.page.v1" | "career.detail.page.v2";
 };
 
 const DEFAULT_ORG_ID = "0";
 const CAREER_JOB_DETAIL_FETCH_TIMEOUT_MS = 12_000;
 export const CAREER_DETAIL_REVALIDATE_SECONDS = 300;
 export const CAREER_DETAIL_PROJECTION_CACHE_VERSION = "career.detail.page.v1";
+export const CAREER_DETAIL_LIGHTWEIGHT_PROJECTION_VERSION = "career.detail.page.v2";
+
+function resolveProjectionContract(requested?: "career.detail.page.v1" | "career.detail.page.v2"): string {
+  if (requested === CAREER_DETAIL_LIGHTWEIGHT_PROJECTION_VERSION || requested === CAREER_DETAIL_PROJECTION_CACHE_VERSION) {
+    return requested;
+  }
+  if (typeof window === "undefined" && process.env.FERMAT_CAREER_DETAIL_PROJECTION_CONTRACT === CAREER_DETAIL_LIGHTWEIGHT_PROJECTION_VERSION) {
+    return CAREER_DETAIL_LIGHTWEIGHT_PROJECTION_VERSION;
+  }
+  return CAREER_DETAIL_PROJECTION_CACHE_VERSION;
+}
 
 const inFlightDetails = new Map<string, {
   requestId: string;
@@ -54,11 +67,14 @@ function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray(value);
 }
 
-function buildQuery(locale: Locale | string): string {
+function buildQuery(locale: Locale | string, projectionContract: string): string {
   const query = new URLSearchParams();
   query.set("locale", careerDetailApiLocale(locale));
   query.set("org_id", DEFAULT_ORG_ID);
   query.set("projection_contract", CAREER_DETAIL_PROJECTION_CACHE_VERSION);
+  if (projectionContract !== CAREER_DETAIL_PROJECTION_CACHE_VERSION) {
+    query.set("projection_contract", projectionContract);
+  }
   if (locale === "en" || locale === "zh") query.set("include_alternate_index", "1");
   return `?${query.toString()}`;
 }
@@ -127,7 +143,8 @@ export async function fetchCareerJobBundle(
   }
 
   const locale = careerDetailApiLocale(input.locale);
-  const key = JSON.stringify([locale, normalizedSlug, input.includeSeoAuthority === true]);
+  const projectionContract = resolveProjectionContract(input.projectionContract);
+  const key = JSON.stringify([locale, normalizedSlug, input.includeSeoAuthority === true, projectionContract]);
   const renderKey = input.pageRequestId ? JSON.stringify([input.pageRequestId, key]) : null;
   const rememberedTimeout = renderKey ? renderTimeouts.get(renderKey) : undefined;
   if (rememberedTimeout) throw rememberedTimeout;
@@ -135,7 +152,7 @@ export async function fetchCareerJobBundle(
   const trace = process.env.FERMAT_CAREER_READ_TIMING === "1";
   const existing = inFlightDetails.get(key);
   const requestId = existing?.requestId ?? randomUuid();
-  const promise = existing?.promise ?? readCareerJobBundle(input, normalizedSlug, requestId, trace);
+  const promise = existing?.promise ?? readCareerJobBundle(input, normalizedSlug, projectionContract, requestId, trace);
   if (existing && trace) {
     console.info(JSON.stringify({ event: "career_detail_web_join", requestId, at: Date.now() }));
   }
@@ -163,14 +180,18 @@ export async function fetchCareerJobBundle(
 async function readCareerJobBundle(
   input: FetchCareerJobBundleInput,
   normalizedSlug: string,
+  projectionContract: string,
   requestId: string,
   trace: boolean,
 ): Promise<CareerJobBundleResponseRaw | null> {
   try {
     const sample = sampleCareerRead(requestId);
     const freshRead = { ...bundleCacheOptions() };
+    const relativePath = `/v0.5/career/jobs/${encodeURIComponent(normalizedSlug)}${buildQuery(input.locale, projectionContract)}`;
+    const transport = resolveCareerPublicApiTransport(relativePath);
+    const requestTarget = transport.transportMode === "vpc_internal" ? transport.url : relativePath;
     const bundle = await apiClient.getPublic<CareerJobBundleResponseRaw>(
-      `/v0.5/career/jobs/${encodeURIComponent(normalizedSlug)}${buildQuery(input.locale)}`,
+      requestTarget,
       {
         locale: input.locale,
         timeoutMs: CAREER_JOB_DETAIL_FETCH_TIMEOUT_MS,
@@ -189,7 +210,7 @@ async function readCareerJobBundle(
           const { serverTiming, ...measurement } = timing;
           const apiTiming = serverTiming?.match(/\bcareer_(?:php|read|encode);dur=\d+(?:\.\d+)?/g) ?? [];
           console.info(JSON.stringify({
-            event: "career_detail_web_read", requestId, at: Date.now(), ...measurement, apiTiming,
+            event: "career_detail_web_read", requestId, at: Date.now(), transport: transport.transportMode, ...measurement, apiTiming,
           }));
         },
       }
@@ -199,13 +220,27 @@ async function readCareerJobBundle(
     // Current metadata belongs to the same immutable page response in both locales.
     // Do not start an independent SEO read that can replay a different decision.
     if (input.includeSeoAuthority !== true ||
-        (Object.prototype.hasOwnProperty.call(raw, "career_page") || raw.bundle_version === CAREER_DETAIL_PROJECTION_CACHE_VERSION)) {
+        (Object.prototype.hasOwnProperty.call(raw, "career_page") ||
+          raw.bundle_version === CAREER_DETAIL_PROJECTION_CACHE_VERSION ||
+          raw.bundle_version === CAREER_DETAIL_LIGHTWEIGHT_PROJECTION_VERSION)) {
       return bundle;
     }
     return attachSeoAuthorityToBundle(bundle, await fetchCareerJobSeoAuthority({ ...input, normalizedSlug }));
   } catch (error) {
     if (isAuthoritativePublicAbsence(error)) {
       return null;
+    }
+    if (error instanceof PublicReadError && error.message) {
+      const sanitized = sanitizeCareerTransportMessage(error.message);
+      if (sanitized !== error.message) {
+        const safeError = new PublicReadError({
+          kind: error.kind,
+          status: error.status,
+          errorCode: error.errorCode,
+        });
+        safeError.message = sanitized;
+        throw safeError;
+      }
     }
 
     throw error;

@@ -7,6 +7,7 @@ import {
 import { getCareerJobRenderState } from "@/lib/career/protocolReadiness";
 import { isCareerContentV3LegacyPlaceholder } from "@/lib/career/contentV3";
 import { adaptCareerDisplaySurface } from "@/lib/career/displaySurface";
+import { normalizeCareerPublicGovernance } from "@/lib/career/publicGovernance";
 import { buildCareerJobFrontendUrl, normalizeCareerBundleCanonicalPath } from "@/lib/career/urls";
 import type { CareerJobBundleResponseRaw } from "@/lib/career/api/types";
 import type { SeoSurfaceRaw } from "@/lib/api/v0_3";
@@ -757,6 +758,12 @@ export function adaptCareerJobBundle(input: AdaptCareerJobBundleInput): CareerJo
         scoreBundle.confidenceScore.value !== null,
       warnings,
       integritySummary,
+    }),
+    publicGovernance: normalizeCareerPublicGovernance(raw, {
+      entityId: slug,
+      locale: input.locale,
+      contentVersion: typeof raw.bundle_version === "string" ? raw.bundle_version : undefined,
+      contentFingerprint: seoContract.metadataFingerprint,
     }),
   };
 

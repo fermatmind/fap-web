@@ -16,7 +16,8 @@ import type { CareerJobBundleAdapter } from '@/lib/career/adapters/types';
 import { fetchCareerJobBundle } from '@/lib/career/api/fetchCareerJobBundle';
 import { getCareerRequestRead } from '@/lib/career/requestHandoff';
 import { headers } from "next/headers";
-import { normalizeCareerPage, careerPageFaq, careerPageHasPublicBody, validateCareerPageAuthority } from '@/lib/career/careerPage';
+import { normalizeCareerPage, careerPageFaq, careerPageHasPublicBody, validateCareerPageAuthority, isCareerPageContractVersion } from '@/lib/career/careerPage';
+import { hasVerifiedReciprocalLocale, normalizeCareerPublicGovernance } from '@/lib/career/publicGovernance';
 import { CAREER_TRACKING_EVENTS, buildCareerAttributionPayload } from '@/lib/career/attribution';
 import { buildCareerDisplayCtaHref } from '@/lib/career/displaySurface';
 import { buildCareerJobFrontendUrl, normalizeCareerBundleCanonicalPath } from '@/lib/career/urls';
@@ -44,7 +45,7 @@ const loadCareerJobBundle = cache(async (locale: Locale, slug: string) => {
   if (!job) throw new Error('CAREER_PAGE_CONTRACT_INVALID');
   const envelope = payload as unknown as Record<string, unknown>;
   const raw = envelope.data && typeof envelope.data === 'object' ? envelope.data as Record<string, unknown> : envelope;
-  const filePageResponse = raw.bundle_version === 'career.detail.page.v1' || Object.prototype.hasOwnProperty.call(raw, 'career_page');
+  const filePageResponse = isCareerPageContractVersion(raw.bundle_version) || Object.prototype.hasOwnProperty.call(raw, 'career_page');
   // Historical identity-only aliases redirect before requiring a destination page;
   // Current descriptors must pass the full request/response identity check.
   if (!filePageResponse && job.slug !== slug && normalizeCareerJobSlug(job.slug) === job.slug) {
@@ -52,7 +53,7 @@ const loadCareerJobBundle = cache(async (locale: Locale, slug: string) => {
   }
   const page = normalizeCareerPage(raw.career_page, locale, job.slug);
   if (!page) throw new Error('CAREER_PAGE_CONTRACT_INVALID');
-  const currentAuthority = locale === 'zh' || raw.bundle_version === 'career.detail.page.v1';
+  const currentAuthority = locale === 'zh' || isCareerPageContractVersion(raw.bundle_version);
   if (currentAuthority) validateCareerPageAuthority(raw, page, locale, normalizeCareerJobSlug(slug) ?? slug);
   if (job.slug !== slug) permanentRedirect(buildCareerJobFrontendUrl(locale, job.slug));
   // Ignore any transported independent SEO projection for Current Chinese pages.
@@ -61,9 +62,14 @@ const loadCareerJobBundle = cache(async (locale: Locale, slug: string) => {
       ![buildCareerJobFrontendUrl(locale, job.slug), `https://fermatmind.com${buildCareerJobFrontendUrl(locale, job.slug)}`].includes(job.seoSurface.canonicalUrl ?? ''))) {
     throw new Error('CAREER_PAGE_SEO_PAIR_INVALID');
   }
+  const governance = normalizeCareerPublicGovernance(raw, {
+    entityId: job.slug,
+    locale,
+    contentFingerprint: page.content.sourceContentSha256,
+  });
   const alternateIndex = currentAuthority && typeof raw.alternate_index_v1 === 'boolean'
     ? raw.alternate_index_v1 : null;
-  return {job, page, alternateIndex, restoredIdentity:page.display !== undefined ? careerDisplayIdentity(job.slug, raw.ontology) : null};
+  return {job, page, alternateIndex, governance, restoredIdentity:page.display !== undefined ? careerDisplayIdentity(job.slug, raw.ontology) : null};
 });
 function isIndexableState(indexState: string | null | undefined): boolean {
   const normalized = String(indexState ?? "").trim().toLowerCase();
@@ -152,11 +158,14 @@ export async function generateMetadata({params}: {params: Promise<Params>}): Pro
     ? (job.seoContract.robotsPolicy ?? '').split(',').includes('follow')
     : !hasBody && (publishedIndexAuthority ||
       (job.seoSurface?.robotsPolicy ?? '').split(',').map(value => value.trim().toLowerCase()).includes('follow'));
-  // Older APIs require a full paired read to check the translated page.
-  const alternate = allowsIndex && result.alternateIndex === null
-    ? await loadCareerJobBundle(locale === 'zh' ? 'en' : 'zh', job.slug).catch(() => null)
+  // Prefer explicit alternate_index_v1 or verified_locales from the single response;
+  // only older APIs lacking both require a paired read to verify the translated page.
+  const pairedLocale: Locale = locale === 'zh' ? 'en' : 'zh';
+  const verifiedAlternate = result.alternateIndex ?? hasVerifiedReciprocalLocale(result.governance, locale, pairedLocale, allowsIndex);
+  const alternate = allowsIndex && verifiedAlternate === null
+    ? await loadCareerJobBundle(pairedLocale, job.slug).catch(() => null)
     : null;
-  const hasEquivalentAlternate = allowsIndex && (result.alternateIndex ??
+  const hasEquivalentAlternate = allowsIndex && (verifiedAlternate ??
     (alternate !== null && careerPageHasPublicBody(alternate.page) && hasTrustedPublishedIndexAuthority(alternate.job)));
   const metadata = buildPageMetadata({
     locale,

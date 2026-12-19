@@ -1,5 +1,6 @@
 import type { CareerClaimPermissions, CareerScoreResult, CareerTrustManifest } from "@/lib/career/contracts";
 import type { CareerDisplaySurfaceViewModel } from "@/lib/career/displaySurface";
+import type { CareerPublicGovernance } from "@/lib/career/publicGovernance";
 import type {
   CareerDataStatus,
   CareerJobRenderState,
@@ -389,6 +390,7 @@ export type CareerJobBundleAdapter = {
     breadcrumbList: Record<string, unknown> | null;
   };
   renderState: CareerJobRenderState;
+  publicGovernance?: CareerPublicGovernance;
 };
 
 export type CareerRecommendationMatchedJobAdapter = {

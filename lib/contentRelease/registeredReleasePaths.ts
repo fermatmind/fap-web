@@ -1,7 +1,7 @@
 import { roundGuide } from "@/lib/entertainment/roundGuides";
 import { isFixedComparisonPreviewEnabled } from "@/lib/career/fixedComparisonPreview";
 import { getModularComparisonIndexEntry } from "@/lib/career/modularComparisons/discoverability";
-import { legacyModularComparisonSpecs } from "@/lib/career/modularComparisons/legacy";
+import { legacyModularComparisonDates } from "@/lib/career/modularComparisons/legacyMetadata";
 import { encyclopediaEntry } from "@/lib/encyclopedia/registry";
 import { entertainmentReaderPath, migratedPlaySlugs } from "@/lib/entertainment/playRoutes.mjs";
 import { type DisplayLocale } from "@/lib/i18n/locales";
@@ -11,7 +11,7 @@ import { getTraditionalPublicAssetRoute, isTraditionalMbtiDetailPath } from "@/l
 import questionnaireCatalog from "@/lib/questionnaires/catalog.json";
 
 const protectedComparisonPaths = new Set(
-  legacyModularComparisonSpecs.map(({ locale, pairId }) => `/${locale}/career-compare/${pairId}`),
+  legacyModularComparisonDates.map(([locale, pairId]) => `/${locale}/career-compare/${pairId}`),
 );
 const protectedExpansionPaths = new Set([
   "/zh-TW/personality/infj",

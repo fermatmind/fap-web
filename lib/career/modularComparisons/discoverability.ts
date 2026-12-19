@@ -1,10 +1,10 @@
 import type { FixedComparisonLocale } from "../fixedComparisonPreview";
+import { legacyModularComparisonDates } from "./legacyMetadata";
 import { wave3Wave4ComparisonDates } from "./wave3-wave4/metadata";
-import { legacyModularComparisonSpecs } from "./legacy";
 import { wave3ComparisonDates } from "./wave3/metadata";
 
 const indexEntries = [
-  ...legacyModularComparisonSpecs.map(({ locale, pairId, dateModified }) => ({ locale, pairId, dateModified })),
+  ...legacyModularComparisonDates.map(([locale, pairId, dateModified]) => ({ locale, pairId, dateModified })),
   ...wave3ComparisonDates.map(([pairId, dateModified]) => ({ locale: "zh" as const, pairId, dateModified })),
   ...wave3Wave4ComparisonDates.map(([locale, pairId, dateModified]) => ({ locale, pairId, dateModified })),
 ];
