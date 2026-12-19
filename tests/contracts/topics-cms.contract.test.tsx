@@ -129,7 +129,8 @@ describe("topics cms helpers", () => {
         expect(target.pathname).toBe("/zh-TW/tests/mbti-personality-test-16-personality-types/take");
         expect(target.searchParams.get("source_page_type")).toBe("topic_detail");
       }
-      expect(screen.getByRole("link", { name: /職業推薦入口|職涯推薦入口/ })).toHaveAttribute("href", "/zh/career/recommendations");
+      expect(screen.getByRole("link", { name: /職業推薦入口|職涯推薦入口/ })).toHaveAttribute("href", "/zh-TW/career/recommendations");
+      expect(screen.queryByRole("link", { name: /職業推薦入口（簡體中文）/ })).not.toBeInTheDocument();
     } finally {
       vi.unstubAllGlobals();
     }

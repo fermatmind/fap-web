@@ -12,6 +12,7 @@ import {
 import workshop from "./workshop.json";
 import stacks from "@/lib/tests/cognitiveStacks.json";
 import { processCopy, pick } from "./Profile";
+import { MbtiProfileEntryLink } from "./CognitiveTypeCrossLink";
 import readings from "./readings.json";
 import s from "./reading.module.css";
 
@@ -190,6 +191,11 @@ export function Reading({ route }: { route: Route }) {
           )}
         </div>
       </header>
+      {stack ? (
+        <div className={s.typeCrossLink}>
+          <MbtiProfileEntryLink locale={l} typeCode={id} />
+        </div>
+      ) : null}
       <div className={s.wrap}>
         <section>
           <h2>{t("A moment to picture", "从一个情境读懂", "用情境來看")}</h2>

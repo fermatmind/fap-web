@@ -3,6 +3,7 @@ import { ArrowRight, BookOpen, ShieldCheck } from "lucide-react";
 import { SanitizedCmsHtml } from "@/components/content/SanitizedCmsHtml";
 import { enneagramTypeLabel } from "@/lib/personality/enneagramPublicRoutes";
 import { PublicReviewStatus } from "@/components/public-content/PublicReviewStatus";
+import { EnneagramEditorialSupplement } from "@/components/personality/EnneagramEditorialSupplement";
 import { buttonVariants } from "@/components/ui/button";
 import { renderSimpleMarkdown } from "@/lib/content/renderSimpleMarkdown";
 import type { PersonalityPublicContentAsset, PersonalityPublicContentSection } from "@/lib/cms/personality-public-content-assets";
@@ -148,6 +149,8 @@ export function PublicContentAssetRenderer({
 
         </div>
       </section>
+
+      <EnneagramEditorialSupplement asset={asset} locale={locale} />
 
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-12 md:px-8 lg:grid-cols-[minmax(0,1fr)_300px]">
         <div className="space-y-8">

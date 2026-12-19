@@ -12,6 +12,10 @@ import { buildTopicFrontendUrl, getTopicBySlug, getTopicSeoBySlug } from "@/lib/
 import { isConfiguredStagingSiteUrl } from "@/lib/site";
 import { isTraditionalTopicSlug } from "@/lib/i18n/traditionalTopicPaths";
 import { buildMbtiTopicScenarioDeepModules } from "@/lib/mbti/sceneDeepContent";
+import {
+  localizeTraditionalMbtiAnswerSurface,
+  localizeTraditionalMbtiTopicHref,
+} from "@/lib/mbti/traditionalMbtiTopicLinks";
 import { loadTraditionalAssessmentText } from "@/lib/tests/traditionalAssessmentDisplay";
 
 export const dynamic = "force-dynamic";
@@ -49,6 +53,9 @@ export default async function TraditionalTopicPage({ params }: Props) {
   const answer = suppressCompare && topic.answerSurface
     ? { ...topic.answerSurface, compareBlocks: [], summaryBlocks: iqEq ? [] : topic.answerSurface.summaryBlocks }
     : topic.answerSurface;
+  const renderedAnswer = topic.slug === "mbti" && answer
+    ? localizeTraditionalMbtiAnswerSurface(answer)
+    : answer;
   const visibleSummary = iqEq ? [] : (topic.landingSurface?.summaryBlocks ?? []).slice(0, 2);
   const ctas = topic.landingSurface?.ctaBundle ?? [];
   const mbtiScenes = topic.slug === "mbti" ? await loadMbtiScenes() : [];
@@ -71,7 +78,7 @@ export default async function TraditionalTopicPage({ params }: Props) {
     </section>
     {topic.slug === "mbti" ? <MbtiTopicTypeGrid locale="zh-TW" /> : null}
     {renderTopicSections(topic.sections, "zh", { scrollableTables: iqEq })}
-    <AnswerSurfaceSection surface={answer} locale="zh" displayLocale="zh-TW" pageFamily="topic_detail" />
+    <AnswerSurfaceSection surface={renderedAnswer} locale="zh" displayLocale="zh-TW" pageFamily="topic_detail" />
     <MbtiScenarioDeepDiveSection
       locale="zh"
       displayLocale="zh-TW"
@@ -101,7 +108,7 @@ async function loadMbtiScenes() {
     links: scene.links.map((link) => ({
       ...link,
       label: copy(link.label),
-      href: link.href === "/zh/topics/mbti" ? "/zh-TW/topics/mbti" : link.href,
+      href: localizeTraditionalMbtiTopicHref(link.href),
     })),
   }));
 }
