@@ -177,11 +177,12 @@ const nextConfig = {
   // CI typechecks test sources separately; standalone builds check the application.
   typescript: { tsconfigPath: "tsconfig.build.json" },
   outputFileTracingIncludes: {
+    "/api/internal/site-traffic": ["./scripts/ops/site-traffic-worker.mjs"],
     "/**/career-compare/**/*": ["./content/career-comparisons/*/zh-CN.md", "./content/career-comparisons/*/zh-TW.md", "./content/career-comparisons/*/en.md"],
     "/*": ["./node_modules/.pnpm/@swc+helpers@*/node_modules/@swc/helpers/**/*"],
   },
   outputFileTracingExcludes: {
-    // This route reads the host's access log at runtime, outside the release.
+    // This route reads the aggregate snapshot at runtime, outside the release.
     "/api/internal/site-traffic": ["./content/**/*", "./patches/**/*"],
     "/*": [
       "./content/career-comparisons/**/*.json",

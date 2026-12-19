@@ -1,11 +1,12 @@
 // @vitest-environment node
 
 import { createHmac } from "node:crypto";
-import { mkdtemp, rm, writeFile } from "node:fs/promises";
+import { appendFile, copyFile, mkdtemp, rename, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, expect, it, vi } from "vitest";
-import { isPublicPageRequest, readSiteTraffic } from "@/lib/tracking/siteTrafficSnapshot";
+import { refresh } from "../../scripts/ops/site-traffic-worker.mjs";
+import { isPublicPageRequest, readSiteTraffic } from "./trafficLegacy";
 import * as trackingRuntime from "@/lib/tracking/serverRuntime";
 import * as siteTraffic from "@/lib/tracking/siteTrafficSnapshot";
 import { GET } from "@/app/api/internal/site-traffic/route";
@@ -106,4 +107,75 @@ it("uses the release-bound tracking credential and returns only the day's aggreg
   } }));
   expect(response.status).toBe(200);
   expect(await response.json()).toEqual(snapshot);
+  vi.mocked(siteTraffic.readTodaySiteTraffic).mockRejectedValueOnce(new Error("stale"));
+  const stale = await GET(new Request(endpoint, { headers: {
+    "x-fm-site-traffic-time": String(timestamp),
+    "x-fm-site-traffic-signature": signed,
+  } }));
+  expect(stale.status).toBe(503);
+  expect(stale.headers.get("cache-control")).toBe("private, no-store");
+});
+
+it("matches the original scanner across rotations, partial writes, checkpoint loss and replay", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "traffic-incremental-"));
+  const file = join(dir, "access.log");
+  const path = join(dir, "snapshot.json");
+  const first = "2026-11-27_" + "a".repeat(27);
+  async function compare() {
+    const expected = await readSiteTraffic(file, now);
+    const actual = refresh(file, dir, now);
+    expect(actual.snapshot).toEqual(expected);
+    expect(await siteTraffic.readTodaySiteTraffic(path, now / 1000)).toEqual(expected);
+    return actual;
+  }
+  try {
+    await writeFile(file, log("15:59:59", "/") + log("16:00:02", "/en", "::ffff:192.0.2.1", 200, first));
+    await compare();
+    expect((await compare()).scanned).toBe(0);
+    await rename(file, file + ".1");
+    const extra = log("16:01:02", "/zh", "192.0.2.1", 304, first);
+    await writeFile(file, extra);
+    expect((await compare()).scanned).toBe(extra.length);
+    await appendFile(file + ".1", log("16:02:00", "/zh-TW"));
+    await appendFile(file, ["/zh/results/x", "/zh?a=1&_rsc=x", "/zh/icon.png", "/en", "/zh"].map(
+      (target, i) => log("16:04:00", target, "2001:db8::1", i === 3 ? 503 : 200, "-"),
+    ).join("") + log("16:05:00", "/").replace(agent, "Mozilla/5.0 TestBot"));
+    const previous = await compare();
+    await appendFile(file, extra.slice(0, 20));
+    expect(refresh(file, dir, now).snapshot).toEqual(previous.snapshot);
+    await appendFile(file, extra.slice(20));
+    await compare();
+    await rename(file + ".1", file + ".2");
+    await copyFile(file, file + ".1");
+    await writeFile(file, log("16:09:00", "/zh"));
+    expect((await compare()).resumed).toBe(false);
+    await writeFile(join(dir, "checkpoint.json"), "{");
+    expect((await compare()).resumed).toBe(false);
+    await expect(siteTraffic.readTodaySiteTraffic(path, now / 1000 + 181)).rejects.toThrow();
+    await writeFile(path, JSON.stringify({ ...previous.snapshot, uniqueIps: 9000 }));
+    await expect(siteTraffic.readTodaySiteTraffic(path, now / 1000)).rejects.toThrow();
+    await writeFile(path, " ".repeat(2048));
+    await expect(siteTraffic.readTodaySiteTraffic(path, now / 1000)).rejects.toThrow();
+    await rm(file + ".2");
+    expect(() => refresh(file, dir, now)).toThrow();
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
+it("starts a fresh Shanghai day and drains the old descriptor after reopen", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "traffic-midnight-"));
+  const file = join(dir, "access.log");
+  try {
+    await writeFile(file, log("15:59:58", "/").replace("26/Nov", "25/Nov") + log("15:59:59", "/zh"));
+    expect(refresh(file, dir, now - 3601000).snapshot.pageRequests).toBe(1);
+    await appendFile(file, log("16:00:01", "/en"));
+    await rename(file, file + ".1");
+    await writeFile(file, "");
+    expect(refresh(file, dir, now).snapshot).toEqual(await readSiteTraffic(file, now));
+    await appendFile(file, log("16:00:05", "/zh"));
+    expect(refresh(file, dir, now).snapshot.pageRequests).toBe(2);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
 });
