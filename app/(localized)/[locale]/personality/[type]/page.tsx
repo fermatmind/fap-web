@@ -1718,9 +1718,9 @@ export default async function PersonalityDetailPage({
     ? <PersonalityCareerExploration locale={locale} type={detail.routeSlug.toUpperCase()} title={careerTitle} intro={careerIntro}
       cards={careerCards} scene={careerScene} />
     : undefined;
-  const renderedLeadingProjectionSections = renderProjectionSections(leadingProjectionSections, locale, workStyleSupplement, sectionSupplements);
+  const renderedLeadingProjectionSections = renderProjectionSections(leadingProjectionSections, locale, workStyleSupplement);
   const renderedProjectionSections = renderProjectionSections(trailingProjectionSections, locale, workStyleSupplement, sectionSupplements);
-  const renderedV85Sections = renderPersonalitySections(v85Sections, locale, false, sectionSupplements);
+  const renderedV85Sections = renderPersonalitySections(v85Sections, locale);
   const renderedSupplementalSections = renderPersonalitySections(
     [...legacySections.filter((section) => section.sectionKey !== "quick_answer"), ...profileFaqSections],
     locale
