@@ -11,6 +11,11 @@
   margin: auto;
   padding: 0 clamp(18px, 5vw, 48px);
 }
+.typeCrossLink {
+  max-width: 900px;
+  margin: 24px auto 0;
+  padding: 0 clamp(18px, 5vw, 48px);
+}
 .page header {
   background:
     radial-gradient(ellipse at top right, #315e5b, transparent 70%), #102e34;

@@ -5,6 +5,7 @@ import { Leaf, Quote, Search, ShieldCheck } from "lucide-react";
 import { SanitizedCmsHtml } from "@/components/content/SanitizedCmsHtml";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { renderSimpleMarkdown } from "@/lib/content/renderSimpleMarkdown";
+import { splitMarkdownBeforeAtSuffixHeading } from "@/lib/mbti/cognitiveLinkPlacement";
 import {
   type CmsPersonalitySection,
   type PersonalityProjectionDimension,
@@ -1635,6 +1636,30 @@ function normalizePreferredRolePayload(payload: Record<string, unknown> | null):
   };
 }
 
+function renderProjectionRichTextWithInsert(
+  section: RenderableProjectionSection,
+  locale: Locale,
+  insert: ReactNode
+) {
+  const className = "space-y-4 leading-7 text-[var(--fm-text-muted)]";
+  const { before, after } = splitMarkdownBeforeAtSuffixHeading(section.bodyMd);
+  if (!after) {
+    return (
+      <div className="space-y-4">
+        {renderPlainMarkdown(before, className, locale)}
+        {insert}
+      </div>
+    );
+  }
+  return (
+    <div className="space-y-4">
+      {renderPlainMarkdown(before, className, locale)}
+      {insert}
+      {renderPlainMarkdown(after, className, locale)}
+    </div>
+  );
+}
+
 function renderProjectionRichTextSection(section: RenderableProjectionSection, locale?: Locale) {
   const className = "space-y-4 leading-7 text-[var(--fm-text-muted)]";
   if (locale) return renderPlainMarkdown(section.bodyMd, className, locale);
@@ -2096,7 +2121,12 @@ export function renderTraditionalPersonalityRichSections(sections: CmsPersonalit
   });
 }
 
-export function renderPersonalitySections(sections: CmsPersonalitySection[], locale: Locale, preserveBackendTitles = false): ReactNode[] {
+export function renderPersonalitySections(
+  sections: CmsPersonalitySection[],
+  locale: Locale,
+  preserveBackendTitles = false,
+  sectionSupplements?: Partial<Record<string, ReactNode>>
+): ReactNode[] {
   const currentReader = preserveBackendTitles || sections.some((section) => section.sectionKey === "sources_and_method");
   return getRenderablePersonalitySections(sections)
     .map((section) => {
@@ -2143,7 +2173,8 @@ export function renderPersonalitySections(sections: CmsPersonalitySection[], loc
         return null;
       }
 
-      return renderSectionCard(section.sectionKey, section.title, content, locale, {
+      const supplement = sectionSupplements?.[section.sectionKey];
+      return renderSectionCard(section.sectionKey, section.title, supplement ? <>{content}{supplement}</> : content, locale, {
         preserveBackendTitle: preserveBackendTitles || sections.some((item) => item.sectionKey === "sources_and_method") || MBTI64_PROMOTED_DETAIL_SECTION_KEYS.has(section.sectionKey),
         editorialPriority: isMbti64V85FirstClassSectionKey(section.sectionKey),
       });
@@ -2173,6 +2204,28 @@ export function normalizeProjectionSections(
     .filter((section): section is RenderableProjectionSection => section !== null);
 }
 
+export function renderTraditionalPersonalityProjectionSectionWithInsert(
+  section: PersonalityProjectionSection,
+  insert: ReactNode,
+  titleOverride?: string
+): ReactNode {
+  const normalized = normalizeProjectionSections([section])[0];
+  if (!normalized) return null;
+  const className = "space-y-4 leading-7 text-[var(--fm-text-muted)]";
+  const renderBody = (bodyMd: string) => (
+    <div className={className}>{renderSimpleMarkdown(bodyMd, { minimumHeadingLevel: 3 })}</div>
+  );
+  const { before, after } = splitMarkdownBeforeAtSuffixHeading(normalized.bodyMd);
+  const content = (
+    <div className="space-y-4">
+      {renderBody(before)}
+      {insert}
+      {after ? renderBody(after) : null}
+    </div>
+  );
+  return renderSectionCard(normalized.key, titleOverride || normalized.title, content);
+}
+
 export function renderTraditionalPersonalityProjectionSections(
   sections: PersonalityProjectionSection[]
 ): ReactNode[] {
@@ -2187,11 +2240,14 @@ export function renderTraditionalPersonalityProjectionSections(
 export function renderProjectionSections(
   sections: PersonalityProjectionSection[],
   locale: Locale,
-  workStyleSupplement?: ReactNode
+  workStyleSupplement?: ReactNode,
+  sectionSupplements?: Partial<Record<string, ReactNode>>
 ): ReactNode[] {
   return normalizeProjectionSections(sections)
     .map((section) => {
       let content: ReactNode = null;
+      let supplementInserted = false;
+      const sectionSupplement = sectionSupplements?.[section.key];
 
       switch (section.render) {
         case "letters_intro":
@@ -2214,7 +2270,12 @@ export function renderProjectionSections(
           break;
         case "rich_text":
         default:
-          content = renderProjectionRichTextSection(section, locale);
+          if (section.key === "meaning" && sectionSupplement && locale) {
+            content = renderProjectionRichTextWithInsert(section, locale, sectionSupplement);
+            supplementInserted = true;
+          } else {
+            content = renderProjectionRichTextSection(section, locale);
+          }
           break;
       }
 
@@ -2222,8 +2283,13 @@ export function renderProjectionSections(
         return null;
       }
 
-      return renderSectionCard(section.key, section.title, section.key === "work_style" && workStyleSupplement
-        ? <>{content}{workStyleSupplement}</> : content, locale, {
+      const supplement = sectionSupplement;
+      const sectionBody = section.key === "work_style" && workStyleSupplement
+        ? <>{content}{workStyleSupplement}</>
+        : content;
+      return renderSectionCard(section.key, section.title, supplement && !supplementInserted
+        ? <>{sectionBody}{supplement}</>
+        : sectionBody, locale, {
         preserveBackendTitle: sections.some((item) => item.key === "sources_and_method"),
       });
     })

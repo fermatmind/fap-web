@@ -1,4 +1,8 @@
 import { renderSimpleMarkdown } from "@/lib/content/renderSimpleMarkdown";
+import {
+  CognitiveFunctionsEntryLink,
+  normalizeBaseMbtiTypeCode,
+} from "@/components/cognitive/CognitiveTypeCrossLink";
 import { GlobalHistoryTypeFigures } from "@/components/entertainment/GlobalHistoryAtlasLinks";
 import { getMbtiResultPortrait } from "@/lib/mbti/resultPortrait";
 import { migratePersonalityCareerHref, personalityCareerHref } from "@/lib/mbti/personalityCareerHref";
@@ -1702,13 +1706,21 @@ export default async function PersonalityDetailPage({
   const careerTitle = careerScene?.title[locale] ?? "";
   const careerIntro = careerScene?.intro[locale] ?? "";
   const careerCards = careerScene ? await readPersonalityCareerExamples(locale, careerScene) : [];
+  const cognitiveLinkType = isBaseTypeProjection ? normalizeBaseMbtiTypeCode(detail.routeSlug) : null;
+  const cognitiveFunctionSupplement = cognitiveLinkType
+    ? <CognitiveFunctionsEntryLink locale={locale} typeCode={cognitiveLinkType} />
+    : null;
+  const sectionSupplements = cognitiveFunctionSupplement ? { meaning: cognitiveFunctionSupplement } : undefined;
+  const cognitiveFunctionSupplementInjected = Boolean(cognitiveFunctionSupplement) && trailingProjectionSections.some(
+    (section) => section.key === "meaning"
+  );
   const workStyleSupplement = careerScene
     ? <PersonalityCareerExploration locale={locale} type={detail.routeSlug.toUpperCase()} title={careerTitle} intro={careerIntro}
       cards={careerCards} scene={careerScene} />
     : undefined;
-  const renderedLeadingProjectionSections = renderProjectionSections(leadingProjectionSections, locale, workStyleSupplement);
-  const renderedProjectionSections = renderProjectionSections(trailingProjectionSections, locale, workStyleSupplement);
-  const renderedV85Sections = renderPersonalitySections(v85Sections, locale);
+  const renderedLeadingProjectionSections = renderProjectionSections(leadingProjectionSections, locale, workStyleSupplement, sectionSupplements);
+  const renderedProjectionSections = renderProjectionSections(trailingProjectionSections, locale, workStyleSupplement, sectionSupplements);
+  const renderedV85Sections = renderPersonalitySections(v85Sections, locale, false, sectionSupplements);
   const renderedSupplementalSections = renderPersonalitySections(
     [...legacySections.filter((section) => section.sectionKey !== "quick_answer"), ...profileFaqSections],
     locale
@@ -2059,6 +2071,9 @@ export default async function PersonalityDetailPage({
         </MbtiReaderColumns>
       ) : null}
 
+      {cognitiveFunctionSupplement && !cognitiveFunctionSupplementInjected ? (
+        <div className="mt-6">{cognitiveFunctionSupplement}</div>
+      ) : null}
       {shouldRenderSceneEntry ? (
         <MbtiSceneEntrySection
           locale={locale}

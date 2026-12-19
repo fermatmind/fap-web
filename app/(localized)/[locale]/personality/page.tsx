@@ -33,6 +33,7 @@ import { Breadcrumb } from "@/components/breadcrumb/Breadcrumb";
 import { Container } from "@/components/layout/Container";
 import { TraditionalPersonalityCategoryBackLink } from "@/components/personality/TraditionalPersonalityCategoryLinks";
 import { PersonalityFaq } from "@/components/personality/PersonalityFaq";
+import { MbtiHubTypeGuide } from "@/components/personality/MbtiHubTypeGuide";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { AnalyticsPageViewTracker } from "@/hooks/useAnalytics";
 import {
@@ -390,6 +391,8 @@ function TypeGroupBrowse({
           </div>
         ) : null}
       </section>
+
+      <MbtiHubTypeGuide locale={locale} mbtiTestHref={mbtiTestHref} />
 
       {locale === "zh-TW"
         ? renderTraditionalPersonalityRichSections(content.sections?.filter((section) => ["meaning", "growth_edges"].includes(section.sectionKey)) ?? [])

@@ -1,4 +1,9 @@
 import { GlobalHistoryTypeFigures } from "@/components/entertainment/GlobalHistoryAtlasLinks";
+import {
+  CognitiveFunctionsEntryLink,
+  normalizeBaseMbtiTypeCode,
+} from "@/components/cognitive/CognitiveTypeCrossLink";
+import { splitMarkdownBeforeAtSuffixHeading } from "@/lib/mbti/cognitiveLinkPlacement";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -27,6 +32,7 @@ import {
 } from "@/lib/cms/personality";
 import {
   extractPersonalityFaqItems,
+  renderTraditionalPersonalityProjectionSectionWithInsert,
   renderTraditionalPersonalityProjectionSections,
   renderTraditionalPersonalityRichSections,
 } from "@/lib/cms/personality-sections";
@@ -67,6 +73,8 @@ export async function loadTraditionalMbtiCurrentReader(slug: string) {
         content: section.sectionKey === "faq"
           ? <MbtiComparisonFaq id="personality-faq" title="常見問題" items={faq ? extractPersonalityFaqItems([faq], true) : []} />
           : renderTraditionalPersonalityRichSections([section]),
+        bodyMd: undefined,
+        projectionSection: undefined,
       })),
     };
   }
@@ -109,6 +117,8 @@ export async function loadTraditionalMbtiCurrentReader(slug: string) {
         key: section.key,
         title,
         content: renderTraditionalPersonalityProjectionSections([{ ...section, title }]),
+        bodyMd: section.bodyMd,
+        projectionSection: section,
       };
     }),
   };
@@ -133,6 +143,12 @@ export function TraditionalMbtiCurrentReader({ reader }: {
   });
   const slug = reader.canonical.split("/").at(-1);
   const kind = reader.authority === "comparison_public_projection_v1" ? "comparison" : "detail";
+  const baseTypeForCognitiveLink = kind === "detail" && slug ? normalizeBaseMbtiTypeCode(slug) : null;
+  const cognitiveFunctionSupplement = baseTypeForCognitiveLink
+    ? <CognitiveFunctionsEntryLink locale="zh-TW" typeCode={baseTypeForCognitiveLink} />
+    : null;
+  const cognitiveFunctionSupplementInjected = Boolean(cognitiveFunctionSupplement) &&
+    reader.sections.some(section => section.key === "meaning");
   const links = reader.sections.map(section => ({
     key: section.key,
     href: kind === "comparison" && section.key === "faq" ? "#personality-faq" : "#" + section.key,
@@ -199,11 +215,33 @@ export function TraditionalMbtiCurrentReader({ reader }: {
           </MbtiReaderToc>
         </MbtiReaderAside>
         <MbtiReaderSections data-testid={kind === "comparison" ? "personality-comparison-primary-sections" : "personality-detail-v85-primary-sections"}>
-          {reader.sections.map(section => <div key={section.key}>
-            {section.content}
-            {reader.canonical === "/zh-TW/personality/intj" && section.key === "work_style"
-              ? <TraditionalIntjCareerExploration /> : null}
-          </div>)}
+          {reader.sections.map(section => {
+            if (section.key === "meaning" && cognitiveFunctionSupplement && section.bodyMd && section.projectionSection) {
+              const { after } = splitMarkdownBeforeAtSuffixHeading(section.bodyMd);
+              if (after) {
+                return (
+                  <div key={section.key}>
+                    {renderTraditionalPersonalityProjectionSectionWithInsert(
+                      { ...section.projectionSection, title: section.title },
+                      cognitiveFunctionSupplement,
+                      section.title
+                    )}
+                  </div>
+                );
+              }
+            }
+            return (
+              <div key={section.key}>
+                {section.content}
+                {section.key === "meaning" ? cognitiveFunctionSupplement : null}
+                {reader.canonical === "/zh-TW/personality/intj" && section.key === "work_style"
+                  ? <TraditionalIntjCareerExploration /> : null}
+              </div>
+            );
+          })}
+          {cognitiveFunctionSupplement && !cognitiveFunctionSupplementInjected ? (
+            <div className="mt-6">{cognitiveFunctionSupplement}</div>
+          ) : null}
           {slug && <GlobalHistoryTypeFigures locale="zh-TW" type={slug} />}
         </MbtiReaderSections>
       </MbtiReaderColumns>
