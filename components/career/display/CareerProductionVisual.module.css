@@ -2477,3 +2477,73 @@
     margin-left: 20px;
   }
 }
+
+/*
+ * AN-P4 (CAR-03D): Progressive on-demand painting for deep below-the-fold
+ * career dossier sections only (never hero/LCP, sticky TOC rail, or overlays).
+ * Intrinsic block-size estimates are calibrated from measured baseline heights
+ * across 390px / 768px / 1440px viewports and en vs zh/zh-TW locales.
+ */
+@supports (content-visibility: auto) {
+  .visualGroup[data-career-visual-group="ai-impact"] {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto 3700px;
+  }
+
+  .visualGroup[data-career-visual-group="sources"] {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto 2500px;
+  }
+
+  :global(html[lang^="zh"]) .visualGroup[data-career-visual-group="ai-impact"] {
+    contain-intrinsic-block-size: auto 5800px;
+  }
+
+  :global(html[lang^="zh"]) .visualGroup[data-career-visual-group="sources"] {
+    contain-intrinsic-block-size: auto 4150px;
+  }
+
+  @media (max-width: 1023px) {
+    .visualGroup[data-career-visual-group="ai-impact"] {
+      contain-intrinsic-block-size: auto 4400px;
+    }
+
+    .visualGroup[data-career-visual-group="sources"] {
+      contain-intrinsic-block-size: auto 2700px;
+    }
+
+    :global(html[lang^="zh"]) .visualGroup[data-career-visual-group="ai-impact"] {
+      contain-intrinsic-block-size: auto 8300px;
+    }
+
+    :global(html[lang^="zh"]) .visualGroup[data-career-visual-group="sources"] {
+      contain-intrinsic-block-size: auto 4500px;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .visualGroup[data-career-visual-group="ai-impact"] {
+      contain-intrinsic-block-size: auto 6900px;
+    }
+
+    .visualGroup[data-career-visual-group="sources"] {
+      contain-intrinsic-block-size: auto 4400px;
+    }
+
+    :global(html[lang^="zh"]) .visualGroup[data-career-visual-group="ai-impact"] {
+      contain-intrinsic-block-size: auto 12500px;
+    }
+
+    :global(html[lang^="zh"]) .visualGroup[data-career-visual-group="sources"] {
+      contain-intrinsic-block-size: auto 7900px;
+    }
+  }
+
+  @media print {
+    .visualGroup[data-career-visual-group="ai-impact"],
+    .visualGroup[data-career-visual-group="sources"] {
+      content-visibility: visible !important;
+      contain-intrinsic-block-size: auto none !important;
+    }
+  }
+}
