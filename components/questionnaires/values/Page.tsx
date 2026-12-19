@@ -1,3 +1,4 @@
+import { foundationEnabled } from "@/components/entertainment/landing/foundation/rollout";
 import { VisualFAQ, VisualFinish, faqCaption } from "@/components/entertainment/landing/VisualSections";
 import { VisualHero } from "@/components/entertainment/landing/VisualHero";
 import { CollectionLayout } from "@/components/entertainment/landing/CollectionLayout";
@@ -92,6 +93,14 @@ export async function valuesPage(locale: string, take: boolean) {
     titles: axes.map((a) => bank.directions.find((d) => d.id === a.axis)!.title[l]),
     poles: axes.map((a) => [a.positive, a.negative].map((id) => bank.profiles.find((p) => p.id === id)!.title[l])),
   };
+  if (!take && lang==="zh" && foundationEnabled("8-values-political", lang)) {
+    const {QuizExample}=await import("@/components/entertainment/landing/foundation/Representative");
+    return <QuizExample quiz={bank} operation={<Quiz text={text} inline />} />;
+  }
+  if(!take&&foundationEnabled("8-values-political", lang)){
+    const {NativeLanding}=await import("@/components/entertainment/landing/foundation/Native")
+    return <NativeLanding data={{slug:form.slug,lang,title:name,intro:description,engine:"values",count:70}}><Quiz text={text} inline/></NativeLanding>
+  }
   if (take)
     return (
       <Quiz text={text}>

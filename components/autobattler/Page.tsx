@@ -1,3 +1,6 @@
+import { foundationEnabled } from "@/components/entertainment/landing/foundation/rollout";
+import {NativeLanding} from "@/components/entertainment/landing/foundation/Native";
+import {GameExample} from "@/components/entertainment/landing/foundation/Representative";
 import { VisualFAQ, faqTitle, faqCaption } from "@/components/entertainment/landing/VisualSections";
 import { CollectionFinish } from "@/components/entertainment/landing/CollectionFinish";
 import { CollectionLayout } from "@/components/entertainment/landing/CollectionLayout";
@@ -85,6 +88,8 @@ export function ToolPage({ locale, adSlot }: { locale: string; adSlot?: string }
       },
     ],
   };
+  if (foundationEnabled(slug, l) && l!=="zh")return <NativeLanding data={{slug,lang:l,title:m.H1,intro:m.Meta,engine:"arena",count:18,profiles:c.profiles.map(x=>[x.name,x.line])}}><div data-board="" className={s.page}><Arena locale={l} embedded /></div></NativeLanding>;
+  if (foundationEnabled(slug, l) && l === "zh") return <GameExample slug={slug} title="自走棋打法人格测试" intro={m.Meta} faq={c.faq} profiles={c.profiles.map(x=>[x.name,x.line])} schema={<script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,"\\u003c")}}/>}><div data-board="" className={s.page}><Arena locale={l} embedded /></div></GameExample>;
   return (
     <CollectionLayout slug={slug} lang={l} attributes={{ className: s.page }}
     schema={

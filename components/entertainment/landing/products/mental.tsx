@@ -7,8 +7,6 @@ import {
 import { JsonLd } from "@/components/seo/JsonLd";
 import { privateSeo, itemList, type AtlasRow } from "../product";
 import { useState, useMemo, useEffect } from "react";
-import { Master } from "@/components/entertainment/landing/Master";
-import { pilots } from "@/components/entertainment/landing/registry";
 import { handoff } from "@/components/entertainment/landing/handoff";
 import { Mental122 } from "@/components/questionnaires/mental122/Mental122";
 import type { PageData } from "./model";
@@ -72,8 +70,8 @@ export function Page({ data: d }: { data: MentalProps }) {
   }, [take, d.take]);
   function resume(path: string, a: string[]) {
     if (d.live) {
-      if (!continueInline(path, a)) {
-        rememberInline(path, a);
+      if (!continueInline(path, a, d.version)) {
+        rememberInline(path, a, d.version);
         setPendingPath(path);
       }
       return true;
@@ -97,16 +95,6 @@ export function Page({ data: d }: { data: MentalProps }) {
         )}
         initialAnswers={answers}
         resume={resume}
-        renderMaster={(
-          props: Pick<Parameters<typeof Master>[0], "attributes" | "slots">,
-        ) => (
-          <Master
-            {...props}
-            definition={pilots["mental-age"]}
-            slug={d.slug}
-            lang={d.lang}
-          />
-        )}
       />
     </>
   );
