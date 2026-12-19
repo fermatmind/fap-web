@@ -51,8 +51,14 @@ function tailStart(file, midnight) {
     const lines = block(file.fd, pos, end).toString().split("\n");
     if (lines.slice(1, -1).some(line => {
       const match = LOG_LINE.exec(line);
-      return match && timestamp(match) < midnight - 60000;
-    })) return pos + block(file.fd, pos, end).indexOf(10) + 1;
+      return match && timestamp(match) < midnight;
+    })) {
+      // Keep a block of overlap for interleaved writes around the boundary.
+      const overlap = Math.max(0, pos - 65536);
+      if (!overlap) return 0;
+      const newline = block(file.fd, overlap, pos).indexOf(10);
+      if (newline >= 0) return overlap + newline + 1;
+    }
     end = pos;
   }
   return 0;

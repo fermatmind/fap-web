@@ -167,12 +167,14 @@ it("starts a fresh Shanghai day and drains the old descriptor after reopen", asy
   const dir = await mkdtemp(join(tmpdir(), "traffic-midnight-"));
   const file = join(dir, "access.log");
   try {
-    await writeFile(file, log("15:59:58", "/").replace("26/Nov", "25/Nov") + log("15:59:59", "/zh"));
-    expect(refresh(file, dir, now - 3601000).snapshot.pageRequests).toBe(1);
+    await writeFile(file, log("15:59:58", "/").replace("26/Nov", "25/Nov") + log("15:59:59", "/zh").repeat(5000));
+    expect(refresh(file, dir, now - 3601000).snapshot.pageRequests).toBe(5000);
     await appendFile(file, log("16:00:01", "/en"));
     await rename(file, file + ".1");
     await writeFile(file, "");
-    expect(refresh(file, dir, now).snapshot).toEqual(await readSiteTraffic(file, now));
+    const midnight = refresh(file, dir, now);
+    expect(midnight.snapshot).toEqual(await readSiteTraffic(file, now));
+    expect(midnight.scanned).toBeLessThan(131072);
     await appendFile(file, log("16:00:05", "/zh"));
     expect(refresh(file, dir, now).snapshot.pageRequests).toBe(2);
   } finally {
