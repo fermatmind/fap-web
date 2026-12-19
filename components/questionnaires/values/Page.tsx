@@ -71,6 +71,24 @@ export async function valuesPage(locale: string, take: boolean) {
     l = lang === "en" ? "en" : "zh";
   const bank = lang === "zh-TW" ? (await loadTraditionalValuesOrientations(form.slug))?.quiz : (form as Questionnaire);
   if (!bank) notFound();
+  const methodAndLicense = (methodId: string) => (
+    <>
+      <details data-ent-boundary>
+        <summary>{t("作答说明与计分细则", "作答說明與計分細節", "Instructions and scoring notes")}</summary>
+        <p>{bank.instructions?.[l]}</p>
+        <div aria-labelledby={methodId}>
+          <h3 id={methodId}>8values · 3971ed8</h3>
+          {bank.guide.slice(0, 3).map((s) => (
+            <p key={s.id}>{s.paragraphs[0][l]}</p>
+          ))}
+        </div>
+      </details>
+      <details>
+        <summary>MIT License · © 2020 8values</summary>
+        <p style={{ whiteSpace: "pre-line" }}>{form.guide[4].paragraphs[0].en}</p>
+      </details>
+    </>
+  );
   const text: FormText = {
     lang,
     prompts: bank.questions.map((q, i) =>
@@ -95,7 +113,7 @@ export async function valuesPage(locale: string, take: boolean) {
   };
   if (!take && lang==="zh" && foundationEnabled("8-values-political", lang)) {
     const {QuizExample}=await import("@/components/entertainment/landing/foundation/Representative");
-    return <QuizExample quiz={bank} operation={<Quiz text={text} inline />} />;
+    return <QuizExample quiz={bank} operation={<><Quiz text={text} inline />{methodAndLicense("values-method")}</>} />;
   }
   if(!take&&foundationEnabled("8-values-political", lang)){
     const {NativeLanding}=await import("@/components/entertainment/landing/foundation/Native")
@@ -604,20 +622,7 @@ export async function valuesPage(locale: string, take: boolean) {
           ],
         ]}
       />
-      <details data-ent-boundary>
-        <summary>{t("作答说明与计分细则", "作答說明與計分細節", "Instructions and scoring notes")}</summary>
-        <p>{bank.instructions?.[l]}</p>
-        <div aria-labelledby="questionnaire-method">
-          <h3 id="questionnaire-method">8values · 3971ed8</h3>
-          {bank.guide.slice(0, 3).map((s) => (
-            <p key={s.id}>{s.paragraphs[0][l]}</p>
-          ))}
-        </div>
-      </details>
-      <details>
-        <summary>MIT License · © 2020 8values</summary>
-        <p style={{ whiteSpace: "pre-line" }}>{form.guide[4].paragraphs[0].en}</p>
-      </details>
+      {methodAndLicense("questionnaire-method")}
     </>,
     <>
       <VisualFAQ id="values-questions" title={t("8values 常见问题","8values 常見問題","8values FAQ")} caption={faqCaption(lang)}>

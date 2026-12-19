@@ -1,3 +1,4 @@
+import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { describe, expect, it } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
 import { PortfolioFlagshipLanding, hasPortfolioFlagship } from "@/components/tests/PortfolioFlagshipLanding";
@@ -92,8 +93,8 @@ describe("Mode A portfolio flagship landings", () => {
       for (const slug of Object.keys(entries)) {
         const path = questionnairePath(locale, slug);
         const props = { params: Promise.resolve({ slug, locale }) };
-        const element = entertainmentReaderPath(path).includes("/play/") ? await PlayPage(props) : await ExplorePage(props);
-        checkFlagshipLanding(renderToStaticMarkup(element), slug, path);
+        const render = () => entertainmentReaderPath(path).includes("/play/") ? PlayPage(props) : ExplorePage(props);
+        checkFlagshipLanding(await checkLandingAndRenderFallback(locale, render, slug), slug, path);
       }
     }
   }, 120_000);

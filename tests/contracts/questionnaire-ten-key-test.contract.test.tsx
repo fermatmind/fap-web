@@ -1,3 +1,4 @@
+import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { renderQuestionnaireTakeDom } from "@/tests/fixtures/questionnaires/renderQuestionnaireTake";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
@@ -93,7 +94,7 @@ describe("T134 real 60-second numeric entry", () => {
     try {
       for (const locale of ["en", "zh"] as const) {
         const path = `/${locale}/tests/explore/ten-key-test`, props = { params: Promise.resolve({ locale, slug: quiz.slug }) };
-        const html = renderToStaticMarkup(await entry.default(props)), metadata = await entry.generateMetadata(props);
+        const html = await checkLandingAndRenderFallback(locale, () => entry.default(props)), metadata = await entry.generateMetadata(props);
         expect(html).toContain(quiz.instructions![locale]); expect(html).toContain(`action="${path}/take"`);
         const takeDom = await renderQuestionnaireTakeDom(locale, quiz.slug); expect(takeDom.textContent).toContain(locale === "en" ? "Start 60-second practice" : "开始60秒练习");
         expect(html).not.toContain("fm_questionnaire_draft"); expect(html).not.toContain("data-ten-key-result");

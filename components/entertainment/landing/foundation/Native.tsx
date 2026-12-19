@@ -210,7 +210,7 @@ export function NativeLanding({
   data: Product;
   children: ReactNode;
   supplement?: ReactNode;
-  schema?: ReactNode;
+  schema?: ReactNode | ((faq: [string, string][]) => ReactNode);
 }) {
   const page = authored(nativePlan(data));
   const short = (s: string, n: number) =>
@@ -227,7 +227,7 @@ export function NativeLanding({
   return (
     <Landing
       page={page}
-      schema={schema ?? null}
+      schema={typeof schema === "function" ? schema(page.faq.items) : schema ?? null}
       operation={children}
       supplement={supplement}
       deck={

@@ -47,7 +47,10 @@ export default async function Page({ params }: PageProps) {
   if(foundationEnabled("friendship-quiz", locale)){
     const {NativeLanding}=await import("@/components/entertainment/landing/foundation/Native")
     const {default:Friendship}=await import("@/components/friendship/FriendshipClient")
-    return <NativeLanding data={{slug:"friendship-quiz",lang:locale,title:heading,intro:lead,engine:"friendship"}}><Friendship locale={resolveLocale(raw)}/></NativeLanding>
+    return <NativeLanding schema={items => (
+      <ExploreLandingSchema id={`friendship-game-${locale}`} title={heading}
+        description={lead} path={base} locale={locale} faq={items} />
+    )} data={{slug:"friendship-quiz",lang:locale,title:heading,intro:lead,engine:"friendship"}}><Friendship locale={resolveLocale(raw)}/></NativeLanding>
   }
   const [joinLink, offlineLink, sampleLink, compareLink] = copy.heroLinks;
   const [summaryTitle, facts] = copy.summary;

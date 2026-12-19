@@ -69,12 +69,14 @@ export function Representative({
   info,
   operation,
   supplement,
+  guideAd,
   schema,
 }: {
   info: Info;
   operation?: ReactNode;
   supplement?: ReactNode;
-  schema?: ReactNode;
+  guideAd?: ReactNode;
+  schema?: ReactNode | ((faq: [string, string][]) => ReactNode);
 }) {
   const page = authored(activityPlan(info));
   const {
@@ -89,10 +91,11 @@ export function Representative({
       page={page}
       operation={operation}
       supplement={supplement}
+      guideAd={guideAd}
       deck={<Samples cover={cover} samples={samples} />}
       figure={<ExampleCard cover={cover} sample={samples[1]} />}
       schema={
-        schema ?? (
+        typeof schema === "function" ? schema(page.faq.items) : schema ?? (
           <JsonLd
             id="questionnaire-page"
             data={buildWebPageJsonLd({
@@ -265,6 +268,7 @@ export function GameExample({
   profiles,
   children,
   supplement,
+  guideAd,
   schema,
 }: {
   slug: string;
@@ -274,7 +278,8 @@ export function GameExample({
   profiles?: [string, string][];
   children: ReactNode;
   supplement?: ReactNode;
-  schema?: ReactNode;
+  guideAd?: ReactNode;
+  schema?: ReactNode | ((faq: [string, string][]) => ReactNode);
 }) {
   const mode = pilot(slug, "zh");
   if (!mode) throw Error(slug);
@@ -282,6 +287,7 @@ export function GameExample({
   return (
     <Representative
       supplement={supplement}
+      guideAd={guideAd}
       schema={schema}
       operation={children}
       info={{

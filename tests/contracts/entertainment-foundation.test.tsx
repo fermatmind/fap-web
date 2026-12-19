@@ -201,7 +201,8 @@ it("keeps unapproved pages on the original landing even when sample assets exist
   const { entertainmentActivityDefinitions } = await import("@/lib/entertainment/activityDefinitions");
   vi.stubEnv("NEXT_PUBLIC_ENT_ACTIVITY_PREVIEW", undefined);
   expect(canResumeChoice("flower","zh")).toBe(true);
-  expect(canResumeChoice("inkblot-personality-quiz","zh")).toBe(false);
+  expect(canResumeChoice("inkblot-personality-quiz","zh")).toBe(true);
+  expect(canResumeChoice("inkblot-personality-quiz","en")).toBe(false);
   expect(canResumeChoice(source.slug,"ja")).toBe(false);
   const url="/ja"+path+"/take";
   history.replaceState(null,"",url+"#continue");
@@ -210,9 +211,47 @@ it("keeps unapproved pages on the original landing even when sample assets exist
     expect(takeChoice(source.slug,source.version,source.questions[0])).toBeUndefined();
     expect(location.hash).toBe("#continue");
   } finally { history.replaceState(null,"","/");sessionStorage.clear(); }
+  const released = new Set([
+    "8-values-political",
+    "aesthetic-core-test",
+    "aphantasia-test",
+    "apology-language",
+    "autobattler-playstyle-quiz",
+    "caliper-style-assessment-test",
+    "changan-history-quiz",
+    "color-season",
+    "conservatism",
+    "cps-test",
+    "data-entry",
+    "dream-train",
+    "friendship-quiz",
+    "global-history-quiz",
+    "grammar-test",
+    "gta-6-character-quiz",
+    "inkblot-personality-quiz",
+    "life-path-number",
+    "love-personality",
+    "moon-phase",
+    "nakshatra-spica-reference",
+    "natal-chart",
+    "nine-star-ki",
+    "patronus-quiz",
+    "political-coordinates",
+    "reaction-time-test",
+    "rice-purity-test",
+    "sbti-test",
+    "soldier-poet-king-quiz",
+    "ten-key-test",
+    "typing-speed",
+    "weekend-pace",
+    "would-you-rather",
+  ]);
+  for (const slug of released) expect(foundationEnabled(slug, "zh")).toBe(true);
   for (const {slug} of entertainmentActivityDefinitions)
     for (const lang of ["zh","en","zh-TW"])
-      expect(foundationEnabled(slug,lang)).toBe(resolveSource(slug,lang)==="classic");
+      expect(foundationEnabled(slug,lang)).toBe(
+        resolveSource(slug,lang)==="classic" || (lang === "zh" && released.has(slug)),
+      );
   for (const lang of languages) expect(foundationEnabled("seven-sins-virtues-test",lang)).toBe(false);
   const data = await content("ja");
   expect(renderToStaticMarkup(<Landing {...data} hasArticle path={"/ja"+path} />)).not.toContain("data-ent-foundation");
