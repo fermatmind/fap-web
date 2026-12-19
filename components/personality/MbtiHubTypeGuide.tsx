@@ -122,7 +122,7 @@ export function MbtiHubTypeGuide({
             <a
               key={group}
               href={`#${group.toLowerCase()}`}
-              className="inline-flex min-h-11 items-center rounded-full border border-[#ded7e8] bg-[#fbfafc] px-3 py-1.5 text-xs font-semibold text-[#5f447e] underline-offset-4 hover:underline"
+              className="inline-flex min-h-11 items-center rounded-full border border-[#ded7e8] bg-[#fbfafc] px-3 py-2 text-xs font-semibold text-[#5f447e] underline-offset-4 hover:underline"
             >
               {group} · {GROUP_LABELS[group][locale]}
             </a>
@@ -143,7 +143,7 @@ export function MbtiHubTypeGuide({
               </h3>
               <div className="flex flex-1 flex-col">
                 <p className="mb-0 mt-2 text-sm leading-6 text-[#586271]">{type.focus[locale]}</p>
-                <p className="mb-0 mt-1.5 text-xs leading-5 text-[#6d7480]">{type.pairNote[locale]}</p>
+                <p className="mb-0 mt-2 text-xs leading-5 text-[#6d7480]">{type.pairNote[locale]}</p>
               </div>
               <Link
                 href={profileHref(type.code)}
@@ -189,7 +189,7 @@ export function MbtiHubTypeGuide({
             <div className="mt-3 flex flex-col gap-3">
               <Link
                 href={mbtiTestHref}
-                className="inline-flex min-h-11 w-fit items-center gap-2 rounded-full bg-[#5f447e] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#4f376d]"
+                className="inline-flex min-h-11 w-fit items-center gap-2 rounded-full bg-[#5f447e] px-5 py-2 text-sm font-semibold text-white hover:bg-[#4f376d]"
               >
                 {copy.mbtiCta}
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
