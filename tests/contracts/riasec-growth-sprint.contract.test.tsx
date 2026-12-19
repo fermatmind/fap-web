@@ -63,10 +63,11 @@ describe.each<Locale>(["zh", "en"])("RIASEC growth sprint: %s", locale => {
     const document = documentFrom(renderToStaticMarkup(await CareerTestsPage({ params: params() })));
     expect(document.querySelectorAll("h1")).toHaveLength(1);
     const selection = document.querySelector('[data-testid="career-tests-selection-map"]')!;
-    expect(selection.querySelectorAll("h2")).toHaveLength(4);
+    expect(selection.querySelectorAll("h2")).toHaveLength(5);
     expect([...selection.querySelectorAll("a")].map(a => a.getAttribute("href"))).toEqual([
       `/${locale}/tests/holland-career-interest-test-riasec`,
       `/${locale}/tests/career-planning-and-work-style-test`,
+      `/${locale}/tests/will-ai-replace-my-job`,
       `/${locale}/tests/mbti-personality-test-16-personality-types`,
       `/${locale}/tests/big-five-personality-test-ocean-model`,
     ]);
@@ -78,7 +79,9 @@ describe.each<Locale>(["zh", "en"])("RIASEC growth sprint: %s", locale => {
       `/${locale}/articles/big-five-vs-riasec-personality-traits-and-career-interests`,
     ]);
     const comparison = document.querySelector('[data-testid="career-tests-holland-mbti-comparison"]')!;
-    expect(comparison.querySelectorAll("thead th")).toHaveLength(5);
+    expect(comparison.querySelectorAll("thead th")).toHaveLength(6);
+    expect(comparison.textContent).toContain(locale === "zh" ? "AI 职业替代" : "AI job impact");
+    expect(document.querySelector(`a[href="/${locale}/learn/career-planning/work-style-conditions-field-guide"]`)).not.toBeNull();
     expect(comparison.textContent).toContain(locale === "zh" ? "不能换算成兴趣代码" : "do not convert to interest codes");
     expect(document.querySelector('[aria-labelledby="career-tests-comparison"]')!.textContent).toContain(locale === "zh" ? "按当前问题选一项即可" : "Choose one tool for your current question");
     const samples = document.querySelector('[data-testid="career-code-samples"]')!;
@@ -90,7 +93,7 @@ describe.each<Locale>(["zh", "en"])("RIASEC growth sprint: %s", locale => {
     expect(samples.textContent).toContain(locale === "zh" ? "不是个人匹配排名" : "rather than treating these as a personal fit ranking");
     const meta = await hubMetadata({ params: params() });
     expect(meta.alternates?.canonical).toBe(`https://fermatmind.com/${locale}/career/tests`);
-    expect(meta.description).toMatch(locale === "zh" ? /四种工具/ : /four tools/);
+    expect(meta.description).toMatch(locale === "zh" ? /五种工具/ : /five tools/);
   });
 
   it("renders the entire worksheet as HTML and links to an actual static PDF", async () => {

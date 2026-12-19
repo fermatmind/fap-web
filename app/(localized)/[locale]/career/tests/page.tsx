@@ -26,7 +26,7 @@ type Copy = {
   assessmentMap: Array<{ goal: string; test: string; path: string }>;
   comparisonTitle: string;
   comparisonColumns: string[];
-  comparison: Array<{ subject: string; holland: string; career: string; mbti: string; bigFive: string }>;
+  comparison: Array<{ subject: string; holland: string; career: string; ai: string; mbti: string; bigFive: string }>;
   comparisonNote: string;
   comparisonReading: Array<{ title: string; href: string }>;
   scopeTitle: string;
@@ -39,24 +39,25 @@ type Copy = {
 
 const COPY = {
   zh: {
-    title: "职业探索工具比较与兴趣代码目录",
-    description: "比较四种工具的结果与适用范围。已有兴趣代码，可直接查对应职业的日常任务和相近组合。",
+    title: "职业探索工具怎么选：霍兰德、Career94、AI 与 MBTI 对照",
+    description: "比较霍兰德、Career94、AI 职业替代、MBTI 与大五五种工具的用途与边界。已有兴趣代码，可直接查对应职业的日常任务和相近组合。",
     h1: "比较职业探索工具，按兴趣代码查工作任务",
-    intro: "从你要做的决定出发，比较四种工具各自能提供什么。已有兴趣代码，可以直接查相关职业的日常工作任务。",
+    intro: "从你要做的决定出发，比较五种工具各自能提供什么。已有兴趣代码，可以直接查相关职业的日常工作任务。",
     mapTitle: "按问题选择测评",
     assessmentMap: [
       { goal: "想看喜欢的工作活动", test: "霍兰德职业兴趣测试（60 题）", path: "/tests/holland-career-interest-test-riasec" },
       { goal: "转行或选岗，要核对工时、收入和工作方式", test: "职业规划与工作方式测评（94 题）", path: CAREER_ASSESSMENT_LANDING_PATH },
+      { goal: "想判断具体工作任务会不会被 AI 影响", test: "AI 职业替代测试（最多 16 题）", path: "/tests/will-ai-replace-my-job" },
       { goal: "想反思如何沟通与协作", test: "MBTI 偏好测试", path: "/tests/mbti-personality-test-16-personality-types" },
       { goal: "想观察连续行为特质", test: "大五人格测试", path: "/tests/big-five-personality-test-ocean-model" },
     ],
-    comparisonTitle: "四种测试的结果与边界",
-    comparisonColumns: ["比较项目", "霍兰德 60 题", "职业规划 94 题", "MBTI 风格偏好", "大五连续特质"],
+    comparisonTitle: "五种测试的结果与边界",
+    comparisonColumns: ["比较项目", "霍兰德 60 题", "职业规划 94 题", "AI 职业替代", "MBTI 风格偏好", "大五连续特质"],
     comparison: [
-      { subject: "主要问题", holland: "更愿意投入哪些日常工作活动？", career: "转行或选岗时，我如何取舍工作方式、工时和收入稳定性？", mbti: "我倾向怎样沟通和协作？", bigFive: "我的行为倾向在五个维度上如何分布？" },
-      { subject: "结果形式", holland: "六维兴趣分布与有序三字代码。", career: "42 题职业兴趣、20 题工作方式、24 题工作条件、8 题当前处境。当前处境题不计入特质分。", mbti: "偏好维度与类型解释。", bigFive: "五个连续维度及其解释。" },
-      { subject: "实际核对", holland: "从喜欢的活动里选一个可以试做的真实任务。", career: "访谈核实岗位分工、班次、收入构成和通勤范围。", mbti: "回看一次沟通或分工失灵，找一条可调整的做法。", bigFive: "比较不同情境中的具体行为和反例。" },
-      { subject: "不能回答", holland: "不能证明技能、资格或职业成功率。", career: "不能预报实际工时或薪酬，也不能证明岗位胜任力。", mbti: "不能代替职业兴趣和能力评估。", bigFive: "不能换算成兴趣代码或用来判定录用。" },
+      { subject: "主要问题", holland: "更愿意投入哪些日常工作活动？", career: "转行或选岗时，我如何取舍工作方式、工时和收入稳定性？", ai: "日常工作任务中，哪些步骤可让 AI 协助，哪些仍需自己把关？", mbti: "我倾向怎样沟通和协作？", bigFive: "我的行为倾向在五个维度上如何分布？" },
+      { subject: "结果形式", holland: "六维兴趣分布与有序三字代码。", career: "42 题职业兴趣、20 题工作方式、24 题工作条件、8 题当前处境。当前处境题不计入特质分。", ai: "按任务估算工时，看任务暴露与仍需人负责的环节；不是个人失业概率预测。", mbti: "偏好维度与类型解释。", bigFive: "五个连续维度及其解释。" },
+      { subject: "实际核对", holland: "从喜欢的活动里选一个可以试做的真实任务。", career: "访谈核实岗位分工、班次、收入构成和通勤范围。", ai: "拿结果对照岗位真实任务清单，挑一项与主管确认。", mbti: "回看一次沟通或分工失灵，找一条可调整的做法。", bigFive: "比较不同情境中的具体行为和反例。" },
+      { subject: "不能回答", holland: "不能证明技能、资格或职业成功率。", career: "不能预报实际工时或薪酬，也不能证明岗位胜任力。", ai: "不能承诺替代比例或预测个人失业概率，也不能代替职业决策。", mbti: "不能代替职业兴趣和能力评估。", bigFive: "不能换算成兴趣代码或用来判定录用。" },
     ],
     comparisonNote: "按当前问题选一项即可。费马 MBTI 风格题本用于偏好反思，属于本站自编工具。职业决策要回到实际岗位证据。",
     comparisonReading: [
@@ -75,33 +76,35 @@ const COPY = {
       { title: "了解职业与真实工作任务", body: "从职业中心继续查找工作内容和探索路径，结合入行条件形成候选方向。", href: "/career" },
       { title: "制定职业探索行动", body: "阅读职业路径指南，用小项目、访谈或课程体验补充判断依据。", href: "/career/guides" },
       { title: "下载结果解读与职业探索 PDF 工作表", body: "免费预览和打印兴趣记录与行动计划；这不是量表题本或个人报告。", href: "/career/interest-worksheet" },
+      { title: "核对工作方式、工作条件与选专业／转行", body: "用 11 道面试问题与选专业、转行、求职清单核对岗位条件；按霍兰德、Career94、AI 与 MBTI 的分工选用。", href: "/learn/career-planning/work-style-conditions-field-guide" },
     ],
     faqTitle: "选择工具与查代码常见问题",
     faq: [
-      { question: "兴趣、工作方式和能力问题该选哪种工具？", answer: "只想整理喜欢的活动，可以看霍兰德 60 题。同时在意工作方式、工时和收入条件，可以看职业规划 94 题。沟通偏好和连续行为特质分别看 MBTI 和大五。能力要用实际任务和作品核对。" },
+      { question: "兴趣、工作方式和能力问题该选哪种工具？", answer: "只想整理喜欢的活动，可以看霍兰德 60 题。同时在意工作方式、工时和收入条件，可以看职业规划 94 题。想判断具体任务会不会被 AI 影响，用 AI 职业替代测试；沟通偏好和连续行为特质分别看 MBTI 和大五。能力要用实际任务和作品核对。" },
       { question: "已经有兴趣代码，下一步怎么查？", answer: "从兴趣代码目录找同码和相近组合，比较职业的日常活动。分数接近时可以保留多个方向。" },
       { question: "怎样用结果缩小职业候选？", answer: "先找两三个候选职业，核对工作任务、资格、工时和收入条件，再挑一件真实任务试做。" },
     ],
   },
   en: {
-    title: "Career Exploration Tools & Interest Code Directory",
-    description: "Compare what four tools measure and how to use the results. If you have an interest code, browse related occupations and their daily tasks.",
+    title: "Career Exploration Tools Compared: Holland, Career94, AI & MBTI",
+    description: "Compare what five tools measure and how to use each result. If you have an interest code, browse related occupations and their daily tasks.",
     h1: "Compare career exploration tools and browse interest codes",
-    intro: "Compare what each tool can tell you about your next career decision. If you already have an interest code, go straight to related occupations and their daily tasks.",
+    intro: "Compare what each of the five tools can tell you about your next career decision. If you already have an interest code, go straight to related occupations and their daily tasks.",
     mapTitle: "Choose by the question you want to answer",
     assessmentMap: [
       { goal: "Which daily tasks do I enjoy?", test: "Holland Code interest assessment (60 questions)", path: "/tests/holland-career-interest-test-riasec" },
       { goal: "Changing jobs? Check work style, hours and income needs", test: "Career Planning & Work Style (94 questions)", path: CAREER_ASSESSMENT_LANDING_PATH },
+      { goal: "Will AI affect specific tasks in my job?", test: "AI job impact test (up to 16 questions)", path: "/tests/will-ai-replace-my-job" },
       { goal: "How do I prefer to communicate and collaborate?", test: "MBTI-style preference test", path: "/tests/mbti-personality-test-16-personality-types" },
       { goal: "How do my traits vary across five dimensions?", test: "Big Five personality test", path: "/tests/big-five-personality-test-ocean-model" },
     ],
-    comparisonTitle: "What the four tools can tell you",
-    comparisonColumns: ["Comparison", "Holland Code (60)", "Career Planning (94)", "MBTI-style preferences", "Big Five traits"],
+    comparisonTitle: "What the five tools can tell you",
+    comparisonColumns: ["Comparison", "Holland Code (60)", "Career Planning (94)", "AI job impact (up to 16)", "MBTI-style preferences", "Big Five traits"],
     comparison: [
-      { subject: "Main question", holland: "Which daily work activities would I enjoy?", career: "What trade-offs matter when I compare new roles, hours and income needs?", mbti: "How do I prefer to communicate and collaborate?", bigFive: "How do my tendencies vary across five dimensions?" },
-      { subject: "Results", holland: "Six interest scores and an ordered three-letter code.", career: "42 vocational interests, 20 work style, 24 work conditions and 8 current context questions. Current context responses do not contribute to trait scores.", mbti: "Preference dimensions and type explanations.", bigFive: "Five continuous trait dimensions and explanations." },
-      { subject: "Check against experience", holland: "Try a task from a role you want to explore.", career: "Ask employers or jobholders about shifts, income structure, responsibilities and commute.", mbti: "Review a communication breakdown and try a different approach.", bigFive: "Compare your specific actions across situations and look for exceptions." },
-      { subject: "Limits", holland: "Cannot establish skills, qualifications or career success rates.", career: "Cannot forecast your hours or salary, or determine job competence.", mbti: "Does not measure occupational interests or skills.", bigFive: "Scores do not convert to interest codes or support hiring decisions." },
+      { subject: "Main question", holland: "Which daily work activities would I enjoy?", career: "What trade-offs matter when I compare new roles, hours and income needs?", ai: "Which daily tasks could AI assist with, and which still need human judgment?", mbti: "How do I prefer to communicate and collaborate?", bigFive: "How do my tendencies vary across five dimensions?" },
+      { subject: "Results", holland: "Six interest scores and an ordered three-letter code.", career: "42 vocational interests, 20 work style, 24 work conditions and 8 current context questions. Current context responses do not contribute to trait scores.", ai: "Task-level exposure with estimated task hours and the human control points that remain. It is not a personal unemployment probability forecast.", mbti: "Preference dimensions and type explanations.", bigFive: "Five continuous trait dimensions and explanations." },
+      { subject: "Check against experience", holland: "Try a task from a role you want to explore.", career: "Ask employers or jobholders about shifts, income structure, responsibilities and commute.", ai: "Compare the result with the real task list for the role and confirm one task with a supervisor.", mbti: "Review a communication breakdown and try a different approach.", bigFive: "Compare your specific actions across situations and look for exceptions." },
+      { subject: "Limits", holland: "Cannot establish skills, qualifications or career success rates.", career: "Cannot forecast your hours or salary, or determine job competence.", ai: "Cannot promise a replacement ratio or predict personal unemployment probability, and does not make the career decision for you.", mbti: "Does not measure occupational interests or skills.", bigFive: "Scores do not convert to interest codes or support hiring decisions." },
     ],
     comparisonNote: "Choose one tool for your current question. FermatMind’s MBTI-style questionnaire is an independent tool for preference reflection. Check real job evidence before making a career decision.",
     comparisonReading: [
@@ -120,10 +123,11 @@ const COPY = {
       { title: "Explore careers and real work activities", body: "Use the career center to continue exploring work and entry requirements, then build a shortlist.", href: "/career" },
       { title: "Plan your next exploration step", body: "Use career guides to plan a small project, conversation or course experience that adds practical evidence.", href: "/career/guides" },
       { title: "Download the results and career exploration PDF worksheet", body: "Preview and print interest notes and an action plan for free. Not a questionnaire or personal report.", href: "/career/interest-worksheet" },
+      { title: "Check work style, work conditions, majors and career change", body: "Use 11 final-round interview questions plus checklists for choosing a major, changing careers and comparing offers; choose by the role of Holland, Career94, AI and MBTI.", href: "/learn/career-planning/work-style-conditions-field-guide" },
     ],
     faqTitle: "Questions about choosing tools and browsing codes",
     faq: [
-      { question: "Which tool should I use for interests, work style or skills?", answer: "Use Holland 60 for activities you enjoy, or Career Planning 94 to consider work style, hours and income alongside interests. Use MBTI-style preferences for collaboration and Big Five for traits. Check skills against actual work and work samples." },
+      { question: "Which tool should I use for interests, work style or skills?", answer: "Use Holland 60 for activities you enjoy, or Career Planning 94 to consider work style, hours and income alongside interests. Use the AI job impact test to examine how specific tasks may be affected, MBTI-style preferences for collaboration and Big Five for traits. Check skills against actual work and work samples." },
       { question: "How do I look up an interest code I already have?", answer: "Browse the interest code directory for the same code and related combinations. Compare daily work tasks and keep several directions open if your interest scores are close." },
       { question: "How can I use the results to narrow my career options?", answer: "Shortlist two or three roles, check their tasks, qualifications, hours and income conditions, and try one real task." },
     ],
@@ -142,31 +146,39 @@ function translateCareerTestsCopy<T>(value: T, translate: (text: string) => stri
 }
 
 const TAIWAN_SELECTION = {
-  title: "職涯探索工具比較與興趣代碼索引",
-  description: "比較四種工具的用途與結果。手上已有興趣代碼，可直接查相關職業與日常工作任務。",
+  title: "職涯探索工具怎麼選：霍蘭德、Career94、AI 與 MBTI 對照",
+  description: "比較霍蘭德、Career94、AI 職業取代、MBTI 與大五五種工具的用途與限制。手上已有興趣代碼，可直接查相關職業與日常工作任務。",
   h1: "比較職涯探索工具，依興趣代碼查工作任務",
-  intro: "先想想眼前要做的職涯決定，再比較四種工具各自能提供什麼。已有興趣代碼，可以直接查相關職業的日常工作任務。",
+  intro: "先想想眼前要做的職涯決定，再比較五種工具各自能提供什麼。已有興趣代碼，可以直接查相關職業的日常工作任務。",
   mapTitle: "依你的問題選測驗",
   assessmentMap: [
     { goal: "想知道喜歡哪些日常工作", test: "霍蘭德職業興趣測驗（60 題）", path: "/tests/holland-career-interest-test-riasec" },
     { goal: "正在轉職，想看工作方式、工時與收入條件", test: "職涯規劃與工作方式測驗（94 題）", path: CAREER_ASSESSMENT_LANDING_PATH },
+    { goal: "想判斷具體工作任務會不會被 AI 影響", test: "AI 職業取代測驗（最多 16 題）", path: "/tests/will-ai-replace-my-job" },
     { goal: "想回看自己怎麼溝通和合作", test: "MBTI 偏好測驗", path: "/tests/mbti-personality-test-16-personality-types" },
     { goal: "想看五項連續行為特質", test: "大五人格測驗", path: "/tests/big-five-personality-test-ocean-model" },
   ],
-  comparisonTitle: "四種測驗的結果、用法與限制",
-  comparisonColumns: ["比較項目", "霍蘭德 60 題", "職涯規劃 94 題", "MBTI 風格偏好", "大五連續特質"],
+  comparisonTitle: "五種測驗的結果、用法與限制",
+  comparisonColumns: ["比較項目", "霍蘭德 60 題", "職涯規劃 94 題", "AI 職業取代", "MBTI 風格偏好", "大五連續特質"],
   comparison: [
-    { subject: "主要問題", holland: "我想投入哪些日常工作？", career: "轉職或挑職缺時，怎麼衡量工作方式、工時與收入穩定性？", mbti: "我平常傾向怎麼溝通和合作？", bigFive: "我的行為傾向在五項特質上如何分布？" },
-    { subject: "結果形式", holland: "六項興趣分數與依序排列的三碼。", career: "42 題職業興趣、20 題工作方式、24 題工作條件、8 題當前處境。處境題不計入特質分。", mbti: "偏好向度與類型說明。", bigFive: "五項連續特質及各項說明。" },
-    { subject: "實際查核", holland: "選一件你想做的日常任務，找機會試做。", career: "向在職者確認分工、排班、收入結構與通勤範圍。", mbti: "回想一次合作卡住的情況，挑一種做法調整。", bigFive: "比較不同場合的行為，找出例外。" },
-    { subject: "使用限制", holland: "無法證明技能、資格或職涯成功率。", career: "無法預測實際工時或薪資，也不能判定職務勝任能力。", mbti: "無法取代職業興趣或能力評估。", bigFive: "無法換算成興趣代碼，也不能用來決定錄取。" },
+    { subject: "主要問題", holland: "我想投入哪些日常工作？", career: "轉職或挑職缺時，怎麼衡量工作方式、工時與收入穩定性？", ai: "日常任務中，哪些步驟可讓 AI 協助，哪些仍需自己把關？", mbti: "我平常傾向怎麼溝通和合作？", bigFive: "我的行為傾向在五項特質上如何分布？" },
+    { subject: "結果形式", holland: "六項興趣分數與依序排列的三碼。", career: "42 題職業興趣、20 題工作方式、24 題工作條件、8 題當前處境。處境題不計入特質分。", ai: "按任務估算工時，看任務暴露與仍需人負責的環節；不是個人失業機率預測。", mbti: "偏好向度與類型說明。", bigFive: "五項連續特質及各項說明。" },
+    { subject: "實際查核", holland: "選一件你想做的日常任務，找機會試做。", career: "向在職者確認分工、排班、收入結構與通勤範圍。", ai: "拿結果對照職缺的真實任務清單，挑一項與主管確認。", mbti: "回想一次合作卡住的情況，挑一種做法調整。", bigFive: "比較不同場合的行為，找出例外。" },
+    { subject: "使用限制", holland: "無法證明技能、資格或職涯成功率。", career: "無法預測實際工時或薪資，也不能判定職務勝任能力。", ai: "不能承諾替代比例或預測個人失業機率，也不能代替職涯決定。", mbti: "無法取代職業興趣或能力評估。", bigFive: "無法換算成興趣代碼，也不能用來決定錄取。" },
   ],
   comparisonNote: "依眼前的問題選一種即可。費馬自編的 MBTI 風格題本用於偏好反思。作職涯決定前，還要查核職缺資訊與實際任務。",
   scopeTitle: "比較前先分清興趣、能力與工作條件",
   nextTitle: "依下一步使用結果",
+  next: [
+    { title: "讀懂六項興趣與三字代碼", body: "保留完整分布與分數差距；方向接近時，一起探索，不必強選唯一類型。", href: "/articles/riasec-holland-career-interest-test-explained" },
+    { title: "了解職業與真實工作任務", body: "從職涯中心繼續查找工作內容和探索路徑，結合入行條件形成候選方向。", href: "/career" },
+    { title: "制定職涯探索行動", body: "閱讀職涯路徑指南，用小專案、訪談或課程體驗補充判斷依據。", href: "/career/guides" },
+    { title: "下載結果解讀與職涯探索 PDF 工作表", body: "免費預覽與列印興趣紀錄與行動計畫；這不是量表題本或個人報告。", href: "/career/interest-worksheet" },
+    { title: "核對工作方式、工作條件與選科系／轉職", body: "用 11 道面試問題與選科系、轉職、求職清單核對職缺條件；依霍蘭德、Career94、AI 與 MBTI 的分工選用。", href: "/learn/career-planning/work-style-conditions-field-guide" },
+  ],
   faqTitle: "選工具與查興趣代碼的常見問題",
   faq: [
-    { question: "想了解興趣、工作方式或能力，該用哪種工具？", answer: "想整理喜歡的活動，可以看霍蘭德 60 題。還想一起考量工作方式、工時與收入，可以看職涯規劃 94 題。想了解溝通習慣或連續特質，可分別參考 MBTI 與大五。能力要用實作與作品查核。" },
+    { question: "想了解興趣、工作方式或能力，該用哪種工具？", answer: "想整理喜歡的活動，可以看霍蘭德 60 題。還想一起考量工作方式、工時與收入，可以看職涯規劃 94 題。想判斷具體任務會不會被 AI 影響，用 AI 職業取代測驗；想了解溝通習慣或連續特質，可分別參考 MBTI 與大五。能力要用實作與作品查核。" },
     { question: "已有興趣代碼，下一步怎麼查？", answer: "從興趣代碼索引找相同或相近的組合，比較職業的日常任務。分數接近時，可以保留幾個方向一起探索。" },
     { question: "怎麼用結果縮小職涯選項？", answer: "先挑兩三個職業，確認工作任務、資格、工時與收入條件，再選一項實際任務試做。" },
   ],
@@ -207,7 +219,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 export default async function CareerTestsPage({ params }: PageProps) {
   const { locale, traditional, translate, copy } = await readCareerTestsCopy(params);
-  const withLocale = (path: string) => traditional ? displayNavigationPath(path, "zh-TW") : localizedPath(path, locale);
+  const withLocale = (path: string) => traditional
+    ? (path.startsWith("/learn/career-planning/") ? `/zh-TW${path}` : displayNavigationPath(path, "zh-TW"))
+    : localizedPath(path, locale);
   const canonicalPath = withLocale("/career/tests");
   const breadcrumbs = [
     { name: traditional ? "首頁" : locale === "zh" ? "首页" : "Home", path: withLocale("/") },
@@ -238,7 +252,7 @@ export default async function CareerTestsPage({ params }: PageProps) {
         <p className="m-0 max-w-2xl text-sm leading-6 text-slate-600 md:text-base">{copy.intro}</p>
         <div className="flex flex-wrap gap-x-6 gap-y-1">
           <a href="#career-tests-comparison" data-first-cta className="inline-flex min-h-11 items-center font-medium underline underline-offset-4">
-            {traditional ? "比較四種工具" : locale === "zh" ? "比较四种工具" : "Compare the four tools"}
+            {traditional ? "比較五種工具" : locale === "zh" ? "比较五种工具" : "Compare the five tools"}
           </a>
           <a href="#career-interest-pilot-links" className="inline-flex min-h-11 items-center font-medium underline underline-offset-4">
             {traditional ? "查興趣代碼" : locale === "zh" ? "查兴趣代码" : "Browse interest codes"}
@@ -246,7 +260,7 @@ export default async function CareerTestsPage({ params }: PageProps) {
         </div>
       </header>
 
-      <section aria-label={copy.mapTitle} className="mx-auto grid max-w-4xl grid-cols-2 gap-2 lg:grid-cols-4" data-testid="career-tests-selection-map">
+      <section aria-label={copy.mapTitle} className="mx-auto grid max-w-4xl grid-cols-2 gap-2 lg:grid-cols-5" data-testid="career-tests-selection-map">
         {copy.assessmentMap.map((item) => (
           <div key={item.path} className="space-y-1 rounded-xl border border-slate-200 bg-white p-2 sm:p-4">
             <h2 className="m-0 text-sm font-semibold leading-snug">{item.goal}</h2>
@@ -279,6 +293,7 @@ export default async function CareerTestsPage({ params }: PageProps) {
               <th scope="row" className="whitespace-nowrap border-b border-slate-200 p-3 align-top font-medium">{item.subject}</th>
               <td className="border-b border-slate-200 p-3 align-top text-slate-600">{item.holland}</td>
               <td className="border-b border-slate-200 p-3 align-top text-slate-600">{item.career}</td>
+              <td className="border-b border-slate-200 p-3 align-top text-slate-600">{item.ai}</td>
               <td className="border-b border-slate-200 p-3 align-top text-slate-600">{item.mbti}</td>
               <td className="border-b border-slate-200 p-3 align-top text-slate-600">{item.bigFive}</td>
             </tr>)}</tbody>
