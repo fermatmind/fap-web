@@ -1,3 +1,4 @@
+import { cache } from "react";
 import { ModularCareerComparison } from "@/components/career/ModularCareerComparison";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { buildArticleJsonLd, buildBreadcrumbJsonLd } from "@/lib/seo/generateSchema";
@@ -10,13 +11,14 @@ import {
   isFixedComparisonLocale,
   isFixedComparisonPreviewEnabled,
   resolveFixedComparisonPair,
+  type FixedComparisonLocale,
 } from "@/lib/career/fixedComparisonPreview";
 import {
   pruneModularComparisonSpec,
   resolveEffectiveModularPluginFlags,
   resolveModularPluginFlags,
 } from "@/lib/career/modularComparison";
-import { getModularComparisonSpec } from "@/lib/career/modularComparisons/registry";
+import { CareerComparisonRepository } from "@/lib/career/comparisonRepository";
 import { renderSimpleMarkdown } from "@/lib/content/renderSimpleMarkdown";
 import { CANONICAL_SITE_URL } from "@/lib/site";
 import { readFixedComparisonDraft, comparisonPreviewMarkdown } from "@/lib/career/fixedComparisonDraft";
@@ -28,26 +30,56 @@ type Props = {
   searchParams?: Promise<{ plugins?: string | string[] }>;
 };
 
-const comparisonLocales = ["zh", "en", "zh-TW"] as const;
 const hrefLanguages = { zh: "zh-CN", en: "en", "zh-TW": "zh-TW" } as const;
 
-function getPreview(locale: string, pairSlug: string) {
+/**
+ * Pin a single comparison content-pack session per request so generateMetadata()
+ * and FixedComparisonPreviewPage() always read from the exact same release version.
+ */
+const getPinnedComparisonPreview = cache(async (locale: string, pairSlug: string) => {
   if (!isFixedComparisonPreviewEnabled() || !isFixedComparisonLocale(locale)) notFound();
   const pair = resolveFixedComparisonPair(pairSlug);
   if (!pair) notFound();
-  const modularSpec = getModularComparisonSpec(locale, pairSlug);
-  const modularLocales = modularSpec
-    ? comparisonLocales.filter((language) => getModularComparisonSpec(language, pairSlug))
-    : [];
-  if (modularSpec) return { modularSpec, modularLocales, draft: null, pair, locale };
+
+  const session = await CareerComparisonRepository.openSession();
+  const shard = await CareerComparisonRepository.readShard({
+    locale,
+    pairId: pairSlug,
+    session,
+  });
+
+  if (shard.status === "withdrawn" || shard.status === "disabled") {
+    notFound();
+  }
+
+  if (shard.status === "ok") {
+    return {
+      modularSpec: shard.spec,
+      modularLocales: shard.verifiedLocales,
+      governance: shard.governance,
+      releaseVersion: shard.releaseVersion,
+      draft: null,
+      pair,
+      locale,
+    };
+  }
+
   const draft = readFixedComparisonDraft(locale, pairSlug);
   if (!draft) notFound();
-  return { modularSpec: null, modularLocales, draft, pair, locale };
-}
+  return {
+    modularSpec: null,
+    modularLocales: [] as FixedComparisonLocale[],
+    governance: shard.governance,
+    releaseVersion: shard.releaseVersion,
+    draft,
+    pair,
+    locale,
+  };
+});
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale: input, pair: pairSlug } = await params;
-  const { locale, pair, draft, modularSpec, modularLocales } = getPreview(input, pairSlug);
+  const { locale, pair, draft, modularSpec, modularLocales } = await getPinnedComparisonPreview(input, pairSlug);
   const title = modularSpec ? modularSpec.title : draft.title;
   const description = modularSpec ? modularSpec.description : draft.description;
   return {
@@ -70,7 +102,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function FixedComparisonPreviewPage({ params, searchParams }: Props) {
   const { locale: input, pair: pairSlug } = await params;
-  const { draft, modularSpec, locale, pair, modularLocales } = getPreview(input, pairSlug);
+  const { draft, modularSpec, locale, pair, modularLocales } = await getPinnedComparisonPreview(input, pairSlug);
 
   if (modularSpec) {
     const requestedFlags = resolveModularPluginFlags(modularSpec.defaultPlugins, (await searchParams)?.plugins);

@@ -1,7 +1,4 @@
-"use client";
-
 import Link from "next/link";
-import { useMemo, useState } from "react";
 import type { FixedComparisonLocale, FixedComparisonPair } from "@/lib/career/fixedComparisonPreview";
 import { fixedComparisonPath } from "@/lib/career/fixedComparisonPreview";
 import {
@@ -10,6 +7,8 @@ import {
   type ModularPluginFlags,
 } from "@/lib/career/modularComparison";
 import { publicRiasecLandingPath } from "@/lib/tracking/seoCtaAttribution";
+import { ModularComparisonChecklist } from "./ModularComparisonChecklist";
+import { ModularComparisonMatrix } from "./ModularComparisonMatrix";
 import styles from "./ModularCareerComparison.module.css";
 
 type ModularCareerComparisonProps = {
@@ -415,49 +414,13 @@ export function ModularCareerComparison({
   alternateLocales = ["zh", "en", "zh-TW"],
   pluginFlags,
 }: ModularCareerComparisonProps) {
-  const view = useMemo(() => buildModularComparisonView(spec, pluginFlags), [spec, pluginFlags]);
-  const [matrixExpanded, setMatrixExpanded] = useState(false);
-  const [selectedSkills, setSelectedSkills] = useState<string[]>([]);
-  const [selectedConditions, setSelectedConditions] = useState<string[]>([]);
-
-  const toggleSelection = (id: string, list: string[], setter: (next: string[]) => void) => {
-    setter(list.includes(id) ? list.filter((item) => item !== id) : [...list, id]);
-  };
-
-  const checklistReadout = useMemo(() => {
-    const skillItems = spec.checklist.skillsOptions.filter((opt) => selectedSkills.includes(opt.id));
-    const conditionItems = spec.checklist.conditionsOptions.filter((opt) => selectedConditions.includes(opt.id));
-
-    const interviewQuestions: string[] = [];
-    for (const item of [...skillItems, ...conditionItems]) {
-      for (const q of item.interviewQuestions) {
-        if (!interviewQuestions.includes(q)) interviewQuestions.push(q);
-      }
-    }
-    if (interviewQuestions.length === 0) {
-      interviewQuestions.push(...spec.checklist.defaultInterviewQuestions);
-    }
-
-    const hasCrossTrack = skillItems.some(
-      ({ track }) => track !== undefined && conditionItems.some(
-        (option) => option.track !== undefined && option.track !== track
-      )
-    );
-
-    return {
-      skillItems,
-      conditionItems,
-      interviewQuestions,
-      hasCrossTrack,
-    };
-  }, [selectedSkills, selectedConditions, spec.checklist]);
+  const view = buildModularComparisonView(spec, pluginFlags);
 
   const { desktopExercise, matrix } = spec;
   const [matrixSummary, ...matrixNotes] = splitParagraphs(matrix.summary);
   const ui = UI_COPY[locale] ?? UI_COPY.zh;
   const factParagraphs = desktopExercise.factSummary ? splitParagraphs(desktopExercise.factSummary) : [];
-  const topologyLayout = useMemo(() => buildTopologySvgLayout(spec.topology), [spec.topology]);
-  const hasExtraMatrixRows = matrix.rows.some((row) => !row.defaultVisible);
+  const topologyLayout = buildTopologySvgLayout(spec.topology);
   const activePluginTag = `${view.flags.ai ? "ai" : "no-ai"}_${view.flags.thirtyDay ? "30day" : "no-30day"}`;
   const breadcrumbTitle = spec.shortTitle ?? spec.title.split(/[：:]/)[0];
 
@@ -861,69 +824,22 @@ export function ModularCareerComparison({
         {/* CORE MODULE 2: 9-DIMENSION COMPARISON MATRIX (4 VISIBLE DEFAULT + 5 EXPANDABLE WITH FULL ARIA) */}
         {view.sectionByKey.matrix && (
           <section id={view.sectionByKey.matrix.id} className="space-y-4">
-            <div className={`${styles.sectionHead} flex flex-col justify-between gap-3 sm:flex-row sm:items-end`}>
-              <div className="space-y-1">
-                <h2 className="text-xl font-bold sm:text-2xl">{view.sectionByKey.matrix.heading}</h2>
-                <p className="text-sm text-[var(--mc-muted)]">
-                  <strong className="text-[var(--mc-text)]">{ui.oneLineConclusion}</strong>
-                  {matrixSummary}
-                </p>
-              </div>
-              {hasExtraMatrixRows && (
-                <button
-                  type="button"
-                  id="toggle-matrix-rows"
-                  aria-expanded={matrixExpanded}
-                  aria-controls="core-comparison-matrix-table"
-                  onClick={() => setMatrixExpanded((prev) => !prev)}
-                  className={`${styles.noPrint} shrink-0 cursor-pointer rounded-full border border-[var(--mc-border)] bg-[var(--mc-card)] px-4 py-2 text-xs font-semibold text-[var(--mc-role-a)] transition hover:border-[var(--mc-role-a)]`}
-                >
-                  {matrixExpanded
-                    ? `${matrix.collapseButtonLabel ?? ui.collapseMatrixDefault} ▴`
-                    : `${matrix.expandButtonLabel ?? ui.expandMatrixDefault} ▾`}
-                </button>
-              )}
-            </div>
-            <div className="overflow-hidden rounded-2xl border border-[var(--mc-border)] bg-[var(--mc-card)]">
-              <div role="region" aria-label={ui.matrixRegionAriaLabel(matrix.rows.length)} tabIndex={0} className={styles.tableWrap}>
-                <table id="core-comparison-matrix-table" className="w-full border-collapse text-left text-xs sm:text-sm">
-                  <thead>
-                    <tr className="border-b border-[var(--mc-border)] bg-[var(--mc-surface)]">
-                      <th scope="col" className="w-[18%] px-4 py-3 font-semibold">
-                        {ui.matrixDimensionHeader}
-                      </th>
-                      <th scope="col" className="w-[41%] px-4 py-3 font-semibold text-[var(--mc-role-a)]">
-                        {spec.matrix.roleAColumn}
-                      </th>
-                      <th scope="col" className="w-[41%] px-4 py-3 font-semibold text-[var(--mc-role-b)]">
-                        {spec.matrix.roleBColumn}
-                      </th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-[var(--mc-border)]">
-                    {spec.matrix.rows.map((row) => {
-                      const isHidden = !row.defaultVisible && !matrixExpanded;
-                      return (
-                        <tr
-                          key={row.id}
-                          data-matrix-row={row.id}
-                          className={isHidden ? styles.extraRowHidden : undefined}
-                        >
-                          <th scope="row" className="px-4 py-3 align-top font-semibold">
-                            {row.dimension}
-                          </th>
-                          <td className="px-4 py-3 align-top text-[var(--mc-text)]">{row.roleA}</td>
-                          <td className="px-4 py-3 align-top text-[var(--mc-text)]">{row.roleB}</td>
-                        </tr>
-                      );
-                    })}
-                  </tbody>
-                </table>
-              </div>
-              {matrix.hybridRoleNote && (
-                <div className="border-t border-[var(--mc-border)] bg-[var(--mc-surface)] px-4 py-3 text-xs text-[var(--mc-muted)]">
-                  {typeof matrix.hybridRoleNote === "string" ? matrix.hybridRoleNote : (
-                    <>
+            <ModularComparisonMatrix
+              heading={view.sectionByKey.matrix.heading}
+              oneLineConclusion={ui.oneLineConclusion}
+              matrixSummary={matrixSummary}
+              dimensionHeader={ui.matrixDimensionHeader}
+              roleAColumn={spec.matrix.roleAColumn}
+              roleBColumn={spec.matrix.roleBColumn}
+              rows={spec.matrix.rows}
+              regionAriaLabel={ui.matrixRegionAriaLabel(matrix.rows.length)}
+              expandLabel={matrix.expandButtonLabel ?? ui.expandMatrixDefault}
+              collapseLabel={matrix.collapseButtonLabel ?? ui.collapseMatrixDefault}
+              footerSlot={
+                matrix.hybridRoleNote ? (
+                  <div className="border-t border-[var(--mc-border)] bg-[var(--mc-surface)] px-4 py-3 text-xs text-[var(--mc-muted)]">
+                    {typeof matrix.hybridRoleNote === "string" ? matrix.hybridRoleNote : (
+                      <>
                         {matrix.hybridRoleNote.prefix}
                         <a
                           href={matrix.hybridRoleNote.href}
@@ -934,11 +850,12 @@ export function ModularCareerComparison({
                           {matrix.hybridRoleNote.linkLabel}
                         </a>
                         {matrix.hybridRoleNote.suffix}
-                    </>
-                  )}
-                </div>
-              )}
-            </div>
+                      </>
+                    )}
+                  </div>
+                ) : undefined
+              }
+            />
             {matrixNotes.map((paragraph, index) => (
               <p key={index} className="text-sm leading-7 text-[var(--mc-muted)]">
                 {paragraph}
@@ -1321,96 +1238,20 @@ export function ModularCareerComparison({
               </p>
             </div>
 
-            <div className="space-y-4 rounded-2xl border border-[var(--mc-border)] bg-[var(--mc-card)] p-4 sm:p-5">
-              <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-                <fieldset className={`${styles.printKeep} space-y-3 rounded-xl border border-[var(--mc-border)] bg-[var(--mc-surface)] p-4`}>
-                  <legend className="px-1 text-xs font-bold text-[var(--mc-text)]">{spec.checklist.skillsHeading}</legend>
-                  {spec.checklist.skillsOptions.map((opt) => (
-                    <label key={opt.id} className="flex cursor-pointer items-start gap-3 text-xs leading-5 sm:text-sm">
-                      <input
-                        type="checkbox"
-                        checked={selectedSkills.includes(opt.id)}
-                        onChange={() => toggleSelection(opt.id, selectedSkills, setSelectedSkills)}
-                        data-checklist-skill={opt.id}
-                        className="mt-1 h-4 w-4 shrink-0 accent-[var(--mc-role-a)]"
-                      />
-                      <span>{opt.label}</span>
-                    </label>
-                  ))}
-                </fieldset>
-
-                <fieldset className={`${styles.printKeep} space-y-3 rounded-xl border border-[var(--mc-border)] bg-[var(--mc-surface)] p-4`}>
-                  <legend className="px-1 text-xs font-bold text-[var(--mc-text)]">
-                    {spec.checklist.conditionsHeading}
-                  </legend>
-                  {spec.checklist.conditionsOptions.map((opt) => (
-                    <label key={opt.id} className="flex cursor-pointer items-start gap-3 text-xs leading-5 sm:text-sm">
-                      <input
-                        type="checkbox"
-                        checked={selectedConditions.includes(opt.id)}
-                        onChange={() => toggleSelection(opt.id, selectedConditions, setSelectedConditions)}
-                        data-checklist-condition={opt.id}
-                        className="mt-1 h-4 w-4 shrink-0 accent-[var(--mc-role-b)]"
-                      />
-                      <span>{opt.label}</span>
-                    </label>
-                  ))}
-                </fieldset>
-              </div>
-
-              {/* 3 Independent Non-Mixed Output Panels */}
-              <div
-                aria-live="polite"
-                data-checklist-output="three-column"
-                className={`${styles.printKeep} grid grid-cols-1 gap-3 md:grid-cols-3`}
-              >
-                <div className="space-y-2 rounded-xl border border-[var(--mc-border)] bg-[var(--mc-surface)] p-4 text-xs">
-                  <div className="font-bold text-[var(--mc-role-a)]">{ui.checklistCol1Title}</div>
-                  {checklistReadout.skillItems.length === 0 ? (
-                    <p className="text-[var(--mc-muted)]">{ui.checklistCol1Empty}</p>
-                  ) : (
-                    <ul className="list-disc space-y-1 pl-4 text-[var(--mc-text)]">
-                      {checklistReadout.skillItems.map((item) => (
-                        <li key={item.id}>{item.summary}</li>
-                      ))}
-                    </ul>
-                  )}
-                </div>
-
-                <div className="space-y-2 rounded-xl border border-[var(--mc-border)] bg-[var(--mc-surface)] p-4 text-xs">
-                  <div className="font-bold text-[var(--mc-role-b)]">{ui.checklistCol2Title}</div>
-                  {checklistReadout.conditionItems.length === 0 ? (
-                    <p className="text-[var(--mc-muted)]">{ui.checklistCol2Empty}</p>
-                  ) : (
-                    <ul className="list-disc space-y-1 pl-4 text-[var(--mc-text)]">
-                      {checklistReadout.conditionItems.map((item) => (
-                        <li key={item.id}>{item.summary}</li>
-                      ))}
-                    </ul>
-                  )}
-                </div>
-
-                <div className="space-y-2 rounded-xl border border-[var(--mc-border)] bg-[var(--mc-surface)] p-4 text-xs">
-                  <div className="font-bold text-[var(--mc-bridge)]">{ui.checklistCol3Title}</div>
-                  <ul className="list-disc space-y-1 pl-4 text-[var(--mc-muted)]">
-                    {checklistReadout.interviewQuestions.map((q) => (
-                      <li key={q}>{q}</li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-
-              {checklistReadout.hasCrossTrack && (
-                <div
-                  data-checklist-cross-track="true"
-                  className={`${styles.tintWarn} rounded-xl px-4 py-3 text-xs leading-6 text-[var(--mc-text)] sm:text-sm`}
-                >
-                  {spec.checklist.crossTrackNote}
-                </div>
-              )}
-
-              <p className="text-xs text-[var(--mc-muted)]">{spec.checklist.offlinePrintHint}</p>
-            </div>
+            <ModularComparisonChecklist
+              skillsHeading={spec.checklist.skillsHeading}
+              conditionsHeading={spec.checklist.conditionsHeading}
+              skillsOptions={spec.checklist.skillsOptions}
+              conditionsOptions={spec.checklist.conditionsOptions}
+              defaultInterviewQuestions={spec.checklist.defaultInterviewQuestions}
+              crossTrackNote={spec.checklist.crossTrackNote}
+              offlinePrintHint={spec.checklist.offlinePrintHint}
+              col1Title={ui.checklistCol1Title}
+              col1Empty={ui.checklistCol1Empty}
+              col2Title={ui.checklistCol2Title}
+              col2Empty={ui.checklistCol2Empty}
+              col3Title={ui.checklistCol3Title}
+            />
           </section>
         )}
 
