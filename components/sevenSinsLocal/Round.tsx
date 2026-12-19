@@ -9,10 +9,15 @@ export function Round({
   u,
   rtl,
   sample = false,
-}: { rtl: boolean; rows: Scores; sample?: boolean } & Pick<
-  PageProps,
-  "copy" | "u"
->) {
+}: { rtl: boolean; rows: Scores; sample?: boolean } & {
+  copy: {
+    pairs: Pick<
+      PageProps["copy"]["pairs"][number],
+      "sin" | "virtue" | "shortSin" | "shortVirtue"
+    >[];
+  };
+  u: string[];
+}) {
   const dir = rtl ? -1 : 1;
   const axes = ["sin", "virtue"] as const;
   return (

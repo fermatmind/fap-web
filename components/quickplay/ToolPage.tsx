@@ -1,3 +1,6 @@
+import { foundationEnabled } from "@/components/entertainment/landing/foundation/rollout";
+import {NativeLanding} from "@/components/entertainment/landing/foundation/Native";
+import {GameExample} from "@/components/entertainment/landing/foundation/Representative";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Reading } from "../rounds/Guide";
 import { Fragment } from "react";
@@ -127,6 +130,8 @@ export function ToolPage({ locale, tool: i, adSlot }: { locale: string; tool: To
     [c.title[i], url],
   ];
   const questions = i === 2 && <List l={l} deck={deck} />;
+  if (foundationEnabled(tools[i], l) && l!=="zh")return <NativeLanding data={{slug:tools[i],lang:l,title:c.title[i],intro:c.description[i],engine:i===2?"party":"speed",faq:faq.map(([q,a])=>[q,a])}} supplement={i===2?<div className={styles.page}>{questions}</div>:undefined}><div className={styles.page} data-tool={tools[i]}>{i===2?<Game l={l} deck={deck}/>:<Speed l={l} tool={i}/>}</div></NativeLanding>;
+  if (foundationEnabled(tools[i], l) && l === "zh") return <GameExample slug={tools[i]} title={c.title[i]} intro={c.description[i]} faq={faq} supplement={i===2?<div className={styles.page}>{questions}</div>:undefined}><div className={styles.page} data-tool={tools[i]}>{i===2?<Game l={l} deck={deck}/>:<Speed l={l} tool={i}/>}</div></GameExample>;
   return (
     <main className={styles.page} data-tool={tools[i]}>
       <div className={styles.intro}>

@@ -1,3 +1,5 @@
+import { admitted } from "./foundation/admission";
+import { registered } from "./foundation/plan";
 import { groups } from "./collection";
 import { handoff } from "./handoff";
 
@@ -7,7 +9,8 @@ export function hasInlineChoice(
 ): slug is "flower" | "difficult-person-test" | "moon-phase" {
   return supported.includes(slug);
 }
-export function canResumeChoice(slug: string) {
+export function canResumeChoice(slug: string, lang?: string) {
+  if (lang && admitted(slug, lang) && registered(slug, lang)?.inline === 1) return true;
   // Native comparison, ink and colour controls cannot consume a text choice.
   if (
     ["connection-ideals", "inkblot-personality-quiz", "color-season"].includes(
@@ -49,7 +52,12 @@ export function saveChoice(
 // A production /take rewrite can replace the document even for a Next Link.
 // Only the new collection uses this single-entry fallback after storage denial.
 function collectionPath(path: string) {
-  const slug = path.split("/")[4];
+  const [, lang, , , slug] = path.split("/");
+  if (
+    admitted(slug, lang) && registered(slug, lang)?.inline === 1 &&
+    path === "/" + lang + "/tests/explore/" + slug + "/take"
+  )
+    return true;
   return (
     /^\/(?:en|zh|zh-TW)\/tests\/explore\/[^/]+\/take$/.test(path) &&
     !hasInlineChoice(slug) &&
@@ -64,10 +72,20 @@ export function stageDeniedChoice(
   id: string,
 ) {
   const index = q.options.findIndex((o) => o.id === id);
-  if (!collectionPath(path) || path !== location.pathname + "/take" || index < 0)
+  if (
+    !collectionPath(path) ||
+    path !== location.pathname + "/take" ||
+    index < 0
+  )
     return false;
   try {
-    const entFirst = { path, version, question: q.id, index, expires: Date.now() + 60000 };
+    const entFirst = {
+      path,
+      version,
+      question: q.id,
+      index,
+      expires: Date.now() + 60000,
+    };
     history.pushState({ entFirst, entReload: path }, "", path + "#continue");
     choice(path, version, q).clear();
     return true;
@@ -78,7 +96,7 @@ export function stageDeniedChoice(
 
 export function takeChoice(slug: string, version: string, q: First) {
   if (
-    !canResumeChoice(slug) ||
+    !canResumeChoice(slug, location.pathname.split("/")[1]) ||
     location.hash !== "#continue" ||
     !location.pathname.endsWith("/tests/explore/" + slug + "/take")
   )
@@ -104,7 +122,8 @@ export function takeChoice(slug: string, version: string, q: First) {
       !Number.isSafeInteger(entFirst.expires) ||
       entFirst.expires <= now ||
       entFirst.expires > now + 60000
-    ) return;
+    )
+      return;
     return q.options[entFirst.index].id;
   }
   const [id] = choice(location.pathname, version, q).consume();
@@ -121,11 +140,16 @@ export function watchChoiceTraversal(slug: string, runner: boolean) {
     !collectionPath(take) ||
     !landing.endsWith("/tests/explore/" + slug) ||
     (runner && (source !== take || history.state?.entReload !== take))
-  ) return;
+  )
+    return;
 
   const onTraverse = (event: PopStateEvent) => {
-    if (runner ? location.pathname !== landing :
-      location.pathname !== take || event.state?.entReload !== take) return;
+    if (
+      runner
+        ? location.pathname !== landing
+        : location.pathname !== take || event.state?.entReload !== take
+    )
+      return;
     event.stopImmediatePropagation();
     window.removeEventListener("popstate", onTraverse, true);
     location.reload();

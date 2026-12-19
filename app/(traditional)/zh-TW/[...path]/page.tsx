@@ -1,3 +1,4 @@
+import { foundationEnabled } from "@/components/entertainment/landing/foundation/rollout";
 import { groups } from "@/components/entertainment/landing/collection";
 import { hasInlineChoice } from "@/components/entertainment/landing/firstChoice";
 import { ResourceGuide } from "@/components/questionnaires/ResourceGuide";
@@ -99,6 +100,14 @@ function Languages({ path }: { path: string }) {
 }
 export default async function TraditionalPage(props: Props) {
   const path = await route(props);
+  if (foundationEnabled("political-coordinates", "zh-TW")) {
+    const slug = path.match(/^\/zh-TW\/tests\/(?:explore|play)\/([a-z0-9-]+)$/)?.[1];
+    if (slug === "political-coordinates") {
+      const { nativeRoute } = await import("@/components/entertainment/landing/foundation/Native");
+      const landing = await nativeRoute(slug, "zh-TW");
+      if (landing) return landing;
+    }
+  }
   const coordinates = /^\/zh-TW\/tests\/explore\/political-coordinates(?:\/(take)|\/results\/([a-z-]+))?$/.exec(path);
   if (coordinates?.[2] === "take") notFound();
   if (coordinates) return (await import("@/components/questionnaires/coordinates/Page")).coordinatePage("zh-TW", coordinates[1] ?? coordinates[2] ?? "");
@@ -109,8 +118,13 @@ export default async function TraditionalPage(props: Props) {
   const landingSlug = /^\/zh-TW\/tests\/explore\/([^/]+)$/u.exec(path)?.[1];
   const category = catalog.find((quiz) => quiz.slug === landingSlug)?.category;
   const guide = /^\/zh-TW\/tests\/explore\/([^/]+)\/results\/([^/]+)$/u.exec(path);
-  const landing = async (content: ReactNode, getQuiz?: () => Promise<import("@/lib/questionnaires/types").Questionnaire | null | undefined>) => {
+  const landing = async (content: ReactNode, getQuiz?: () => Promise<import("@/lib/questionnaires/types").Questionnaire | null | undefined>, session?: ReactNode) => {
     if (!landingSlug) return guide ? <>{content}<ArchiveGuideShare slug={guide[1]} id={guide[2]} locale="zh-TW" /></> : content;
+    if (foundationEnabled(landingSlug, "zh-TW")) {
+      const { nativeRoute } = await import("@/components/entertainment/landing/foundation/Native");
+      const candidate = await nativeRoute(landingSlug, "zh-TW", getQuiz, session);
+      if (candidate) return candidate;
+    }
     const native = [...groups.archetype,...groups.questionnaire].some(s=>s===landingSlug);
     const quiz = native || hasPortfolioLanding(landingSlug) ? await getQuiz?.() : null;
     if (quiz && hasInlineChoice(landingSlug)) return (await import("@/components/entertainment/landing/LiveLanding")).liveLanding(quiz, "zh-TW");
@@ -121,7 +135,7 @@ export default async function TraditionalPage(props: Props) {
   if (mixed) {
     const { TraditionalMixedQuestionnairePage } = await import("@/components/i18n/zh-TW/TraditionalMixedQuestionnairePage");
     if (landingSlug === "mental-age") return <TraditionalMixedQuestionnairePage {...mixed} />;
-    return landing(<TraditionalMixedQuestionnairePage {...mixed} />, async () => (await (await import("@/lib/i18n/zh-TW/mixedQuestionnaires")).loadTraditionalMixedQuestionnaire(mixed.slug))?.quiz);
+    return landing(<TraditionalMixedQuestionnairePage {...mixed} />, async () => (await (await import("@/lib/i18n/zh-TW/mixedQuestionnaires")).loadTraditionalMixedQuestionnaire(mixed.slug))?.quiz, <TraditionalMixedQuestionnairePage {...mixed} take />);
   }
   const culturalSymbol = traditionalCulturalSymbolRoute(path.slice("/zh-TW".length));
   if (culturalSymbol) {
@@ -135,17 +149,17 @@ export default async function TraditionalPage(props: Props) {
   const likert = traditionalLikertRoute(path.slice("/zh-TW".length)) ?? traditionalDirectionalRoute(path.slice("/zh-TW".length)) ?? traditionalObservationRoute(path.slice("/zh-TW".length));
   if (likert) {
     const { LikertQuestionnairePage, requireLikert } = await import("@/components/i18n/zh-TW/LikertQuestionnairePage");
-    return landing(<LikertQuestionnairePage {...likert} />, async () => (await requireLikert(likert.slug)).quiz);
+    return landing(<LikertQuestionnairePage {...likert} />, async () => (await requireLikert(likert.slug)).quiz, <LikertQuestionnairePage {...likert} take />);
   }
   const practice = traditionalPracticeRoute(path.slice("/zh-TW".length));
   if (practice) {
     const { PracticeQuestionnairePage } = await import("@/components/i18n/zh-TW/PracticeQuestionnairePage");
-    return landing(<PracticeQuestionnairePage {...practice} />, async () => (await (await import("@/lib/i18n/zh-TW/practiceQuestionnaires")).loadTraditionalPractice(practice.slug))?.quiz);
+    return landing(<PracticeQuestionnairePage {...practice} />, async () => (await (await import("@/lib/i18n/zh-TW/practiceQuestionnaires")).loadTraditionalPractice(practice.slug))?.quiz, <PracticeQuestionnairePage {...practice} take />);
   }
   const archetype = traditionalArchetypeRoute(path.slice("/zh-TW".length));
   if (archetype) {
     const { ArchetypeQuestionnairePage } = await import("@/components/i18n/zh-TW/ArchetypeQuestionnairePage");
-    return landing(<ArchetypeQuestionnairePage {...archetype} />, async () => (await (await import("@/lib/i18n/zh-TW/archetypeQuestionnaires")).loadTraditionalArchetype(archetype.slug)));
+    return landing(<ArchetypeQuestionnairePage {...archetype} />, async () => (await (await import("@/lib/i18n/zh-TW/archetypeQuestionnaires")).loadTraditionalArchetype(archetype.slug)), <ArchetypeQuestionnairePage {...archetype} take />);
   }
   const relationship = relationshipQuestionnaireRoute(path.slice("/zh-TW".length));
   if (relationship) {

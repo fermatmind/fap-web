@@ -84,8 +84,8 @@ export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, loca
   const traditionalEntryShare = traditional && ((!traditionalArchetype && !traditionalDirectional) || quiz.slug === "euphoria-character-quiz" || quiz.slug === "values-assessment");
   const standalone = useQuestionnaireTake();
   useEffect(() => {
-    if (standalone && canResumeChoice(quiz.slug)) return watchChoiceTraversal(quiz.slug, true);
-  }, [standalone, quiz.slug]);
+    if (standalone && canResumeChoice(quiz.slug,displayLocale)) return watchChoiceTraversal(quiz.slug, true);
+  }, [standalone, quiz.slug,displayLocale]);
   const readQuestionnaireDraft = useCallback((value: Questionnaire, raw: string | null) => readQuestionnaireDraftWithScorer(value, raw, scoreQuestionnaire), [scoreQuestionnaire]);
   const ready = useSyncExternalStore(subscribeReady, () => true, () => false);
   const zh = locale === "zh", key = `fm_questionnaire_draft:${quiz.slug}`;
@@ -153,7 +153,7 @@ export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, loca
       if (standalone) {
         try { sessionStorage.removeItem(key); } catch { /* No draft restoration in standalone sessions. */ }
         // Direct-entry runners (e.g. Traditional Chinese Chiikawa) skip start().
-        if (canResumeChoice(quiz.slug) && quiz.questions.length > 1) {
+        if (canResumeChoice(quiz.slug,displayLocale) && quiz.questions.length > 1) {
           const q = quiz.questions[0];
           const id = takeChoice(quiz.slug, quiz.version, q);
           if (id !== undefined) {
@@ -174,7 +174,7 @@ export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, loca
         trackEvent("start_test", questionnaireTrackingPayload(quiz, locale));
       }
     }
-  }, [ready, startOnEntry, resumeOnEntry, emitStartOnEntry, draft, quiz, locale, activityLocale, readQuestionnaireDraft, standalone, key]);
+  }, [ready, startOnEntry, resumeOnEntry, emitStartOnEntry, draft, quiz, locale, displayLocale, activityLocale, readQuestionnaireDraft, standalone, key]);
 
   useEffect(() => {
     if (ready && quiz.slug === "relationship-values" && !enteredLegacyPlay.current) {
@@ -215,7 +215,7 @@ export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, loca
       try { const saved = readQuestionnaireDraft(quiz, sessionStorage.getItem(key)); if (!saved) throw new Error("expired"); next = saved; }
       catch { clear(); setMessage(zh ? displayText("已存进度已过期或不可用，请开始新作答。") : "Saved progress expired or is unavailable. Start a new attempt."); return; }
     } else clear();
-    if (standalone && stage === "welcome" && canResumeChoice(quiz.slug)) {
+    if (standalone && stage === "welcome" && canResumeChoice(quiz.slug,displayLocale)) {
       const q = quiz.questions[0];
       const id = takeChoice(quiz.slug, quiz.version, q);
       if (id !== undefined) next = { [q.id]: id };

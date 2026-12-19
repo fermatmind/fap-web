@@ -1,3 +1,4 @@
+import { foundationEnabled } from "@/components/entertainment/landing/foundation/rollout";
 import { Master } from "@/components/entertainment/landing/Master";
 import { pilots } from "@/components/entertainment/landing/registry";
 import { itemList, anchor } from "@/components/entertainment/landing/product";
@@ -43,6 +44,11 @@ export default async function Page({ params }: PageProps) {
   const copy = friendshipLandingCopy[locale];
   const localized = friendshipCopy(locale);
   const [eyebrow, heading, lead, trust, start] = copy.hero;
+  if(foundationEnabled("friendship-quiz", locale)){
+    const {NativeLanding}=await import("@/components/entertainment/landing/foundation/Native")
+    const {default:Friendship}=await import("@/components/friendship/FriendshipClient")
+    return <NativeLanding data={{slug:"friendship-quiz",lang:locale,title:heading,intro:lead,engine:"friendship"}}><Friendship locale={resolveLocale(raw)}/></NativeLanding>
+  }
   const [joinLink, offlineLink, sampleLink, compareLink] = copy.heroLinks;
   const [summaryTitle, facts] = copy.summary;
   const [methodTitle, formula, exampleTitle, example] = copy.method;

@@ -1,3 +1,5 @@
+import { foundationEnabled } from "@/components/entertainment/landing/foundation/rollout";
+import { pilot } from "@/components/entertainment/landing/foundation/modes";
 import { groups } from "@/components/entertainment/landing/collection";
 import { hasInlineChoice } from "@/components/entertainment/landing/firstChoice";
 import { PortfolioFlagshipLanding, hasPortfolioFlagship } from "@/components/tests/PortfolioFlagshipLanding";
@@ -31,12 +33,21 @@ export async function generateMetadata(props: Props) {
 }
 export default async function ExplorePage(props: Props) {
   const pc = await props.params;
+  if(foundationEnabled(pc.slug, pc.locale)){
+    const {nativeRoute}=await import("@/components/entertainment/landing/foundation/Native")
+    const candidate=await nativeRoute(pc.slug,pc.locale)
+    if(candidate)return candidate
+  }
   if (pc.slug === "political-coordinates") return (await import("@/components/questionnaires/coordinates/Page")).coordinatePage(pc.locale, "");
   if (pc.slug === "8-values-political") return (await import("@/components/questionnaires/values/Page")).valuesPage(pc.locale, false);
   if (!isExplore((await props.params).slug)) notFound();
   const { slug, locale } = await props.params;
   if (slug === "mental-age") return Page(props);
   if (slug === "seven-sins-virtues-test") return Page(props);
+  if (foundationEnabled(slug, locale) && pilot(slug, locale)) {
+    const { activity } = await import("@/components/entertainment/landing/foundation/activity");
+    return activity(slug);
+  }
   if (hasPortfolioFlagship(slug)) {
     const quiz = await loadQuestionnaire(slug);
     if (!quiz || !isQuestionnaireConfigurationValid(quiz)) notFound();

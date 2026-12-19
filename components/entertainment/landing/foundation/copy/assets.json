@@ -1,0 +1,107 @@
+{
+  "zh/flower": {
+    "hero": {
+      "prompt": [
+        "哪一种",
+        "花",
+        "最像你？"
+      ]
+    },
+    "samples": [
+      {
+        "label": "01",
+        "title": "玫瑰",
+        "text": "把心意放进一个认真选择的细节",
+        "art": {
+          "type": "image",
+          "src": "/images/test-covers/flower.webp",
+          "alt": "花朵人格测试"
+        }
+      },
+      {
+        "label": "02",
+        "title": "向日葵",
+        "text": "让温暖有一个容易加入的位置",
+        "art": {
+          "type": "image",
+          "src": "/images/test-covers/flower.webp",
+          "alt": "花朵人格测试"
+        }
+      },
+      {
+        "label": "03",
+        "title": "薰衣草",
+        "text": "给表达留一点不必填满的空间",
+        "art": {
+          "type": "image",
+          "src": "/images/test-covers/flower.webp",
+          "alt": "花朵人格测试"
+        }
+      }
+    ],
+    "scoring": {
+      "art": {
+        "type": "bars",
+        "alt": "演示数据，三类选择的出现次数",
+        "max": 5,
+        "unit": " 次",
+        "rows": [
+          [
+            "玫瑰",
+            5
+          ],
+          [
+            "向日葵",
+            3
+          ],
+          [
+            "薰衣草",
+            1
+          ]
+        ]
+      },
+      "caption": "示例数据 · 不代表你的实际结果"
+    }
+  },
+  "en/flower": {
+    "hero": {
+      "prompt": [
+        "Which ",
+        "flower",
+        " suits you?"
+      ]
+    },
+    "samples": [
+      {
+        "label": "01",
+        "title": "Rose",
+        "text": "Put care into a deliberately chosen detail",
+        "art": {
+          "type": "image",
+          "src": "/images/test-covers/flower.webp",
+          "alt": "What Flower Am I?"
+        }
+      },
+      {
+        "label": "02",
+        "title": "Sunflower",
+        "text": "Give warmth an easy point of entry",
+        "art": {
+          "type": "image",
+          "src": "/images/test-covers/flower.webp",
+          "alt": "What Flower Am I?"
+        }
+      },
+      {
+        "label": "03",
+        "title": "Lavender",
+        "text": "Leave some space that does not need filling",
+        "art": {
+          "type": "image",
+          "src": "/images/test-covers/flower.webp",
+          "alt": "What Flower Am I?"
+        }
+      }
+    ]
+  }
+}

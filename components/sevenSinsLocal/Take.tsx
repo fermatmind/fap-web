@@ -1,4 +1,9 @@
 "use client";
+import {
+  canResumeChoice,
+  takeChoice,
+  watchChoiceTraversal,
+} from "@/components/entertainment/landing/firstChoice";
 import { test } from "@/lib/sevenSinsLocal/registry";
 import Link from "next/link";
 import { useEffect, useState, useRef } from "react";
@@ -56,6 +61,24 @@ export function Take(
     [answers, save] = useState<Record<string, string>>({});
   const lock = useRef(0),
     heading = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    if (!canResumeChoice(source.slug, props.lang) || location.hash !== "#continue") return;
+    let active = true;
+    const off = watchChoiceTraversal(source.slug, true);
+    queueMicrotask(() => {
+      if (!active) return;
+      const first = source.questions[0];
+      const id = takeChoice(source.slug, source.version, first);
+      if (id) {
+        save({ [first.id]: id });
+        set(1);
+      }
+    });
+    return () => {
+      active = false;
+      off?.();
+    };
+  }, [props.lang]);
   function reset() {
     save({});
     set(0);

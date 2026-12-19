@@ -1,3 +1,4 @@
+import { foundationEnabled } from "@/components/entertainment/landing/foundation/rollout";
 import { GlobalHistoryLanding } from "@/components/entertainment/GlobalHistoryLanding";
 import { globalHistoryEntryDescription, globalHistoryEntryTitle, globalHistoryImagePath, globalHistoryPath } from "@/lib/entertainment/global-history/config";
 import { historyPeople } from "@/lib/entertainment/global-history/people";
@@ -37,5 +38,11 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function Page({ params }: Props) {
   const input = (await params).locale;
+  if(foundationEnabled("global-history-quiz", input)){
+    const {NativeLanding}=await import("@/components/entertainment/landing/foundation/Native")
+    const {GlobalHistoryTake}=await import("@/components/entertainment/GlobalHistoryTake")
+    const l=input==="zh-TW"?input:resolveLocale(input)
+    return <NativeLanding data={{slug:"global-history-quiz",lang:l,title:globalHistoryEntryTitle[l],intro:globalHistoryEntryDescription[l](historyPeople.length),engine:"history",count:12}}><GlobalHistoryTake locale={resolveLocale(input)}/></NativeLanding>
+  }
   return <GlobalHistoryLanding locale={input === "zh-TW" ? input : resolveLocale(input)} />;
 }

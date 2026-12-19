@@ -1,25 +1,25 @@
-[data-ent-master]:not([data-mental-age-classic-public]) {
+[data-ent-master]:not([data-mental-age-classic-public],[data-ent-foundation]) {
   overflow-wrap: anywhere;
   hyphens: auto;
 }
-[data-ent-master]:not([data-mental-age-classic-public])
+[data-ent-master]:not([data-mental-age-classic-public],[data-ent-foundation])
   :where(button, a, th, td, p, li) {
   min-inline-size: 0;
   overflow-wrap: anywhere;
 }
-[data-ent-master]:not([data-mental-age-classic-public])
+[data-ent-master]:not([data-mental-age-classic-public],[data-ent-foundation])
   :is(.taste, [data-entry]) {
   isolation: isolate;
   scroll-margin-block-start: 5rem;
 }
-[data-ent-master]:not([data-mental-age-classic-public])
+[data-ent-master]:not([data-mental-age-classic-public],[data-ent-foundation])
   :is(button, input, select) {
   max-inline-size: 100%;
 }
-[data-ent-master]:not([data-mental-age-classic-public]) [data-entry] {
+[data-ent-master]:not([data-mental-age-classic-public],[data-ent-foundation]) [data-entry] {
   min-block-size: 13rem;
 }
-[data-ent-master]:not([data-mental-age-classic-public]) [data-entry] button {
+[data-ent-master]:not([data-mental-age-classic-public],[data-ent-foundation]) [data-entry] button {
   padding: 0.65rem 1rem;
   border-radius: 1rem;
   background: var(--paper);
@@ -27,48 +27,48 @@
   border: 1px solid currentColor;
   min-block-size: 44px;
 }
-[data-ent-master]:not([data-mental-age-classic-public])
+[data-ent-master]:not([data-mental-age-classic-public],[data-ent-foundation])
   [data-entry]
   button:hover {
   background: var(--sun);
 }
-[data-ent-master]:not([data-mental-age-classic-public])
+[data-ent-master]:not([data-mental-age-classic-public],[data-ent-foundation])
   [data-entry]
   :is(input, select) {
   padding: 0.6rem;
   border: 1px solid currentColor;
   border-radius: 0.65rem;
 }
-[data-ent-master]:not([data-mental-age-classic-public]) [data-entry] progress {
+[data-ent-master]:not([data-mental-age-classic-public],[data-ent-foundation]) [data-entry] progress {
   inline-size: 100%;
   accent-color: var(--ink);
 }
-[data-ent-master]:not([data-mental-age-classic-public]) [data-entry] form,
+[data-ent-master]:not([data-mental-age-classic-public],[data-ent-foundation]) [data-entry] form,
 [data-ent-master] [data-entry] article {
   display: grid;
   gap: 12px;
 }
-[data-ent-master]:not([data-mental-age-classic-public])
+[data-ent-master]:not([data-mental-age-classic-public],[data-ent-foundation])
   [data-entry]
   article
   > * {
   min-inline-size: 0;
 }
-[data-ent-master]:not([data-mental-age-classic-public]) [data-entry] h2 {
+[data-ent-master]:not([data-mental-age-classic-public],[data-ent-foundation]) [data-entry] h2 {
   font-size: clamp(1.2rem, 2vw, 1.55rem);
   line-height: 1.4;
 }
-[data-ent-master]:not([data-mental-age-classic-public]) figure {
+[data-ent-master]:not([data-mental-age-classic-public],[data-ent-foundation]) figure {
   margin: 0;
   padding: 1rem;
 }
-[data-ent-master]:not([data-mental-age-classic-public]) figure :is(img, svg) {
+[data-ent-master]:not([data-mental-age-classic-public],[data-ent-foundation]) figure :is(img, svg) {
   margin-inline: auto;
   max-inline-size: 100%;
   height: auto;
   display: block;
 }
-[data-ent-master]:not([data-mental-age-classic-public]) figcaption {
+[data-ent-master]:not([data-mental-age-classic-public],[data-ent-foundation]) figcaption {
   font-weight: 700;
 }
 [data-ent-master]:dir(rtl) .go svg {

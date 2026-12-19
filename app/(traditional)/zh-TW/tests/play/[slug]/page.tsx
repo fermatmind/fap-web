@@ -1,3 +1,4 @@
+import { foundationEnabled } from "@/components/entertainment/landing/foundation/rollout";
 import { PortfolioFlagshipLanding, hasPortfolioFlagship } from "@/components/tests/PortfolioFlagshipLanding";
 import { preparePortfolioLanding } from "@/components/tests/PortfolioLandingPreview";
 import { hasPortfolioLanding } from "@/lib/entertainment/portfolioLanding";
@@ -113,6 +114,11 @@ async function readMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function TraditionalStoryPage({ params }: Props) {
   const { slug } = await params;
+  if (foundationEnabled(slug, "zh-TW")) {
+    const { nativeRoute } = await import("@/components/entertainment/landing/foundation/Native");
+    const landing = await nativeRoute(slug, "zh-TW");
+    if (landing) return landing;
+  }
   const directional = traditionalDirectionalRoute(`/tests/explore/${slug}`);
   if (directional) {
     const { LikertQuestionnairePage, requireLikert } = await import("@/components/i18n/zh-TW/LikertQuestionnairePage");

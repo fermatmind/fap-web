@@ -1,4 +1,5 @@
 "use client";
+import { Companion } from "../entertainment/landing/foundation/Companion";
 import { VisualHero } from "@/components/entertainment/landing/VisualHero";
 import volume from "../rounds/board.json";
 import { titleScore } from "../rounds/story";
@@ -16,11 +17,11 @@ import s from "./board.module.css";
 function event(action: string) {
   trackEvent("quick_game_" + action, { quiz_slug: slug });
 }
-export function Arena({ locale: initial }: { locale: L }) {
+export function Arena({ locale: initial, embedded=false }: { embedded?:boolean; locale: L }) {
   const [locale, changeLanguage] = useState<L>(initial);
   const c = { en, zh, "zh-TW": tw }[locale];
   const [answers, setAnswers] = useState<number[]>([]),
-    [step, setStep] = useState(-1),
+    [step, setStep] = useState(embedded?0:-1),
     [sample, setSample] = useState(0);
   const [a, setA] = useState(-1),
     [b, setB] = useState(-1);
@@ -130,7 +131,9 @@ export function Arena({ locale: initial }: { locale: L }) {
                     onClick={() => {
                       setA(index);
                       setB(n);
-                      document.getElementById("duo")?.scrollIntoView();
+                      const panel = document.getElementById("duo");
+                      panel?.closest("details")?.setAttribute("open", "");
+                      panel?.scrollIntoView();
                     }}
                   >
                     {i ? rival : duo} · {name(n)} ↘
@@ -189,12 +192,12 @@ export function Arena({ locale: initial }: { locale: L }) {
         ref={area}
         tabIndex={-1}
       >
-        {step >= 0 && <h1 hidden>{titleNode}</h1>}
+        {!embedded && step >= 0 && <h1 hidden>{titleNode}</h1>}
         {step >= 0 && !done ? (
-          <div className={s.question} key={step}>
+          <div data-round={embedded || undefined} className={s.question} key={step}>
             <div className={s.row}>
               <b> {String(step + 1).padStart(2, "0")} / 18</b>
-              <button onClick={() => move(step - 1)}>
+              <button disabled={embedded && step===0} onClick={() => move(step - 1)}>
                 ← {t("Back", "返回", "返回")}
               </button>
             </div>
@@ -295,7 +298,7 @@ export function Arena({ locale: initial }: { locale: L }) {
           </>
         )}
       </div>
-      <section
+      <Companion embedded={embedded} className={s.page}><section
         lang={locale === "zh" ? "zh-CN" : locale}
         className={`${s.duo} google-anno-skip`}
         id="duo"
@@ -400,7 +403,7 @@ export function Arena({ locale: initial }: { locale: L }) {
             →
           </a>
         )}
-      </section>
+      </section></Companion>
     </>
   );
 }

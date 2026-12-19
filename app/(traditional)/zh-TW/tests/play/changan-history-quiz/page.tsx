@@ -1,3 +1,4 @@
+import { foundationEnabled } from "@/components/entertainment/landing/foundation/rollout";
 import { traditionalSearchMetadata } from "@/lib/seo/traditionalSearchMetadata";
 import { Container } from "@/components/layout/Container";
 import type { Metadata } from "next";
@@ -24,6 +25,11 @@ async function readMetadata(): Promise<Metadata> {
 }
 
 export default async function TraditionalChanganLanding() {
+  if (foundationEnabled(CHANGAN_SLUG, "zh-TW")) {
+    const { nativeRoute } = await import("@/components/entertainment/landing/foundation/Native");
+    const candidate = await nativeRoute(CHANGAN_SLUG, "zh-TW");
+    if (candidate) return candidate;
+  }
   const quiz = await loadTraditionalChangan();
   if (!quiz) notFound();
   return <Container as="main" className="max-w-3xl space-y-6 py-10">

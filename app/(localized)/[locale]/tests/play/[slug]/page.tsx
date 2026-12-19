@@ -1,3 +1,4 @@
+import { foundationEnabled } from "@/components/entertainment/landing/foundation/rollout";
 import { loadQuestionnaire } from "@/lib/questionnaires/loaders";
 import { isQuestionnaireConfigurationValid } from "@/lib/questionnaires/scoring";
 import { PortfolioFlagshipLanding, hasPortfolioFlagship } from "@/components/tests/PortfolioFlagshipLanding";
@@ -333,6 +334,11 @@ async function FunQuizContent({ params }: Props) {
 
 export default async function FunQuizPage(props: Props) {
   const { slug, locale } = await props.params;
+  if(foundationEnabled(slug, locale)){
+    const {nativeRoute}=await import("@/components/entertainment/landing/foundation/Native")
+    const candidate=await nativeRoute(slug,locale)
+    if(candidate)return candidate
+  }
   if (isNative(slug) && hasPortfolioFlagship(slug)) {
     const quiz = await loadQuestionnaire(slug);
     if (!quiz || !isQuestionnaireConfigurationValid(quiz)) notFound();

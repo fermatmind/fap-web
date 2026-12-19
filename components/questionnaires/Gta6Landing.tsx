@@ -1,3 +1,7 @@
+import { foundationEnabled } from "@/components/entertainment/landing/foundation/rollout";
+import {NativeLanding} from "@/components/entertainment/landing/foundation/Native";
+import {Representative} from "@/components/entertainment/landing/foundation/Representative";
+import {ChallengeStart} from "@/components/entertainment/landing/foundation/ChallengeStart";
 import {scoreExample} from "@/components/entertainment/landing/scoreExample";
 import {reflection} from "@/components/entertainment/landing/reflection";
 import type { Metadata } from "next";
@@ -14,7 +18,7 @@ import { isConfiguredStagingSiteUrl } from "@/lib/site";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import editorial from "@/lib/questionnaires/gta-6-landing.json";
 import {
-  gta6LandingPath, gta6PageAlternates, gta6Portrait, gta6Profile, gta6Profiles, gta6Questions, gta6ResultPath, gta6TakePath,
+  gta6Draft, gta6LandingPath, gta6PageAlternates, gta6Portrait, gta6Profile, gta6Profiles, gta6Questions, gta6ResultPath, gta6TakePath,
 } from "@/lib/questionnaires/gta6CharacterQuiz";
 import { Gta6CareerSections, gta6CareerFaq } from "./Gta6CareerSections";
 import styles from "./Gta6Landing.module.css";
@@ -140,6 +144,14 @@ export function Gta6Landing({ locale, invite }: { locale: DisplayLocale; invite?
   ];
   const path = gta6LandingPath(locale);
   const invitedRole = gta6Profile(invite);
+  if (locale!=="zh" && foundationEnabled("gta-6-character-quiz", locale))return <NativeLanding data={{slug:"gta-6-character-quiz",lang:locale,title:text.h1,intro:text.description,engine:"challenge",count:12,profiles:cards.map(c=>[c.range,c.lead])}}><ChallengeStart lang={locale} solo={gta6TakePath(locale)} selected={invitedRole?.id} roles={cards.map(c=>({id:c.id,label:c.range,href:gta6TakePath(locale,c.id)}))}/></NativeLanding>
+  if (locale==="zh" && foundationEnabled("gta-6-character-quiz", locale)) {
+    return <Representative operation={<ChallengeStart solo={gta6TakePath(locale)} selected={invitedRole?.id}
+      roles={cards.map(c=>({id:c.id,label:c.range,href:gta6TakePath(locale,c.id)}))}/>}
+      info={{slug:"gta-6-character-quiz",title:"GTA 6 角色测试",intro:text.description,version:gta6Draft.version,
+      minutes:2,faq:mainFaq,profiles:cards.map(c=>[c.range,c.lead]),
+      notes:[[text.overview,text.overviewText],[text.solo,text.soloText],[text.pair,text.pairText],[text.method,text.methodText],[text.sources,text.sourcesText],["进度和组队",text.privacy]]}}/>;
+  }
 
   return <>
     <ExploreLandingSchema id="gta6-landing-schema" title={text.h1} description={edit.facts} path={path} locale={locale} faq={mainFaq} />
