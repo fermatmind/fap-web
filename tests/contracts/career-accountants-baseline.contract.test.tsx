@@ -97,6 +97,17 @@ describe('September 5 accountant renderer with current content', () => {
       if(item.type==='table') for(const row of item.data.rows as string[][]) for(const cell of row) inspectText(cell,item.id);
       if(item.type==='links') for(const entry of item.data.entries as Array<{url:string;entity:string}>) {
         if(item.id==='navigation-links' && entry.entity==='path') { expect(surface.subject.path).toBe(entry.url); continue; }
+        // The legacy Chinese fixture points these assessments at English pages.
+        // Require one exact local destination and reject the old cross-locale link.
+        if (item.id === 'navigation-links' && [
+          '/en/tests/mbti-personality-test-16-personality-types',
+          '/en/tests/big-five-personality-test-ocean-model',
+        ].includes(entry.url)) {
+          const target = entry.url.replace(/^\/en\//, `/${locale}/`);
+          expect(hrefs.filter(h => h.split(/[?#]/)[0] === target)).toEqual([target]);
+          expect(hrefs.some(h => h.split(/[?#]/)[0] === entry.url)).toBe(false);
+          continue;
+        }
         if(!hrefs.some(h=>h===entry.url || h.startsWith(entry.url+'?'))) missing.push(`${item.id}: link ${entry.url}`);
       }
       if(item.type==='sources') for(const entry of page.content.sources) {
