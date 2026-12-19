@@ -6,7 +6,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, expect, it, vi } from "vitest";
 import { refresh } from "../../scripts/ops/site-traffic-worker.mjs";
-import { isPublicPageRequest, readSiteTraffic } from "./trafficLegacy";
+import { isPublicPageRequest, readSiteTraffic } from "./fixtures/trafficLegacy";
 import * as trackingRuntime from "@/lib/tracking/serverRuntime";
 import * as siteTraffic from "@/lib/tracking/siteTrafficSnapshot";
 import { GET } from "@/app/api/internal/site-traffic/route";
