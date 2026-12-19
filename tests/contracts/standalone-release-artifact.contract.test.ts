@@ -41,6 +41,8 @@ function createStandalone(root: string): string {
   const standalone = path.join(root, "standalone");
   fs.mkdirSync(path.join(standalone, ".next/static"), { recursive: true });
   fs.mkdirSync(path.join(standalone, "public"), { recursive: true });
+  fs.mkdirSync(path.join(standalone, "scripts/ops"), { recursive: true });
+  fs.writeFileSync(path.join(standalone, "scripts/ops/site-traffic-worker.mjs"), "export {};\n");
   fs.writeFileSync(path.join(standalone, "server.js"), "console.log('standalone');\n");
   fs.writeFileSync(path.join(standalone, ".next/static/app.js"), "immutable-static\n");
   fs.writeFileSync(path.join(standalone, "public/brand.txt"), "FermatMind\n");
@@ -229,7 +231,7 @@ describe("immutable standalone release artifact", () => {
   });
 
   it("rejects repository-only skills, docs, and tests from the runtime artifact", () => {
-    for (const forbiddenPath of [".agents/SKILL.md", "docs/runbook.md", "tests/fixture.ts", "test-results/default/results.json", "test-results/release/results.json"]) {
+    for (const forbiddenPath of ["scripts/ops/unrelated.mjs", ".agents/SKILL.md", "docs/runbook.md", "tests/fixture.ts", "test-results/default/results.json", "test-results/release/results.json"]) {
       const root = tempDirectory();
       const source = createStandalone(root);
       const target = path.join(source, forbiddenPath);

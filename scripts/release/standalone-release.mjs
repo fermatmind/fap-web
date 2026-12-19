@@ -24,6 +24,7 @@ const REVISION_METADATA_FILE = "REVISION_METADATA.json";
 const SHA_PATTERN = /^[0-9a-f]{40}$/;
 const RUNTIME_DIRECTORY_ALLOWLIST = new Set([".next", "generated", "node_modules", "public"]);
 const RUNTIME_FILE_ALLOWLIST = new Set([
+  "scripts/ops/site-traffic-worker.mjs",
   CHECKSUM_FILE,
   MANIFEST_FILE,
   REVISION_FILE,
