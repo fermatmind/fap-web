@@ -233,12 +233,13 @@ async function readCareerJobBundle(
     if (error instanceof PublicReadError && error.message) {
       const sanitized = sanitizeCareerTransportMessage(error.message);
       if (sanitized !== error.message) {
-        throw new PublicReadError({
+        const safeError = new PublicReadError({
           kind: error.kind,
           status: error.status,
           errorCode: error.errorCode,
-          message: sanitized,
         });
+        safeError.message = sanitized;
+        throw safeError;
       }
     }
 
