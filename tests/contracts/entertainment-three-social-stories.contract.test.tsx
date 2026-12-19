@@ -1,6 +1,6 @@
+import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
-import { renderToStaticMarkup } from "react-dom/server";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import type { Answers, FunQuiz } from "@/lib/entertainment/types";
 import { resolveFunQuiz } from "@/lib/entertainment/scoring";
@@ -78,7 +78,7 @@ for (const {slug,hash,mapping} of fixtures) describe(slug,()=>{
  it.each(["en","zh"] as const)("renders the actual %s route with dedicated content, full public guides and stable metadata",async locale=>{
   vi.stubEnv("NEXT_PUBLIC_SITE_URL", "https://fermatmind.com");
   const route=await import("@/app/(localized)/[locale]/tests/play/[slug]/page");const props={params:Promise.resolve({locale,slug})};
-  const dom=document.createElement("div");dom.innerHTML=renderToStaticMarkup(await route.default(props));const editorial=additionalStoryEditorials[slug]!;
+  const dom=document.createElement("div");dom.innerHTML=await checkLandingAndRenderFallback(locale, () => route.default(props), slug);const editorial=additionalStoryEditorials[slug]!;
   for(const section of editorial.sections)for(const p of section.paragraphs)expect(dom.textContent?.replace(/\s*\[\d+\]/g, "")).toContain(p[locale].replace(/\s*\[\d+\]/g,""));
   for(const f of editorial.faq)expect(dom.textContent).toContain(f.answer[locale]);
   expect(dom.querySelector("#play")?.textContent).toContain(editorial.instructions[locale]);expect(dom.querySelectorAll("[data-explore-start]")).toHaveLength(1);

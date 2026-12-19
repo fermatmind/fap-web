@@ -1,3 +1,4 @@
+import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { expectGuideLanguages } from "../fixtures/questionnaires/guideLanguages";
 import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { prepareQuestionnaireResultReadings } from "@/lib/questionnaires/result-content/readings";
@@ -124,7 +125,7 @@ describe("T022 original word-based visual aesthetic reflection", () => {
     try {
       for (const locale of ["en", "zh"] as const) {
         const props = { params: Promise.resolve({ locale, slug: quiz.slug }) }, path = `/${locale}/tests/explore/aesthetic-core-test`;
-        const html = renderToStaticMarkup(await entry.default(props)), metadata = await entry.generateMetadata(props);
+        const html = await checkLandingAndRenderFallback(locale, () => entry.default(props)), metadata = await entry.generateMetadata(props);
         expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${path}`); expect(metadata.title).toBe(quiz.seoTitle[locale]);
         expect(html).toContain(quiz.instructions![locale]);
         expect(html).toContain('data-visual-lead=""><h1');

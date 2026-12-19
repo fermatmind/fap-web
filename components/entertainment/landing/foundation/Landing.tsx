@@ -332,6 +332,7 @@ export function Landing({
   page: p,
   operation,
   supplement,
+  guideAd,
   deck,
   figure,
   demonstration,
@@ -341,6 +342,7 @@ export function Landing({
   page: PageModel;
   operation?: ReactNode;
   supplement?: ReactNode;
+  guideAd?: ReactNode;
   deck: ReactNode;
   figure: ReactNode;
   demonstration?: ReactNode[];
@@ -374,6 +376,12 @@ export function Landing({
     window.addEventListener("hashchange", reveal);
     return () => window.removeEventListener("hashchange", reveal);
   }, [target]);
+  const extra = p.extra && (
+    <details className="width supplement" id={p.extra.id}>
+      <summary>{p.extra.title}</summary>
+      <div ref={mount}>{supplement}</div>
+    </details>
+  );
   const { start, hero: h, faq: f, finish: end } = p;
   useEffect(() => {
     const sync = () =>
@@ -522,15 +530,11 @@ export function Landing({
                   }
                   demonstration={demonstration}
                 />
-                {p.extra && (
-                  <details className="width supplement" id={p.extra.id}>
-                    <summary>{p.extra.title}</summary>
-                    <div ref={mount}>{supplement}</div>
-                  </details>
-                )}
+                {!guideAd && extra}
               </>
             ),
             questions: (
+              <>
               <VisualFAQ
                 classic
                 sectionId={f.id}
@@ -547,6 +551,9 @@ export function Landing({
                   </VisualQuestion>
                 ))}
               </VisualFAQ>
+              {guideAd}
+              {guideAd && extra}
+              </>
             ),
             closing: (
               <>

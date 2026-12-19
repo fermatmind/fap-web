@@ -35,9 +35,10 @@ describe("entertainment AdSense rendering", () => {
       mocks.nonce = nonce;
       const html = await request(locale, "would-you-rather");
       expect(html.match(/id="questions"/g)).toHaveLength(1);
-      expect(html.match(/<li>/g)).toHaveLength(120);
+      const doc = new DOMParser().parseFromString(html, "text/html");
+      expect(doc.querySelectorAll("#questions ol > li")).toHaveLength(120);
       expect(html).toContain(faq);
-      expect(html.indexOf(faq) < html.indexOf('id="questions"')).toBe(mode === "enabled" && !!nonce);
+      expect(html.indexOf(locale === "zh" ? 'id="faq"' : faq) < html.indexOf('id="questions"')).toBe(mode === "enabled" && !!nonce);
     }
   });
 

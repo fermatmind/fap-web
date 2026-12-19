@@ -129,9 +129,34 @@ export function ToolPage({ locale, tool: i, adSlot }: { locale: string; tool: To
     [t("Tests", "测试", "測驗"), home + "/tests"],
     [c.title[i], url],
   ];
+  const schema = (items: string[][]) => (
+      <JsonLd id={`quick-${tools[i]}-${l}`} data={{
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            itemListElement: breadcrumbs.map(([name, item], index) => ({
+              "@type": "ListItem", position: index + 1, name, item,
+            })),
+          },
+          {
+            "@type": "WebApplication",
+            url, name: c.title[i], description: c.description[i], inLanguage,
+            applicationCategory: "EntertainmentApplication", operatingSystem: "Web", isAccessibleForFree: true,
+          },
+          {
+            "@type": "FAQPage",
+            inLanguage,
+            mainEntity: items.map(([name, text]) => ({
+              "@type": "Question", name, acceptedAnswer: { "@type": "Answer", text },
+            })),
+          },
+        ],
+      }} />
+  );
   const questions = i === 2 && <List l={l} deck={deck} />;
   if (foundationEnabled(tools[i], l) && l!=="zh")return <NativeLanding data={{slug:tools[i],lang:l,title:c.title[i],intro:c.description[i],engine:i===2?"party":"speed",faq:faq.map(([q,a])=>[q,a])}} supplement={i===2?<div className={styles.page}>{questions}</div>:undefined}><div className={styles.page} data-tool={tools[i]}>{i===2?<Game l={l} deck={deck}/>:<Speed l={l} tool={i}/>}</div></NativeLanding>;
-  if (foundationEnabled(tools[i], l) && l === "zh") return <GameExample slug={tools[i]} title={c.title[i]} intro={c.description[i]} faq={faq} supplement={i===2?<div className={styles.page}>{questions}</div>:undefined}><div className={styles.page} data-tool={tools[i]}>{i===2?<Game l={l} deck={deck}/>:<Speed l={l} tool={i}/>}</div></GameExample>;
+  if (foundationEnabled(tools[i], l) && l === "zh") return <GameExample guideAd={adSlot && <GuideAd slot={adSlot} locale={l} />} schema={schema} slug={tools[i]} title={c.title[i]} intro={c.description[i]} faq={faq} supplement={i===2?<div className={styles.page}>{questions}</div>:undefined}><div className={styles.page} data-tool={tools[i]}>{i===2?<Game l={l} deck={deck}/>:<Speed l={l} tool={i}/>}</div></GameExample>;
   return (
     <main className={styles.page} data-tool={tools[i]}>
       <div className={styles.intro}>
@@ -190,29 +215,7 @@ export function ToolPage({ locale, tool: i, adSlot }: { locale: string; tool: To
         →
       </Transfer>
       <Reading l={l} product={tools[i]} />
-      <JsonLd id={`quick-${tools[i]}-${l}`} data={{
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "BreadcrumbList",
-            itemListElement: breadcrumbs.map(([name, item], index) => ({
-              "@type": "ListItem", position: index + 1, name, item,
-            })),
-          },
-          {
-            "@type": "WebApplication",
-            url, name: c.title[i], description: c.description[i], inLanguage,
-            applicationCategory: "EntertainmentApplication", operatingSystem: "Web", isAccessibleForFree: true,
-          },
-          {
-            "@type": "FAQPage",
-            inLanguage,
-            mainEntity: faq.map(([name, text]) => ({
-              "@type": "Question", name, acceptedAnswer: { "@type": "Answer", text },
-            })),
-          },
-        ],
-      }} />
+      {schema(faq)}
     </main>
   );
 }

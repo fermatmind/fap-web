@@ -1,3 +1,4 @@
+import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { isArchivedEntertainmentPath } from "@/lib/seo/discoverabilityExposurePolicy";
 import { additionalStoryEditorials } from "@/components/entertainment/AdditionalStoryEditorials";
 import { introvertExtrovertCurrentEntryCopy } from "@/components/questionnaires/IntrovertExtrovertLandingEditorial";
@@ -22,7 +23,6 @@ import { jungianArchetypeCurrentEntryCopy } from "@/components/questionnaires/Ju
 import { moralAlignmentCurrentEntryCopy } from "@/components/questionnaires/MoralAlignmentLandingEditorial";
 import { responseColorCurrentEntryCopy } from "@/components/questionnaires/ResponseColorLandingEditorial";
 import { describe, expect, it, vi } from "vitest";
-import { renderToStaticMarkup } from "react-dom/server";
 import FunQuizPage, { generateMetadata } from "@/app/(localized)/[locale]/tests/play/[slug]/page";
 import { loadFunQuiz } from "@/lib/entertainment/loaders";
 import nativeCatalog from "@/lib/questionnaires/catalog.json";
@@ -39,7 +39,7 @@ describe("complete bilingual entertainment entry rendering", () => {
         const index = !isArchivedEntertainmentPath(`/${locale}/tests/explore/${quiz.slug}`);
         const props = { params: Promise.resolve({ slug: quiz.slug, locale }) };
         const metadata = await generateMetadata(props);
-        const html = renderToStaticMarkup(await FunQuizPage(props));
+        const html = await checkLandingAndRenderFallback(locale, () => FunQuizPage(props), quiz.slug);
         const dom = document.createElement("div"); dom.innerHTML = html;
         if (nativeCatalog.some(native => native.slug === quiz.slug && native.collection === "play")) {
           const authored = (await loadQuestionnaire(quiz.slug))!;
