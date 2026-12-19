@@ -169,7 +169,7 @@ export function EnneagramHubQuickReference({ locale }: { locale: DisplayLocale }
             <a
               key={item.href}
               href={item.href}
-              className="inline-flex min-h-11 items-center rounded-full border border-[var(--fm-border)] bg-white px-3 py-1.5 text-xs font-semibold text-[var(--fm-accent)] underline-offset-4 hover:underline"
+              className="inline-flex min-h-11 items-center rounded-full border border-[var(--fm-border)] bg-white px-3 py-2 text-xs font-semibold text-[var(--fm-accent)] underline-offset-4 hover:underline"
             >
               {item.label}
             </a>
@@ -231,7 +231,7 @@ export function EnneagramHubQuickReference({ locale }: { locale: DisplayLocale }
           })}
         </ul>
         <div className="mt-6 flex flex-wrap items-center gap-4">
-          <Link href={testHref(locale)} className="inline-flex min-h-11 items-center rounded-full bg-[var(--fm-accent)] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[var(--fm-accent-strong)]">
+          <Link href={testHref(locale)} className="inline-flex min-h-11 items-center rounded-full bg-[var(--fm-accent)] px-5 py-2 text-sm font-semibold text-white hover:bg-[var(--fm-accent-strong)]">
             {copy.testCta}
           </Link>
         </div>
@@ -305,7 +305,7 @@ export function EnneagramTypeQuickReference({
           </div>
         </dl>
         <div className="mt-5 flex flex-wrap items-center gap-4">
-          <Link href={testHref(locale)} className="inline-flex min-h-11 items-center rounded-full bg-[var(--fm-accent)] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[var(--fm-accent-strong)]">
+          <Link href={testHref(locale)} className="inline-flex min-h-11 items-center rounded-full bg-[var(--fm-accent)] px-5 py-2 text-sm font-semibold text-white hover:bg-[var(--fm-accent-strong)]">
             {copy.testCta}
           </Link>
           <Link href={hubHref(locale)} prefetch={false} className={`${inlineLink} inline-flex min-h-11 items-center`}>
