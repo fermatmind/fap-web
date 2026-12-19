@@ -10,6 +10,7 @@ import editorial from "@/lib/questionnaires/gta-6-landing.json";
 import { buildCompletePublicSitemapEntries } from "@/lib/seo/publicSitemap";
 import { gta6LandingPath, gta6Portrait, gta6Profiles, gta6ResultPath, gta6TakePath, isGta6PublicPath } from "@/lib/questionnaires/gta6CharacterQuiz";
 import { vi } from "vitest";
+import * as admission from "@/components/entertainment/landing/foundation/admission";
 
 const locales = ["en", "zh", "zh-TW"] as const;
 
@@ -80,8 +81,30 @@ describe("GTA 6 published URL contract", () => {
     expect(actual).toEqual(expected);
   });
 
+  it("links all eight zh Foundation guide rows to the corresponding public profiles", () => {
+    const html = renderToStaticMarkup(createElement(Gta6Landing, { locale: "zh" }));
+    const page = new DOMParser().parseFromString(html, "text/html");
+    const links = [...page.querySelectorAll("[data-ent-foundation] #bands tbody th a")];
+    expect(links).toHaveLength(8);
+    for (const profile of gta6Profiles) {
+      const link = links.find(a => a.getAttribute("href") === gta6ResultPath("zh", profile.id));
+      expect(link?.textContent).toContain(profile.name);
+      const cells = link?.closest("tr")?.querySelectorAll("td");
+      expect(cells?.[0].textContent?.trim()).toBeTruthy();
+      expect(cells?.[1].textContent?.trim()).toBeTruthy();
+    }
+  });
+
   it.each(locales)("renders matching %s summaries and portraits on each crawlable guide card", (locale) => {
-    const page = new DOMParser().parseFromString(renderToStaticMarkup(createElement(Gta6Landing, { locale })), "text/html");
+    // Keep portrait coverage for the legacy zh fallback and the two live sibling locales.
+    const gate = locale === "zh" ? vi.spyOn(admission, "admitted").mockReturnValue(false) : undefined;
+    let html: string;
+    try {
+      html = renderToStaticMarkup(createElement(Gta6Landing, { locale }));
+    } finally {
+      gate?.mockRestore();
+    }
+    const page = new DOMParser().parseFromString(html, "text/html");
     const cards = page.querySelectorAll<HTMLAnchorElement>("#characters a[data-ent-guide]");
     expect(cards).toHaveLength(8);
     expect(Object.keys(editorial[locale].guide).sort()).toEqual(gta6Profiles.map(profile => profile.id).sort());
@@ -108,6 +131,13 @@ describe("GTA 6 published URL contract", () => {
     for (const invite of ["lucia-caminos", "unknown", ["lucia-caminos", "jason-duval"]]) {
       const html = renderToStaticMarkup(await page({ params, searchParams: Promise.resolve({ with: invite }) }));
       const doc = new DOMParser().parseFromString(html, "text/html");
+      if (locale === "zh") {
+        const role = invite === "lucia-caminos" ? invite : undefined;
+        const partner = doc.querySelector<HTMLSelectElement>("#ent-partner");
+        expect(partner?.value).toBe(role ?? "");
+        expect(doc.querySelector(".challenge-start a")?.getAttribute("href")).toBe(gta6TakePath(locale, role));
+        continue;
+      }
       const start = doc.querySelector("form[data-ent-start]");
       expect(start?.getAttribute("action")).toBe(gta6TakePath(locale));
       expect(start?.querySelector('input[name="with"]')?.getAttribute("value"))
