@@ -606,6 +606,47 @@ if [[ "$APP_MANAGER" == "pm2" ]]; then
     exit 1
   fi
 
+  # One fork across both Web workers. Only the activation path owns it.
+  traffic_manager() {
+    case "$1" in
+      describe|pid|restart|delete) set -- "$1" fm-site-traffic ;;
+      start) set -- start "$worker" --name fm-site-traffic --cwd "$APP_DIR" \
+        --interpreter "$EXPECTED_NODE_BIN" --max-memory-restart 256M --restart-delay 5000 ;;
+      *) return 1 ;;
+    esac
+    env -i HOME="$HOME" PATH="$PATH" PM2_HOME="${PM2_HOME:-$HOME/.pm2}" pm2 "$@"
+  }
+  worker="$STANDALONE_DIR/scripts/ops/site-traffic-worker.mjs"
+  if [[ -f "$worker" ]]; then
+    if traffic_manager describe >/dev/null 2>&1; then
+      traffic_manager restart
+    else
+      traffic_manager start
+    fi
+    ready=0
+    for attempt in {1..45}; do
+      pid="$(traffic_manager pid)"
+      if "$EXPECTED_NODE_BIN" -e '
+        try {
+          const info = JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"));
+          if (info.pid > 0 && info.pid === Number(process.argv[2]) &&
+              Math.abs(Date.now()/1000 - info.through) < 90) process.exit(0);
+        } catch {}
+        process.exit(1);
+      ' "$HOME/.local/state/fm-site-traffic/ready.json" "$pid"; then
+        ready=1
+        break
+      fi
+      sleep 1
+    done
+    if [[ "$ready" != 1 ]]; then log "traffic snapshot unavailable"; exit 1; fi
+  elif [[ "${PM2_LKG_RESTORE:-0}" == 1 ]]; then
+    if traffic_manager describe >/dev/null 2>&1; then traffic_manager delete; fi
+  else
+    log "missing traffic worker in release"
+    exit 1
+  fi
+
   log "rolling reload pm2 app ${APP_NAME}"
   if [[ -f "$STANDALONE_DIR/.tracking-runtime.json" ]]; then
     "$EXPECTED_NODE_BIN" "${TRACKING_RUNTIME_HELPER:?}" guard-pm2 "$STANDALONE_DIR/.tracking-runtime.json"
