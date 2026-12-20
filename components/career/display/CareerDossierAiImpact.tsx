@@ -406,7 +406,7 @@ export function CareerDossierAiImpact({
       <section className={visual.aiImpactSection} aria-label={interfaceLabels?.["interface.ai_impact.method_cards_label"] ?? (locale === "zh" ? "AI 影响判断层次" : "AI impact assessment layers")}>
         <div className={visual.aiImpactMethodGrid} data-career-api-list="ai_impact_table.method_cards">
           {content.methodCards.map((card, index) => (
-            <article key={card["概念"]}>
+            <article key={`${card["概念"]}:${index}`}>
               <h3 data-career-api-field={`ai_impact_table.method_cards[${index}].概念`}>{card["概念"]}</h3>
               <p data-career-api-field={`ai_impact_table.method_cards[${index}].含义`}>{card["含义"]}</p>
             </article>
@@ -443,7 +443,7 @@ export function CareerDossierAiImpact({
         </div>
         <div className={visual.aiImpactEvidenceGrid} data-career-api-list="ai_impact_table.evidence_rows">
           {content.evidenceRows.map((row, index) => (
-            <article key={row["来源"]}>
+            <article key={`${row["来源"]}:${index}`}>
               <div className={visual.aiImpactEvidenceHeading}>
                 <h4 data-career-api-field={`ai_impact_table.evidence_rows[${index}].来源`}>{row["来源"]}</h4>
                 <SourceLink content={contentV3} href={row["链接"]} field={`ai_impact_table.evidence_rows[${index}].链接`}>{interfaceLabels?.["interface.ai_impact.evidence.source_link_label"] ?? (locale === "zh" ? "查看来源 ↗" : "View source ↗")}</SourceLink>
@@ -482,7 +482,7 @@ export function CareerDossierAiImpact({
         </div>
         <ol className={visual.aiImpactResponsibility} data-career-api-list="ai_impact_table.responsibility_steps">
           {content.responsibilitySteps.map((step, index) => (
-            <li key={step["步骤"]}>
+            <li key={`${step["步骤"]}:${index}`}>
               <span aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
               <strong data-career-api-field={`ai_impact_table.responsibility_steps[${index}].步骤`}>{step["步骤"]}</strong>
               <p data-career-api-field={`ai_impact_table.responsibility_steps[${index}].说明`}>{step["说明"]}</p>
@@ -520,7 +520,7 @@ export function CareerDossierAiImpact({
         <h3 id="ai-impact-questions-title">{interfaceLabels?.["interface.ai_impact.questions.heading"] ?? (locale === "zh" ? "关于 AI 与职业发展的常见问题" : "Common questions about AI and career development")}</h3>
         <div className={visual.aiImpactQuestions} data-career-api-list="ai_impact_table.questions">
           {content.questions.map((item, index) => (
-            <article key={item["问题"]}>
+            <article key={`${item["问题"]}:${index}`}>
               <h4 data-career-api-field={`ai_impact_table.questions[${index}].问题`}>{item["问题"]}</h4>
               <p data-career-api-field={`ai_impact_table.questions[${index}].回答`}>{item["回答"]}</p>
               <p className={visual.aiImpactQuestionSource}>

@@ -124,7 +124,7 @@ export function CareerDossierDirectionComparison({ value, locale, interfaceLabel
           </thead>
           <tbody>
             {comparison.rows.map((row, index) => (
-              <tr key={row.career}>
+              <tr key={`${row.career}:${index}`}>
                 <th scope="row" data-label={label("table.direction_header", "职业方向")} data-career-api-field={`adjacent_career_comparison_table.rows[${index}].职业方向`}>
                   {row.career}
                 </th>
@@ -141,7 +141,7 @@ export function CareerDossierDirectionComparison({ value, locale, interfaceLabel
         <p data-career-api-field="adjacent_career_comparison_table.evidence_note">{comparison.evidenceNote}</p>
         <p data-career-api-list="adjacent_career_comparison_table.evidence_links">
           {comparison.evidenceLinks.map((link, index) => (
-            <span key={link.href}>
+            <span key={`${link.href}:${index}`}>
               {index > 0 ? " · " : null}
               <a href={link.href} target="_blank" rel="noopener noreferrer" data-career-api-field={`adjacent_career_comparison_table.evidence_links[${index}]`}>
                 {link.label}
