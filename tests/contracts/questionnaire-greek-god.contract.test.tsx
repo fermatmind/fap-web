@@ -126,7 +126,9 @@ describe("T033 original six-figure Greek myth preference quiz", () => {
         const props = { params: Promise.resolve({ locale, slug: quiz.slug }) }, path = `/${locale}/tests/explore/greek-god`;
         const html = renderToStaticMarkup(await entry.default(props)), metadata = await entry.generateMetadata(props);
         expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${path}`); expect(metadata.title).toBe(quiz.seoTitle[locale]);
-        expect(html).toContain(quiz.instructions![locale]);
+        const instructions = quiz.instructions![locale].replace("也可以退出清除。", "也可以随时停止作答。");
+        expect(html).toContain(instructions);
+        expect(html).not.toContain("退出清除");
         expect(html).toContain('data-visual-lead=""><h1');
         expect(html).toContain('data-hero-facts=""');
         expect(quiz.resultHeading?.[locale]).toBeTruthy();

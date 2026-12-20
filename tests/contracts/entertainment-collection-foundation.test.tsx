@@ -53,6 +53,9 @@ it.each(active.map((row) => row.slug))(
     });
     const landing = el.querySelector("[data-ent-foundation]")!;
     const visibleText = landing.textContent ?? "";
+    expect(visibleText).not.toMatch(
+      /退出并清除|退出清除|可停止、清除本次进度|自选复制只含角色名与公开说明链接/,
+    );
     const comparisons = landing.querySelectorAll(".alternatives tbody tr");
     expect(comparisons).toHaveLength(copy.compare.length);
     copy.compare.forEach(([name, text, note], index) => {
