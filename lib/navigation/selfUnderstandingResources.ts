@@ -48,7 +48,7 @@ export function getSelfUnderstandingResources(locale: Locale | "zh-TW"): SelfUnd
       id: "iq", title: zh ? "IQ与认知" : "IQ & cognition",
       paths: [
         { label: zh ? "IQ是什么，怎样测量" : "What is IQ and how is it measured?", href: "/articles/what-is-iq-and-how-it-is-measured" },
-        { label: zh ? "分数、正确率与结果边界" : "Understand scoring and its limits", href: "/articles/iq-test-score-and-limits-explained#article-body-markdown-block-35" },
+        { label: zh ? "分数、正确率与结果边界" : "Understand scoring and its limits", href: "/articles/iq-test-score-and-limits-explained#article-body-markdown-block-" + (zh ? "24" : "22") },
         { label: zh ? "图形推理练习：旋转与镜像" : "Matrix reasoning: rotation and reflection", href: "/articles/matrix-reasoning-rotation-vs-reflection" },
       ], testHref: "/tests/iq-test-intelligence-quotient-assessment",
     },

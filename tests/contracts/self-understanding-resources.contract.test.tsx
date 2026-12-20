@@ -34,7 +34,7 @@ describe("self-understanding reading directory", () => {
     expect(resources.find((item) => item.id === "big-five")?.paths[1].href).toBe("/articles/big-five-narrative-portrait");
     expect(resources.find((item) => item.id === "enneagram")?.paths[1].href).toBe("/personality/enneagram#forms");
     expect(resources.find((item) => item.id === "enneagram")?.paths[2].href).toBe("/personality/enneagram#shared_event");
-    expect(resources.find((item) => item.id === "iq")?.paths[1].href).toBe("/articles/iq-test-score-and-limits-explained#article-body-markdown-block-35");
+    expect(resources.find((item) => item.id === "iq")?.paths[1].href).toBe("/articles/iq-test-score-and-limits-explained#article-body-markdown-block-" + (locale === "en" ? "22" : "24"));
     expect(getRelationshipReadingLinks(locale).map((item) => item.href)).toEqual([
       "/articles/emotional-awareness-regulation-and-relationship-practice",
       "/articles/which-love-script-fits-you-best",

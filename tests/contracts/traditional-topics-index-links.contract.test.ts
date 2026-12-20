@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from "vitest";
 import { traditionalTopicLinks } from "@/components/topics/traditionalTopicLinks";
 
 const iq = "iq-test-score-and-limits-explained";
-const path = "/articles/" + iq + "#article-body-markdown-block-35";
+const path = "/articles/" + iq + "#article-body-markdown-block-24";
 const make = (currentPage: number, slugs: string[], total = 201) => ({
   items: slugs.map((slug) => ({ slug, locale: "zh-TW" })),
   pagination: { currentPage, total, lastPage: Math.ceil(total / 100), perPage: 100 },
