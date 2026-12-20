@@ -1,5 +1,5 @@
+import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { readFileSync } from 'node:fs';
-import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it, vi } from 'vitest';
 import { completionGapEditorial } from '@/components/questionnaires/CompletionGapEditorial';
 vi.mock('next/headers', () => ({ headers: async () => new Headers() }));
@@ -7,7 +7,7 @@ describe('285-product closeout: specific remaining editorial and explanation reg
   for (const slug of ['flower','chakra','multiple-intelligences','empathy']) it.each(['en','zh'] as const)(`${slug}: actual %s route retains full source and renders dedicated reading`, async locale => {
     const quiz=JSON.parse(readFileSync(`lib/questionnaires/data/${slug}.json`,'utf8'));
     const route=await import('@/app/(localized)/[locale]/tests/explore/[slug]/page');
-    const dom=document.createElement('div'); dom.innerHTML=renderToStaticMarkup(await route.default({params:Promise.resolve({locale,slug})}));
+    const dom=document.createElement('div'); dom.innerHTML=await checkLandingAndRenderFallback(locale,()=>route.default({params:Promise.resolve({locale,slug})}),slug);
     expect(dom.querySelector('h1')?.textContent).toBe(quiz.title[locale]);
     if (slug === "flower") {
       const reference = dom.querySelector('[data-ent-module="reference"]');

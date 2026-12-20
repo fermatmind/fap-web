@@ -1,3 +1,4 @@
+import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { expectGuideLanguages } from "../fixtures/questionnaires/guideLanguages";
 import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import assert from "node:assert/strict";
@@ -135,7 +136,7 @@ describe("T195 original PTQ15: original key, continuous sums and disclosed worki
       const entry = await import("@/app/(localized)/[locale]/tests/explore/[slug]/page"), guide = await import("@/app/(localized)/[locale]/tests/explore/[slug]/results/[profile]/page"), maps = appendFunSitemapEntries([]);
       for (const locale of ["en", "zh"] as const) {
         const path = `/${locale}/tests/explore/${quiz.slug}`, ep = { params: Promise.resolve({ locale, slug: quiz.slug }) }, dom = document.createElement("div"), meta = await entry.generateMetadata(ep);
-        dom.innerHTML = renderToStaticMarkup(await entry.default(ep)); expect(meta.title).toBe(quiz.seoTitle[locale]); expect(meta.description).toBe(quiz.description[locale]); expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${path}`);
+        dom.innerHTML = await checkLandingAndRenderFallback(locale, () => entry.default(ep), quiz.slug); expect(meta.title).toBe(quiz.seoTitle[locale]); expect(meta.description).toBe(quiz.description[locale]); expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${path}`);
         expect(dom.textContent).toContain(quiz.instructions![locale]); const method = dom.querySelector('section[aria-labelledby="questionnaire-method"]')!; expect(method).not.toBeNull(); expect(method.querySelectorAll(":scope > p")).toHaveLength(7); expect(method.querySelectorAll(":scope > h3")).toHaveLength(6); for (const s of quiz.guide) { expect(method.textContent).toContain(s.title[locale]); for (const p of s.paragraphs) expect(method.textContent).toContain(p[locale]); }
         expect(renderToStaticMarkup(<MoreTests locale={locale} />)).toContain(`href="${path}"`);
         for (const p of quiz.profiles) {

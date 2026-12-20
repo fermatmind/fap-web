@@ -1,3 +1,4 @@
+import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { prepareQuestionnaireResultReadings } from "@/lib/questionnaires/result-content/readings";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
@@ -122,7 +123,7 @@ describe("T032 original unofficial four-house fan quiz", () => {
     try {
       for (const locale of ["en", "zh"] as const) {
         const props = { params: Promise.resolve({ locale, slug: quiz.slug }) }, path = `/${locale}/tests/explore/hogwarts-house-quiz`;
-        const html = renderToStaticMarkup(await entry.default(props)), metadata = await entry.generateMetadata(props);
+        const html = await checkLandingAndRenderFallback(locale, () => entry.default(props), quiz.slug), metadata = await entry.generateMetadata(props);
         expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${path}`); expect(metadata.title).toBe(quiz.seoTitle[locale]);
         expect(html).toContain(quiz.instructions![locale]);
         expect(html).toContain(locale === "zh" ? "原创象征测验" : "Original symbolic quiz");

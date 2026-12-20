@@ -331,6 +331,7 @@ function Body({
 export function Landing({
   page: p,
   operation,
+  editorial,
   supplement,
   guideAd,
   deck,
@@ -341,6 +342,7 @@ export function Landing({
 }: {
   page: PageModel;
   operation?: ReactNode;
+  editorial?: ReactNode;
   supplement?: ReactNode;
   guideAd?: ReactNode;
   deck: ReactNode;
@@ -530,6 +532,7 @@ export function Landing({
                   }
                   demonstration={demonstration}
                 />
+                {editorial && <div className="width reading-notes">{editorial}</div>}
                 {!guideAd && extra}
               </>
             ),

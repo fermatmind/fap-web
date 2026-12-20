@@ -1,3 +1,4 @@
+import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { dereProfile, ids } from "@/lib/questionnaires/dereProfiles";
 import { prepareQuestionnaireResultReadings } from "@/lib/questionnaires/result-content/readings";
 import { createHash } from "node:crypto";
@@ -141,7 +142,7 @@ describe("T031 original four-cultural-expression reflection", () => {
     try {
       for (const locale of ["en", "zh"] as const) {
         const props = { params: Promise.resolve({ locale, slug: quiz.slug }) }, path = `/${locale}/tests/explore/tsundere-dere-type`;
-        const html = renderToStaticMarkup(await entry.default(props)), metadata = await entry.generateMetadata(props);
+        const html = await checkLandingAndRenderFallback(locale, () => entry.default(props), quiz.slug), metadata = await entry.generateMetadata(props);
         expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${path}`);
         if (locale === "en") {
           expect(metadata.title).toEqual({ absolute: "Free Dere Type Test: Are You Tsundere? (16 Questions)" });

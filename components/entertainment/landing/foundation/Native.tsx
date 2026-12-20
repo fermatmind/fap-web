@@ -1,4 +1,5 @@
 import { foundationEnabled } from "@/components/entertainment/landing/foundation/rollout";
+import { usesCollectionCopy } from "./admission";
 import { MoonDate } from "./MoonDate";
 import type { ReactNode } from "react";
 import { Landing } from "./Landing";
@@ -308,6 +309,10 @@ export async function nativeRoute(
     const localizedQuiz = await localized?.();
     const q = await loadQuestionnaire(slug);
     if (!q) throw Error(slug);
+    if (usesCollectionCopy(slug, lang)) {
+      const { collectionLanding } = await import("./CollectionLanding");
+      return collectionLanding(q, nativePlan);
+    }
     const copy = localizedQuiz ?? q;
     data = {
       slug,

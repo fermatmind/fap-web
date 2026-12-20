@@ -1,0 +1,59 @@
+import { expect, it } from "vitest";
+import { renderToStaticMarkup } from "react-dom/server";
+import catalog from "@/lib/questionnaires/catalog.json";
+import { loadQuestionnaire } from "@/lib/questionnaires/loaders";
+import { usesCollectionCopy } from "@/components/entertainment/landing/foundation/admission";
+import { hasInlineChoice } from "@/components/entertainment/landing/firstChoice";
+import Explore from "@/app/(localized)/[locale]/tests/explore/[slug]/page";
+
+const active = catalog.filter(({ slug }) => usesCollectionCopy(slug, "zh"));
+it("keeps the reviewed collection isolated", () => {
+  expect(active).toHaveLength(106);
+  for (const { slug } of active) {
+    expect(usesCollectionCopy(slug, "en")).toBe(false);
+    expect(usesCollectionCopy(slug, "zh-TW")).toBe(false);
+  }
+});
+it.each(active.map((row) => row.slug))(
+  "renders the released entry and guide destinations for %s",
+  async (slug) => {
+    const q = (await loadQuestionnaire(slug))!;
+    const el = document.createElement("div");
+    el.innerHTML = renderToStaticMarkup(
+      await Explore({ params: Promise.resolve({ slug, locale: "zh" }) }),
+    );
+    expect(el.querySelectorAll("h1")).toHaveLength(1);
+    expect(el.querySelector("[data-ent-foundation] h1")?.textContent).toBe(
+      q.title.zh,
+    );
+    expect(el.querySelectorAll(".deck .switch button")).toHaveLength(4);
+    expect(el.querySelectorAll("[data-ent-faq]").length).toBeGreaterThanOrEqual(
+      5,
+    );
+    expect(el.querySelector("[data-ent-start]")?.getAttribute("href")).toBe(
+      "#ent-activity",
+    );
+    expect(el.querySelectorAll("#ent-activity")).toHaveLength(1);
+    expect(el.textContent).not.toMatch(
+      /保存标签页进度|本标签页保存进度|标签页.{0,10}(?:24|二十四)小时|(?:24|二十四)小时草稿/,
+    );
+    for (const link of el.querySelectorAll('a[href^="#"]')) {
+      const target = link.getAttribute("href")!.slice(1);
+      if (target)
+        expect(el.querySelector('[id="' + target + '"]'), target).toBeTruthy();
+    }
+    if (hasInlineChoice(slug)) {
+      for (const p of q.profiles)
+        expect(
+          el.querySelector('[id="result-' + p.id + '"]')?.textContent,
+        ).toContain(p.title.zh);
+    } else
+      for (const p of q.profiles)
+        expect(
+          el.querySelector(
+            'a[href="/zh/tests/explore/' + slug + "/results/" + p.id + '"]',
+          ),
+          p.id,
+        ).toBeTruthy();
+  },
+);
