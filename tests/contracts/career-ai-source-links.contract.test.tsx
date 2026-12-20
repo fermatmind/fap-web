@@ -66,7 +66,14 @@ describe('Career AI source links from Current files', () => {
       expect(surface.contentV3?.sourceContentSha256).toBe(raw.career_page.source_content_sha256);
       const root = document.createElement('div');
       root.innerHTML = renderToStaticMarkup(<CareerDisplaySurface surface={surface} />);
-      expect(root.querySelectorAll('[data-career-api-component]').length, slug).toBe(19);
+      // A separate notice is rendered only for boundaries not already in the source note.
+      expect(root.querySelectorAll('[data-career-api-component]:not([data-career-api-component="boundary_notice"])').length, slug).toBe(19);
+      const components = raw.career_page.display.components;
+      const boundaries = (components.boundary_notice ?? []) as string[];
+      for (const text of boundaries) expect(root.textContent, slug).toContain(text);
+      const separate = boundaries.filter(text => text.trim() && !components.source_card?.note?.includes(text.trim()));
+      expect(root.querySelectorAll('[data-career-api-component="boundary_notice"] li').length, slug).toBe(separate.length);
+      expect(root.querySelectorAll('[data-career-api-component="faq_block"]').length, slug).toBe(1);
       expect(root.textContent).toContain(raw.career_page.display.components.ai_impact_table.answer);
     }
   });

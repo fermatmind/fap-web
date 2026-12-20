@@ -27,6 +27,7 @@ const ITEM_COMPONENT_REGISTRY: Readonly<Record<string, CareerDisplayComponentId>
   "career.item.career-path-block": "career_path_block",
   "career.item.contract-project-risk-block": "contract_project_risk_block",
   "career.item.next-steps-block": "next_steps_block",
+  "career.item.faq": "faq_block",
   "career.item.faq-block": "faq_block",
   "career.item.related-next-pages": "related_next_pages",
   "career.item.source-card": "source_card",

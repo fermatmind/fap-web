@@ -1,3 +1,5 @@
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
+import { directoryLines, llmsDirectoryPaths } from "@/lib/seo/llmsPublicDirectory";
 
 import { indexableCareerInterestPilots, isCareerPilotOnIndexHold } from "@/lib/career/explorationPilot";
 import { hasExactCareerPaths } from "../../scripts/ops/career-current-inventory.mjs";
@@ -139,6 +141,7 @@ const LLMS_FULL_REQUIRED_CORE_ASSESSMENT_TEST_PATHS = [
 const LLMS_FULL_REQUIRED_IQ_ASSESSMENT_TEST_PATHS = [
   "/en/tests/iq-test-intelligence-quotient-assessment",
   "/zh/tests/iq-test-intelligence-quotient-assessment",
+  "/zh-TW/tests/iq-test-intelligence-quotient-assessment",
 ] as const;
 const LLMS_FULL_EXCLUDED_CAREER_JOB_SLUGS = [
   "software-developers",
@@ -345,7 +348,7 @@ function isForbiddenFinalLlmsPath(path: string): boolean {
 }
 
 function shouldKeep(path: string): boolean {
-  return !isForbiddenFinalLlmsPath(path) && shouldIncludeInSitemap(path);
+  return !isExcludedResult(normalizePath(path)) && !isForbiddenFinalLlmsPath(path) && shouldIncludeInSitemap(path);
 }
 
 function cleanText(value: unknown, maxChars = MAX_TEXT_CHARS): string {
@@ -665,7 +668,7 @@ async function createLlmsFullResponse(text: string, mode: LlmsFullResponseMode, 
   });
 }
 
-const CAREER_JOB_CANONICAL_PATH_RE = /^\/(?:en|zh)\/career\/jobs\/[a-z0-9-]+$/;
+const CAREER_JOB_CANONICAL_PATH_RE = /^\/(?:en|zh|zh-TW)\/career\/jobs\/[a-z0-9-]+$/;
 const MBTI64_PERSONALITY_VARIANT_CANONICAL_PATH_RE = /^\/(?:en|zh)\/personality\/[a-z]{4}-[at]$/;
 const MBTI64_PERSONALITY_COMPARISON_CANONICAL_PATH_RE = /^\/(?:en|zh)\/personality\/([a-z]{4})-a-vs-\1-t$/;
 const MBTI_PERSONALITY_AUTHORITY_CANONICAL_PATH_RE =
@@ -795,7 +798,7 @@ function llmsFullEntryUrlSet(text: string, siteUrl: string): Set<string> {
   }));
 }
 
-function hasClosedLlmsFullCitationSet(text: string, siteUrl: string): boolean {
+function hasClosedLlmsFullCitationSet(text: string, siteUrl: string, requireDirectory: boolean): boolean {
   let siteOrigin: string;
   try {
     siteOrigin = new URL(siteUrl).origin;
@@ -804,6 +807,7 @@ function hasClosedLlmsFullCitationSet(text: string, siteUrl: string): boolean {
   }
 
   const allowedUrls = llmsFullEntryUrlSet(text, siteOrigin);
+  if (requireDirectory && !llmsDirectoryPaths(path => allowedUrls.has(siteOrigin + path)).every(path => allowedUrls.has(siteOrigin + path))) return false;
   allowedUrls.add(toCanonical(siteOrigin, "/"));
   allowedUrls.add(toCanonical(siteOrigin, "/sitemap.xml"));
 
@@ -814,7 +818,7 @@ function hasClosedLlmsFullCitationSet(text: string, siteUrl: string): boolean {
       if (parsed.origin !== siteOrigin) {
         continue;
       }
-      if (parsed.search || parsed.hash || isSharedDiscoverabilityDeniedPath(parsed.pathname)) {
+      if (parsed.search || parsed.hash || isExcludedResult(normalizePath(parsed.pathname)) || isSharedDiscoverabilityDeniedPath(parsed.pathname)) {
         return false;
       }
 
@@ -876,7 +880,7 @@ export function isCompleteLlmsFullText(
 
   const emittedCareerUrls = canonicalCareerJobUrlSet(text, siteUrl);
   for (const slug of LLMS_FULL_EXCLUDED_CAREER_JOB_SLUGS) {
-    if (emittedCareerUrls.has(`${siteUrl}/en/career/jobs/${slug}`) || emittedCareerUrls.has(`${siteUrl}/zh/career/jobs/${slug}`)) {
+    if (["en", "zh", "zh-TW"].some(locale => emittedCareerUrls.has(`${siteUrl}/${locale}/career/jobs/${slug}`))) {
       return false;
     }
   }
@@ -885,7 +889,7 @@ export function isCompleteLlmsFullText(
     return false;
   }
 
-  if (!hasClosedLlmsFullCitationSet(text, siteUrl)) {
+  if (!hasClosedLlmsFullCitationSet(text, siteUrl, shouldRequireCompleteCareerJobCohort())) {
     return false;
   }
 
@@ -934,7 +938,7 @@ export function isCompleteLlmsFullText(
     return true;
   }
 
-  const careerUrls = canonicalCareerJobUrlSet(text, siteUrl);
+  const careerUrls = emittedCareerUrls;
   if (careerUrls.size === 0 || (expectedCareerPaths !== undefined
     && !hasExactCareerPaths([...careerUrls].map(url => new URL(url).pathname), expectedCareerPaths))) {
     return false;
@@ -955,7 +959,7 @@ export async function buildDegradedLlmsFullText(siteUrl: string): Promise<string
       { timeoutMs: LLMS_FULL_TEST_SOURCE_TIMEOUT_MS }
     ),
     withLlmsRouteBudget(
-      (signal) => listBackendSitemapCareerJobPaths({ limit: LLMS_ROUTE_LIMITS.careerJobs, signal }),
+      (signal) => listBackendSitemapCareerJobPaths({ includeTraditionalJobs: true, limit: LLMS_ROUTE_LIMITS.careerJobs, signal }),
       [],
       { timeoutMs: LLMS_FULL_DEGRADED_CAREER_JOB_TIMEOUT_MS }
     ),
@@ -976,7 +980,7 @@ export async function buildDegradedLlmsFullText(siteUrl: string): Promise<string
           ""
       ),
       disclaimer: isMentalHealthScreeningTest({ slug: test.slug, scaleCode: test.scaleCode })
-        ? MENTAL_HEALTH_NON_MEDICAL_DISCLAIMER[test.locale]
+        ? MENTAL_HEALTH_NON_MEDICAL_DISCLAIMER[test.locale === "zh-TW" ? "zh" : test.locale]
         : null,
     }))
     .filter((entry) => shouldKeep(entry.path));
@@ -1000,7 +1004,7 @@ export async function buildDegradedLlmsFullText(siteUrl: string): Promise<string
     siteUrl,
     allowedCitationPaths,
   );
-  return [
+  const lines = [
     "# FermatMind llms-full.txt",
     `Generated-At: ${new Date().toISOString()}`,
     `Site: ${siteUrl}`,
@@ -1036,7 +1040,8 @@ export async function buildDegradedLlmsFullText(siteUrl: string): Promise<string
     "",
     "## Sitemap",
     `- ${toCanonical(siteUrl, "/sitemap.xml")}`,
-  ].join("\n");
+  ];
+  return finishDirectory(lines, siteUrl, careerJobPaths);
 }
 
 async function mapWithConcurrency<T, U>(
@@ -1123,9 +1128,9 @@ function hasCompleteCareerJobs(paths: readonly string[]): boolean {
   return (
     canonical.size > 0
     && canonical.size === paths.length
-    && [...canonical].every(path => /^\/(?:en|zh)\/career\/jobs\/[a-z0-9]+(?:-[a-z0-9]+)*$/.test(path))
+    && [...canonical].every(path => /^\/(?:en|zh|zh-TW)\/career\/jobs\/[a-z0-9]+(?:-[a-z0-9]+)*$/.test(path))
     && LLMS_FULL_EXCLUDED_CAREER_JOB_SLUGS.every((slug) =>
-      !canonical.has(`/en/career/jobs/${slug}`) && !canonical.has(`/zh/career/jobs/${slug}`)
+      ["en", "zh", "zh-TW"].every(locale => !canonical.has(`/${locale}/career/jobs/${slug}`))
     )
   );
 }
@@ -1423,6 +1428,7 @@ async function buildLlmsFullTextInternal(
       buildProfile,
       () => withLlmsRouteBudget(
         (signal) => listBackendSitemapCareerJobPaths({
+          includeTraditionalJobs: true,
           limit: LLMS_ROUTE_LIMITS.careerJobs,
           requireCurrentInventory: true,
           signal,
@@ -1498,7 +1504,7 @@ async function buildLlmsFullTextInternal(
           ""
       ),
       disclaimer: isMentalHealthScreeningTest({ slug: test.slug, scaleCode: test.scaleCode })
-        ? MENTAL_HEALTH_NON_MEDICAL_DISCLAIMER[test.locale]
+        ? MENTAL_HEALTH_NON_MEDICAL_DISCLAIMER[test.locale === "zh-TW" ? "zh" : test.locale]
         : null,
     }))
     .filter((entry) => shouldKeep(entry.path));
@@ -1700,6 +1706,14 @@ async function buildLlmsFullTextInternal(
     `- ${toCanonical(siteUrl, "/sitemap.xml")}`,
   ];
 
+  return finishDirectory(lines, siteUrl, careerJobPaths);
+}
+
+function finishDirectory(lines: string[], siteUrl: string, jobs: readonly string[]): string {
+  const translated = jobs.filter(path => path.startsWith("/zh-TW/career/jobs/") && shouldKeep(path));
+  const additions = directoryLines(lines, siteUrl, true);
+  if (translated.length) additions.push("## 職業資料庫", ...translated.map(path => "- URL: " + siteUrl + path), "");
+  lines.splice(-2, 0, ...additions);
   return lines.join("\n");
 }
 
@@ -1744,7 +1758,7 @@ export async function buildAndCacheLlmsFullText(siteUrl: string, text = "", expe
 }> {
   const mbtiPersonalityPaths = await listBackendSitemapMbtiPersonalityPaths().catch(() => []);
   const careerPaths = shouldRequireCompleteCareerJobCohort()
-    ? await listBackendSitemapCareerJobPaths({ requireCurrentInventory: true }).catch(() => [])
+    ? await listBackendSitemapCareerJobPaths({ includeTraditionalJobs: true, requireCurrentInventory: true }).catch(() => [])
     : undefined;
   const cacheOptions = {
     isCacheable: (value: string) => isCompleteLlmsFullText(value, siteUrl, mbtiPersonalityPaths, careerPaths)
@@ -1768,7 +1782,7 @@ export async function rebuildLlmsFullResponseCache(siteUrl: string): Promise<{
 }> {
   const mbtiPersonalityPaths = await listBackendSitemapMbtiPersonalityPaths().catch(() => []);
   const careerPaths = shouldRequireCompleteCareerJobCohort()
-    ? await listBackendSitemapCareerJobPaths({ requireCurrentInventory: true }).catch(() => [])
+    ? await listBackendSitemapCareerJobPaths({ includeTraditionalJobs: true, requireCurrentInventory: true }).catch(() => [])
     : undefined;
   const cacheOptions = {
     isCacheable: (value: string) => isCompleteLlmsFullText(value, siteUrl, mbtiPersonalityPaths, careerPaths),
@@ -1817,7 +1831,7 @@ export async function GET() {
 
   const siteUrl = getSiteUrlOrThrow();
   const careerPaths = shouldRequireCompleteCareerJobCohort()
-    ? await listBackendSitemapCareerJobPaths({ requireCurrentInventory: true }).catch(() => [])
+    ? await listBackendSitemapCareerJobPaths({ includeTraditionalJobs: true, requireCurrentInventory: true }).catch(() => [])
     : undefined;
   const cacheOptions = {
     // The offline writer binds the exact dynamic authority cohort before it stores

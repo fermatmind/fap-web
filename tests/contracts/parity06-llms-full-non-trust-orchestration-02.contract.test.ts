@@ -104,10 +104,12 @@ describe("PARITY-06 llms-full non-Trust orchestration", () => {
     const iqPaths = [
       "/en/tests/iq-test-intelligence-quotient-assessment",
       "/zh/tests/iq-test-intelligence-quotient-assessment",
+      "/zh-TW/tests/iq-test-intelligence-quotient-assessment",
     ];
 
     expect(corePaths).toHaveLength(10);
     expect(hasRequiredTestSource(corePaths.map((path) => ({ path })))).toBe(false);
+    expect(hasRequiredTestSource([...corePaths, ...iqPaths.slice(0, 2)].map((path) => ({ path })))).toBe(false);
     expect(hasRequiredTestSource([...corePaths, ...iqPaths].map((path) => ({ path })))).toBe(true);
   });
 

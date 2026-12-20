@@ -18,7 +18,8 @@ const IQ_SEO_RAMP_AUTHORITY: IqSeoRampAuthority = {
   locale: "en",
   testSlug: IQ_LAUNCH_CANONICAL_SLUG,
   scaleCode: "IQ_INTELLIGENCE_QUOTIENT",
-  formCode: "IQ_OWNER_ORIGINAL_30",
+  formCode: "IQ_MIXED_52",
+  questionCount: 52,
   canonicalPath: `/en/tests/${IQ_LAUNCH_CANONICAL_SLUG}`,
   localizedPaths: {
     en: `/en/tests/${IQ_LAUNCH_CANONICAL_SLUG}`,
@@ -78,7 +79,7 @@ describe("IQ claim SEO launch guard", () => {
       hasSeoDescription: true,
       title: "IQ reasoning practice",
       description: "Original visual and numeric reasoning practice with nullable IQ claims.",
-      featureList: ["30 original items", "raw score only"],
+      featureList: ["52 mixed reasoning questions", "raw score only"],
     });
 
     expect(guard.shouldNoindex).toBe(true);
@@ -94,7 +95,7 @@ describe("IQ claim SEO launch guard", () => {
       hasSeoDescription: true,
       title: "IQ reasoning practice",
       description: "Original visual and numeric reasoning practice with raw score context.",
-      featureList: ["30 original items", "method boundary"],
+      featureList: ["52 mixed reasoning questions", "method boundary"],
       seoRampAuthority: IQ_SEO_RAMP_AUTHORITY,
     });
 
@@ -120,7 +121,7 @@ describe("IQ claim SEO launch guard", () => {
       hasSeoDescription: true,
       title: "IQ reasoning practice",
       description: "Original visual and numeric reasoning practice with raw score context.",
-      featureList: ["30 original items", "method boundary"],
+      featureList: ["52 mixed reasoning questions", "method boundary"],
       seoRampAuthority: {
         ...IQ_SEO_RAMP_AUTHORITY,
         llmsFullEligible: true,
@@ -133,6 +134,27 @@ describe("IQ claim SEO launch guard", () => {
       jsonLdExpansionAllowed: true,
       shouldNoindex: false,
     });
+  });
+
+  it("requires independent Taiwan authorization, the current form and protected claims", () => {
+    const path = `/zh-TW/tests/${IQ_LAUNCH_CANONICAL_SLUG}`;
+    const tw = {
+      ...IQ_SEO_RAMP_AUTHORITY, locale: "zh-TW", canonicalPath: path, llmsFullEligible: true,
+      localizedPaths: { ...IQ_SEO_RAMP_AUTHORITY.localizedPaths, "zh-TW": path },
+    };
+    const permits = (patch: Partial<IqSeoRampAuthority>, description = "52 題綜合推理") =>
+      resolveIqLaunchSeoGuard({
+        slug: IQ_LAUNCH_CANONICAL_SLUG, hasSeoTitle: true, hasSeoDescription: true,
+        title: "智力測驗", description, seoRampAuthority: { ...tw, ...patch },
+      }).llmsFullExpansionAllowed;
+    expect(permits({})).toBe(true);
+    expect(permits({ canonicalPath: IQ_SEO_RAMP_AUTHORITY.localizedPaths.zh })).toBe(false);
+    expect(permits({ formCode: "IQ_OWNER_ORIGINAL_30" })).toBe(false);
+    expect(permits({ questionCount: 30 })).toBe(false);
+    expect(permits({ llmsFullEligible: false })).toBe(false);
+    expect(permits({ claimPolicy: { ...tw.claimPolicy, paidReportClaimsRequireBackendEntitlement: false } })).toBe(false);
+    expect(permits({}, "母群體百分位")).toBe(false);
+    expect(permits({}, "/reports/private")).toBe(false);
   });
 
   it("blocks unsafe IQ score and percentile claims", () => {

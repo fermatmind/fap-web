@@ -7,7 +7,8 @@ import {
   isIqSeoRampDiscoverable,
 } from "@/lib/seo/iqSeoRampAuthority";
 import { isRetiredJungAssessment, filterVisiblePublicTestEntries } from "@/lib/tests/publicTestEntryVisibility";
-import type { Locale } from "@/lib/i18n/locales";
+import { IQ_LAUNCH_CANONICAL_SLUG } from "@/lib/seo/testDetailAuthority";
+import type { DisplayLocale, Locale } from "@/lib/i18n/locales";
 
 type BackendScaleCatalogItem = {
   slug?: unknown;
@@ -22,7 +23,7 @@ type BackendScaleCatalogItem = {
 };
 
 export type BackendDiscoverabilityTestEntry = {
-  locale: Locale;
+  locale: DisplayLocale;
   slug: string;
   path: string;
   title: string;
@@ -89,8 +90,10 @@ function normalizeCatalogItem(
   }
 
   const scaleCode = cleanString(item.scale_code);
-  const title = jung?.searchTitle ?? localizedTitle(item, locale);
-  const description = jung?.intro ?? cleanString(item.description);
+  const iq = slug === IQ_LAUNCH_CANONICAL_SLUG && iqSeoRampAuthority?.formCode === "IQ_MIXED_52"
+    ? iqSeoRampAuthority : null;
+  const title = iq?.metaTitle ?? jung?.searchTitle ?? localizedTitle(item, locale);
+  const description = iq?.metaDescription ?? jung?.intro ?? cleanString(item.description);
   if (!isIqSeoRampDiscoverable({
     slug,
     scaleCode,
@@ -112,7 +115,9 @@ function normalizeCatalogItem(
     highlightExcerptI18n: cleanStringRecord(item.highlight_excerpt_i18n),
     sitemapEligible: iqSeoRampAuthority?.testSlug === slug ? iqSeoRampAuthority.sitemapEligible === true : undefined,
     llmsEligible: iqSeoRampAuthority?.testSlug === slug ? iqSeoRampAuthority.llmsEligible === true : undefined,
-    llmsFullEligible: iqSeoRampAuthority?.testSlug === slug ? iqSeoRampAuthority.llmsFullEligible === true : undefined,
+    llmsFullEligible: slug === IQ_LAUNCH_CANONICAL_SLUG ? isIqSeoRampDiscoverable({
+      slug, scaleCode, title, description, authority: iqSeoRampAuthority, surface: "llms-full",
+    }) : undefined,
     jsonLdEligible: iqSeoRampAuthority?.testSlug === slug ? iqSeoRampAuthority.jsonLdEligible === true : undefined,
   };
 }
@@ -150,17 +155,37 @@ export async function listBackendDiscoverabilityTestEntries(
         getIqSeoRampAuthorityForLocale(locale).catch(() => null),
       ]);
 
-      return filterVisiblePublicTestEntries(
-        items
-          .map((item) => normalizeCatalogItem(item, locale, iqSeoRampAuthority))
-          .filter((item): item is BackendDiscoverabilityTestEntry => item !== null)
-      );
+      return {
+        hasPublicIq: items.some(item => item.slug === IQ_LAUNCH_CANONICAL_SLUG && isPublicIndexableCatalogItem(item)),
+        tests: filterVisiblePublicTestEntries(
+          items
+            .map((item) => normalizeCatalogItem(item, locale, iqSeoRampAuthority))
+            .filter((item): item is BackendDiscoverabilityTestEntry => item !== null)
+        ),
+      };
     })
   );
 
   const dedupedByPath = new Map<string, BackendDiscoverabilityTestEntry>();
-  for (const entry of entries.flat()) {
+  for (const entry of entries.flatMap(group => group.tests)) {
     dedupedByPath.set(entry.path, entry);
+  }
+
+  // The scale catalog only supports en/zh-CN. Taiwan owns its copy and both flags.
+  if (entries.some(group => group.hasPublicIq) && !options.signal?.aborted) {
+    const authority = await getIqSeoRampAuthorityForLocale("zh-TW");
+    const slug = IQ_LAUNCH_CANONICAL_SLUG;
+    const title = authority?.metaTitle ?? "";
+    const description = authority?.metaDescription ?? "";
+    const candidate = { slug, title, description, authority };
+    if (authority?.formCode === "IQ_MIXED_52" && shouldIncludeInSitemap(authority.canonicalPath)
+      && isIqSeoRampDiscoverable({ ...candidate, surface: "llms" })) {
+      dedupedByPath.set(authority.canonicalPath, {
+        locale: "zh-TW", path: authority.canonicalPath, title, description, slug,
+        scaleCode: authority.scaleCode, highlightExcerptI18n: {},
+        llmsEligible: true, llmsFullEligible: isIqSeoRampDiscoverable({ ...candidate, surface: "llms-full" }),
+      });
+    }
   }
 
   return [...dedupedByPath.values()].sort((left, right) => left.path.localeCompare(right.path));

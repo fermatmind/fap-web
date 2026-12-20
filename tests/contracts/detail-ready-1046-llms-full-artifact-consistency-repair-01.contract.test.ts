@@ -168,6 +168,19 @@ afterEach(() => {
 });
 
 describe("DETAIL_READY_1046_LLMS_FULL_ARTIFACT_CONSISTENCY_REPAIR-01", () => {
+  it("rejects pre-pruning artifacts and missing Traditional jobs or public comparisons", async () => {
+    process.env.FERMATMIND_LLMS_FULL_REQUIRE_CAREER_COHORT = "true";
+    const paths = ["/en", "/zh", "/zh-TW"].map(prefix => prefix + "/career/jobs/accountants-and-auditors");
+    mockLlmsFullDependencies(() => paths);
+    const route = await import("@/lib/seo/llmsFullRoute");
+    const text = await route.buildLlmsFullText(SITE_URL);
+    const valid = (body: string) => route.isCompleteLlmsFullText(body, SITE_URL, undefined, paths);
+    expect(valid(text)).toBe(true);
+    expect(valid(text.replace(`- URL: ${SITE_URL}${paths[2]}`, ""))).toBe(false);
+    expect(valid(text.replace(/^- URL: .*?\/career-compare\/.*$/m, ""))).toBe(false);
+    expect(valid(text + "\n- URL: " + SITE_URL + "/en/tests/explore/abstract-reasoning/results/series")).toBe(false);
+  });
+
   it("does not cache incomplete llms-full artifacts and returns the complete artifact on repeat reads", async () => {
     const cacheDir = fs.mkdtempSync(path.join(os.tmpdir(), "llms-full-consistency-"));
     process.env.FERMATMIND_LLMS_FULL_CACHE_DIR = cacheDir;

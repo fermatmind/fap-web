@@ -1,3 +1,4 @@
+import comparisonNotes from "@/lib/career/comparisonReadingNotes.json";
 import { testLabels, testPaths } from "@/lib/career/assessmentLinks";
 import { comparisonTaskKeywords, supportsComparisonTaskPrompt } from "@/lib/career/publicGovernance";
 import Link from "next/link";
@@ -14,6 +15,7 @@ import { ModularComparisonMatrix } from "./ModularComparisonMatrix";
 import styles from "./ModularCareerComparison.module.css";
 
 type ModularCareerComparisonProps = {
+  sourceFingerprint?: string;
   aiLinkEligible?: boolean;
   spec: ModularComparisonSpec;
   locale: FixedComparisonLocale;
@@ -417,9 +419,13 @@ export function ModularCareerComparison({
   alternateLocales = ["zh", "en", "zh-TW"],
   pluginFlags,
   aiLinkEligible = false,
+  sourceFingerprint,
 }: ModularCareerComparisonProps) {
   const localHref = (href: string) => /^\/(?:career|tests)\//u.test(href) ? `/${locale}${href}` : href;
   const view = buildModularComparisonView(spec, pluginFlags);
+  const notes: Readonly<Record<string, { source: string; prompt: string }>> = comparisonNotes;
+  const note = notes[`${locale}/${spec.pairId}`];
+  const readingPrompt = note && note.source === sourceFingerprint ? note.prompt : null;
 
   const { desktopExercise, matrix } = spec;
   const [matrixSummary, ...matrixNotes] = splitParagraphs(matrix.summary);
@@ -506,7 +512,9 @@ export function ModularCareerComparison({
             data-geo-summary="true"
             className={`${styles.heroCapsule} ${styles.printKeep} space-y-4 rounded-2xl p-5`}
           >
-            <p className="text-sm leading-7 text-[var(--mc-text)] sm:text-base">{spec.hero.directAnswer}</p>
+            <p className="text-sm leading-7 text-[var(--mc-text)] sm:text-base">{!/(FermatMind|费马|費馬)/iu.test(spec.hero.directAnswer) && (
+              <strong>{locale === "en" ? "FermatMind comparison · " : locale === "zh-TW" ? "費馬測試職務比較｜" : "费马测试职业对比｜"}</strong>
+            )}{spec.hero.directAnswer}</p>
 
             <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
               <div className={`${styles.tintRoleA} space-y-2 rounded-xl p-4`}>
@@ -1372,6 +1380,7 @@ export function ModularCareerComparison({
             <div className={`${styles.sectionHead} space-y-1`}>
               <h2 className="text-xl font-bold sm:text-2xl">{view.sectionByKey.tools.heading}</h2>
               <p className="text-sm text-[var(--mc-muted)]">{spec.tools.summary}</p>
+              {readingPrompt && <p className="text-sm leading-7">{readingPrompt}</p>}
             </div>
 
             <div

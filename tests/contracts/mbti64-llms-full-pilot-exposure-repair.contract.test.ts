@@ -52,6 +52,7 @@ const CORE_ASSESSMENT_TEST_PATHS = [
 const IQ_ASSESSMENT_TEST_PATHS = [
   "/en/tests/iq-test-intelligence-quotient-assessment",
   "/zh/tests/iq-test-intelligence-quotient-assessment",
+  "/zh-TW/tests/iq-test-intelligence-quotient-assessment",
 ] as const;
 
 type TestLocale = "en" | "zh";
@@ -431,7 +432,12 @@ describe("MBTI64-LLMS-FULL-PILOT-EXPOSURE-REPAIR-02", () => {
       "result_id=",
       "order_no=",
     ]) {
-      expect(text).not.toContain(forbidden);
+      // Public occupation slugs such as payroll-and-timekeeping-clerks are not /pay.
+      if (["/pay", "/account", "/private", "/history", "/payment"].includes(forbidden)) {
+        expect(text).not.toMatch(new RegExp(forbidden + "(?:/|[?#\\s]|$)"));
+      } else {
+        expect(text).not.toContain(forbidden);
+      }
     }
   });
 

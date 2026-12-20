@@ -1,3 +1,4 @@
+import { getModularComparisonIndexEntry } from "@/lib/career/modularComparisons/discoverability";
 import Link from "next/link";
 import {
   fixedComparisonPairs,
@@ -8,7 +9,10 @@ import {
 
 export function FixedComparisonPreviewEntry({ locale, slug }: { locale: string; slug: string }) {
   if (!isFixedComparisonPreviewEnabled() || !isFixedComparisonLocale(locale)) return null;
-  const pairs = fixedComparisonPairs.filter(({ slugs, labels }) => labels[locale] && slugs.some((candidate) => candidate === slug));
+  const pairs = fixedComparisonPairs.filter(({ slugs, labels }) =>
+    labels[locale] && slugs.some((candidate) => candidate === slug) &&
+    getModularComparisonIndexEntry(locale, slugs.join("-vs-"))
+  );
   if (!pairs.length) return null;
   return (
     <nav data-fixed-comparison-entry aria-label={locale === "zh" ? "固定职业对比" : locale === "zh-TW" ? "職業對比" : "Career comparisons"}

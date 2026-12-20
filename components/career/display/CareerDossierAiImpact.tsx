@@ -377,6 +377,10 @@ export function CareerDossierAiImpact({
   const content = parseAiImpact(value);
   if (!content) return null;
   const publicLocale = contentV3?.displayLocale === "zh-TW" ? "zh-TW" : locale;
+  const role = contentV3?.subject.name;
+  const task = content.taskRows[0]?.["任务"]?.trim();
+  const example = task && task.length <= (publicLocale === "en" ? 72 : 32) &&
+    !/[。！？.!?;；]|see ai|^https?:/iu.test(task) ? task : null;
 
   return (
     <section
@@ -390,7 +394,11 @@ export function CareerDossierAiImpact({
           <span aria-hidden="true" />
         </div>
         <h2 data-career-api-field="ai_impact_table.heading">{content.heading}</h2>
-        <p className={visual.aiImpactAnswer} data-career-api-field="ai_impact_table.answer">{content.answer}</p>
+        <p className={visual.aiImpactAnswer} data-career-api-field="ai_impact_table.answer">{role && !/FermatMind|费马测试|費馬測試/iu.test(content.answer) && (
+          <strong>{publicLocale === "en" ? `FermatMind task analysis · ${role}. `
+            : publicLocale === "zh-TW" ? `費馬測試整理｜${role}的工作任務。`
+            : `费马测试整理｜${role}的工作任务。`}</strong>
+        )}{content.answer}</p>
       </header>
 
       <CareerAiAssessmentMethod content={contentV3} />
@@ -541,10 +549,17 @@ export function CareerDossierAiImpact({
 
       <p className={visual.aiImpactTransition} data-career-api-field="ai_impact_table.transition">{content.transition}</p>
       {aiLinkEligible === true && contentV3 && hasUsableAiTasks(content) ? (
-        <a className="inline-block py-3 font-semibold text-indigo-700 underline underline-offset-4"
-          href={`/${publicLocale}/tests/will-ai-replace-my-job`}>
-          {assessmentLabel[publicLocale]}
-        </a>
+        <p>
+          {publicLocale === "en"
+            ? `Think about ${example ? `“${example}”` : "one task in the table"}. What would you still check yourself if AI helped? `
+            : publicLocale === "zh-TW"
+              ? `以${example ? `「${example}」` : "表中的一項任務"}為例，若有 AI 協助，你仍需親自確認哪些細節？`
+              : `以${example ? `“${example}”` : "表中的一项任务"}为例，有了 AI 协助，你还需要亲自核对哪些细节？`}
+          <a className="inline-block py-3 font-semibold text-indigo-700 underline underline-offset-4"
+            href={`/${publicLocale}/tests/will-ai-replace-my-job`}>
+            {assessmentLabel[publicLocale]}
+          </a>
+        </p>
       ) : null}
     </section>
   );

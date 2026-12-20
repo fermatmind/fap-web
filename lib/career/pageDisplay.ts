@@ -1,3 +1,4 @@
+import readingNotes from './jobReadingNotes.json';
 import type { CareerPage } from '@/lib/career/careerPage';
 import { careerContentV3FaqItems } from '@/lib/career/contentV3';
 import { buildCareerDossierRenderPlan } from '@/lib/career/dossierRenderPlan';
@@ -44,6 +45,15 @@ export function buildCareerPageDisplaySurface(page: CareerPage, identity: { slug
   if (componentOrder.includes('primary_cta') && (!record(primary) || typeof primary.label !== 'string' || !primary.label.trim() || primary.href !== ctaHref.split('?')[0])) fail('cta');
   const label = record(primary) && typeof primary.label === 'string' ? primary.label : '';
   const faqItems = careerContentV3FaqItems(content);
+  // Editorial questions follow the public source revision, never the transport version.
+  const notes: Readonly<Record<string, {source: string; question: string; answer: string; lead?: string}>> = readingNotes;
+  const note = notes[path];
+  const current = note?.source === content.sourceContentSha256 ? note : undefined;
+  if (current && componentOrder.includes('faq_block') && faqItems.length &&
+      !faqItems.some(item => item.question === current.question)) {
+    faqItems.push({question: current.question, answer: current.answer, factRefs: [], sourceRefs: []});
+  }
+  const lead = current?.lead ?? content.subject.summary;
   const publishedComponents = normalizeCareerPublishedComponents(components, componentOrder, true);
   if (!publishedComponents) fail('components');
   for (const id of componentOrder) if (publishedComponents[id] === undefined) fail(id);
@@ -102,14 +112,14 @@ export function buildCareerPageDisplaySurface(page: CareerPage, identity: { slug
   return {
     surfaceVersion: 'display.surface.v1', assetType: 'career_job_public_display', assetRole: 'formal_pilot_master', status: 'ready_for_pilot', locale,
     subject: { canonicalSlug: identity.slug, path, title: content.subject.name, ...(identity.socCode ? {socCode:identity.socCode}:{}), ...(identity.onetCode ? {onetCode:identity.onetCode}:{}) },
-    aiLinkEligible, componentOrder, publishedComponents, ...(interfaceLabels ? {interfaceLabels} : {}), sections: [], hero: {h1:content.subject.name, aiExposureLabel:page.hero.ai.label, quickAnswer:content.subject.summary ?? '',primaryCta:{label,href:ctaHref}}, faqItems,
+    aiLinkEligible, componentOrder, publishedComponents, ...(interfaceLabels ? {interfaceLabels} : {}), sections: [], hero: {h1:content.subject.name, aiExposureLabel:page.hero.ai.label, quickAnswer:lead ?? '',primaryCta:{label,href:ctaHref}}, faqItems,
     sources: content.sources.map(s => ({key:s.id,label:s.name,url:s.url ?? undefined,usage:s.details})),
     relatedNextPages:null, boundaryNotice: [], reviewValidity:null,
     claimPermissions: { integrityState:'restricted',allowStrongClaim:false,allowAiStrategy:false,allowSalaryComparison:false,allowMarketSignal:false,allowLocalProxyWage:false,blockedClaims:[],warnings:[],evidenceBasis:{salary:'missing',aiExposure:'missing',marketSignal:'missing',crosswalk:'missing'} },
     presentationV1:null,presentationV1Available:false,
     presentationV2: {
       contractVersion:CAREER_PRESENTATION_V2_VERSION, designAuthority:CAREER_PRESENTATION_V2_DESIGN_AUTHORITY, templateId:CAREER_PRESENTATION_V2_TEMPLATE_ID,locale:locale==='zh'?'zh-CN':'en',groups:[],
-      hero:{title:content.subject.name,lead:content.subject.summary,badges:page.hero.badges.map((text,i)=>({key:`badge-${i}`,text})),
+      hero:{title:content.subject.name,lead,badges:page.hero.badges.map((text,i)=>({key:`badge-${i}`,text})),
         stats:page.hero.metrics.map(m=>({key:m.key,label:m.label,value:m.fact?.displayValue ?? missing,sourceLabel:m.fact ? content.sources.find(s=>m.fact!.sourceRefs.includes(s.id))?.publisher ?? null : null,...(m.fact ? {factRef:m.fact.factId}:{})})),
         aiExposure,cta:{label,href:ctaHref}},
     },

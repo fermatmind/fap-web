@@ -6,7 +6,7 @@ const CONTRACT = "career.navigation.links.v1";
 
 const readInventory = unstable_cache(
   async (): Promise<string[]> => {
-    const query = new URLSearchParams({ projection_contract: CONTRACT });
+    const query = new URLSearchParams({ projection_contract: CONTRACT, include_traditional: "1" });
     const transport = resolveCareerPublicApiTransport(`/v0.5/seo/sitemap-source?${query}`);
     const response = await fetch(transport.url, {
       headers: { Accept: "application/json" },
@@ -21,13 +21,13 @@ const readInventory = unstable_cache(
     }
     if (payload.contract_version !== CONTRACT || !Array.isArray(payload.paths) ||
         payload.paths.length === 0 || new Set(payload.paths).size !== payload.paths.length ||
-        !payload.paths.every((path: unknown) => typeof path === "string" && /^\/(en|zh)\/career\/jobs\/[a-z0-9]+(?:-[a-z0-9]+)*$/.test(path))) {
+        !payload.paths.every((path: unknown) => typeof path === "string" && /^\/(en|zh|zh-TW)\/career\/jobs\/[a-z0-9]+(?:-[a-z0-9]+)*$/.test(path))) {
       throw new Error("CAREER_LINK_INVENTORY_INVALID");
     }
 
     return payload.paths;
   },
-  ["career-canonical-link-targets-v2"],
+  ["career-canonical-link-targets-v3"],
   { revalidate: 300, tags: ["career-canonical-link-targets"] },
 );
 
