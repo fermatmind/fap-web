@@ -1,3 +1,5 @@
+import {ReadingHero,Chapters} from "@/components/topics/reading/Reading";
+import reading from "@/components/topics/reading/reading.module.css";
 import type { ReactNode } from "react";
 import type { PersonalityPublicContentAsset } from "@/lib/cms/personality-public-content-assets";
 import { PublicContentAssetRenderer } from "@/components/personality/PublicContentAssetRenderer";
@@ -307,14 +309,14 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset, c
           {content}
         </div>,
       }) : (
-      <main className="mx-auto max-w-3xl px-4 pb-16 text-slate-800 sm:px-7" data-encyclopedia={seed.id}
+      <main className={reading.shell} data-encyclopedia={seed.id}
         data-evidence-bytes={jobs.length ? Buffer.byteLength(JSON.stringify(evidenceProps)) : 0}>
         <header className="flex flex-col gap-4 pb-5 pt-5 sm:gap-5 sm:pb-8 sm:pt-10">
           {navigation}
-          <h1 className="m-0 text-[30px] font-bold leading-[1.16] tracking-tight text-slate-950 sm:text-[44px]">{asset?.title ?? page.title}</h1>
-          {intro}
+          <ReadingHero family={seed.family}><h1 className="m-0 text-[30px] font-bold leading-[1.16] tracking-tight text-slate-950 sm:text-[44px]">{asset?.title ?? page.title}</h1>
+          {intro}</ReadingHero>
         </header>
-        {content}
+        <Chapters locale={locale}>{content}</Chapters>
       </main>
       )}
     </>

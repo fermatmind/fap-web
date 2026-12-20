@@ -1,3 +1,4 @@
+import styles from "@/components/topics/reading/reading.module.css";
 import { renderSimpleMarkdown } from "@/lib/content/renderSimpleMarkdown";
 import type { ComponentPropsWithoutRef, ReactNode } from "react";
 
@@ -10,7 +11,7 @@ export function MbtiReaderPage({
   return (
     <main
       {...props}
-      className={`mx-auto w-full max-w-[86rem] space-y-8 px-[var(--fm-container-gutter)] py-8 sm:py-10 [&_[id]]:scroll-mt-[calc(var(--fm-space-30)+var(--fm-space-10))] lg:[&_[id]]:scroll-mt-24 ${kind === "comparison" ? "[&_table]:min-w-[36rem]" : ""}`}
+      className={`mx-auto w-full max-w-[80rem] space-y-8 px-[var(--fm-container-gutter)] py-8 sm:py-10 [&_[id]]:scroll-mt-[calc(var(--fm-space-30)+var(--fm-space-10))] lg:[&_[id]]:scroll-mt-24 ${kind === "comparison" ? "[&_table]:min-w-[36rem]" : ""}`}
     />
   );
 }
@@ -36,7 +37,7 @@ export function MbtiReaderHero({
   return (
     <section
       id={id}
-      className="overflow-hidden rounded-[1.5rem] bg-[#77608d] text-white shadow-[0_24px_70px_rgba(15,23,42,0.10)]"
+      className="overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#203e94] via-[#22346d] to-[#443482] text-white shadow-[0_24px_70px_rgba(15,23,42,0.10)]"
     >
       <div className={`relative grid min-h-[17rem] gap-8 p-7 sm:p-10 md:items-center lg:min-h-[18.5rem] lg:p-10 xl:p-12 ${visual ? (comparison ? "md:grid-cols-[minmax(0,1fr)_18rem]" : "md:grid-cols-[minmax(0,1fr)_16rem]") : ""}`}>
         <div className="min-w-0 max-w-3xl space-y-4">
@@ -98,7 +99,7 @@ export function MbtiReaderAside(props: ComponentPropsWithoutRef<"aside">) {
 }
 
 export function MbtiReaderSections(props: ComponentPropsWithoutRef<"section">) {
-  return <section {...props} className="w-full min-w-0 space-y-8" />;
+  return <section {...props} className={styles.profile} />;
 }
 
 export function MbtiFaqAnswer({ markdown }: { markdown: string }) {

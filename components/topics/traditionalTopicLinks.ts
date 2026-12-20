@@ -12,7 +12,7 @@ const slugOf = (path: string) => /^\/articles\/([^/?#]+)/u.exec(path)?.[1];
 // Only the index's reading links need inventory beyond the curated first page.
 export async function traditionalTopicLinks(first: Page | undefined, load: (page: number) => Promise<Page>) {
   const paths = [
-    ...getSelfUnderstandingResources("zh").flatMap((item) => item.paths),
+    ...getSelfUnderstandingResources("zh-TW").flatMap((item) => item.paths),
     ...getRelationshipReadingLinks("zh"),
   ];
   const wanted = new Set(paths.flatMap(({ href }) => slugOf(href) ?? []));
@@ -42,6 +42,7 @@ export async function traditionalTopicLinks(first: Page | undefined, load: (page
       return Boolean(slug && !complete && !found.has(slug));
     },
     href(path: string) {
+      if (path === "/learn/jung-archetypes" || path === "/learn/jung-archetypes/explorer") return "/zh-TW" + path;
       if (path === "/personality/enfp#relationships") return "/zh-TW/personality/enfp#relationships";
       const slug = slugOf(path);
       if (slug && !found.has(slug)) return displayNavigationPath(path, "zh");

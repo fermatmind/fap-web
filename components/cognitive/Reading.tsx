@@ -1,3 +1,5 @@
+import {Chapters} from "@/components/topics/reading/Reading";
+import reading from "@/components/topics/reading/reading.module.css";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -196,7 +198,7 @@ export function Reading({ route }: { route: Route }) {
           <MbtiProfileEntryLink locale={l} typeCode={id} />
         </div>
       ) : null}
-      <div className={s.wrap}>
+      <div className={reading.shell}><Chapters locale={l}>
         <section>
           <h2>{t("A moment to picture", "从一个情境读懂", "用情境來看")}</h2>
           <p>{story}</p>
@@ -384,7 +386,7 @@ export function Reading({ route }: { route: Route }) {
             )}
           </a>
         </section>
-      </div>
+      </Chapters></div>
     </article>
   );
 }

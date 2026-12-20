@@ -44,12 +44,14 @@ const HEADER_DROPDOWN_MENUS: Record<DisplayLocale, HeaderDropdownRegistry> = {
     ],
     personality: [
       { href: "/topics", label: "所有專題" },
-      { href: "/personality", label: "人格百科" },
-      { href: "/topics/mbti", label: "MBTI 專題" },
+      { href: "/personality", label: "MBTI 與 16 型人格" },
       { href: "/topics/big-five", label: "大五人格專題" },
       { href: "/personality/enneagram", label: "九型人格與成長" },
       { href: "/articles/riasec-holland-career-interest-test-explained", label: "職業興趣" },
-      { href: "/topics/iq-eq", label: "IQ 與 EQ 專題" },
+      { href: "/articles/what-is-iq-and-how-it-is-measured", label: "IQ 與認知" },
+      { href: "/articles/eq-test-tool-guide", label: "情緒與人際能力" },
+      { href: "/topics#jung", label: "榮格八維與十二原型" },
+      { href: "/articles/disc-behavior-under-work-pressure", label: "DISC 行為風格" },
     ],
     career: [
       { href: "/career/tests", label: "選擇職涯測驗" },
