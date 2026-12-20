@@ -30,7 +30,8 @@ container_id="$(docker run --rm -d -p 127.0.0.1::443 \
       -e "s#/www/sites/fermatmind.com/ssl/privkey.pem#/tmp/test.key#g" \
       -e "s#/var/log/nginx/access.log#/tmp/probe/site-access.log#g" \
       -e "s#/var/log/nginx/fm-shadow.log#/tmp/probe/shadow.log#g" \
-      -e "s/verified_until { default [0-9]*/verified_until { default 4102444800/" \
+      -e "s/^map .*verified_until .*/map \$http_x_fixture_expired \$fm_verified_until { default 4102444800; 1 1; }/" \
+      -e "/now - start >= 86400/i\        if start and v.http_x_fixture_elapsed then start = now - tonumber(v.http_x_fixture_elapsed) end" \
       -e "/location @fm_rate_response/i\    location = /fixture-429 { error_page 418 = @fm_rate_response; return 418; }" \
       /tmp/source.conf > /tmp/candidate.conf
     cat > /tmp/nginx.conf <<EOF
@@ -146,6 +147,12 @@ check_shadow() {
   tail -1 "$shadow" | grep -F "$expected" || { tail -1 "$shadow"; exit 1; }
 }
 base=/en/career/example
+check_shadow 'unknown document' "$base" -H 'X-Fixture-Elapsed: 86399'
+before="$(wc -l < "$shadow")"
+for header in "X-Fixture-Expired: 1" "X-Fixture-Elapsed: 86400"; do
+  [[ "$(probe "$base" -H "$header" -A ShapBot)" == 200 ]]
+  [[ "$(wc -l < "$shadow")" == "$before" ]]
+done
 check_shadow 'unverified_probe document' "$base" -A FermatMind-SEO-Platform-test -H 'X-Forwarded-For: 139.224.130.204' -H 'X-Fixture-IP: 192.0.2.4'
 ads_ip="$(awk '/^geo .fm_net_ads /{found=1} found && /^  [0-9]+[.]/ {split($1,a,"/");print a[1];exit}' "$CONFIG")"
 [[ -n "$ads_ip" ]]
@@ -157,12 +164,36 @@ check_shadow 'probe trusted' "$base" -A FermatMind-SEO-Platform-test -H 'X-Fixtu
 check_shadow 'prefetch unknown flight' "$base" -H 'Next-Router-Prefetch: 1'
 check_shadow 'rsc unknown flight' "$base?_rsc=fixture"
 check_shadow 'would403_eleven' "$base" -A ElevenLabsCrawler
-check_shadow 'social document' "$base" -A facebookexternalhit
-check_shadow 'unknown meta' "$base" -A Meta-ExternalAgent
-for i in {1..10}; do
-  [[ "$(probe "$base" -A Parallel.ai -H "X-Fixture-IP: 192.0.2.$i")" == 200 ]]
+check_shadow 'social share_observe' "$base" -A facebookexternalhit
+check_shadow 'unknown meta_agent' "$base" -A Meta-ExternalAgent
+check_shadow 'release trusted' "$base" -A FermatMind-Release-Verification/1.0 -H 'X-Fixture-IP: 127.0.0.1'
+check_shadow 'unverified_release document' "$base" -A FermatMind-Release-Verification/1.0 -H 'X-Forwarded-For: 127.0.0.1' -H 'X-Fixture-IP: 192.0.2.5'
+check_shadow 'ads trusted' "$base" -A Mediapartners-Google -H 'X-Fixture-IP: 192.178.7.133'
+check_shadow 'ads_proxy google_observe none -' "$base" -A Mediapartners-Google -H 'X-Fixture-IP: 66.249.84.171'
+check_shadow 'prefetch unknown meta_index' "$base" -H 'Next-Router-Prefetch: 1' -A Meta-WebIndexer
+check_shadow 'rsc unknown meta_agent' "$base?_rsc=test" -A Meta-ExternalAgent
+check_shadow 'webview_observe none -' "$base" -A BytedanceWebview
+check_shadow 'bytes_observe none -' "$base" -A Bytespider
+check_shadow 'user_observe none -' "$base" -A 'Shap-User/0.1.0 (+https://parallel.ai)'
+check_shadow 'ai_observe none -' "$base" -A ExaSearchBot
+check_shadow 'ai_observe none -' "$base" -A ClaudeBot
+check_shadow 'flight none -' "$base?_rsc=test"
+for agent in KeenableBot RiverBot Reflectionbot SemrushBot DataForSeoBot DotBot MJ12bot; do
+  check_shadow 'commercial none' "$base" -A "$agent"
 done
-grep -q 'parallel none REJECTED_DRY_RUN 200' "$shadow"
+grep -q 'commercial none REJECTED_DRY_RUN 200' "$shadow"
+for pair in baidu:Baiduspider yandex:YandexBot shap:ShapBot mirendil:MirendilBot; do
+  net="${pair%:*}"
+  peer="$(awk -v name="\$fm_net_$net" '$1=="geo" {found=$2==name} found && /^  [0-9]+[.]/ {split($1,a,"/");print a[1];exit}' "$CONFIG")"
+  [[ -n "$peer" ]]
+  lane=trusted
+  if [[ "$net" == shap || "$net" == mirendil ]]; then lane="$net"; fi
+  check_shadow "$net $lane" "$base" -A "${pair#*:}" -H "X-Fixture-IP: $peer"
+done
+for i in {1..10}; do
+  [[ "$(probe "$base" -A ShapBot/0.1.0 -H "X-Fixture-IP: 192.0.2.$i")" == 200 ]]
+done
+grep -q 'shap none REJECTED_DRY_RUN 200' "$shadow"
 for i in {1..101}; do
   [[ "$(probe "/en/career/test-$i" -H 'X-Fixture-IP: 192.0.2.150')" == 200 ]]
 done

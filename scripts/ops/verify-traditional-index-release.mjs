@@ -94,8 +94,8 @@ export async function verify(origin, scope, staging = false, before = []) {
     console.log(`Sitemap contains all ${scope.paths.length} approved paths; opened ${opened.length} since the pre-deploy snapshot`);
   }
 
-  for (let offset = 0; offset < retiredPaths.length; offset += 6) {
-    await Promise.all(retiredPaths.slice(offset, offset + 6).map(async path => {
+  for (let offset = 0; offset < retiredPaths.length; offset += 2) {
+    await Promise.all(retiredPaths.slice(offset, offset + 2).map(async path => {
       await (await get(origin + path, 404)).body?.cancel();
     }));
   }
@@ -105,8 +105,8 @@ export async function verify(origin, scope, staging = false, before = []) {
     const peers = Object.fromEntries(locales.map(locale => [locale, origin + paths[locale]]));
     return Object.values(peers).map(url => ({ url, peers }));
   });
-  for (let offset = 0; offset < samples.length; offset += 6) {
-    await Promise.all(samples.slice(offset, offset + 6).map(async ({ url, peers }) => {
+  for (let offset = 0; offset < samples.length; offset += 2) {
+    await Promise.all(samples.slice(offset, offset + 2).map(async ({ url, peers }) => {
       const page = await get(url);
       assertPageMetadata(await page.text(), page.headers.get("x-robots-tag"), url, peers, staging);
     }));

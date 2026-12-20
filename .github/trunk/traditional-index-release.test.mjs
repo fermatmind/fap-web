@@ -55,3 +55,21 @@ test("allows only declared removals and requires retired URLs to return 404", as
   retiredStatus = 200;
   await assert.rejects(verify(origin, scope, false, previous), /Expected HTTP 404/u);
 });
+
+test("release checks never exceed two simultaneous requests", async t => {
+  let active = 0;
+  let peak = 0;
+  let visited = 0;
+  t.mock.method(globalThis, "fetch", async url => {
+    if (url.endsWith("/sitemap.xml")) return new Response(null, { status: 410 });
+    peak = Math.max(++active, peak);
+    await new Promise(resolve => setImmediate(resolve));
+    active--;
+    visited++;
+    return new Response(null, { status: 404 });
+  });
+  const retiredPaths = Array.from({length: 7}, (_, i) => "/zh/tests/" + i);
+  await verify(origin, {paths: [], samples: [], retiredPaths}, true);
+  assert.equal(visited, 7);
+  assert.equal(peak, 2);
+});

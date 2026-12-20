@@ -17,6 +17,7 @@ GOOGLE = "developers.google.com/static/search/apis/ipranges/"
 SOURCES = {
     "google": (GOOGLE + "googlebot", 100),
     "ads": (GOOGLE + "special-crawlers", 50),
+    "googleproxy": (GOOGLE + "user-triggered-fetchers-google", 8),
     "bing": ("www.bing.com/toolbox/bingbot", 10),
     "oai": ("openai.com/searchbot", 10),
     "chat": ("openai.com/chatgpt-user", 30),
@@ -24,6 +25,8 @@ SOURCES = {
     "puser": ("www.perplexity.ai/perplexity-user", 4),
     "apple": ("search.developer.apple.com/applebot", 8),
     "duck": ("duckduckgo.com/duckassistbot", 50),
+    "shap": ("docs.parallel.ai/resources/shapbot", 12),
+    "mirendil": ("crawler.mirendil.dev/ips", 8),
 }
 SUFFIX = {"baidu": (".baidu.com", ".baidu.jp"), "yandex": (".yandex.ru", ".yandex.net", ".yandex.com")}
 
