@@ -1,5 +1,6 @@
 import { completionGapEditorial } from "@/components/questionnaires/CompletionGapEditorial";
 import collection from "./copy/collection.zh.json";
+import sessionCopy from "./copy/collectionSession.zh.json";
 import references from "./copy/collectionReferences.json";
 import type { ComponentProps } from "react";
 import type { Questionnaire } from "@/lib/questionnaires/types";
@@ -45,7 +46,15 @@ export async function collectionLanding(
   const { slug, kind, profiles, questions } = q;
   const title = q.title.zh;
   const params = Promise.resolve({ slug, locale: "zh" });
-  const instructions = (q.instructions?.zh || q.description.zh)
+  // These instructions apply only to embedded Simplified Chinese sessions.
+  const session:
+    | { instructions?: string; notes?: Record<string, string> }
+    | undefined = sessionCopy[slug as keyof typeof sessionCopy];
+  const instructions = (
+    session?.instructions ||
+    q.instructions?.zh ||
+    q.description.zh
+  )
     .replace("可主动保存标签页进度以便暂停", "请预留连续作答的时间")
     .replace("可以主动保存本标签页进度以便暂停", "请预留连续作答的时间")
     .replace("可以自愿在本标签页保存进度。", "请预留连续作答的时间。");
@@ -63,7 +72,13 @@ export async function collectionLanding(
   const content = collection[slug as keyof typeof collection];
   if (!content) throw Error("Missing zh landing copy for " + slug);
   const extra = completionGapEditorial[slug];
-  const notes: Pair[] = [...q.guide, ...(extra?.sections ?? [])]
+  const guide = q.guide.map((section) => {
+    const text = session?.notes?.[section.id];
+    return text
+      ? { ...section, paragraphs: [{ ...section.paragraphs[0], zh: text }] }
+      : section;
+  });
+  const notes: Pair[] = [...guide, ...(extra?.sections ?? [])]
     .map(
       (g) =>
         [g.title.zh, current(g.paragraphs.map((p) => p.zh).join(""))] as Pair,
@@ -152,7 +167,8 @@ export async function collectionLanding(
       reading: {
         lead: "阅读「" + title + "」结果时，可以先看下面几个问题。",
         cards: cards(content.reading),
-        notes: copy ? [] : tips.slice(3),
+        // Authored cards no longer consume the first three source guide sections.
+        notes: copy ? [] : tips,
       },
       compare: {
         label: "对比",
@@ -286,8 +302,8 @@ export async function collectionLanding(
             "introvert-extrovert",
             "humor-style-test",
           ].includes(slug)
-            ? q.guide
-            : q.guide
+            ? guide
+            : guide
                 .map((g) => ({
                   ...g,
                   title: {
