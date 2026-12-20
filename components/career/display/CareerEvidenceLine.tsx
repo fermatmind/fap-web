@@ -66,7 +66,7 @@ export function CareerEvidenceLine({ content, factRefs = [], sourceRefs = [], cl
   return (
     <div className={className ?? `mt-3 text-xs leading-5 ${inverse ? "text-white/75" : "text-[#657087]"}`} data-testid="career-near-source">
       {entries.map((entry, index) => (
-        <span key={entry.key}>
+        <span key={`${entry.key}:${index}`}>
           {index > 0 ? " · " : null}
           <span>{traditional ? "來源：" : content.locale === "zh" ? "来源：" : "Source: "}</span>
           {entry.href ? (

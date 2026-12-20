@@ -187,7 +187,7 @@ export function CareerDossierFitCenter({ interestInRail, value, riasec, locale, 
               <p className={visual.fitAssessmentAnswer} {...apiField(`personality_fit_block.assessments[${index}].answer`)}>{assessment.answer}</p>
               <ul data-career-api-list={`personality_fit_block.assessments[${index}].signals`}>
                 {assessment.signals.map((signal, signalIndex) => (
-                  <li key={signal} {...apiField(`personality_fit_block.assessments[${index}].signals[${signalIndex}]`)}>{signal}</li>
+                  <li key={`${signal}:${signalIndex}`} {...apiField(`personality_fit_block.assessments[${index}].signals[${signalIndex}]`)}>{signal}</li>
                 ))}
               </ul>
               <p className={visual.fitAssessmentWatchout} {...apiField(`personality_fit_block.assessments[${index}].watchout`)}>
@@ -238,7 +238,7 @@ export function CareerDossierFitCenter({ interestInRail, value, riasec, locale, 
 
             return direction.target && canNavigate ? (
               <Link
-                key={direction.direction}
+                key={`${direction.direction}:${index}`}
                 href={direction.target.href}
                 className={visual.fitDirectionCard}
                 data-career-direction-target={direction.target.slug}
@@ -247,7 +247,7 @@ export function CareerDossierFitCenter({ interestInRail, value, riasec, locale, 
                 {cardContent}
               </Link>
             ) : (
-              <article key={direction.direction} className={visual.fitDirectionCard}>
+              <article key={`${direction.direction}:${index}`} className={visual.fitDirectionCard}>
                 {cardContent}
                 {direction.target ? <p>{traditional ? "目前無法查看職業詳情" : isZh ? "职业详情暂不可用" : "Career profile unavailable"}</p> : null}
               </article>
@@ -264,7 +264,7 @@ export function CareerDossierFitCenter({ interestInRail, value, riasec, locale, 
         </div>
         <div className={visual.fitQuestionList} data-career-api-list="personality_fit_block.questions">
           {value.questions.map((item, index) => (
-            <details key={item.question} className={visual.fitQuestionItem}>
+            <details key={`${item.question}:${index}`} className={visual.fitQuestionItem}>
               <summary><span {...apiField(`personality_fit_block.questions[${index}].question`)}>{item.question}</span></summary>
               <p {...apiField(`personality_fit_block.questions[${index}].answer`)}>{item.answer}</p>
             </details>

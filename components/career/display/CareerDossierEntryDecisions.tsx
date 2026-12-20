@@ -104,9 +104,9 @@ function DecisionCards({ item, content }: { item: CareerContentV3Item; content: 
 function DecisionText({ item, content }: { item: CareerContentV3Item; content: CareerContentV3 }) {
   const values = item.type === "list" ? stringArray(item.data.entries) : stringArray(item.data.paragraphs);
   if (item.type === "notice") {
-    return <><aside className="mt-4 rounded-xl border-l-4 border-[#E8920C] bg-[#FFF6E9] px-5 py-4 text-sm leading-7 text-[#5A4930]">{values.map((value) => <p className="m-0" key={value}>{value}</p>)}</aside><CareerEvidenceLine content={content} factRefs={item.factRefs} sourceRefs={item.sourceRefs} /></>;
+    return <><aside className="mt-4 rounded-xl border-l-4 border-[#E8920C] bg-[#FFF6E9] px-5 py-4 text-sm leading-7 text-[#5A4930]">{values.map((value, index) => <p className="m-0" key={`${value}:${index}`}>{value}</p>)}</aside><CareerEvidenceLine content={content} factRefs={item.factRefs} sourceRefs={item.sourceRefs} /></>;
   }
-  return <><ul className="mt-4 grid gap-2 pl-5 text-sm leading-7 text-[#465066]">{values.map((value) => <li key={value}>{value}</li>)}</ul><CareerEvidenceLine content={content} factRefs={item.factRefs} sourceRefs={item.sourceRefs} /></>;
+  return <><ul className="mt-4 grid gap-2 pl-5 text-sm leading-7 text-[#465066]">{values.map((value, index) => <li key={`${value}:${index}`}>{value}</li>)}</ul><CareerEvidenceLine content={content} factRefs={item.factRefs} sourceRefs={item.sourceRefs} /></>;
 }
 
 export function careerEntryDecisionItems(items: readonly CareerContentV3Item[]): CareerContentV3Item[] {

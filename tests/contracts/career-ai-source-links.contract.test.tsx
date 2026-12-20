@@ -5,6 +5,7 @@ import {describe, expect, it, vi} from 'vitest';
 import {render} from '@testing-library/react';
 import {CareerDossierAiImpact, supportsCareerDossierAiImpact} from '@/components/career/display/CareerDossierAiImpact';
 import type {CareerPublishedValue} from '@/lib/career/publishedComponentContract';
+import {CareerEvidenceLine} from '@/components/career/display/CareerEvidenceLine';
 import {CareerDisplaySurface} from '@/components/career/display/CareerDisplaySurface';
 import {normalizeCareerPage} from '@/lib/career/careerPage';
 import {buildCareerPageDisplaySurface, careerDisplayIdentity} from '@/lib/career/pageDisplay';
@@ -23,6 +24,28 @@ function withSourceUrl(url: string) {
 }
 
 describe('Career AI source links from Current files', () => {
+  it('keeps all rows when the same source and salary fact are cited repeatedly', () => {
+    const content = normalizeCareerPage(page, 'zh', 'accountants-and-auditors')?.content;
+    const fact = content?.facts[0];
+    if (!content || !fact) throw new Error('Expected a published salary reference');
+    const value = structuredClone(page.display.components.ai_impact_table) as Record<string, CareerPublishedValue>;
+    const rows = value.evidence_rows as LinkRow[];
+    rows.push({...rows[0]});
+    const refs = [fact.factId, fact.factId, fact.factId];
+    const errors = vi.spyOn(console, 'error').mockImplementation(() => {});
+    try {
+      const {container} = render(<>
+        <CareerDossierAiImpact value={value} locale="zh" />
+        <aside><CareerEvidenceLine content={content} factRefs={refs} /></aside>
+      </>);
+      expect(container.querySelectorAll('[data-career-api-list="ai_impact_table.evidence_rows"] > article')).toHaveLength(rows.length);
+      expect(container.querySelectorAll('aside [data-testid="career-near-source"] > span')).toHaveLength(refs.length);
+      expect(errors.mock.calls.some(call => String(call[0]).includes('same key'))).toBe(false);
+    } finally {
+      errors.mockRestore();
+    }
+  });
+
   it('keeps separately labelled citations to the same source without React key collisions', () => {
     const value = structuredClone(page.display.components.ai_impact_table) as Record<string, CareerPublishedValue>;
     const links = value.authority_links as LinkRow[];

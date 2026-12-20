@@ -666,7 +666,7 @@ function SourceCard({ surface, embedded = false }: { surface: CareerDisplaySurfa
       {sourceNote ? <p className="m-0 mt-4 text-sm leading-7 text-[#5B6678]" data-career-api-field="source_card.note">{sourceNote}</p> : null}
       {boundaries.length > 0 ? (
         <ul className="m-0 mt-4 list-disc space-y-2 pl-5 text-sm leading-7 text-[#5B6678]" data-career-api-component="boundary_notice">
-          {boundaries.map((text) => <li key={text}>{text}</li>)}
+          {boundaries.map((text, index) => <li key={`${text}:${index}`}>{text}</li>)}
         </ul>
       ) : null}
       {secondaryLinks.length ? <p className={visual.salarySourceLinks}>

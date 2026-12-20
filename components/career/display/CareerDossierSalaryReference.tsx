@@ -355,7 +355,7 @@ export function CareerDossierChinaSalary({ value, locale, contentV3 = null, inte
         </div>
         <div className={visual.salaryOfficialGrid} data-career-api-list="career_snapshot_primary_locale.salary.china_salary_table">
           {content.officialRows.map((row, index) => (
-            <article key={row["城市/区间"]}>
+            <article key={`${row["城市/区间"]}:${index}`}>
               <h4 data-career-api-field={`career_snapshot_primary_locale.salary.china_salary_table[${index}].城市/区间`}>{row["城市/区间"]}</h4>
               {row["城市~1区间"] && <p data-career-api-field={`career_snapshot_primary_locale.salary.china_salary_table[${index}].城市~1区间`}>{row["城市~1区间"]}</p>}
               <p data-career-api-field={`career_snapshot_primary_locale.salary.china_salary_table[${index}].${content.officialValueField}`}>{row[content.officialValueField]}</p>
@@ -376,7 +376,7 @@ export function CareerDossierChinaSalary({ value, locale, contentV3 = null, inte
             <thead><tr><th scope="col">{content.ui?.scenario_role_label ?? (locale === "zh" ? "岗位场景" : "Role scenario")}</th><th scope="col">{content.ui?.scenario_value_label ?? (locale === "zh" ? "公开薪资区间" : "Published range")}</th><th scope="col">{content.ui?.scenario_interpretation_label ?? (locale === "zh" ? "月薪 1 万怎么理解" : "Interpretation")}</th></tr></thead>
             <tbody>
               {content.scenarioRows.map((row, index) => (
-                <tr key={row["学历段"]}>
+                <tr key={`${row["学历段"]}:${index}`}>
                   <th scope="row" data-label={content.ui?.scenario_role_label ?? "岗位场景"} data-career-api-field={`career_snapshot_primary_locale.salary.china_edu_table[${index}].学历段`}>{row["学历段"]}</th>
                   <td data-label={content.ui?.scenario_value_label ?? "公开薪资区间"} data-career-api-field={`career_snapshot_primary_locale.salary.china_edu_table[${index}].岗位方向`}>{row["岗位方向"]}</td>
                   <td data-label={content.ui?.scenario_interpretation_label ?? "月薪 1 万怎么理解"} data-career-api-field={`career_snapshot_primary_locale.salary.china_edu_table[${index}].说明`}>{row["说明"]}</td>
@@ -392,7 +392,7 @@ export function CareerDossierChinaSalary({ value, locale, contentV3 = null, inte
         <div className={visual.salarySectionTitle}><h3 id="china-salary-driver-title"><SalaryQuestion value={content.ui?.driver_heading ?? (locale === "zh" ? "哪些因素真正影响工资？" : "Which factors materially affect pay?")} /></h3></div>
         <div className={visual.salaryDriverGrid} data-career-api-list="career_snapshot_primary_locale.salary.china_industry_table">
           {content.driverRows.map((row, index) => (
-            <article key={row["行业"]}>
+            <article key={`${row["行业"]}:${index}`}>
               <h4 data-career-api-field={`career_snapshot_primary_locale.salary.china_industry_table[${index}].行业`}>{row["行业"]}</h4>
               <p data-career-api-field={`career_snapshot_primary_locale.salary.china_industry_table[${index}].需求`}>{row["需求"]}</p>
               {row["备注"] ? <p data-career-api-field={`career_snapshot_primary_locale.salary.china_industry_table[${index}].备注`}>{row["备注"]}</p> : null}
@@ -468,7 +468,7 @@ export function CareerDossierUsSalary({ value, locale, contentV3 = null, interfa
             </tr></thead>
             <tbody>
               {wageTiers.map((tier, tierIndex) => (
-                <tr key={tier.label}>
+                <tr key={`${tier.label}:${tierIndex}`}>
                   <th scope="row" {...(content.suppliedWageTiers ? {"data-career-api-field": `career_snapshot_secondary_locale.wage_tiers[${tierIndex}].label`} : {})}>{tier.label}</th>
                   <td data-label={content.wageColumnLabels?.[1] ?? (locale === "zh" ? "年工资参考" : "Annual wage")} {...(content.suppliedWageTiers ? {"data-career-api-field": `career_snapshot_secondary_locale.wage_tiers[${tierIndex}].value`} : {})}>{tier.annual}</td>
                   <td data-label={content.wageColumnLabels?.[2] ?? (locale === "zh" ? "税前月均等值" : "Gross monthly equivalent")} {...(content.suppliedWageTiers ? {"data-career-api-field": `career_snapshot_secondary_locale.wage_tiers[${tierIndex}].equivalent`} : {})}>{tier.monthly}</td>
@@ -523,7 +523,7 @@ export function CareerDossierUsSalary({ value, locale, contentV3 = null, interfa
             </tr></thead>
             <tbody>
               {content.industryRows.map((row, index) => (
-                <tr key={row.industry}>
+                <tr key={`${row.industry}:${index}`}>
                   <th scope="row" data-career-api-field={`career_snapshot_secondary_locale.industry_rows[${index}].industry`}>{row.industry}</th>
                   <td data-label={content.industryValueLabel ?? (locale === "zh" ? `${content.industryPeriod} 年薪中位数` : `${content.industryPeriod} median annual wage`)} data-career-api-field={`career_snapshot_secondary_locale.industry_rows[${index}].median`}>{row.median}</td>
                   <td data-label={interfaceLabels?.["interface.us_salary.industry.interpretation_header"] ?? (locale === "zh" ? "怎么理解" : "How to interpret")} data-career-api-field={`career_snapshot_secondary_locale.industry_rows[${index}].note`}>{row.note}</td>
@@ -541,7 +541,7 @@ export function CareerDossierUsSalary({ value, locale, contentV3 = null, interfa
         </div>
         <div className={visual.salaryFactorGrid} data-career-api-list="career_snapshot_secondary_locale.factor_rows">
           {content.factorRows.map((row, index) => (
-            <article key={row.factor}>
+            <article key={`${row.factor}:${index}`}>
               <h4 data-career-api-field={`career_snapshot_secondary_locale.factor_rows[${index}].factor`}>{row.factor}</h4>
               <p data-career-api-field={`career_snapshot_secondary_locale.factor_rows[${index}].answer`}>{row.answer}</p>
             </article>

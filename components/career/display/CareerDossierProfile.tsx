@@ -118,7 +118,7 @@ export function CareerDossierProfile({
               : [ShieldCheck, TriangleAlert, ClipboardCheck, SearchCheck, BadgeCheck, MessageSquareText];
             const path = `career_quick_answers_block.items[0].table.rows[${trackIndex}]`;
             return (
-              <section key={track.label} className={isAccounting ? styles.accountingTrack : styles.auditingTrack}>
+              <section key={`${track.label}:${trackIndex}`} className={isAccounting ? styles.accountingTrack : styles.auditingTrack}>
                 <div className={styles.trackHeader}>
                   <h4>
                     <span data-career-api-field={`${path}.label`}>{track.label}</span>
@@ -183,7 +183,7 @@ export function CareerDossierProfile({
                 {boundaryItem.table.rows.map((row, index) => {
                   const path = `career_quick_answers_block.items[1].table.rows[${index}]`;
                   return (
-                    <tr key={row.label}>
+                    <tr key={`${row.label}:${index}`}>
                       <th scope="row" data-career-api-field={`${path}.label`}>{row.label}</th>
                       <td data-career-api-field={`${path}.value`}>{row.value}</td>
                       <td data-career-api-field={`${path}.secondary_value`}>{row.secondary_value}</td>
@@ -212,7 +212,7 @@ export function CareerDossierProfile({
               const [category, title, description] = splitPublished(item, "｜", 3);
               const Icon = responsibilityIcons[index] ?? FileText;
               return (
-                <li key={item} data-career-published-value={item}>
+                <li key={`${item}:${index}`} data-career-published-value={item}>
                   <span className={styles.responsibilityNumber}>{String(index + 1).padStart(2, "0")}</span>
                   <Icon aria-hidden="true" size={19} strokeWidth={1.75} />
                   <div>
@@ -242,7 +242,7 @@ export function CareerDossierProfile({
             {judgmentItem.table.rows.map((row, index) => {
               const path = `career_quick_answers_block.items[2].table.rows[${index}]`;
               return (
-                <li key={row.label}>
+                <li key={`${row.label}:${index}`}>
                   <span
                     className={styles.responsibilityNumber}
                     data-career-api-field={`${path}.label`}
@@ -281,7 +281,7 @@ export function CareerDossierProfile({
             {workDetailFacts.map(([label, value], index) => {
               const Icon = workFactIcons[index] ?? BriefcaseBusiness;
               return (
-                <div key={`${label}:${value}`}>
+                <div key={`${label}:${value}:${index}`}>
                   <Icon aria-hidden="true" size={18} strokeWidth={1.75} />
                   <dt>{label}</dt>
                   <dd data-career-api-field="work_context_block">{value}</dd>
@@ -307,13 +307,13 @@ export function CareerDossierProfile({
               <BookOpenCheck aria-hidden="true" size={20} strokeWidth={1.75} />
               <span>
                 {professionalBasis.rows.map((row, index) => (
-                  <span key={row.label} data-career-api-field={`onet_structured_fields_block.rows[${index}].label`}>{row.label}</span>
+                  <span key={`${row.label}:${index}`} data-career-api-field={`onet_structured_fields_block.rows[${index}].label`}>{row.label}</span>
                 ))}
               </span>
             </summary>
             <dl>
               {professionalBasis.rows.map((row, index) => (
-                <div key={row.label}>
+                <div key={`${row.label}:${index}`}>
                   <dt>{row.label}</dt>
                   <dd>
                     <span data-career-api-field={`onet_structured_fields_block.rows[${index}].value`}>{row.value}</span>
