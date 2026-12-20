@@ -1,3 +1,4 @@
+import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { expectGuideLanguages } from "../fixtures/questionnaires/guideLanguages";
 import { responseColorResultProfile } from "@/lib/questionnaires/result-content/response-color";
 import { describe, expect, it, vi } from "vitest";
@@ -113,7 +114,7 @@ describe("T002 Color complete source questionnaire", () => {
     try {
       for (const locale of ["en", "zh"] as const) {
         const props = { params: Promise.resolve({ locale, slug: "response-color" }) };
-        const html = renderToStaticMarkup(await entry.default(props)), meta = await entry.generateMetadata(props);
+        const html = await checkLandingAndRenderFallback(locale, () => entry.default(props), quiz.slug), meta = await entry.generateMetadata(props);
         expect(html).toContain(quiz.title[locale]); expect(String(meta.alternates?.canonical)).toBe(`https://fermatmind.com${questionnairePath(locale, "response-color")}`);
         expect(meta.description).toBe(quiz.description[locale]);
         const initial = document.createElement("div"); initial.innerHTML = html;
