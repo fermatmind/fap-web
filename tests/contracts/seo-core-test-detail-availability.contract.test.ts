@@ -100,9 +100,11 @@ const IQ_RAMP_AUTHORITY = {
   locale: "en",
   testSlug: SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN,
   scaleCode: "IQ_INTELLIGENCE_QUOTIENT",
-  formCode: "IQ_OWNER_ORIGINAL_30",
-  canonicalPath: `/tests/${SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN}`,
-  localizedPaths: {},
+  formCode: "IQ_MIXED_52",
+  questionCount: 52,
+  localizedPaths: Object.fromEntries(["en", "zh", "zh-TW"].map(locale => [
+    locale, `/${locale}/tests/${SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN}`,
+  ])),
   robots: "index,follow",
   isIndexable: true,
   sitemapEligible: true,
@@ -263,7 +265,11 @@ describe("SEO core test detail availability", () => {
       updatedAt: "2026-07-24T00:00:00.000Z",
       error: null,
     });
-    routeMocks.getIqSeoRampAuthorityForLocale.mockResolvedValue(IQ_RAMP_AUTHORITY);
+    routeMocks.getIqSeoRampAuthorityForLocale.mockImplementation(async (locale: string) => ({
+      ...IQ_RAMP_AUTHORITY,
+      locale: locale === "zh" ? "zh-CN" : locale,
+      canonicalPath: IQ_RAMP_AUTHORITY.localizedPaths[locale],
+    }));
   });
 
   it.each((["en", "zh"] as const).flatMap((locale) =>
