@@ -21,12 +21,21 @@ export const CAREER_DETAIL_REVALIDATE_SECONDS = 300;
 export const CAREER_DETAIL_PROJECTION_CACHE_VERSION = "career.detail.page.v1";
 export const CAREER_DETAIL_LIGHTWEIGHT_PROJECTION_VERSION = "career.detail.page.v2";
 
-function resolveProjectionContract(requested?: "career.detail.page.v1" | "career.detail.page.v2"): string {
+// Only canonical detail reads receive a server-generated pageRequestId.
+const pilot = new Set(["training-and-development-specialists", "general-and-operations-managers", "accountants-and-auditors", "graphic-designers", "paperhangers"]);
+const control = new Set(["public-relations-specialists", "barbers-hairstylists-and-cosmetologists", "film-and-video-editors-and-camera-operators", "airline-and-commercial-pilots", "medical-scientists"]);
+
+function resolveProjectionContract(input: FetchCareerJobBundleInput, slug: string): string {
+  const requested = input.projectionContract;
   if (requested === CAREER_DETAIL_LIGHTWEIGHT_PROJECTION_VERSION || requested === CAREER_DETAIL_PROJECTION_CACHE_VERSION) {
     return requested;
   }
-  if (typeof window === "undefined" && process.env.FERMAT_CAREER_DETAIL_PROJECTION_CONTRACT === CAREER_DETAIL_LIGHTWEIGHT_PROJECTION_VERSION) {
-    return CAREER_DETAIL_LIGHTWEIGHT_PROJECTION_VERSION;
+  if (typeof window === "undefined") {
+    const configured = process.env.FERMAT_CAREER_DETAIL_PROJECTION_CONTRACT;
+    if (configured === CAREER_DETAIL_LIGHTWEIGHT_PROJECTION_VERSION ||
+        (!configured && input.pageRequestId && pilot.has(slug))) {
+      return CAREER_DETAIL_LIGHTWEIGHT_PROJECTION_VERSION;
+    }
   }
   return CAREER_DETAIL_PROJECTION_CACHE_VERSION;
 }
@@ -143,7 +152,7 @@ export async function fetchCareerJobBundle(
   }
 
   const locale = careerDetailApiLocale(input.locale);
-  const projectionContract = resolveProjectionContract(input.projectionContract);
+  const projectionContract = resolveProjectionContract(input, normalizedSlug);
   const key = JSON.stringify([locale, normalizedSlug, input.includeSeoAuthority === true, projectionContract]);
   const renderKey = input.pageRequestId ? JSON.stringify([input.pageRequestId, key]) : null;
   const rememberedTimeout = renderKey ? renderTimeouts.get(renderKey) : undefined;
@@ -206,6 +215,14 @@ async function readCareerJobBundle(
         },
         onReadTiming: (timing) => {
           sample?.(timing);
+          if (input.pageRequestId && Date.now() < Date.parse("2026-12-23T00:00:00+08:00") &&
+              (pilot.has(normalizedSlug) || control.has(normalizedSlug))) {
+            const { attempt, phase, elapsedMs, headersMs, bodyMs, jsonMs, status, timedOut } = timing;
+            console.info(JSON.stringify({
+              event: "career_v2_canary", at: Date.now(), projectionContract,
+              attempt, phase, elapsedMs, headersMs, bodyMs, jsonMs, status, timedOut,
+            }));
+          }
           if (!trace) return;
           const { serverTiming, ...measurement } = timing;
           const apiTiming = serverTiming?.match(/\bcareer_(?:php|read|encode);dur=\d+(?:\.\d+)?/g) ?? [];

@@ -44,7 +44,7 @@ function buildLightweightV2FromV1(v1: Record<string, unknown>): Record<string, u
       const id = String(item.id ?? "");
       const type = String(item.type ?? "");
       const availability = String(item.availability ?? "");
-      if (availability !== "available" || type === "sources" || type === "faq" || nativeIds.has(id)) {
+      if (availability !== "available" || type === "sources" || type === "faq" || item.copy_key === "career.item.recruitment-signals" || nativeIds.has(id)) {
         compacted.push(item);
         continue;
       }
@@ -262,6 +262,26 @@ describe("AN-P3 / CAR-03B: Server-only VPC internal API transport adapter", () =
         FERMAT_CAREER_INTERNAL_API_ORIGIN: "https://api-vpc.fermatmind.internal",
       }),
     ).toBe("fetch failed [career-internal-api]/api/v0.5/career/jobs/actors");
+  });
+
+  it("limits the pilot to detail requests and respects v1 rollback", async () => {
+    vi.stubEnv("FERMAT_CAREER_DETAIL_PROJECTION_CONTRACT", "");
+    vi.stubGlobal("window", undefined);
+    const urls: string[] = [];
+    vi.stubGlobal("fetch", async (input: RequestInfo | URL) => {
+      urls.push(String(input));
+      return Response.json({ bundle_kind: "career_job_detail" });
+    });
+    const base = { slug: "paperhangers", locale: "en" };
+    const detail = { ...base, pageRequestId: "server-detail" };
+    await fetchCareerJobBundle(base);
+    for (const locale of ["zh", "zh-TW", "en"]) await fetchCareerJobBundle({ ...detail, locale });
+    await fetchCareerJobBundle({ ...detail, slug: "medical-scientists" });
+    await fetchCareerJobBundle({ ...detail, projectionContract: "career.detail.page.v1" });
+    vi.stubEnv("FERMAT_CAREER_DETAIL_PROJECTION_CONTRACT", "career.detail.page.v1");
+    await fetchCareerJobBundle(detail);
+    expect(urls.map(url => url.includes("projection_contract=career.detail.page.v2")))
+      .toEqual([false, true, true, true, false, false, false]);
   });
 
   it("supports opting into career.detail.page.v2 via projectionContract or server env", async () => {
