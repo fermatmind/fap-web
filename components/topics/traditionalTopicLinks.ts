@@ -46,9 +46,6 @@ export async function traditionalTopicLinks(first: Page | undefined, load: (page
       if (path === "/personality/enfp#relationships") return "/zh-TW/personality/enfp#relationships";
       const slug = slugOf(path);
       if (slug && !found.has(slug)) return displayNavigationPath(path, "zh");
-      if (path === "/articles/iq-test-score-and-limits-explained#article-body-markdown-block-35") {
-        return "/zh-TW/articles/iq-test-score-and-limits-explained#article-body-markdown-block-24";
-      }
       return displayNavigationPath(path, "zh-TW");
     },
   };
