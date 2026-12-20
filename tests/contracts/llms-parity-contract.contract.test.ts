@@ -1,4 +1,5 @@
 // @vitest-environment node
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { isModeABatchFour } from "@/lib/entertainment/modeABatchFour";
 import { isModeABatchThree } from "@/lib/entertainment/modeABatchThree";
 import { isModeABatchTwo } from "@/lib/entertainment/modeABatchTwo";
@@ -327,7 +328,7 @@ function mockLlmsDependencies(
   }));
   vi.doMock("@/lib/seo/backendTestDiscoverabilitySource", () => ({
     listBackendDiscoverabilityTestEntries: vi.fn(async () =>
-      SIX_ASSESSMENT_TEST_PATHS.map((path) => {
+      [...SIX_ASSESSMENT_TEST_PATHS, "/zh-TW/tests/iq-test-intelligence-quotient-assessment"].map((path) => {
         const [, locale, , slug] = path.split("/");
         return {
           locale,
@@ -492,7 +493,18 @@ describe("llms parity governance", () => {
     for (const body of [short, full, degraded]) {
       const urls = new Set(extractCanonicalUrls(body));
       expect(paths.filter((entry) => !urls.has(`${SITE_URL}${entry}`)))
-        .toEqual(paths.filter(isArchivedEntertainmentPath));
+        .toEqual(paths.filter(path => isArchivedEntertainmentPath(path) || isExcludedResult(path)));
+      expect([...urls].filter(url => isExcludedResult(new URL(url).pathname))).toEqual([]);
+      for (const locale of ["en", "zh", "zh-TW"]) {
+        const prefix = SITE_URL + "/" + locale;
+        expect(urls.has(prefix + "/tests")).toBe(true);
+        expect(urls.has(prefix + "/tests/explore/autobattler-playstyle-quiz")).toBe(true);
+        expect(urls.has(prefix + "/tests/will-ai-replace-my-job")).toBe(true);
+        expect([...urls].filter(url => url.startsWith(prefix + "/career-compare/"))).toHaveLength(735);
+        for (const entry of SIX_ASSESSMENT_TEST_PATHS) {
+          expect(urls.has(prefix + entry.slice(3))).toBe(true);
+        }
+      }
       expect(SIX_ASSESSMENT_TEST_PATHS.every((entry) => urls.has(`${SITE_URL}${entry}`))).toBe(true);
     }
     expect(full).not.toContain("Mode: degraded");

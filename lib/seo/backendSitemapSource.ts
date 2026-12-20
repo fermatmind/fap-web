@@ -21,6 +21,7 @@ type BackendSitemapSourcePayload = {
 type BackendSitemapCareerJobPathOptions = {
   limit?: number;
   requireCurrentInventory?: boolean;
+  includeTraditionalJobs?: boolean;
   signal?: AbortSignal;
   requestTimeoutMs?: number;
 };
@@ -366,6 +367,23 @@ export async function listBackendSitemapCareerJobPaths(
     ? limitCareerJobCandidatePaths(parseCareerCurrentInventory(payload).paths, options.limit)
     : limitCareerJobCandidatePaths(extractBackendSitemapCareerJobPaths(payload), options.limit);
 
+  // Preserve the bilingual inventory contract for other consumers. Only add
+  // published translations whose base slug passed current inventory validation.
+  if (options.includeTraditionalJobs) {
+    const base = new Set(filteredPaths);
+    const traditional = new Set<string>();
+    for (const item of payload.items ?? []) {
+      if (!String(item?.loc).includes("/zh-TW/career/jobs/")) continue;
+      const path = extractPathFromCanonicalUrl(item?.loc);
+      if (path.startsWith("/zh-TW/career/jobs/") && base.has(path.replace("/zh-TW/", "/zh/"))) {
+        traditional.add(path);
+      }
+    }
+    if (options.requireCurrentInventory && traditional.size * 2 !== filteredPaths.length) {
+      throw new Error("Incomplete Traditional Chinese career inventory");
+    }
+    return [...filteredPaths, ...[...traditional].sort()];
+  }
   return filteredPaths;
 }
 

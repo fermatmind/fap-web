@@ -1,5 +1,5 @@
 import { getCmsLandingSurface } from "@/lib/cms/landing-surfaces";
-import type { Locale } from "@/lib/i18n/locales";
+import type { DisplayLocale } from "@/lib/i18n/locales";
 import {
   IQ_LAUNCH_CANONICAL_SLUG,
   resolveIqLaunchSeoGuard,
@@ -12,7 +12,7 @@ type IqSeoRampPayload = {
   };
 };
 
-const authorityCache = new Map<Locale, Promise<IqSeoRampAuthority | null>>();
+const authorityCache = new Map<DisplayLocale, Promise<IqSeoRampAuthority | null>>();
 
 function readRecord(value: unknown): Record<string, unknown> {
   return value && typeof value === "object" && !Array.isArray(value) ? value as Record<string, unknown> : {};
@@ -52,6 +52,9 @@ export function normalizeIqSeoRampAuthority(value: unknown): IqSeoRampAuthority 
     testSlug: readString(record.test_slug),
     scaleCode: readString(record.scale_code),
     formCode: readString(record.form_code),
+    metaTitle: readString(record.meta_title),
+    metaDescription: readString(record.meta_description),
+    questionCount: readRecord(record.structured_data).question_count === 52 ? 52 : undefined,
     canonicalPath: readString(record.canonical_path),
     localizedPaths: readStringRecord(record.localized_paths),
     robots: readString(record.robots),
@@ -82,13 +85,20 @@ export function normalizeIqSeoRampAuthority(value: unknown): IqSeoRampAuthority 
   };
 }
 
-export async function getIqSeoRampAuthorityForLocale(locale: Locale): Promise<IqSeoRampAuthority | null> {
+export async function getIqSeoRampAuthorityForLocale(locale: DisplayLocale): Promise<IqSeoRampAuthority | null> {
   if (!authorityCache.has(locale)) {
     authorityCache.set(
       locale,
       getCmsLandingSurface<IqSeoRampPayload>("tests", locale)
-        .then((surface) => normalizeIqSeoRampAuthority(surface.payloadJson?.seo?.iq_ramp_authority))
+        .then((surface) => {
+          if (surface.locale !== locale || surface.surfaceKey !== "tests" || !surface.isPublic ||
+            !surface.isIndexable || surface.status !== "published") return null;
+          const authority = normalizeIqSeoRampAuthority(surface.payloadJson?.seo?.iq_ramp_authority);
+          return authority?.locale === (locale === "zh" ? "zh-CN" : locale) ? authority : null;
+        })
         .catch(() => null)
+        // Share concurrent reads, without pinning an approval or outage for the process lifetime.
+        .finally(() => authorityCache.delete(locale))
     );
   }
 

@@ -135,6 +135,7 @@ export default async function FixedComparisonPreviewPage({ params, searchParams 
         />
         <ModularCareerComparison
           spec={prunedSpec}
+          sourceFingerprint={governance.publishStatus === "published" ? governance.qualificationBinding?.contentFingerprint : undefined}
           locale={locale}
           pair={pair}
           alternateLocales={modularLocales.length > 1 ? modularLocales : []}

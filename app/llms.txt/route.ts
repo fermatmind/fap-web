@@ -1,3 +1,5 @@
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
+import { directoryLines } from "@/lib/seo/llmsPublicDirectory";
 
 import { NextResponse } from "next/server";
 import { listCmsArticlesForLlmsWithLastKnownGood } from "@/lib/cms/articles";
@@ -57,15 +59,15 @@ const LLMS_FINAL_PATH_DENY_PATTERNS: RegExp[] = [
   /^\/(?:en|zh)\/career\/(?:jobs\/)?compare\/?$/i,
   /^\/career\/jobs$/i,
   /^\/(?:en|zh)\/career\/jobs$/i,
-  /^\/(?:en|zh)\/career\/jobs\/(?:software-developers|digital-forensics-analysts|computer-occupations-all-other)$/i,
+  /^\/(?:en|zh|zh-TW)\/career\/jobs\/(?:software-developers|digital-forensics-analysts|computer-occupations-all-other)$/i,
   /^\/(?:en|zh)\/career\/recommendations$/i,
   /^\/(?:en|zh)\/career\/recommendations\/mbti\/[^/]+$/i,
   /^\/(?:en|zh)\/career\/guides\/[^/]+$/i,
   /^\/ops(?:\/|$)/i,
   /^\/(?:en|zh)\/ops(?:\/|$)/i,
 ];
-const CAREER_JOB_DETAIL_PATH_RE = /^\/(?:en|zh)\/career\/jobs\/[^/?#]+$/i;
-const CAREER_JOB_DETAIL_PARTS_RE = /^\/(?:en|zh)\/career\/jobs\/([^/?#]+)$/i;
+const CAREER_JOB_DETAIL_PATH_RE = /^\/(?:en|zh|zh-TW)\/career\/jobs\/[^/?#]+$/i;
+const CAREER_JOB_DETAIL_PARTS_RE = /^\/(?:en|zh|zh-TW)\/career\/jobs\/([^/?#]+)$/i;
 const EXCLUDED_CAREER_JOB_DETAIL_SLUGS = new Set([
   "software-developers",
   "digital-forensics-analysts",
@@ -104,7 +106,7 @@ function isForbiddenFinalLlmsPath(path: string): boolean {
 }
 
 function shouldKeep(path: string): boolean {
-  return !isForbiddenFinalLlmsPath(path) && shouldIncludeInSitemap(path);
+  return !isExcludedResult(normalizePath(path)) && !isForbiddenFinalLlmsPath(path) && shouldIncludeInSitemap(path);
 }
 
 function dedupePaths(paths: string[]): string[] {
@@ -283,7 +285,7 @@ export async function GET() {
       { timeoutMs: LLMS_ROUTE_CONTENT_PAGE_TIMEOUT_MS }
     ),
     withLlmsRouteBudget(
-      (signal) => listBackendSitemapCareerJobPaths({ limit: LLMS_ROUTE_LIMITS.careerJobs, signal }),
+      (signal) => listBackendSitemapCareerJobPaths({ includeTraditionalJobs: true, limit: LLMS_ROUTE_LIMITS.careerJobs, signal }),
       [],
       { timeoutMs: LLMS_ROUTE_CAREER_JOB_TIMEOUT_MS }
     ),
@@ -373,7 +375,7 @@ export async function GET() {
     "# FermatMind llms.txt",
     `> ${LLMS_CAREER_INTRO}`,
     `Site: ${siteUrl}`,
-    "Languages: en, zh",
+    "Languages: en, zh, zh-TW",
     "",
     ...featuredLines,
     "Primary Entries:",
@@ -425,6 +427,7 @@ export async function GET() {
     `Sitemap: ${toCanonical(siteUrl, "/sitemap.xml")}`,
   ];
 
+  lines.splice(-1, 0, ...directoryLines(lines, siteUrl, false));
   return new NextResponse(lines.join("\n"), {
     headers: {
       "Content-Type": "text/plain; charset=utf-8",

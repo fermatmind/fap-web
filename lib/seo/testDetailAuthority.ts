@@ -67,6 +67,9 @@ export type IqSeoRampAuthority = {
   testSlug: string;
   scaleCode: string;
   formCode: string;
+  metaTitle?: string;
+  metaDescription?: string;
+  questionCount?: number;
   canonicalPath: string;
   localizedPaths: Record<string, string>;
   robots: string;
@@ -121,6 +124,9 @@ export const IQ_LAUNCH_FORBIDDEN_CLAIM_PHRASES = [
   "认证智商",
   "智商排名",
   "人群百分位",
+  "認證智商",
+  "智商分數",
+  "母群體百分位",
 ] as const;
 
 function decision(
@@ -169,11 +175,10 @@ function isExpectedIqCanonicalPath(authority: IqSeoRampAuthority | null | undefi
     return false;
   }
 
-  return [
-    `/en/tests/${IQ_LAUNCH_CANONICAL_SLUG}`,
-    `/zh/tests/${IQ_LAUNCH_CANONICAL_SLUG}`,
-    `/tests/${IQ_LAUNCH_CANONICAL_SLUG}`,
-  ].includes(authority.canonicalPath);
+  const locale = authority.locale === "zh-CN" ? "zh" : authority.locale;
+  if (!["en", "zh", "zh-TW"].includes(locale)) return false;
+  const path = `/${locale}/tests/${IQ_LAUNCH_CANONICAL_SLUG}`;
+  return authority.canonicalPath === path && authority.localizedPaths[locale] === path;
 }
 
 function hasBackendSeoRampAuthority(authority: IqSeoRampAuthority | null | undefined): boolean {
@@ -186,7 +191,8 @@ function hasBackendSeoRampAuthority(authority: IqSeoRampAuthority | null | undef
     authority.authoritySource === "backend_cms_landing_surface" &&
     authority.testSlug === IQ_LAUNCH_CANONICAL_SLUG &&
     authority.scaleCode === "IQ_INTELLIGENCE_QUOTIENT" &&
-    authority.formCode === "IQ_OWNER_ORIGINAL_30" &&
+    (authority.formCode === "IQ_OWNER_ORIGINAL_30" ||
+      (authority.formCode === "IQ_MIXED_52" && authority.questionCount === 52)) &&
     isExpectedIqCanonicalPath(authority) &&
     hasPolicyToken(authority.robots, "index") &&
     !hasPolicyToken(authority.robots, "noindex") &&
@@ -224,7 +230,8 @@ export function resolveIqLaunchSeoGuard(input: IqLaunchSeoGuardInput): IqLaunchS
   const applies = isIqLaunchSlug(input);
   const hasBackendSeoAuthority = input.hasSeoTitle && input.hasSeoDescription;
   const claimText = [input.title, input.description, ...(input.featureList ?? [])].filter(Boolean).join(" ");
-  const unsafeClaimBlocked = applies && hasUnsafeIqLaunchClaim(claimText);
+  const unsafeClaimBlocked = applies && (hasUnsafeIqLaunchClaim(claimText) ||
+    /https?:\/\/|\/(?:reports?|results?|take|share|orders?|payment)(?:[/?#]|$)/i.test(claimText));
   const hasRampAuthority = applies && hasBackendSeoRampAuthority(input.seoRampAuthority);
   const normAuthorityGatePassed = applies && hasNormAuthorityGate(input.seoRampAuthority);
   const claimPolicyGatePassed = applies && hasClaimPolicyGate(input.seoRampAuthority);
@@ -244,7 +251,8 @@ export function resolveIqLaunchSeoGuard(input: IqLaunchSeoGuardInput): IqLaunchS
   const llmsFullExpansionAllowed =
     applies &&
     sitemapLlmsExpansionAllowed &&
-    input.seoRampAuthority?.llmsFullEligible === true;
+    input.seoRampAuthority?.formCode === "IQ_MIXED_52" &&
+    input.seoRampAuthority.llmsFullEligible === true;
   const jsonLdExpansionAllowed =
     applies &&
     baseRampGate &&
