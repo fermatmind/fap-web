@@ -9,7 +9,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
 import type { Questionnaire } from "@/lib/questionnaires/types";
 import { isDirectionalConfigurationValid, readQuestionnaireDraft, scoreDirectionalQuestionnaire } from "@/lib/questionnaires/scoring";
@@ -96,9 +96,23 @@ describe("complete original mini-program relationship values at the existing can
    expect(tracking.trackEvent.mock.calls.filter(([event])=>event==="article_to_test_click")).toHaveLength(0);
   } finally { if(prior)Object.defineProperty(HTMLElement.prototype,"scrollIntoView",prior);else Reflect.deleteProperty(HTMLElement.prototype,"scrollIntoView"); }
  });
- it("uses actual play wrappers for both entries and all30fullguides, keeps four old URLs and avoids duplicate directory/sitemap identities",async()=>{
-  vi.stubEnv("NEXT_PUBLIC_SITE_URL","https://fermatmind.com");vi.resetModules();const entry=await import("@/app/(localized)/[locale]/tests/play/[slug]/page"),guide=await import("@/app/(localized)/[locale]/tests/play/[slug]/results/[portrait]/page"),maps=appendFunSitemapEntries([]);
-  try{for(const locale of["en","zh"]as const){
+ describe("actual play wrappers and all 30 full guides", () => {
+  let entry: typeof import("@/app/(localized)/[locale]/tests/play/[slug]/page");
+  let guide: typeof import("@/app/(localized)/[locale]/tests/play/[slug]/results/[portrait]/page");
+
+  beforeAll(async () => {
+   vi.stubEnv("NEXT_PUBLIC_SITE_URL", "https://fermatmind.com");
+   vi.resetModules();
+   [entry, guide] = await Promise.all([
+    import("@/app/(localized)/[locale]/tests/play/[slug]/page"),
+    import("@/app/(localized)/[locale]/tests/play/[slug]/results/[portrait]/page"),
+   ]);
+  }, 30_000);
+
+  afterAll(() => { vi.unstubAllEnvs(); vi.resetModules(); });
+
+  it.each(["en", "zh"] as const)("keeps legacy URLs and unique directory/sitemap identities for %s", async locale => {
+   const maps = appendFunSitemapEntries([]);
    const path=questionnairePath(locale,quiz.slug),props={params:Promise.resolve({locale,slug:quiz.slug})},html=renderToStaticMarkup(await entry.default(props)),meta=await entry.generateMetadata(props),dom=document.createElement("div");dom.innerHTML=html;
    expect(meta.title).toBe(quiz.seoTitle[locale]);expect(meta.description).toBe(quiz.description[locale]);expect(meta.alternates?.canonical).toBe("https://fermatmind.com"+path);expect(html).toContain(quiz.instructions![locale]);expect(html).toContain("application/ld+json");for(const id of["raw-wins-explanation","ties-explanation","low-direction-explanation"]){const s=quiz.guide.find(x=>x.id===id)!;expect([...dom.querySelectorAll("details p")].some(p=>p.textContent===s.paragraphs[0][locale])).toBe(false);expect(dom.textContent).toContain(s.paragraphs[0][locale]);}
    const directory=document.createElement("div");directory.innerHTML=renderToStaticMarkup(<MoreTests locale={locale}/>);expect(directory.querySelectorAll(`a[href="${path}"]`)).toHaveLength(2);expect(maps.filter(v=>v.loc==="https://fermatmind.com"+path)).toHaveLength(1);
@@ -106,6 +120,6 @@ describe("complete original mini-program relationship values at the existing can
           if (combination) expect(meta.alternates?.languages).toBeUndefined();
           else expectGuideLanguages(meta, {en:"https://fermatmind.com"+questionnaireGuidePath("en",quiz.slug,p.id),"zh-CN":"https://fermatmind.com"+questionnaireGuidePath("zh",quiz.slug,p.id)});
           expect(maps.filter(v=>v.loc==="https://fermatmind.com"+path)).toHaveLength(((!combination)) && !isExcludedResult(path) ? 1 : 0);expect(rendered).toContain("application/ld+json");if(locale==="en")expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);}
-  }}finally{vi.unstubAllEnvs();vi.resetModules();}
+  });
  });
 });
