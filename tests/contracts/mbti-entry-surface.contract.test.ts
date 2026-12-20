@@ -180,10 +180,11 @@ describe("mbti entry surface contract", () => {
     expect(count(source, 'data-testid="personality-start-mbti-cta"')).toBe(0);
   });
 
-  it.each(["zh", "en"] as const)("keeps the MBTI directory reachable through the six-area %s resource navigation", (locale) => {
+  it.each(["zh", "en"] as const)("keeps the MBTI directory reachable through the eight-area %s resource navigation", (locale) => {
     const menu = getHeaderDropdownMenus(locale).find((item) => item.key === "personality")!;
     expect(menu.items.map((item) => item.href)).toEqual([
       "/topics", "/personality", "/personality/big-five", "/personality/enneagram", (locale === "zh" ? "/articles/riasec-holland-career-interest-test-explained" : "/articles/what-is-riasec-holland-code-career-interest-test"), "/articles/what-is-iq-and-how-it-is-measured", "/articles/eq-test-tool-guide",
+      locale === "zh" ? "/learn/reading/jung" : "/learn/jung-archetypes", locale === "zh" ? "/learn/reading/disc" : "/articles/disc-behavior-under-work-pressure",
     ]);
     const mbti = getSelfUnderstandingResources(locale).find((item) => item.id === "mbti")!;
     expect(mbti.paths[0].href).toBe("/personality");

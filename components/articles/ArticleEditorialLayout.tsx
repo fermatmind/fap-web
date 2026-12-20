@@ -1,3 +1,6 @@
+import {Illustration} from "@/components/topics/reading/Reading";
+import {articleFamily} from "@/lib/navigation/selfUnderstandingResources";
+import reading from "@/components/topics/reading/reading.module.css";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import type { CmsArticle } from "@/lib/cms/articles";
@@ -38,6 +41,7 @@ function ArticleImage({ article, mode }: { article: CmsArticle; mode: "card" | "
 
 export function ArticleEditorialLayout({ locale, article, categoryLabel = article.category?.name, related = [], headings, sourceChecked, editorial, schema, navigation, children }: Props) {
   const t = copy[locale];
+  const family=articleFamily(article.slug);
   const compactIntro = article.slug === YEAR_END_BONUS_ARTICLE_SLUG;
   const titleParts = compactIntro && locale === "zh" ? article.title.split(/(奖金)/u) : [article.title];
   const date = article.updatedAt ?? article.publishedAt;
@@ -49,9 +53,10 @@ export function ArticleEditorialLayout({ locale, article, categoryLabel = articl
   const hasContents = headings.some(({ level }) => level === 2);
   const author = <ArticleByline authorName={article.authorName} locale={locale} />;
   return (
-    <main className="fm-article-page" data-language={locale} data-compact-intro={compactIntro || undefined} data-editorial-blocks={editorial || undefined}>
+    <main className={family?"fm-article-page "+reading.editorial:"fm-article-page"} data-language={locale} data-compact-intro={compactIntro || undefined} data-editorial-blocks={editorial || undefined}>
       {schema}
       <header id="what-it-is" className="fm-article-page-header">
+        {family && <Illustration family={family}/>}
         <h1>{titleParts.map((part, index) => part === "奖金"
           ? <span key={index} className="whitespace-nowrap">{part}</span>
           : renderCjkPunctuationText(part, `article-title-${index}`))}</h1>

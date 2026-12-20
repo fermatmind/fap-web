@@ -227,7 +227,7 @@ export default async function TopicsPage({ params, traditionalDirectory }: { par
   const curatedArticles = selectJourneyArticles(articles, articleLandingItems);
   const questionPaths = buildQuestionPaths(locale, withLocale);
   const trustLinks = buildTrustLinks(locale, withLocale);
-  const resources = getSelfUnderstandingResources(locale);
+  const resources = getSelfUnderstandingResources(displayLocale);
   const relationshipLinks = getRelationshipReadingLinks(locale);
 
   const collectionPageJsonLd = buildCollectionPageJsonLd({

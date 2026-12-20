@@ -1,3 +1,4 @@
+import {TypePairPicker} from "@/components/personality/TypePairPicker";
 import { getMbtiResultPortrait } from "@/lib/mbti/resultPortrait";
 import { withTraditionalPersonalityLanguageAlternates } from "@/lib/seo/personalityLanguageAlternates";
 import type { Metadata } from "next";
@@ -207,6 +208,7 @@ function TypeGroupBrowse({
   const comparisonLabel = (item: ComparisonListItem) =>
     item.leftType && item.rightType ? `${item.leftType} VS ${item.rightType}` : item.title;
   const allComparisonItems = comparisonGroups.flatMap((group) => group.items);
+  const pairs = allComparisonItems.filter(item=>item.comparisonType==="mbti_cross_type"&&item.href).map(item=>[(item.leftType||item.baseTypeCodes[0]||"").toUpperCase(),(item.rightType||item.baseTypeCodes[1]||"").toUpperCase(),item.href]);
   const popularComparisons = allComparisonItems.slice(0, 8);
   const comparisonHrefByBaseType = new Map(
     allComparisonItems
@@ -327,7 +329,7 @@ function TypeGroupBrowse({
             </div>
           </div>
 
-          <div className="grid gap-4 sm:grid-cols-2">
+          {pairs.length ? <TypePairPicker pairs={pairs} locale={locale}/> : <div className="grid gap-4 sm:grid-cols-2">
             {featureItems.map((item) => {
               const Icon = item.icon;
 
@@ -346,7 +348,7 @@ function TypeGroupBrowse({
                 </div>
               );
             })}
-          </div>
+          </div>}
         </div>
       </section>
 

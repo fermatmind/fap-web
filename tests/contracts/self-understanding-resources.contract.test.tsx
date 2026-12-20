@@ -7,11 +7,11 @@ import { getRelationshipReadingLinks, getSelfUnderstandingMenu, getSelfUnderstan
 vi.mock("next/link", () => ({ default: ({ href, children, className }: React.AnchorHTMLAttributes<HTMLAnchorElement> & { prefetch?: boolean }) => <a href={href} className={className}>{children}</a> }));
 
 describe("self-understanding reading directory", () => {
-  it.each(["zh", "en"] as const)("connects all six %s menu destinations to three reading paths and a separate assessment", async (locale) => {
+  it.each(["zh", "en"] as const)("connects all eight %s menu destinations to three reading paths and a separate assessment", async (locale) => {
     const { container } = render(<SelfUnderstandingResources locale={locale} />);
     const resources = getSelfUnderstandingResources(locale);
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
-    expect(screen.getAllByRole("heading", { level: 2 })).toHaveLength(6);
+    expect(screen.getAllByRole("heading", { level: 2 })).toHaveLength(8);
     for (const [index, resource] of resources.entries()) {
       expect(new Set(resource.paths.map((path) => path.href)).size).toBe(3);
       const menuHref = getSelfUnderstandingMenu(locale)[index + 1].href;

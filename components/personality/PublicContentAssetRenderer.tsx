@@ -1,3 +1,4 @@
+import {ReadingHero, Chapters} from "@/components/topics/reading/Reading";
 import Link from "next/link";
 import { ArrowRight, BookOpen, ShieldCheck } from "lucide-react";
 import { SanitizedCmsHtml } from "@/components/content/SanitizedCmsHtml";
@@ -75,6 +76,8 @@ function sourceTypeLabel(value: string): string {
   return value.replaceAll("_", " ");
 }
 
+function Embedded({children}:{children:React.ReactNode; family?:string; locale?:AssetDisplayLocale}){return <>{children}</>}
+
 export function PublicContentAssetRenderer({
   asset,
   locale,
@@ -88,6 +91,8 @@ export function PublicContentAssetRenderer({
   localizeTypeLinks?: boolean;
   sectionSupplement?: { sectionId: string; content: React.ReactNode };
 }) {
+  const Body = embedded ? Embedded : Chapters;
+  const Hero = embedded ? Embedded : ReadingHero;
   const Root = embedded || locale === "zh-TW" ? "div" : "main";
   const Title = embedded ? "h2" : "h1";
   const testCta = frameworkCta(asset, locale);
@@ -118,7 +123,7 @@ export function PublicContentAssetRenderer({
   return (
     <Root className="bg-[var(--fm-bg)] text-[var(--fm-text)]" data-testid={`${asset.framework}-public-content-page`}>
       <section className="border-b border-[var(--fm-border)] bg-[var(--fm-surface)]">
-        <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 lg:py-18">
+        <div className="mx-auto max-w-[1272px] px-5"><Hero family={asset.framework}>
           <div className="space-y-7">
             <div className="inline-flex items-center gap-2 rounded-full border border-[var(--fm-border)] bg-white px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-[var(--fm-text-muted)]">
               <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
@@ -147,12 +152,13 @@ export function PublicContentAssetRenderer({
             </div>
           </div>
 
-        </div>
+        </Hero></div>
       </section>
 
       <EnneagramEditorialSupplement asset={asset} locale={locale} />
 
-      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-12 md:px-8 lg:grid-cols-[minmax(0,1fr)_300px]">
+      <div className={embedded?"grid min-w-0 gap-6":"mx-auto max-w-[1272px] px-5 pb-12"}>
+        <Body locale={locale}>
         <div className="space-y-8">
           {visibleSections.map((section) => (
             <section
@@ -269,7 +275,7 @@ export function PublicContentAssetRenderer({
           ) : null}
         </div>
 
-        <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
+        <aside className="mt-6 space-y-6">
           {hasEditorialAuthority ? (
             <section
               className="rounded-2xl border border-[var(--fm-border)] bg-white p-5 shadow-[var(--fm-shadow-sm)]"
@@ -365,6 +371,7 @@ export function PublicContentAssetRenderer({
             </section>
           ) : null}
         </aside>
+        </Body>
       </div>
     </Root>
   );
