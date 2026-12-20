@@ -140,7 +140,8 @@ const CAREER_ATTRIBUTION_INGEST_FIELDS = [
 ] as const;
 
 // The native SEO ingest is strict. Request identity travels in X-Request-Id;
-// browser-only CTA detail must not broaden the backend event schema.
+// Keep browser-only CTA detail and all attempt/order IDs (even masked) out
+// of the privacy ingest. See MbtiAttributionEventController::SEO_FORBIDDEN_IDENTIFIER_KEYS.
 const SEO_ATTRIBUTION_INGEST_FIELDS = [
   "entry_surface",
   "source_page_type",
@@ -153,18 +154,10 @@ const SEO_ATTRIBUTION_INGEST_FIELDS = [
   "landing_path",
   "current_path",
   "locale",
-  "attempt_id",
-  "attemptIdMasked",
-  "target_attempt_id",
   "answered_count",
   "durationMs",
   "duration_ms",
   "duration_bucket",
-  "order_no",
-  "orderNo",
-  "orderNoMasked",
-  "order_id",
-  "transaction_id",
   "amount",
   "value",
   "price",
@@ -380,6 +373,8 @@ export async function POST(request: NextRequest) {
 
   const responses = await Promise.all(
     targets.map(async (url) => {
+      // Fixed classifications only. Never log URLs, response bodies or identifiers.
+      const target = url === seoAttributionTarget ? "seo" : url === nativeCareerAttributionTarget ? "career" : "other";
       try {
         const response = await fetch(url, {
           method: "POST",
@@ -403,8 +398,12 @@ export async function POST(request: NextRequest) {
               .map(key => [key, event.payload[key as keyof typeof event.payload]])) } : event),
         });
 
+        if (!response.ok) {
+          console.warn(JSON.stringify({ event: "track_forward_failed", target, status: response.status }));
+        }
         return response.ok;
       } catch {
+        console.warn(JSON.stringify({ event: "track_forward_failed", target, status: "transport" }));
         return false;
       }
     })
