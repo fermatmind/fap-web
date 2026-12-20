@@ -1,3 +1,4 @@
+import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { entertainmentGuideProfile } from "@/lib/questionnaires/entertainmentGuideSeo";
 import { prepareQuestionnaireResultReadings } from "@/lib/questionnaires/result-content/readings";
 import { createHash } from "node:crypto";
@@ -143,7 +144,7 @@ describe("T040 original six-character unofficial fan quiz", () => {
     try {
       for (const locale of ["en", "zh"] as const) {
         const props = { params: Promise.resolve({ locale, slug: quiz.slug }) }, path = `/${locale}/tests/explore/chiikawa`;
-        const html = renderToStaticMarkup(await entry.default(props)), metadata = await entry.generateMetadata(props);
+        const html = await checkLandingAndRenderFallback(locale, () => entry.default(props), quiz.slug), metadata = await entry.generateMetadata(props);
         expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${path}`); expect(metadata.title).toBe(quiz.seoTitle[locale]);
         const entryDom = document.createElement("div"); entryDom.innerHTML = html;
         expect(entryDom.querySelector('[data-ent-module="method"]')?.textContent).toContain(quiz.instructions![locale]);

@@ -1,3 +1,4 @@
+import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { expectGuideLanguages } from "../fixtures/questionnaires/guideLanguages";
 import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { createHash } from "node:crypto";
@@ -91,7 +92,7 @@ describe("T076 original gender-neutral Egen-Teto first-move edition", () => {
     expect(discQuiz.profiles).toHaveLength(15);
     for (const locale of ["en", "zh"] as const) {
       const root = document.createElement("div");
-      root.innerHTML = renderToStaticMarkup(await egenTeto({ params: Promise.resolve({ locale, slug: "egen-teto" }) }));
+      root.innerHTML = await checkLandingAndRenderFallback(locale, () => egenTeto({ params: Promise.resolve({ locale, slug: "egen-teto" }) }), quiz.slug);
       expect(root.querySelector('[aria-labelledby="questionnaire-results"] > p')?.textContent)
         .toContain(locale === "zh" ? "全部2个单项" : "all 2 single directions");
       const page = await disc({ params: Promise.resolve({ locale }) });
@@ -110,7 +111,7 @@ describe("T076 original gender-neutral Egen-Teto first-move edition", () => {
     try {
       for (const locale of ["en", "zh"] as const) {
         const path = `/${locale}/tests/explore/egen-teto`, props = { params: Promise.resolve({ locale, slug: quiz.slug }) };
-        const rendered = renderToStaticMarkup(await entry.default(props)), meta = await entry.generateMetadata(props), root = document.createElement("div"); root.innerHTML = rendered;
+        const rendered = await checkLandingAndRenderFallback(locale, () => entry.default(props), quiz.slug), meta = await entry.generateMetadata(props), root = document.createElement("div"); root.innerHTML = rendered;
         expect(root.textContent).toContain(quiz.instructions![locale]); expect(meta.title).toBe(quiz.seoTitle[locale]); expect(meta.description).toBe(quiz.description[locale]);
         expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${path}`);
         expect(renderToStaticMarkup(<MoreTests locale={locale} />)).toContain(`href="${path}"`);

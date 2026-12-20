@@ -1,3 +1,4 @@
+import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { expectGuideLanguages } from "../fixtures/questionnaires/guideLanguages";
 import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { currentStandaloneGuidePrivacy } from "@/lib/entertainment/flagship/standalone-guide-privacy";
@@ -109,7 +110,7 @@ describe("T177 full preliminary public-domain IPIP HEXACO-like 240-item edition"
     vi.stubEnv("NEXT_PUBLIC_SITE_URL", "https://fermatmind.com"); vi.resetModules();
     const entry = await import("@/app/(localized)/[locale]/tests/explore/[slug]/page"), guide = await import("@/app/(localized)/[locale]/tests/explore/[slug]/results/[profile]/page"), maps = appendFunSitemapEntries([]);
     try { for (const locale of ["en", "zh"] as const) {
-      const path = `/${locale}/tests/explore/hexaco`, props = { params: Promise.resolve({ locale, slug: quiz.slug }) }, html = renderToStaticMarkup(await entry.default(props)), metadata = await entry.generateMetadata(props);
+      const path = `/${locale}/tests/explore/hexaco`, props = { params: Promise.resolve({ locale, slug: quiz.slug }) }, html = await checkLandingAndRenderFallback(locale, () => entry.default(props), quiz.slug), metadata = await entry.generateMetadata(props);
       expect(metadata.title).toBe(quiz.seoTitle[locale]); expect(metadata.description).toBe(quiz.description[locale]); expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${path}`); expect(html).toContain(quiz.instructions![locale]);
       const entryDom = document.createElement("div"); entryDom.innerHTML = html; const method = entryDom.querySelector('[aria-labelledby="questionnaire-insight-method"]')!; expect(method.querySelectorAll("p")).toHaveLength(3); for (const section of quiz.guide) expect(method.textContent).toContain(currentStandaloneGuidePrivacy(section.paragraphs[0][locale], locale)); expect(method.closest("details")).toBeNull();
       expect(renderToStaticMarkup(<MoreTests locale={locale} />)).toContain(`href="${path}"`); expect(html).toContain(locale === "en" ? "Preliminary IPIP 240 items" : "IPIP 初步版 240 题");

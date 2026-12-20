@@ -1,3 +1,4 @@
+import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { expectGuideLanguages } from "../fixtures/questionnaires/guideLanguages";
 import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { createHash } from "node:crypto";
@@ -75,7 +76,7 @@ describe("original12 everyday mix-up choices and six complete guides", () => {
     vi.stubEnv("NEXT_PUBLIC_SITE_URL", "https://fermatmind.com"); const entry = await import("@/app/(localized)/[locale]/tests/explore/[slug]/page"), guide = await import("@/app/(localized)/[locale]/tests/explore/[slug]/results/[profile]/page"), maps = appendFunSitemapEntries([]);
     try {
       for (const l of ["en", "zh"] as const) {
-        const path = `/${l}/tests/explore/${quiz.slug}`, props = { params: Promise.resolve({ locale: l, slug: quiz.slug }) }, html = renderToStaticMarkup(await entry.default(props)), meta = await entry.generateMetadata(props), dom = document.createElement("div"); dom.innerHTML = html;
+        const path = `/${l}/tests/explore/${quiz.slug}`, props = { params: Promise.resolve({ locale: l, slug: quiz.slug }) }, html = await checkLandingAndRenderFallback(l, () => entry.default(props), quiz.slug), meta = await entry.generateMetadata(props), dom = document.createElement("div"); dom.innerHTML = html;
         expect(meta.title).toBe(quiz.seoTitle[l]); expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${path}`); expect(dom.textContent).toContain(l === "zh" ? "原创日常乌龙选择 · 六篇全文免费" : "Original everyday mix-up choices · Six full guides free");
         for (const s of quiz.guide) for (const t of s.paragraphs) expect(dom.textContent).toContain(t[l]); expect(renderToStaticMarkup(<MoreTests locale={l} />)).toContain(`href="${path}"`); expect(maps.some(e => e.loc === `https://fermatmind.com${path}`)).toBe(true);
         for (const p of quiz.profiles) {

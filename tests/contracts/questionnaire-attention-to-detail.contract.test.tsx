@@ -1,3 +1,4 @@
+import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { expectGuideLanguages } from "../fixtures/questionnaires/guideLanguages";
 import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { prepareQuestionnaireResultReadings } from "@/lib/questionnaires/result-content/readings";
@@ -88,7 +89,7 @@ describe("T156 original closed-information attention-to-detail practice", () => 
   it("publishes10nativeENZHpageswith practice language,complete guides and correct publicSEO", async () => {
     vi.stubEnv("NEXT_PUBLIC_SITE_URL", "https://fermatmind.com"); vi.resetModules(); const entry = await import("@/app/(localized)/[locale]/tests/explore/[slug]/page"), guide = await import("@/app/(localized)/[locale]/tests/explore/[slug]/results/[profile]/page"), maps = appendFunSitemapEntries([]);
     try { for (const locale of ["en", "zh"] as const) {
-      const path = `/${locale}/tests/explore/attention-to-detail`, props = { params: Promise.resolve({ locale, slug: quiz.slug }) }, html = renderToStaticMarkup(await entry.default(props)), meta = await entry.generateMetadata(props);
+      const path = `/${locale}/tests/explore/attention-to-detail`, props = { params: Promise.resolve({ locale, slug: quiz.slug }) }, html = await checkLandingAndRenderFallback(locale, () => entry.default(props), quiz.slug), meta = await entry.generateMetadata(props);
       expect(meta.title).toBe(quiz.seoTitle[locale]); expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${path}`); expect(html).toContain(quiz.instructions![locale]); expect(renderToStaticMarkup(<MoreTests locale={locale} />)).toContain(`href="${path}"`);
       expect(html).toContain(locale === "zh" ? "原创练习题" : "Original practice bank");
       for (const profile of quiz.profiles) {

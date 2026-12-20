@@ -1,3 +1,4 @@
+import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { expectGuideLanguages } from "../fixtures/questionnaires/guideLanguages";
 import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { createHash } from "node:crypto";
@@ -50,7 +51,7 @@ describe("T172 original Chinese-zodiac symbolic story choices",()=>{
   });
   it("publishes26nativeENZHpublicpages with completeportraits,canonicalpairs,sitemap andfreeentrylinks",async()=>{
     vi.stubEnv("NEXT_PUBLIC_SITE_URL","https://fermatmind.com");vi.resetModules();const entry=await import("@/app/(localized)/[locale]/tests/explore/[slug]/page"),guide=await import("@/app/(localized)/[locale]/tests/explore/[slug]/results/[profile]/page"),maps=appendFunSitemapEntries([]);
-    try{for(const locale of ["en","zh"] as const){const path=`/${locale}/tests/explore/chinese-zodiac`,props={params:Promise.resolve({locale,slug:quiz.slug})},html=renderToStaticMarkup(await entry.default(props)),meta=await entry.generateMetadata(props);expect(meta.title).toBe(quiz.seoTitle[locale]);expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${path}`);expect(html).toContain(quiz.instructions![locale]);
+    try{for(const locale of ["en","zh"] as const){const path=`/${locale}/tests/explore/chinese-zodiac`,props={params:Promise.resolve({locale,slug:quiz.slug})},html=await checkLandingAndRenderFallback(locale, () => entry.default(props), quiz.slug),meta=await entry.generateMetadata(props);expect(meta.title).toBe(quiz.seoTitle[locale]);expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${path}`);expect(html).toContain(quiz.instructions![locale]);
         const entryDom = document.createElement("div"); entryDom.innerHTML = html;
         expect(entryDom.querySelector("h1")?.textContent).toBe(quiz.title[locale]);
         expect(renderToStaticMarkup(<MoreTests locale={locale} />)).toContain(quiz.title[locale]);expect(renderToStaticMarkup(<MoreTests locale={locale}/>)).toContain(`href="${path}"`);

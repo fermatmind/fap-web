@@ -1,3 +1,4 @@
+import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
@@ -80,7 +81,7 @@ describe("T094 closed source projection and full public readings", () => {
     try {
       const entry = await import("@/app/(localized)/[locale]/tests/explore/[slug]/page"), guide = await import("@/app/(localized)/[locale]/tests/explore/[slug]/results/[profile]/page"), maps = appendFunSitemapEntries([]);
       for (const locale of ["en", "zh"] as const) {
-        const path = `/${locale}/tests/explore/annoying-person-test`, ep = { params: Promise.resolve({ locale, slug: quiz.slug }) }, dom = document.createElement("div"); dom.innerHTML = renderToStaticMarkup(await entry.default(ep)); const metadata = await entry.generateMetadata(ep);
+        const path = `/${locale}/tests/explore/annoying-person-test`, ep = { params: Promise.resolve({ locale, slug: quiz.slug }) }, dom = document.createElement("div"); dom.innerHTML = await checkLandingAndRenderFallback(locale, () => entry.default(ep), quiz.slug); const metadata = await entry.generateMetadata(ep);
         expect(metadata.title).toBe(quiz.seoTitle[locale]); expect(metadata.description).toBe(quiz.description[locale]); expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${path}`); expect(dom.textContent).toContain(quiz.instructions![locale]); expect(renderToStaticMarkup(<MoreTests locale={locale} />)).toContain(`href="${path}"`);
         const method = dom.querySelector('[aria-labelledby="questionnaire-method"]'); expect(method?.querySelectorAll("p")).toHaveLength(3); expect(method?.querySelectorAll("h3")).toHaveLength(3); for (const s of quiz.guide.filter(s => methodIds.includes(s.id))) for (const t of s.paragraphs) expect(method?.textContent).toContain(t[locale]);
         for (const p of quiz.profiles) { const native = `${path}/results/${p.id}`, gp = { params: Promise.resolve({ locale, slug: quiz.slug, profile: p.id }) }, own = document.createElement("div"); own.innerHTML = renderToStaticMarkup(await guide.default(gp)); const gm = await guide.generateMetadata(gp);

@@ -509,9 +509,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return mentalAgeLanding ? { ...metadata, title: { absolute: mentalAgeLanding.metaTitle } } : metadata;
 }
 
-export default async function QuestionnairePage({ params, take = false }: Props & { take?: boolean }) {
+export default async function QuestionnairePage({ params, take = false, takeInstructions }: Props & { take?: boolean; takeInstructions?: string }) {
   const { locale: input, slug } = await params, locale = resolveLocale(input), zh = locale === "zh";
-  const quiz = await loadQuestionnaire(slug);
+  const source = await loadQuestionnaire(slug);
+  const quiz = take && zh && takeInstructions && source?.instructions && source.instructions.zh !== takeInstructions
+    ? { ...source, instructions: { ...source.instructions, zh: takeInstructions } }
+    : source;
   if (quiz?.kind === "patronus20" && !isPatronusConfigurationValid(quiz)) notFound();
   if (quiz?.kind === "mental-age") { if (!isMentalAgeConfigurationValid(quiz)) notFound(); return <MentalAgeClassicPage quiz={quiz} locale={locale} take={take} />; }
   if (quiz?.kind === "sudden-fear20") {

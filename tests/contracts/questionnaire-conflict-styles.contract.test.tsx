@@ -1,3 +1,4 @@
+import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
@@ -124,7 +125,7 @@ describe("T089 original conflict-handling reflection", () => {
     expect((await loadQuestionnaire(quiz.slug))?.code).toBe(quiz.code); const maps = appendFunSitemapEntries([]);
     for (const locale of ["en","zh"] as const) {
       const path = `/${locale}/tests/explore/${quiz.slug}`, props = { params:Promise.resolve({ locale, slug:quiz.slug }) }, dom = document.createElement("div");
-      dom.innerHTML = renderToStaticMarkup(await entry.default(props)); expect(dom.querySelector("h1")?.textContent).toBe(quiz.title[locale]);
+      dom.innerHTML = await checkLandingAndRenderFallback(locale, () => entry.default(props), quiz.slug); expect(dom.querySelector("h1")?.textContent).toBe(quiz.title[locale]);
       for (const id of ["facet-scoring","facet-reading","facet-comparison"]) expect(dom.querySelector("#questionnaire-method")?.textContent).toContain(quiz.guide.find(section => section.id === id)!.paragraphs[0][locale]);
       const metadata = await entry.generateMetadata(props); expect(metadata.title).toBe(quiz.seoTitle[locale]); expect(metadata.description).toBe(quiz.description[locale]); expect(metadata.alternates?.canonical).toBe("https://fermatmind.com"+path);
       const hub = document.createElement("div"); hub.innerHTML = renderToStaticMarkup(<MoreTests locale={locale}/>); expect(hub.querySelectorAll(`article:has(a[href='${path}'])`)).toHaveLength(1); expect(hub.querySelectorAll(`a[href='${path}']`)).toHaveLength(2); expect(maps.filter(row => row.loc === "https://fermatmind.com"+path)).toHaveLength(1);

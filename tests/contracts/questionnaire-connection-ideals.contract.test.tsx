@@ -1,3 +1,4 @@
+import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
@@ -104,7 +105,7 @@ describe("Original fictional connection ideals, without partner identification",
       const maps = appendFunSitemapEntries([]);
       for (const locale of ["en", "zh"] as const) {
         const path = `/${locale}/tests/explore/${quiz.slug}`, props = { params: Promise.resolve({ locale, slug: quiz.slug }) };
-        const html = renderToStaticMarkup(await entry.default(props)), meta = await entry.generateMetadata(props), dom = document.createElement("div"); dom.innerHTML = html;
+        const html = await checkLandingAndRenderFallback(locale, () => entry.default(props), quiz.slug), meta = await entry.generateMetadata(props), dom = document.createElement("div"); dom.innerHTML = html;
         expect(dom.querySelector("h1")?.textContent).toBe(quiz.title[locale]); expect(dom.textContent).toContain(quiz.instructions![locale]);
         expect(Array.from(dom.querySelectorAll("[data-hero-facts] > span"), node => node.textContent).join(" · ")).toBe(locale === "zh" ? "12次比较 · 约4分钟 · 无需注册 · 完整指南免费" : "12 comparisons · about 4 minutes · no signup · full guides free");
         expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${path}`);

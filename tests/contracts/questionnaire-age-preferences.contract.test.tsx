@@ -1,3 +1,4 @@
+import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { entertainmentGuideProfile } from "@/lib/questionnaires/entertainmentGuideSeo";
 import assert from "node:assert/strict";
@@ -131,7 +132,7 @@ describe("original adult age-context choices and all seven complete readings", (
     const maps = appendFunSitemapEntries([]);
     for (const locale of ["en", "zh"] as const) {
       const path = `/${locale}/tests/explore/${quiz.slug}`, props = { params: Promise.resolve({ locale, slug: quiz.slug }) };
-      const dom = document.createElement("div"); dom.innerHTML = renderToStaticMarkup(await entry.default(props));
+      const dom = document.createElement("div"); dom.innerHTML = await checkLandingAndRenderFallback(locale, () => entry.default(props), quiz.slug);
       expect(dom.querySelector("h1")?.textContent).toBe(quiz.title[locale]); expect(dom.textContent).toContain(quiz.instructions![locale]);
       for (const id of ["raw-wins-explanation", "ties-explanation", "low-direction-explanation"]) {
         const text = quiz.guide.find(s => s.id === id)!.paragraphs[0][locale];
