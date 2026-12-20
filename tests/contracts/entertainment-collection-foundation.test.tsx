@@ -1,5 +1,6 @@
 import { expect, it } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
+import collection from "@/components/entertainment/landing/foundation/copy/collection.zh.json";
 import catalog from "@/lib/questionnaires/catalog.json";
 import { loadQuestionnaire } from "@/lib/questionnaires/loaders";
 import { usesCollectionCopy } from "@/components/entertainment/landing/foundation/admission";
@@ -9,6 +10,9 @@ import Explore from "@/app/(localized)/[locale]/tests/explore/[slug]/page";
 const active = catalog.filter(({ slug }) => usesCollectionCopy(slug, "zh"));
 it("keeps the reviewed collection isolated", () => {
   expect(active).toHaveLength(106);
+  expect(Object.keys(collection).sort()).toEqual(
+    active.map((q) => q.slug).sort(),
+  );
   for (const { slug } of active) {
     expect(usesCollectionCopy(slug, "en")).toBe(false);
     expect(usesCollectionCopy(slug, "zh-TW")).toBe(false);
@@ -27,9 +31,38 @@ it.each(active.map((row) => row.slug))(
       q.title.zh,
     );
     expect(el.querySelectorAll(".deck .switch button")).toHaveLength(4);
-    expect(el.querySelectorAll("[data-ent-faq]").length).toBeGreaterThanOrEqual(
-      5,
+    const copy = collection[slug as keyof typeof collection];
+    const schema = JSON.parse(
+      el.querySelector("#" + slug + "-landing-schema")!.textContent!,
     );
+    const faq = schema["@graph"].find(
+      (item: { "@type": string }) => item["@type"] === "FAQPage",
+    );
+    expect(faq.mainEntity).toEqual(
+      copy.faq.map(([name, text]) => ({
+        "@type": "Question",
+        name,
+        acceptedAnswer: { "@type": "Answer", text },
+      })),
+    );
+    const questions = el.querySelectorAll("[data-ent-faq]");
+    expect(questions).toHaveLength(copy.faq.length);
+    copy.faq.forEach(([question, answer], index) => {
+      expect(questions[index].textContent).toContain(question);
+      expect(questions[index].textContent).toContain(answer);
+    });
+    const landing = el.querySelector("[data-ent-foundation]")!;
+    const visibleText = landing.textContent ?? "";
+    const comparisons = landing.querySelectorAll(".alternatives tbody tr");
+    expect(comparisons).toHaveLength(copy.compare.length);
+    copy.compare.forEach(([name, text, note], index) => {
+      const row = comparisons[index];
+      expect(row.querySelector("th")?.textContent).toBe(name);
+      expect(row.querySelector("td")?.textContent).toBe(text + note);
+      expect(row.querySelector("small")?.textContent).toBe(note);
+    });
+    for (const text of Object.values(copy).flat(2))
+      expect(visibleText.includes(text), slug + " " + text).toBe(true);
     expect(el.querySelector("[data-ent-start]")?.getAttribute("href")).toBe(
       "#ent-activity",
     );

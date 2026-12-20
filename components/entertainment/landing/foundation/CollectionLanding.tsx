@@ -1,5 +1,5 @@
 import { completionGapEditorial } from "@/components/questionnaires/CompletionGapEditorial";
-import prompts from "./copy/collectionPrompts.zh.json";
+import collection from "./copy/collection.zh.json";
 import references from "./copy/collectionReferences.json";
 import type { ComponentProps } from "react";
 import type { Questionnaire } from "@/lib/questionnaires/types";
@@ -60,6 +60,8 @@ export async function collectionLanding(
   const facts = [count + " 题", "约 " + q.minutes + " 分钟", "免注册"];
   const start = practice ? "开始练习" : "开始测试";
 
+  const content = collection[slug as keyof typeof collection];
+  if (!content) throw Error("Missing zh landing copy for " + slug);
   const extra = completionGapEditorial[slug];
   const notes: Pair[] = [...q.guide, ...(extra?.sections ?? [])]
     .map(
@@ -67,10 +69,6 @@ export async function collectionLanding(
         [g.title.zh, current(g.paragraphs.map((p) => p.zh).join(""))] as Pair,
     )
     .filter(([name, body]) => body && current(name));
-  const rawFAQ: Pair[] = [...(extra?.faq ?? []), ...q.faq].map((f) => [
-    f.question.zh,
-    f.answer.zh,
-  ]);
   const inline = hasInlineChoice(slug);
   const path = questionnairePath("zh", slug);
   function render(edit?: Editorial) {
@@ -91,22 +89,9 @@ export async function collectionLanding(
       p.title.zh,
       edit?.profiles.find((item) => item.id === p.id)?.lead || p.summary.zh,
     ]);
-    const faq: Pair[] = [];
-    for (const [question, answer] of [...(copy?.faq ?? []), ...rawFAQ]) {
-      if (
-        !current(question) ||
-        !current(answer) ||
-        faq.some(([name]) => name === question)
-      )
-        continue;
-      faq.push([question, current(answer)]);
-      if (copy && faq.length >= Math.max(5, copy.faq.length)) break;
-    }
-    if (faq.length < 5)
-      faq.push([
-        "完成这份测试大约需要多久？",
-        "共 " + count + " 题，预计用时约 " + q.minutes + " 分钟。",
-      ]);
+    const faq = content.faq.map(
+      ([question, answer]): Pair => [question, answer],
+    );
     const base = plan({
       slug,
       lang: "zh",
@@ -131,7 +116,6 @@ export async function collectionLanding(
         );
     const tips = notes.filter(([name]) => name !== example[0]);
     const reading = [...tips, ...faq.filter(([name]) => name !== example[0])];
-    const related = reading.slice(0, 3);
     // Keep bilingual names in the full index. Compact cards use the local name.
     const topics = [...rows, ...reading]
       .slice(0, 4)
@@ -143,66 +127,48 @@ export async function collectionLanding(
       );
     const cards = (pairs: readonly (readonly string[])[]) =>
       pairs.map(([title, text]) => ({ title, text }));
-    const prompt = prompts[slug as keyof typeof prompts];
-    const intro =
-      copy?.description ||
-      (q.description.zh.startsWith(prompt.slice(0, 5))
-        ? q.introduction.zh.split("。")[0] + "。"
-        : q.description.zh);
+    const { prompt, intro } = content;
     const page = authored(base, {
       hero: { prompt: ["", prompt, ""], intro, primary: start },
       benefits: {
         title: copy?.benefitsTitle ?? "完成后可以看到什么？",
         lead: copy?.facts || q.introduction.zh.split("\n")[0],
-        items: cards(
-          copy?.benefits.slice(0, 3) ?? [
-            ["题量与时间", facts.slice(0, 2).join("，")],
-            ["计分方法", current(profiles[0].scoreReading.zh) || example[1]],
-            [
-              "结果指南",
-              "可查看" +
-                profiles.length +
-                "篇解读，从「" +
-                profiles[0].title.zh +
-                "」开始。",
-            ],
-          ],
-        ),
+        items: cards(content.benefits),
       },
       meaning: {
         title: practice ? "这些题考什么？" : "从哪些角度看结果？",
         lead: copy ? q.introduction.zh.split("\n")[0] : instructions,
-        topics: cards(topics),
+        topics: cards(content.meaning),
       },
       scoring: {
         title: example[0],
         example: example[1],
         label: "计分示例",
-        steps: practice
-          ? [
-              "选出你认为正确的答案。",
-              "查看各组答对的题数。",
-              "对照解析，回看判断依据。",
-            ]
-          : [
-              "读完题目和选项。",
-              "按自己的实际情况作答。",
-              "对照结果说明，回想具体情境。",
-            ],
+        steps: content.steps,
         note:
           copy?.formula || "示例用于说明计算方法，你的结果以本次完整作答为准。",
         caption: "示例仅供了解测试方式",
       },
       reading: {
         lead: "阅读「" + title + "」结果时，可以先看下面几个问题。",
-        cards: cards(related),
+        cards: cards(content.reading),
         notes: copy ? [] : tips.slice(3),
+      },
+      compare: {
+        label: "对比",
+        title: practice ? "这些题型有什么区别？" : "容易混淆的地方",
+        // The third column is reserved for short, non-wrapping labels.
+        headers: ["比较项", "含义与区别"],
+        rows: content.compare.map(([name, text, note]) => [
+          { text: name },
+          { text, note },
+        ]),
       },
       finish: {
         primary: start,
         short: start,
-        title: practice ? "准备好练一组题了吗？" : "准备好开始了吗？",
-        intro: "完成 " + count + " 题后，查看你的" + title + "结果。",
+        title: content.finish,
+        intro: "请留出连续作答的时间，刷新页面后要重新开始。",
       },
     });
     if (!inline)
@@ -210,20 +176,20 @@ export async function collectionLanding(
         row.cells[0].image = edit?.profiles[i]?.image?.src;
         row.cells[0].href = questionnaireGuidePath("zh", slug, profiles[i].id);
       });
-    if (edit && copy)
-      page.compare = {
-        id: "alternatives",
-        label: "对比",
-        title: copy.compareTitle,
-        intro: [],
-        headers: [...copy.columns],
-        rows: copy.compare.map((row, i) => ({
-          cells: row.map((text, j) => ({
-            text,
-            href: j === 0 ? (edit.compareLinks[i] ?? undefined) : undefined,
-          })),
-        })),
-      };
+    // Related destinations belong to the original test names, not row positions.
+    if (edit && copy && page.compare) {
+      const links = copy.compare.flatMap(([text], i) => {
+        const href = edit.compareLinks[i];
+        return href ? [{ text, href }] : [];
+      });
+      if (links.length)
+        page.compare.intro = [
+          [
+            "相关测试：",
+            ...links.flatMap((link, i) => (i ? ["、", link] : [link])),
+          ],
+        ];
+    }
     if (inline) {
       page.atlas!.rows.forEach((row, i) => {
         row.id = "result-" + profiles[i].id;
