@@ -1,4 +1,4 @@
-import { Chapters } from "@/components/topics/reading/Reading";
+import { Chapters, ReadingHero } from "@/components/topics/reading/Reading";
 import reading from "@/components/topics/reading/reading.module.css";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -189,7 +189,7 @@ export function Reading({ route }: { route: Route }) {
   };
   const url = canonicalUrl(path);
   return (
-    <article className={s.page} data-cognitive-reading={id}>
+    <main><article className={s.page} data-cognitive-reading={id}>
       <JsonLd
         id="jcf-reading"
         data={{
@@ -227,6 +227,7 @@ export function Reading({ route }: { route: Route }) {
               ))}
             </span>
           </nav>
+          <ReadingHero family="jung">
           <small>
             FERMATMIND　/　
             {code
@@ -235,9 +236,9 @@ export function Reading({ route }: { route: Route }) {
           </small>
           <h1>{title}</h1>
           <p>{prompt}</p>
-          {code ? (
-            <p>{processCopy[code][3 + i]}</p>
-          ) : (
+          {code && <p>{processCopy[code][3 + i]}</p>}
+          </ReadingHero>
+          {!code && (
             <ol className={s.sequence}>
               {stack?.map((k, n) => (
                 <li key={k}>
@@ -484,6 +485,6 @@ export function Reading({ route }: { route: Route }) {
           </section>
         </Chapters>
       </div>
-    </article>
+    </article></main>
   );
 }

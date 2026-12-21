@@ -1310,7 +1310,7 @@ function PersonalityComparisonPage({
       <Breadcrumb items={breadcrumbItems} />
 
       <MbtiReaderHero
-        kind="comparison"
+        kind="comparison" slug={comparison.comparisonSlug} locale={locale} summary={description}
         id="comparison-overview"
         title={heading}
         visual={
@@ -1323,7 +1323,7 @@ function PersonalityComparisonPage({
           </div>
         }
       >
-        {description ? <p className="m-0 max-w-3xl text-base leading-8 text-white/88">{description}</p> : null}
+
         {hasCurrentReaderSections ? (
           <>
             <TrackedEntryCtaLink
@@ -1835,7 +1835,8 @@ export default async function PersonalityDetailPage({
       />
 
       <MbtiReaderHero
-        kind="detail"
+        kind="detail" slug={detail.routeSlug} locale={locale}
+        intro={richQuickAnswer ? renderSimpleMarkdown(richQuickAnswer.split(/\n\s*\n/)[0],{locale,allowImages:false,minimumHeadingLevel:2}) : <p>{quickAnswerBody || detail.summary}</p>}
         id="answer-first"
         title={heroHeadingSuffix ? (
           <>
@@ -1863,7 +1864,7 @@ export default async function PersonalityDetailPage({
               </div>
             ) : (
               <div
-                className="grid h-40 place-items-center rounded-[2rem] border border-white/15 bg-white/10 text-3xl font-semibold text-white md:h-44"
+                className="grid h-40 place-items-center rounded-[2rem] border border-white/15 bg-white/10 text-3xl font-semibold text-slate-800 md:h-44"
                 data-testid="personality-detail-hero-image-fallback"
                 aria-label={formatPersonalityDetailImageAlt(detail, locale)}
               >
@@ -1906,17 +1907,17 @@ export default async function PersonalityDetailPage({
           </blockquote>
         ) : null}
       >
-        {locale !== "zh" && showSummary ? <p className="m-0 text-lg leading-8 text-white/88">{detail.summary}</p> : null}
+        {locale !== "zh" && showSummary ? <p className="m-0 text-lg leading-8 text-slate-800">{detail.summary}</p> : null}
         {showHeroSummary ? (
-          <p className="m-0 max-w-3xl text-base leading-8 text-white/88">{detail.heroSummary}</p>
+          <p className="m-0 max-w-3xl text-base leading-8 text-slate-800">{detail.heroSummary}</p>
         ) : null}
         {richQuickAnswer ? (
           <div className="space-y-4 rounded-2xl bg-[var(--fm-surface)] p-4" data-testid="personality-detail-quick-answer">
-            {renderSimpleMarkdown(richQuickAnswer, { locale, allowImages: false, minimumHeadingLevel: 2 })}
+            {renderSimpleMarkdown(richQuickAnswer.replace(/^[\s\S]*?\n\s*\n/,""), { locale, allowImages: false, minimumHeadingLevel: 2 })}
           </div>
         ) : quickAnswerBody ? (
           <p
-            className="m-0 max-w-3xl rounded-2xl border border-white/15 bg-white/10 px-4 py-3 text-base leading-8 text-white/90"
+            className="m-0 max-w-3xl rounded-2xl border border-white/15 bg-white/10 px-4 py-3 text-base leading-8 text-slate-800"
             data-testid="personality-detail-quick-answer"
           >
             {quickAnswerBody}
@@ -1925,13 +1926,13 @@ export default async function PersonalityDetailPage({
         {(detail.rarity || detail.keywords.length > 0) ? (
           <div className="flex flex-wrap gap-2.5 pt-3">
             {detail.rarity ? (
-              <span className="rounded-full bg-white/14 px-3.5 py-1.5 text-sm font-semibold text-white/92">
+              <span className="rounded-full bg-blue-50 px-3.5 py-1.5 text-sm font-semibold text-blue-950">
                 {locale === "zh" ? "稀有度：" : "Rarity: "}
                 {detail.rarity}
               </span>
             ) : null}
             {detail.keywords.slice(0, 5).map((keyword) => (
-              <span key={keyword} className="rounded-full bg-white/14 px-3.5 py-1.5 text-sm font-semibold text-white/92">
+              <span key={keyword} className="rounded-full bg-blue-50 px-3.5 py-1.5 text-sm font-semibold text-blue-950">
                 {keyword}
               </span>
             ))}

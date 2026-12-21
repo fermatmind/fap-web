@@ -182,7 +182,7 @@ export function TraditionalMbtiCurrentReader({ reader }: {
         ])} />
       </>}
       <Breadcrumb items={[{ label: "首頁", href: "/zh-TW" }, { label: "人格", href: "/zh-TW/personality" }, { label: reader.title }]} />
-      <MbtiReaderHero
+      <MbtiReaderHero slug={slug??""} summary={kind==="comparison"?reader.summary:null} locale="zh-TW" intro={kind==="detail" ? <p>{reader.summary || reader.metadata.description}</p>:null}
         kind={kind}
         id={kind === "comparison" ? "comparison-overview" : "answer-first"}
         title={reader.title}
@@ -193,7 +193,7 @@ export function TraditionalMbtiCurrentReader({ reader }: {
         ) : undefined}
         footer={kind === "detail" ? <div className="px-7 pb-7 sm:px-10 sm:pb-10 lg:px-14">{testLink}</div> : undefined}
       >
-        {reader.summary ? <p className="m-0 max-w-3xl text-base leading-8 text-white/88">{reader.summary}</p> : null}
+
         {kind === "comparison" ? testLink : null}
       </MbtiReaderHero>
 

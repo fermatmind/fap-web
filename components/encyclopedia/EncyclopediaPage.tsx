@@ -333,7 +333,7 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset, c
         data-evidence-bytes={jobs.length ? Buffer.byteLength(JSON.stringify(evidenceProps)) : 0}>
         <header className="flex flex-col gap-4 pb-5 pt-5 sm:gap-5 sm:pb-8 sm:pt-10">
           {navigation}
-          <ReadingHero family={seed.family}><h1 className="m-0 text-[30px] font-bold leading-[1.16] tracking-tight text-slate-950 sm:text-[44px]">{asset?.title ?? page.title}</h1>
+          <ReadingHero family={seed.family} subject={seed.id}><h1 className="m-0 text-[30px] font-bold leading-[1.16] tracking-tight text-slate-950 sm:text-[44px]">{asset?.title ?? page.title}</h1>
           {intro}</ReadingHero>
         </header>
         <Chapters locale={locale}>

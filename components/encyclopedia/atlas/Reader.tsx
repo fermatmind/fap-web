@@ -109,7 +109,7 @@ export function atlasRoute(path: string, fixed?: "zh-TW") {
           <a href={prefix + "/topics"}>{root}</a> /{" "}
           <a href={prefix + "/topics#" + group}>{topic.title}</a>
         </nav>
-        <ReadingHero family={group}>
+        <ReadingHero family={group} subject={path.split("/").at(-1)}>
           <h1>{d.title}</h1>
           <p>{d.lead}</p>
           <a className={s.cta} href="#try">

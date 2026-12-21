@@ -1,3 +1,6 @@
+import sharedReading from "@/components/topics/reading/reading.module.css";
+import {PreferenceExplorer} from "@/components/personality/PreferenceExplorer";
+import studio from "@/components/personality/ReaderStudio.module.css";
 import {TypePairPicker} from "@/components/personality/TypePairPicker";
 import { getMbtiResultPortrait } from "@/lib/mbti/resultPortrait";
 import { withTraditionalPersonalityLanguageAlternates } from "@/lib/seo/personalityLanguageAlternates";
@@ -297,8 +300,7 @@ function TypeGroupBrowse({
 
   return (
     <section id="type-groups" className="space-y-8" data-testid="personality-type-group-browse">
-      <section className="relative overflow-hidden rounded-[1.75rem] border border-[#e7e3ec] bg-[#fbfafc] px-6 py-10 shadow-[0_18px_70px_rgba(38,28,54,0.08)] md:px-10 lg:px-12">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_10%,rgba(126,96,160,0.13),transparent_32%),radial-gradient(circle_at_88%_18%,rgba(47,125,95,0.12),transparent_28%)]" />
+      <section className={sharedReading.surface+" "+studio.atlas}>
         <div className="relative grid gap-10 lg:grid-cols-2 lg:items-center">
           <div className="space-y-8">
             <div className="max-w-3xl space-y-4">
@@ -395,6 +397,7 @@ function TypeGroupBrowse({
       </section>
 
       <MbtiHubTypeGuide locale={locale} mbtiTestHref={mbtiTestHref} />
+      {pairs.length>0 && <PreferenceExplorer pairs={pairs} locale={locale}/>}
 
       {locale === "zh-TW"
         ? renderTraditionalPersonalityRichSections(content.sections?.filter((section) => ["meaning", "growth_edges"].includes(section.sectionKey)) ?? [])
@@ -543,7 +546,7 @@ async function TraditionalPersonalityDirectory() {
   const faq = content.sections?.find((section) => section.sectionKey === "faq");
   const faqPayload = faq?.payloadJson as { items?: { question: string; answer: string }[] } | null;
   return (
-    <Container as="div" className="max-w-7xl space-y-10 pb-16 [&_[id]]:scroll-mt-24">
+    <Container as="main" className="max-w-7xl space-y-10 pb-16 [&_[id]]:scroll-mt-24">
       {content.seoMeta?.robots === "index,follow" && <>
         <JsonLd id="personality-webpage" data={buildWebPageJsonLd({ path, title, description, locale: "zh-TW" })} />
         <JsonLd id="personality-breadcrumb" data={buildBreadcrumbJsonLd([

@@ -1,3 +1,7 @@
+import Image from "next/image";
+import { ComparisonStudio } from "./ComparisonStudio";
+import studio from "./ReaderStudio.module.css";
+import type { DisplayLocale } from "@/lib/i18n/locales";
 import styles from "@/components/topics/reading/reading.module.css";
 import { renderSimpleMarkdown } from "@/lib/content/renderSimpleMarkdown";
 import type { ComponentPropsWithoutRef, ReactNode } from "react";
@@ -24,6 +28,10 @@ export function MbtiReaderHero({
   visual,
   footer,
   quote,
+  slug,
+  locale,
+  intro,
+  summary,
 }: {
   kind: ReaderKind;
   id: string;
@@ -31,31 +39,75 @@ export function MbtiReaderHero({
   children?: ReactNode;
   visual?: ReactNode;
   footer?: ReactNode;
+  slug: string;
+  locale: DisplayLocale;
+  intro?: ReactNode;
+  summary?: string | null;
   quote?: ReactNode;
 }) {
-  const comparison = kind === "comparison";
+  const codes = slug.toUpperCase().split("-VS-");
+  const valid = codes.every((c) => /^[EI][NS][TF][JP](-[AT])?$/.test(c));
+  const lead =
+    summary?.match(/^.*?(?:[。！？]|[.!?](?=\s|$)|\n)/u)?.[0] || summary;
+  const rest = summary?.slice(lead?.length).trim();
+  const chapter = codes[0].endsWith("-A")
+    ? "relationships"
+    : codes[0].endsWith("-T")
+      ? "career"
+      : "traits";
   return (
-    <section
-      id={id}
-      className="overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-[#203e94] via-[#22346d] to-[#443482] text-white shadow-[0_24px_70px_rgba(15,23,42,0.10)]"
-    >
-      <div className={`relative grid min-h-[17rem] gap-8 p-7 sm:p-10 md:items-center lg:min-h-[18.5rem] lg:p-10 xl:p-12 ${visual ? (comparison ? "md:grid-cols-[minmax(0,1fr)_18rem]" : "md:grid-cols-[minmax(0,1fr)_16rem]") : ""}`}>
-        <div className="min-w-0 max-w-3xl space-y-4">
-          <h1 className={`m-0 break-words text-4xl font-semibold leading-[1.04] text-white sm:text-5xl ${comparison ? "max-w-4xl font-sans tracking-tight" : ""}`}>{title}</h1>
-          {children}
+    <>
+      <section className={styles.surface+" "+studio.banner} id={id} data-reader={kind}>
+        <div className={studio.lead}>
+          <h1>{title}</h1>
+          {intro}
+          {lead && <p>{lead}</p>}
+          {kind === "comparison" && children}
+          <a className={studio.jump} href="#reader-start">
+            {
+              { zh: "查看正文", "zh-TW": "閱讀解析", en: "Read the guide" }[
+                locale
+              ]
+            }{" "}
+            ↓
+          </a>
         </div>
-        {visual}
+        {valid && codes.length === 2 ? (
+          <ComparisonStudio codes={codes} locale={locale} />
+        ) : valid ? (
+          <Image
+            className={studio.art}
+            alt=""
+            width={768}
+            height={512}
+            unoptimized
+            priority
+            src={`/images/mbti/result-chapters/${codes[0].slice(0, 4).toLowerCase()}/${chapter}.webp`}
+          />
+        ) : (
+          visual
+        )}
+        {footer && <div className={studio.actions}>{footer}</div>}
+      </section>
+      <div id="reader-start" className={studio.panel}>
+        {valid && <div className={studio.legacy}>{visual}</div>}
+        {rest && <p className="whitespace-pre-line">{rest}</p>}
+        {kind === "detail" && children}
+        {quote}
       </div>
-      {footer}
-      {quote}
-    </section>
+    </>
   );
 }
 
-export const mbtiReaderMobileLinkClass = "rounded-full border border-[rgba(16,24,40,0.10)] bg-[var(--fm-surface)] px-4 py-2 text-sm font-semibold text-[var(--fm-text)] transition hover:border-[var(--fm-accent)] hover:text-[var(--fm-accent)]";
-export const mbtiReaderDesktopLinkClass = "group flex items-center justify-between gap-3 border-b border-[rgba(16,24,40,0.08)] px-3 py-3 text-sm font-semibold text-[#3d4652] transition hover:bg-[rgba(23,98,135,0.06)] hover:text-[var(--fm-accent)]";
+export const mbtiReaderMobileLinkClass =
+  "rounded-full border border-[rgba(16,24,40,0.10)] bg-[var(--fm-surface)] px-4 py-2 text-sm font-semibold text-[var(--fm-text)] transition hover:border-[var(--fm-accent)] hover:text-[var(--fm-accent)]";
+export const mbtiReaderDesktopLinkClass =
+  "group flex items-center justify-between gap-3 border-b border-[rgba(16,24,40,0.08)] px-3 py-3 text-sm font-semibold text-[#3d4652] transition hover:bg-[rgba(23,98,135,0.06)] hover:text-[var(--fm-accent)]";
 
-export function MbtiReaderMobileNav({ children, ...props }: ComponentPropsWithoutRef<"nav">) {
+export function MbtiReaderMobileNav({
+  children,
+  ...props
+}: ComponentPropsWithoutRef<"nav">) {
   return (
     <nav
       {...props}
@@ -82,12 +134,22 @@ export function MbtiReaderToc({
   );
 }
 
-export function MbtiReaderColumns({ kind, children }: { kind: ReaderKind; children: ReactNode }) {
+export function MbtiReaderColumns({
+  kind,
+  children,
+}: {
+  kind: ReaderKind;
+  children: ReactNode;
+}) {
   const comparison = kind === "comparison";
   return (
     <div
-      className={`grid gap-10 lg:grid-cols-[14rem_minmax(0,1fr)] xl:grid-cols-[14rem_minmax(0,48rem)_17rem] ${comparison ? "" : "xl:items-start"}`}
-      data-testid={comparison ? "personality-comparison-reading-layout" : "personality-detail-v85-reading-layout"}
+      className={`${studio.columns} grid gap-10 lg:grid-cols-[14rem_minmax(0,1fr)] ${comparison ? "" : "xl:items-start"}`}
+      data-testid={
+        comparison
+          ? "personality-comparison-reading-layout"
+          : "personality-detail-v85-reading-layout"
+      }
     >
       {children}
     </div>
@@ -95,7 +157,9 @@ export function MbtiReaderColumns({ kind, children }: { kind: ReaderKind; childr
 }
 
 export function MbtiReaderAside(props: ComponentPropsWithoutRef<"aside">) {
-  return <aside {...props} className="sticky top-24 hidden self-start lg:block" />;
+  return (
+    <aside {...props} className="sticky top-24 hidden self-start lg:block" />
+  );
 }
 
 export function MbtiReaderSections(props: ComponentPropsWithoutRef<"section">) {
@@ -105,7 +169,10 @@ export function MbtiReaderSections(props: ComponentPropsWithoutRef<"section">) {
 export function MbtiFaqAnswer({ markdown }: { markdown: string }) {
   return (
     <div className="mt-2 space-y-3 text-sm leading-7 text-[var(--fm-text-muted)]">
-      {renderSimpleMarkdown(markdown, { allowImages: false, minimumHeadingLevel: 4 })}
+      {renderSimpleMarkdown(markdown, {
+        allowImages: false,
+        minimumHeadingLevel: 4,
+      })}
     </div>
   );
 }
@@ -129,11 +196,18 @@ export function MbtiComparisonFaq({
       className="rounded-[1.25rem] border border-[rgba(16,24,40,0.10)] bg-white p-5 shadow-[0_12px_35px_rgba(15,23,42,0.05)]"
       data-authority-source="comparison_public_projection_v1"
     >
-      <h2 className="m-0 text-xl font-semibold text-[var(--fm-text)]">{title}</h2>
+      <h2 className="m-0 text-xl font-semibold text-[var(--fm-text)]">
+        {title}
+      </h2>
       <div className="mt-4 space-y-4">
         {items.map((item) => (
-          <article key={item.question} className="border-t border-[var(--fm-border)] pt-4 first:border-t-0 first:pt-0">
-            <h3 className="m-0 text-base font-semibold text-[var(--fm-text)]">{item.question}</h3>
+          <article
+            key={item.question}
+            className="border-t border-[var(--fm-border)] pt-4 first:border-t-0 first:pt-0"
+          >
+            <h3 className="m-0 text-base font-semibold text-[var(--fm-text)]">
+              {item.question}
+            </h3>
             <MbtiFaqAnswer markdown={item.answer} />
           </article>
         ))}

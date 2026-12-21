@@ -15,7 +15,46 @@ const images: Record<string, string> = {
   "jung-archetypes": "jung/archetypes/collection",
   eq: "eq/preview-relationship-management",
 };
-export function Illustration({ family }: { family: string }) {
+// Framework image remains the compact fallback. Use only published local artwork.
+const subjects: Record<string, string[]> = {
+  "jung-archetypes": [
+    "caregiver",
+    "creator",
+    "everyperson",
+    "explorer",
+    "hero",
+    "innocent",
+    "jester",
+    "lover",
+    "magician",
+    "rebel",
+    "ruler",
+    "sage",
+  ],
+  big_five: [
+    "openness",
+    "extraversion",
+    "conscientiousness",
+    "agreeableness",
+    "emotionality",
+  ],
+  riasec: ["artistic", "conventional", "enterprising", "realistic", "social"],
+};
+function subjectArt(family: string, subject: string) {
+  const key = subject.split("-")[0];
+  if (!subjects[family]?.includes(key)) return;
+  if (family === "jung-archetypes") return "jung/archetypes/" + key;
+  if (family === "big_five") return "big-five/" + key + "-character";
+  return "riasec/" + key;
+}
+export function Illustration({
+  family,
+  subject = "",
+}: {
+  family: string;
+  subject?: string;
+}) {
+  const art = subjectArt(family, subject);
   const asset = images[family];
   if (!asset)
     return (
@@ -63,7 +102,7 @@ export function Illustration({ family }: { family: string }) {
         ))}
       </svg>
     );
-  return (
+  const image = (
     <Image
       className={styles.art}
       src={"/images/" + asset + ".webp"}
@@ -73,18 +112,28 @@ export function Illustration({ family }: { family: string }) {
       alt=""
     />
   );
+  return art ? (
+    <picture>
+      <source media="(min-width: 701px)" srcSet={"/images/" + art + ".webp"} />
+      {image}
+    </picture>
+  ) : (
+    image
+  );
 }
 export function ReadingHero({
   family,
+  subject,
   children,
 }: {
   family: string;
+  subject?: string;
   children: ReactNode;
 }) {
   return (
-    <div className={styles.hero} data-family={family}>
+    <div className={styles.surface + " " + styles.hero} data-family={family}>
       <div>{children}</div>
-      <Illustration family={family} />
+      <Illustration family={family} subject={subject} />
     </div>
   );
 }
