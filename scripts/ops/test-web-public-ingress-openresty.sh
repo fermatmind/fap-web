@@ -135,7 +135,7 @@ digest="$(last_uv_digest)"
 ! grep -qi '^Set-Cookie: fm_uv_daily=' "$probe_dir/headers" || exit 1
 printf 'ingress syntax, verified TLS, static cache recovery, and consented daily browser identity passed\n'
 
-# Exercise the response template separately. No production route invokes it during observation.
+# Exercise the response template separately. Only verified ShapBot can reach this from the public lane.
 grep -Fq 'limit_req_dry_run on;' "$CONFIG"
 assert_response /fixture-429 429 no-store
 grep -qi '^Retry-After: 60' "$probe_dir/headers"
@@ -182,10 +182,11 @@ for agent in KeenableBot RiverBot Reflectionbot SemrushBot DataForSeoBot DotBot 
   check_shadow 'commercial none' "$base" -A "$agent"
 done
 grep -q 'commercial none REJECTED_DRY_RUN 200' "$shadow"
-for pair in baidu:Baiduspider yandex:YandexBot shap:ShapBot mirendil:MirendilBot; do
+for pair in baidu:Baiduspider yandex:YandexBot mirendil:MirendilBot shap:ShapBot; do
   net="${pair%:*}"
   peer="$(awk -v name="\$fm_net_$net" '$1=="geo" {found=$2==name} found && /^  [0-9]+[.]/ {split($1,a,"/");print a[1];exit}' "$CONFIG")"
   [[ -n "$peer" ]]
+  if [[ "$net" == shap ]]; then shap_peer="$peer"; continue; fi
   lane=trusted
   if [[ "$net" == shap || "$net" == mirendil ]]; then lane="$net"; fi
   check_shadow "$net $lane" "$base" -A "${pair#*:}" -H "X-Fixture-IP: $peer"
@@ -193,7 +194,25 @@ done
 for i in {1..10}; do
   [[ "$(probe "$base" -A ShapBot/0.1.0 -H "X-Fixture-IP: 192.0.2.$i")" == 200 ]]
 done
-grep -q 'shap none REJECTED_DRY_RUN 200' "$shadow"
+# Unverified peers and ParallelBot must not spend the verified budget.
+for ua in ParallelBot Shap-User MirendilBot; do
+  [[ "$(probe "$base" -A "$ua" -H "X-Fixture-IP: $shap_peer")" == 200 ]]
+done
+shap_ua="Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ShapBot/0.1.0"
+other="$(awk '$1=="geo" {found=$2=="$fm_net_shap"} found && /^  [0-9]+[.]/ && ++i==2 {split($1,a,"/");print a[1];exit}' "$CONFIG")"
+[[ -n "$other" && "$other" != "$shap_peer" ]]
+check_shadow "shap shap none PASSED" "$base" -A ShapBot -H "X-Fixture-IP: $shap_peer"
+check_shadow 'shap shap none PASSED' "$base" -A "$shap_ua" -H "X-Fixture-IP: $other"
+check_shadow 'shap shap none PASSED' "$base" -A "$shap_ua" -H "X-Fixture-IP: $shap_peer"
+for header in "RSC: 1" "Next-Router-Prefetch: 1" "X-Fixture-Elapsed: 86401"; do
+  [[ "$(probe "$base" -A "$shap_ua" -H "X-Fixture-IP: $other" -H "$header")" == 429 ]]
+  grep -qi '^Retry-After: 60' "$probe_dir/headers"
+  grep -qi '^Cache-Control: no-store' "$probe_dir/headers"
+done
+[[ "$(probe "$base" -A "$shap_ua" -H "X-Fixture-IP: $other" -H "X-Fixture-Expired: 1")" == 200 ]]
+for ua in 'Shap-User/1.0' 'NotShapBot/1.0' 'BytedanceWebview' 'ParallelBot/1.0' 'Meta-WebIndexer' 'FermatMind-Release-Verification/1.0'; do
+  [[ "$(probe "$base" -A "$ua" -H "X-Fixture-IP: $other")" == 200 ]]
+done
 for i in {1..101}; do
   [[ "$(probe "/en/career/test-$i" -H 'X-Fixture-IP: 192.0.2.150')" == 200 ]]
 done

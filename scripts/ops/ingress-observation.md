@@ -51,3 +51,13 @@ candidate through the normal release path if observation disrupts traffic.
   Meta-WebIndexer and Mirendil (30/min each), Meta-ExternalAgent and
   the commercial pool (12/min each). Process these before RSC and prefetch.
   Keep ordinary flight, Bytespider, WebViews and social fetches observation only.
+
+## First enforcement batch
+
+Keep native dry-run on. Only the verified ShapBot token on the published
+network may convert a simulated rejection to an actual 429 in access phase.
+The shared 6/minute lane retains burst two. Inspect actual status and lane
+together. Unverified traffic, ParallelBot and Shap-User do not spend the pool.
+This gate outlives the second shadow clock but fails open at snapshot expiry.
+Refresh before expiry using the same delivery path. Roll back via a scoped
+revert of this batch, never by disabling native dry-run.
