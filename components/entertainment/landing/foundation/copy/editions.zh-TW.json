@@ -1,0 +1,758 @@
+{
+  "temperament": {
+    "hero": {
+      "title": "氣質測驗",
+      "prompt": [
+        "",
+        "計畫臨時變動，你的第一反應是什麼？",
+        ""
+      ],
+      "intro": "從 24 個日常情境中，選出最像你平常做法的選項。看看四種古典氣質的選項你各選了幾次，並列第一的結果也會一起列出。",
+      "primary": "開始測驗",
+      "facts": [
+        "24 題",
+        "6 分鐘",
+        "免費免註冊"
+      ]
+    },
+    "samples": [
+      {
+        "label": "01",
+        "title": "多血質",
+        "text": "找朋友一起跳支舞。",
+        "art": {
+          "type": "image",
+          "src": "/images/entertainment/temperament/shared/sample-1.webp",
+          "alt": "舞者伸手邀朋友一起跳舞。"
+        }
+      },
+      {
+        "label": "02",
+        "title": "膽汁質",
+        "text": "捲起袖子搭好攤位。",
+        "art": {
+          "type": "image",
+          "src": "/images/entertainment/temperament/shared/sample-2.webp",
+          "alt": "攤主動手組裝木架。"
+        }
+      },
+      {
+        "label": "03",
+        "title": "抑鬱質",
+        "text": "停下來細看照片。",
+        "art": {
+          "type": "image",
+          "src": "/images/entertainment/temperament/shared/sample-3.webp",
+          "alt": "窗邊的人仔細端詳手上的照片。"
+        }
+      },
+      {
+        "label": "04",
+        "title": "黏液質",
+        "text": "在水邊慢慢喝杯咖啡。",
+        "art": {
+          "type": "image",
+          "src": "/images/entertainment/temperament/shared/sample-4.webp",
+          "alt": "男子拿著杯子坐在港邊休息。"
+        }
+      }
+    ],
+    "benefits": {
+      "label": "測驗結果",
+      "title": "測完可以看到什麼？",
+      "lead": "看看自己在不同場合會怎麼選。",
+      "items": [
+        {
+          "title": "四項次數",
+          "text": "從四項次數回想自己常有的反應。",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/temperament/shared/benefit-1.webp",
+            "alt": "四個玻璃罐裡分別裝著不同的貝殼。"
+          }
+        },
+        {
+          "title": "並列第一",
+          "text": "兩種氣質並列最高時，可以一起讀兩份解讀。",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/temperament/shared/benefit-2.webp",
+            "alt": "兩艘帆船並肩前進。"
+          }
+        },
+        {
+          "title": "從生活聊起",
+          "text": "和朋友聊聊計畫有變時，彼此最先在意的是什麼。",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/temperament/shared/benefit-3.webp",
+            "alt": "兩人喝著咖啡討論書頁上的內容。"
+          }
+        }
+      ]
+    },
+    "meaning": {
+      "title": "計畫變了，你會怎麼做？",
+      "lead": "原本約好的聚會臨時取消了，你第一個想做什麼？",
+      "topics": [
+        {
+          "title": "探索",
+          "text": "問問還有誰有空，去個沒去過的地方。"
+        },
+        {
+          "title": "決定",
+          "text": "決定今晚要完成什麼，馬上動手。"
+        },
+        {
+          "title": "思考",
+          "text": "想想原本的安排哪一點最吸引你。"
+        },
+        {
+          "title": "放鬆",
+          "text": "照平常喜歡的步調度過晚上。"
+        }
+      ]
+    },
+    "scoring": {
+      "title": "次數怎麼算？",
+      "label": "計分方式",
+      "example": "把一次多血質的選擇改為膽汁質，原本的 4 次和 2 次就會變成各 3 次，另外兩項不變。",
+      "steps": [
+        "每題從四個反應中選一個。",
+        "每次選擇只會讓一種氣質增加一次。",
+        "四項合計 24 次，最高次數相同的氣質會全部列出。"
+      ],
+      "note": "圖中只列出改選前後受到影響的兩種氣質。",
+      "caption": "計分範例",
+      "art": {
+        "type": "bars",
+        "alt": "改選一題後，多血質與膽汁質各為三次。",
+        "max": 4,
+        "unit": " 次",
+        "rows": [
+          [
+            "原先 · 多血質",
+            4
+          ],
+          [
+            "原先 · 膽汁質",
+            2
+          ],
+          [
+            "改選 · 多血質",
+            3
+          ],
+          [
+            "改選 · 膽汁質",
+            3
+          ]
+        ]
+      }
+    },
+    "reading": {
+      "lead": "試著用自己的結果想一想。",
+      "cards": [
+        {
+          "title": "只差一次",
+          "text": "換個情境，只差一次的兩項就可能對調。"
+        },
+        {
+          "title": "遇到並列",
+          "text": "想想哪種場合你會主動決定，哪種場合你會先觀察。"
+        },
+        {
+          "title": "再測一次",
+          "text": "比較兩次作答時想到的生活情境。"
+        }
+      ],
+      "notes": []
+    },
+    "atlas": {
+      "label": "氣質類型",
+      "title": "四種古典氣質",
+      "headers": [
+        "類型",
+        "辨識線索",
+        "詳細說明"
+      ],
+      "rows": [
+        [
+          {
+            "text": "多血質"
+          },
+          {
+            "text": "喜歡嘗試新鮮事、和人互動。"
+          },
+          {
+            "text": "看解讀",
+            "href": "/zh-TW/tests/explore/temperament/results/sanguine"
+          }
+        ],
+        [
+          {
+            "text": "膽汁質"
+          },
+          {
+            "text": "傾向先決定下一步。"
+          },
+          {
+            "text": "看解讀",
+            "href": "/zh-TW/tests/explore/temperament/results/choleric"
+          }
+        ],
+        [
+          {
+            "text": "抑鬱質"
+          },
+          {
+            "text": "在意細節，想先理解原因。"
+          },
+          {
+            "text": "看解讀",
+            "href": "/zh-TW/tests/explore/temperament/results/melancholic"
+          }
+        ],
+        [
+          {
+            "text": "黏液質"
+          },
+          {
+            "text": "偏好能長久維持的穩定節奏。"
+          },
+          {
+            "text": "看解讀",
+            "href": "/zh-TW/tests/explore/temperament/results/phlegmatic"
+          }
+        ]
+      ]
+    },
+    "compare": {
+      "label": "比較",
+      "title": "相似的反應，差在哪裡？",
+      "headers": [
+        "情境",
+        "差異"
+      ],
+      "rows": [
+        [
+          {
+            "text": "開始新活動"
+          },
+          {
+            "text": "你可能期待新鮮感，也可能是想完成明確的目標。"
+          }
+        ],
+        [
+          {
+            "text": "慢一點"
+          },
+          {
+            "text": "可能在斟酌細節，也可能想維持熟悉的節奏。"
+          }
+        ]
+      ]
+    },
+    "faq": [
+      [
+        "怎麼和朋友一起看結果？",
+        "挑一件大家一起決定過的事，聊聊當時各自最想先做什麼、為什麼。"
+      ],
+      [
+        "好幾個選項都像我呢？",
+        "回想最近的生活，選最接近當下第一反應的一項。"
+      ],
+      [
+        "四種有可能同時並列嗎？",
+        "可以。各選 6 次剛好是 24 次，四種都會顯示。"
+      ],
+      [
+        "抑鬱質就是憂鬱症嗎？",
+        "抑鬱質是古典氣質的名稱。這份測驗無法診斷憂鬱症，也不能用膽汁質判定一個人容易生氣。"
+      ],
+      [
+        "這是凱爾西或艾森克的測驗嗎？",
+        "這份趣味測驗用四種古典氣質整理日常選擇，沒有採用那兩套量表。"
+      ],
+      [
+        "哪種最好或最少見？",
+        "次數只反映這次選擇，無法推算人口比例，也不適合用來決定工作或挑選伴侶。"
+      ],
+      [
+        "可以中途離開再繼續嗎？",
+        "請一次答完 24 題，重新整理就要重來。免註冊就能免費看結果。"
+      ]
+    ],
+    "answers": [
+      {
+        "type": "image",
+        "src": "/images/entertainment/temperament/shared/faq-1.webp",
+        "alt": "一群人圍著工作室的桌子討論計畫。"
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "closing": {
+      "type": "image",
+      "src": "/images/entertainment/temperament/shared/closing.webp",
+      "alt": "夕陽映照港邊小鎮。"
+    },
+    "finish": {
+      "title": "哪種反應最像平常的你？",
+      "intro": "請一次完成，重新整理後要從頭作答。",
+      "facts": [
+        "24 題",
+        "6 分鐘",
+        "免費免註冊"
+      ],
+      "short": "開始測驗",
+      "primary": "開始測驗"
+    }
+  },
+  "aesthetic-core-test": {
+    "hero": {
+      "title": "我的美學風格測驗",
+      "prompt": [
+        "",
+        "你會把哪些細節放進靈感拼貼？",
+        ""
+      ],
+      "intro": "每題讀四段文字，選出你喜歡的配色、質感或構圖。看看六種風格裡，哪些元素最常吸引你。不用上傳照片。",
+      "primary": "開始測驗",
+      "facts": [
+        "18 題",
+        "5 分鐘",
+        "免費免註冊"
+      ]
+    },
+    "samples": [
+      {
+        "label": "01",
+        "title": "田園風",
+        "text": "柔和格紋配上細小花朵。",
+        "art": {
+          "type": "image",
+          "src": "/images/entertainment/aesthetic-core-test/zh/sample-cottagecore.webp",
+          "alt": "格紋桌面上有花束、莓果和紙張。"
+        }
+      },
+      {
+        "label": "02",
+        "title": "暗色學院風",
+        "text": "燭光照亮深色書桌。",
+        "art": {
+          "type": "image",
+          "src": "/images/entertainment/aesthetic-core-test/zh/sample-dark-academia.webp",
+          "alt": "拱窗旁的蠟燭照著書本。"
+        }
+      },
+      {
+        "label": "03",
+        "title": "清爽極簡風",
+        "text": "留下空白，只擺幾件小物。",
+        "art": {
+          "type": "image",
+          "src": "/images/entertainment/aesthetic-core-test/zh/sample-clean-girl.webp",
+          "alt": "米白牆前的細花瓶與小瓶子。"
+        }
+      },
+      {
+        "label": "04",
+        "title": "賽博龐克風",
+        "text": "雨後街道映著霓虹。",
+        "art": {
+          "type": "image",
+          "src": "/images/entertainment/aesthetic-core-test/zh/sample-cyberpunk.webp",
+          "alt": "撐傘的人站在霓虹拱門下。"
+        }
+      }
+    ],
+    "benefits": {
+      "label": "測驗結果",
+      "title": "測完可以看到什麼？",
+      "lead": "從喜歡的細節出發，整理自己的配色靈感。",
+      "items": [
+        {
+          "title": "找出偏好",
+          "text": "看看六項次數，也留意那些偶爾才選的風格。",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/aesthetic-core-test/zh/benefit-counts.webp",
+            "alt": "紀錄紙上並排六種色票。"
+          }
+        },
+        {
+          "title": "保留並列",
+          "text": "兩種喜歡的風格可以同時排第一。",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/aesthetic-core-test/zh/benefit-ties.webp",
+            "alt": "兩張風格卡用緞帶繫在一起。"
+          }
+        },
+        {
+          "title": "試著搭配",
+          "text": "把一種風格的質感和另一種的配色放在一起。",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/aesthetic-core-test/zh/benefit-hands-on.webp",
+            "alt": "拼貼板上有圖樣紙片、剪刀與鉛筆。"
+          }
+        }
+      ]
+    },
+    "meaning": {
+      "title": "什麼最吸引你的目光？",
+      "lead": "試著比較每段描述裡的細節。",
+      "topics": [
+        {
+          "title": "色彩",
+          "text": "比較柔和的中性色與強烈對比。",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/aesthetic-core-test/zh/topic-color.webp",
+            "alt": "依配色排開的六張卡片。"
+          }
+        },
+        {
+          "title": "質感",
+          "text": "想想亞麻、紙張和亮面金屬的差別。",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/aesthetic-core-test/zh/topic-texture.webp",
+            "alt": "從編織布面到電路紋的四種材質。"
+          }
+        },
+        {
+          "title": "圖案",
+          "text": "留意條紋、格子與反覆出現的小圖形。",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/aesthetic-core-test/zh/topic-pattern.webp",
+            "alt": "不同花紋的紙條下方放著尺。"
+          }
+        },
+        {
+          "title": "構圖",
+          "text": "看看物件之間留了多少空間。",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/aesthetic-core-test/zh/topic-composition.webp",
+            "alt": "四個長方框裡的物件排列各不相同。"
+          }
+        }
+      ]
+    },
+    "scoring": {
+      "title": "次數怎麼算？",
+      "label": "計分方式",
+      "example": "範例中，田園風在出現的 12 次中被選了 6 次，排名第一。六條長條合計為 18 次。",
+      "steps": [
+        "每題選一段最喜歡的描述。",
+        "對應的風格會增加一次。",
+        "六項合計 18 次，最高次數相同的風格會一起顯示。"
+      ],
+      "note": "每一條都以該風格出現的 12 次為上限。",
+      "caption": "計分範例",
+      "art": {
+        "type": "bars",
+        "alt": "六種風格依序選了 6、4、3、2、2、1 次。",
+        "max": 12,
+        "unit": " 次",
+        "rows": [
+          [
+            "田園風",
+            6
+          ],
+          [
+            "暗色學院風",
+            4
+          ],
+          [
+            "清爽極簡風",
+            3
+          ],
+          [
+            "海岸休閒風",
+            2
+          ],
+          [
+            "林野奇趣風",
+            2
+          ],
+          [
+            "賽博龐克風",
+            1
+          ]
+        ]
+      }
+    },
+    "reading": {
+      "lead": "試著用自己的結果想一想。",
+      "cards": [
+        {
+          "title": "最常選的風格",
+          "text": "挑出一個下次還想用的細節。",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/aesthetic-core-test/zh/read-top.webp",
+            "alt": "花朵卡片上有金色勾號。"
+          }
+        },
+        {
+          "title": "兩種都喜歡",
+          "text": "找找兩種風格有沒有共同元素。",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/aesthetic-core-test/zh/read-tie.webp",
+            "alt": "兩張卡片在天平兩側保持平衡。"
+          }
+        },
+        {
+          "title": "自己的組合",
+          "text": "挑一個顏色和一種質感，畫張簡單草圖。",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/aesthetic-core-test/zh/read-mix.webp",
+            "alt": "攤開的筆記本裡有色票與剪貼圖案。"
+          }
+        }
+      ],
+      "notes": []
+    },
+    "atlas": {
+      "label": "風格圖鑑",
+      "title": "六種視覺風格",
+      "headers": [
+        "風格",
+        "辨識線索",
+        "詳細說明"
+      ],
+      "rows": [
+        [
+          {
+            "text": "田園風",
+            "art": {
+              "type": "image",
+              "src": "/images/entertainment/aesthetic-core-test/zh/style-cottagecore.webp",
+              "alt": "粉色格紋前的小花與莓果籃。"
+            }
+          },
+          {
+            "text": "暖淺色、花草與編織紋理。"
+          },
+          {
+            "text": "看解讀",
+            "href": "/zh-TW/tests/explore/aesthetic-core-test/results/cottagecore"
+          }
+        ],
+        [
+          {
+            "text": "暗色學院風",
+            "art": {
+              "type": "image",
+              "src": "/images/entertainment/aesthetic-core-test/zh/style-dark-academia.webp",
+              "alt": "月牙下的燭光與攤開的書。"
+            }
+          },
+          {
+            "text": "深色陰影、細格紋與舊紙張。"
+          },
+          {
+            "text": "看解讀",
+            "href": "/zh-TW/tests/explore/aesthetic-core-test/results/dark-academia"
+          }
+        ],
+        [
+          {
+            "text": "清爽極簡風",
+            "art": {
+              "type": "image",
+              "src": "/images/entertainment/aesthetic-core-test/zh/style-clean-girl.webp",
+              "alt": "淺色架上的白花瓶與小瓶罐。"
+            }
+          },
+          {
+            "text": "淺中性色與大片留白。"
+          },
+          {
+            "text": "看解讀",
+            "href": "/zh-TW/tests/explore/aesthetic-core-test/results/clean-girl"
+          }
+        ],
+        [
+          {
+            "text": "海岸休閒風",
+            "art": {
+              "type": "image",
+              "src": "/images/entertainment/aesthetic-core-test/zh/style-coastal-grandmother.webp",
+              "alt": "藍白條紋、陶壺和草帽。"
+            }
+          },
+          {
+            "text": "淡藍條紋與輕薄亞麻。"
+          },
+          {
+            "text": "看解讀",
+            "href": "/zh-TW/tests/explore/aesthetic-core-test/results/coastal-grandmother"
+          }
+        ],
+        [
+          {
+            "text": "林野奇趣風",
+            "art": {
+              "type": "image",
+              "src": "/images/entertainment/aesthetic-core-test/zh/style-goblincore.webp",
+              "alt": "蕨葉間的紅色蘑菇。"
+            }
+          },
+          {
+            "text": "泥土與苔綠色、不規則的自然輪廓。"
+          },
+          {
+            "text": "看解讀",
+            "href": "/zh-TW/tests/explore/aesthetic-core-test/results/goblincore"
+          }
+        ],
+        [
+          {
+            "text": "賽博龐克風",
+            "art": {
+              "type": "image",
+              "src": "/images/entertainment/aesthetic-core-test/zh/style-cyberpunk.webp",
+              "alt": "深色天際線前發光的拱門。"
+            }
+          },
+          {
+            "text": "深色表面襯出明亮的霓虹線條。"
+          },
+          {
+            "text": "看解讀",
+            "href": "/zh-TW/tests/explore/aesthetic-core-test/results/cyberpunk"
+          }
+        ]
+      ]
+    },
+    "compare": {
+      "label": "比較",
+      "title": "相近的風格，差在哪裡？",
+      "headers": [
+        "情境",
+        "差異"
+      ],
+      "rows": [
+        [
+          {
+            "text": "明亮的房間"
+          },
+          {
+            "text": "清爽極簡風在物件間留白，海岸休閒風多了條紋與亞麻。"
+          }
+        ],
+        [
+          {
+            "text": "自然圖案"
+          },
+          {
+            "text": "田園風常見整齊的小花，林野奇趣風偏愛森林地表不規則的輪廓。"
+          }
+        ]
+      ]
+    },
+    "faq": [
+      [
+        "有哪些風格？",
+        "田園、暗色學院、清爽極簡、海岸休閒、林野奇趣和賽博龐克。這六種只是探索的起點。"
+      ],
+      [
+        "要看圖選答案嗎？",
+        "作答時是從文字描述中選擇，這裡的圖用來示範風格。"
+      ],
+      [
+        "6/12 代表什麼？",
+        "這個風格出現 12 次，你選了 6 次。這是選擇次數，不能當作人格比例。"
+      ],
+      [
+        "最高次數相同怎麼辦？",
+        "所有並列第一的風格都會保留，你可以比較各自吸引你的細節。"
+      ],
+      [
+        "風格能看出能力嗎？",
+        "喜歡書本圖案看不出成績，喜歡霓虹也無法推論技術能力。"
+      ],
+      [
+        "需要添購衣服或家具嗎？",
+        "不用。用手邊的紙筆試試配色就好。"
+      ],
+      [
+        "腦中沒有畫面也能選嗎？",
+        "可以，從看得懂的條紋或配色開始比較。改天再測，喜好也可能不同。"
+      ],
+      [
+        "需要帳號嗎？",
+        "不用。測驗與完整結果都免費，不需照片，也不用先做其他測驗。"
+      ]
+    ],
+    "answers": [
+      {
+        "type": "image",
+        "src": "/images/entertainment/aesthetic-core-test/zh/faq-styles.webp",
+        "alt": "六個圓形小圖展示不同風格。"
+      },
+      {
+        "type": "image",
+        "src": "/images/entertainment/aesthetic-core-test/zh/faq-notes.webp",
+        "alt": "筆記旁放著圖樣紙片。"
+      },
+      {
+        "type": "image",
+        "src": "/images/entertainment/aesthetic-core-test/zh/faq-score.webp",
+        "alt": "十二格裡標記了六格。"
+      },
+      {
+        "type": "image",
+        "src": "/images/entertainment/aesthetic-core-test/zh/faq-ties.webp",
+        "alt": "最高的兩根長條一樣高。"
+      },
+      {
+        "type": "image",
+        "src": "/images/entertainment/aesthetic-core-test/zh/faq-scope.webp",
+        "alt": "風格卡旁有一個眼睛符號。"
+      },
+      {
+        "type": "image",
+        "src": "/images/entertainment/aesthetic-core-test/zh/faq-no-shopping.webp",
+        "alt": "色票旁的購物車符號被劃掉。"
+      },
+      {
+        "type": "image",
+        "src": "/images/entertainment/aesthetic-core-test/zh/faq-imagination.webp",
+        "alt": "藍色條紋的幾種呈現方式。"
+      },
+      {
+        "type": "image",
+        "src": "/images/entertainment/aesthetic-core-test/zh/faq-free.webp",
+        "alt": "攤開的風格卡與打開的鎖。"
+      }
+    ],
+    "closing": {
+      "type": "image",
+      "src": "/images/entertainment/aesthetic-core-test/zh/closing-desk.webp",
+      "alt": "六張不同風格的設計稿排在桌上。"
+    },
+    "finish": {
+      "title": "來選你的配色吧！",
+      "intro": "請一次完成，重新整理後要從頭作答。",
+      "facts": [
+        "18 題",
+        "5 分鐘",
+        "免費免註冊"
+      ],
+      "short": "開始測驗",
+      "primary": "開始測驗"
+    }
+  }
+}

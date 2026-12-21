@@ -4,6 +4,8 @@ import { MoonDate } from "./MoonDate";
 import type { ReactNode } from "react";
 import { Landing } from "./Landing";
 import { Samples, ExampleCard } from "./Samples";
+import { readEdition } from "./editions";
+import { ExploreLandingSchema } from "@/components/tests/ExploreLandingSchema";
 import { authored } from "./assets";
 import type { PageModel } from "./plan";
 import { loadTraditionalAssessmentText } from "@/lib/tests/traditionalAssessmentDisplay";
@@ -30,6 +32,8 @@ export type Product = {
   faq?: Row[];
   notes?: Row[];
   facts?: string[];
+  guideIds?: string[];
+  references?: { url: string; title: string }[];
 };
 export function nativePlan(d: Product): PageModel {
   const { title, lang, slug, intro, engine, profiles = [], notes = [] } = d;
@@ -213,7 +217,30 @@ export function NativeLanding({
   supplement?: ReactNode;
   schema?: ReactNode | ((faq: [string, string][]) => ReactNode);
 }) {
-  const page = authored(nativePlan(data));
+  const edition = readEdition(data.slug, data.lang);
+  const page = authored(nativePlan(data), edition);
+  // Use the same illustrated deck as CollectionLanding for localized galleries.
+  if (edition && page.assets) {
+    delete page.assets.samples;
+    // Keep the source guide in the active language. Legacy session and
+    // privacy instructions must never be inferred from an unrelated guide.
+    const guides = data.notes?.filter((_, i) =>
+      ["archetype-counts", "archetype-ties", "archetype-metaphor"].includes(data.guideIds?.[i] ?? ""),
+    );
+    if (guides?.length) page.reading.notes = [...guides, ...(edition.reading?.notes ?? [])];
+  }
+  if (edition && !schema && (data.lang === "en" || data.lang === "zh-TW")) {
+    schema = (
+      <ExploreLandingSchema
+        id={data.slug + "-landing-schema"}
+        title={page.hero.title}
+        description={page.hero.intro.join("")}
+        path={`/${data.lang}/tests/explore/${data.slug}`}
+        locale={data.lang}
+        faq={page.faq.items}
+      />
+    );
+  }
   const short = (s: string, n: number) =>
     Array.from(s).length <= n
       ? s
@@ -229,11 +256,23 @@ export function NativeLanding({
     <Landing
       page={page}
       schema={typeof schema === "function" ? schema(page.faq.items) : schema ?? null}
+      editorial={edition && data.references?.length ? (
+        <details data-ent-boundary>
+          <summary>{data.lang === "en" ? "References" : "參考資料"}</summary>
+          <ol>
+            {data.references.map(({ url, title }, i) => (
+              <li key={url}><a href={url}>[{i + 1}] {title}</a></li>
+            ))}
+          </ol>
+        </details>
+      ) : null}
       operation={children}
       supplement={supplement}
       deck={
         <Samples
           lang={data.lang}
+          items={edition?.samples}
+          illustrated={Boolean(edition?.samples)}
           samples={samples}
           cover={page.benefits.features[0].image}
           caption={page.native!.sampleLabel}
@@ -327,6 +366,10 @@ export async function nativeRoute(
         txt(p.headline) || txt(p.summary),
       ]),
       faq: copy.faq.map((f) => [txt(f.question), txt(f.answer)]),
+      guideIds: copy.guide.map(g => g.id),
+      references: copy.references?.filter(r => !r.hiddenOnLanding).map(r => ({
+        title: txt(r.title), url: r.url,
+      })),
       notes: copy.guide.map((g) => [
         txt(g.title),
         g.paragraphs.map(txt).join(" "),

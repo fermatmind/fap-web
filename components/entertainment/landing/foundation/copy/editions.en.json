@@ -1,0 +1,757 @@
+{
+  "temperament": {
+    "hero": {
+      "title": "Temperament Test",
+      "prompt": [
+        "",
+        "How do you react when plans change?",
+        ""
+      ],
+      "intro": "Choose what feels natural in 24 everyday situations. See how often you picked each of the four classical temperaments, including any ties.",
+      "primary": "Start the quiz",
+      "facts": [
+        "24 questions",
+        "6 min",
+        "Free · No sign-up"
+      ]
+    },
+    "samples": [
+      {
+        "label": "01",
+        "title": "Sanguine",
+        "text": "Invite a friend to dance.",
+        "art": {
+          "type": "image",
+          "src": "/images/entertainment/temperament/shared/sample-1.webp",
+          "alt": "A dancer reaches out to a friend."
+        }
+      },
+      {
+        "label": "02",
+        "title": "Choleric",
+        "text": "Get the stall ready.",
+        "art": {
+          "type": "image",
+          "src": "/images/entertainment/temperament/shared/sample-2.webp",
+          "alt": "A vendor assembles a wooden stall."
+        }
+      },
+      {
+        "label": "03",
+        "title": "Melancholic",
+        "text": "Pause over a photograph.",
+        "art": {
+          "type": "image",
+          "src": "/images/entertainment/temperament/shared/sample-3.webp",
+          "alt": "A woman studies a print by a window."
+        }
+      },
+      {
+        "label": "04",
+        "title": "Phlegmatic",
+        "text": "Enjoy a quiet break by the water.",
+        "art": {
+          "type": "image",
+          "src": "/images/entertainment/temperament/shared/sample-4.webp",
+          "alt": "A man relaxes by the harbour with a cup."
+        }
+      }
+    ],
+    "benefits": {
+      "label": "Results",
+      "title": "What will you get?",
+      "lead": "See how your choices vary from one situation to another.",
+      "items": [
+        {
+          "title": "Four counts",
+          "text": "Follow each choice back to a response you recognise.",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/temperament/shared/benefit-1.webp",
+            "alt": "Four glass jars hold different groups of seashells."
+          }
+        },
+        {
+          "title": "Shared leads",
+          "text": "Read both descriptions when two styles finish level at the top.",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/temperament/shared/benefit-2.webp",
+            "alt": "Two sailboats moving side by side."
+          }
+        },
+        {
+          "title": "A conversation starter",
+          "text": "Compare what each of you notices first when plans change.",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/temperament/shared/benefit-3.webp",
+            "alt": "Two people discuss a page over coffee."
+          }
+        }
+      ]
+    },
+    "meaning": {
+      "title": "Four ways to approach a change of plan",
+      "lead": "Imagine your evening plans just fell through. What would you do first?",
+      "topics": [
+        {
+          "title": "Explore",
+          "text": "See who else is free and try somewhere new."
+        },
+        {
+          "title": "Decide",
+          "text": "Pick a new goal and make a start."
+        },
+        {
+          "title": "Reflect",
+          "text": "Think about what made the original plan appealing."
+        },
+        {
+          "title": "Settle in",
+          "text": "Return to a familiar routine that feels comfortable."
+        }
+      ]
+    },
+    "scoring": {
+      "title": "How the counts work",
+      "label": "Scoring",
+      "example": "Changing one choice from Sanguine to Choleric turns 4 and 2 into 3 and 3. The other two counts stay the same.",
+      "steps": [
+        "Choose one of four responses each time.",
+        "Each choice adds one to a single temperament.",
+        "All four counts add up to 24. Every top tie is shown."
+      ],
+      "note": "S = Sanguine, C = Choleric. Only two counts are shown.",
+      "caption": "Example only",
+      "art": {
+        "type": "bars",
+        "alt": "One changed answer brings Sanguine and Choleric level at three each.",
+        "max": 4,
+        "unit": " picks",
+        "rows": [
+          [
+            "Before · S",
+            4
+          ],
+          [
+            "Before · C",
+            2
+          ],
+          [
+            "After · S",
+            3
+          ],
+          [
+            "After · C",
+            3
+          ]
+        ]
+      }
+    },
+    "reading": {
+      "lead": "Try this with your own counts.",
+      "cards": [
+        {
+          "title": "A close call",
+          "text": "A different evening could easily change a narrow lead."
+        },
+        {
+          "title": "A tie",
+          "text": "Look for settings where each response comes naturally."
+        },
+        {
+          "title": "A retest",
+          "text": "Compare the situations you pictured on each attempt."
+        }
+      ],
+      "notes": []
+    },
+    "atlas": {
+      "label": "Temperaments",
+      "title": "The four classical temperaments",
+      "headers": [
+        "Type",
+        "Clues",
+        "Details"
+      ],
+      "rows": [
+        [
+          {
+            "text": "Sanguine"
+          },
+          {
+            "text": "Drawn to fresh experiences and company."
+          },
+          {
+            "text": "Read guide",
+            "href": "/en/tests/explore/temperament/results/sanguine"
+          }
+        ],
+        [
+          {
+            "text": "Choleric"
+          },
+          {
+            "text": "Quick to choose a concrete next step."
+          },
+          {
+            "text": "Read guide",
+            "href": "/en/tests/explore/temperament/results/choleric"
+          }
+        ],
+        [
+          {
+            "text": "Melancholic"
+          },
+          {
+            "text": "Pays attention to details and reasons."
+          },
+          {
+            "text": "Read guide",
+            "href": "/en/tests/explore/temperament/results/melancholic"
+          }
+        ],
+        [
+          {
+            "text": "Phlegmatic"
+          },
+          {
+            "text": "Looks for a steady, sustainable pace."
+          },
+          {
+            "text": "Read guide",
+            "href": "/en/tests/explore/temperament/results/phlegmatic"
+          }
+        ]
+      ]
+    },
+    "compare": {
+      "label": "Compare",
+      "title": "When two responses look alike",
+      "headers": [
+        "Situation",
+        "Difference"
+      ],
+      "rows": [
+        [
+          {
+            "text": "Starting something"
+          },
+          {
+            "text": "You might enjoy the novelty or want to reach a clear goal."
+          }
+        ],
+        [
+          {
+            "text": "Taking time"
+          },
+          {
+            "text": "You might be weighing details or keeping a familiar rhythm."
+          }
+        ]
+      ]
+    },
+    "faq": [
+      [
+        "How can we use the result together?",
+        "Pick one shared decision. Ask what each person wanted to try first and why."
+      ],
+      [
+        "What if several answers fit?",
+        "Choose the closest first reaction in your recent everyday life."
+      ],
+      [
+        "Could all four tie?",
+        "Yes. Six choices each add up to 24. All four appear together."
+      ],
+      [
+        "Does Melancholic mean depression?",
+        "No. These historical names describe choices. They cannot diagnose depression or anger problems."
+      ],
+      [
+        "Is this the Keirsey or Eysenck test?",
+        "No. This informal quiz counts everyday choices under four classical names."
+      ],
+      [
+        "Is there a best or rarest type?",
+        "The counts describe your choices alone. They give no population ranking, job recommendation or relationship match."
+      ],
+      [
+        "Can I come back halfway through?",
+        "Finish all 24 in one visit. Refreshing starts over. The results are free without an account."
+      ]
+    ],
+    "answers": [
+      {
+        "type": "image",
+        "src": "/images/entertainment/temperament/shared/faq-1.webp",
+        "alt": "A group plans a project around a studio table."
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "closing": {
+      "type": "image",
+      "src": "/images/entertainment/temperament/shared/closing.webp",
+      "alt": "A harbour town settles into the evening light."
+    },
+    "finish": {
+      "title": "Which response feels most like you?",
+      "intro": "Finish in one sitting. Refreshing clears your progress.",
+      "facts": [
+        "24 questions",
+        "6 min",
+        "Free · No sign-up"
+      ],
+      "short": "Start the quiz",
+      "primary": "Start the quiz"
+    }
+  },
+  "aesthetic-core-test": {
+    "hero": {
+      "title": "What Is My Aesthetic?",
+      "prompt": [
+        "",
+        "Which details belong on your mood board?",
+        ""
+      ],
+      "intro": "Pick a palette, texture or layout from four written descriptions at a time. See which of six styles you keep coming back to. No photos needed.",
+      "primary": "Start the quiz",
+      "facts": [
+        "18 questions",
+        "5 min",
+        "Free · No sign-up"
+      ]
+    },
+    "samples": [
+      {
+        "label": "01",
+        "title": "Cottagecore",
+        "text": "Soft checks and little flowers.",
+        "art": {
+          "type": "image",
+          "src": "/images/entertainment/aesthetic-core-test/zh/sample-cottagecore.webp",
+          "alt": "Flowers, berries and paper on a checked table."
+        }
+      },
+      {
+        "label": "02",
+        "title": "Dark Academia",
+        "text": "Books in a pool of candlelight.",
+        "art": {
+          "type": "image",
+          "src": "/images/entertainment/aesthetic-core-test/zh/sample-dark-academia.webp",
+          "alt": "A candle lights books beside an arched window."
+        }
+      },
+      {
+        "label": "03",
+        "title": "Clean Girl",
+        "text": "A few objects, room to breathe.",
+        "art": {
+          "type": "image",
+          "src": "/images/entertainment/aesthetic-core-test/zh/sample-clean-girl.webp",
+          "alt": "A slim vase and small bottles against a cream wall."
+        }
+      },
+      {
+        "label": "04",
+        "title": "Cyberpunk",
+        "text": "Neon reflected in the rain.",
+        "art": {
+          "type": "image",
+          "src": "/images/entertainment/aesthetic-core-test/zh/sample-cyberpunk.webp",
+          "alt": "A figure with an umbrella under a neon arch."
+        }
+      }
+    ],
+    "benefits": {
+      "label": "Results",
+      "title": "What will you get?",
+      "lead": "Use your picks to build a small palette of your own.",
+      "items": [
+        {
+          "title": "Trace your picks",
+          "text": "Compare all six counts, including the quieter favourites.",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/aesthetic-core-test/zh/benefit-counts.webp",
+            "alt": "Six colour swatches on a tally sheet."
+          }
+        },
+        {
+          "title": "Keep a tie",
+          "text": "Two favourites can share first place.",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/aesthetic-core-test/zh/benefit-ties.webp",
+            "alt": "Two style cards tied together with ribbon."
+          }
+        },
+        {
+          "title": "Try a combination",
+          "text": "Use a texture from one style with a colour from another.",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/aesthetic-core-test/zh/benefit-hands-on.webp",
+            "alt": "Pattern swatches, scissors and pencil on a board."
+          }
+        }
+      ]
+    },
+    "meaning": {
+      "title": "What catches your eye?",
+      "lead": "Compare the details in each description.",
+      "topics": [
+        {
+          "title": "Colour",
+          "text": "Compare soft neutrals with high contrast.",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/aesthetic-core-test/zh/topic-color.webp",
+            "alt": "Six cards arranged by palette."
+          }
+        },
+        {
+          "title": "Texture",
+          "text": "Picture linen, paper or glossy metal.",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/aesthetic-core-test/zh/topic-texture.webp",
+            "alt": "Four surface samples, from woven cloth to circuitry."
+          }
+        },
+        {
+          "title": "Pattern",
+          "text": "Look for stripes, checks and tiny repeating shapes.",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/aesthetic-core-test/zh/topic-pattern.webp",
+            "alt": "A ruler below patterned strips."
+          }
+        },
+        {
+          "title": "Layout",
+          "text": "Notice the distance between objects.",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/aesthetic-core-test/zh/topic-composition.webp",
+            "alt": "Four arrangements inside rectangular frames."
+          }
+        }
+      ]
+    },
+    "scoring": {
+      "title": "How the counts work",
+      "label": "Scoring",
+      "example": "In this example, Cottagecore leads with 6 picks from 12 appearances. The six bars add up to 18.",
+      "steps": [
+        "Choose one description per question.",
+        "Your choice adds one pick to its style.",
+        "The six counts total 18. All styles tied for first appear together."
+      ],
+      "note": "Each bar shows picks out of 12 appearances.",
+      "caption": "Example only",
+      "art": {
+        "type": "bars",
+        "alt": "Picks by style, in order, are 6, 4, 3, 2, 2 and 1.",
+        "max": 12,
+        "rows": [
+          [
+            "Cottagecore",
+            6
+          ],
+          [
+            "Dark Academia",
+            4
+          ],
+          [
+            "Clean Girl",
+            3
+          ],
+          [
+            "Coastal Grandmother",
+            2
+          ],
+          [
+            "Goblincore",
+            2
+          ],
+          [
+            "Cyberpunk",
+            1
+          ]
+        ]
+      }
+    },
+    "reading": {
+      "lead": "Try this with your own counts.",
+      "cards": [
+        {
+          "title": "Your top style",
+          "text": "Pick one detail you would use again.",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/aesthetic-core-test/zh/read-top.webp",
+            "alt": "A flower card marked with a gold check."
+          }
+        },
+        {
+          "title": "Two favourites",
+          "text": "Find something the two styles have in common.",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/aesthetic-core-test/zh/read-tie.webp",
+            "alt": "Two cards hang level on a scale."
+          }
+        },
+        {
+          "title": "A personal mix",
+          "text": "Try one colour, one texture and a simple sketch.",
+          "art": {
+            "type": "image",
+            "src": "/images/entertainment/aesthetic-core-test/zh/read-mix.webp",
+            "alt": "An open notebook with colours and cutouts."
+          }
+        }
+      ],
+      "notes": []
+    },
+    "atlas": {
+      "label": "Styles",
+      "title": "Six visual styles",
+      "headers": [
+        "Style",
+        "Clues",
+        "Details"
+      ],
+      "rows": [
+        [
+          {
+            "text": "Cottagecore",
+            "art": {
+              "type": "image",
+              "src": "/images/entertainment/aesthetic-core-test/zh/style-cottagecore.webp",
+              "alt": "Wildflowers and a berry basket on pink checks."
+            }
+          },
+          {
+            "text": "Pale warm colours, flowers and woven fibres."
+          },
+          {
+            "text": "Read guide",
+            "href": "/en/tests/explore/aesthetic-core-test/results/cottagecore"
+          }
+        ],
+        [
+          {
+            "text": "Dark Academia",
+            "art": {
+              "type": "image",
+              "src": "/images/entertainment/aesthetic-core-test/zh/style-dark-academia.webp",
+              "alt": "A candle and open book under a crescent moon."
+            }
+          },
+          {
+            "text": "Rich shadows, fine checks and old paper."
+          },
+          {
+            "text": "Read guide",
+            "href": "/en/tests/explore/aesthetic-core-test/results/dark-academia"
+          }
+        ],
+        [
+          {
+            "text": "Clean Girl",
+            "art": {
+              "type": "image",
+              "src": "/images/entertainment/aesthetic-core-test/zh/style-clean-girl.webp",
+              "alt": "A white vase and neat bottles on a pale shelf."
+            }
+          },
+          {
+            "text": "Light neutrals and open space."
+          },
+          {
+            "text": "Read guide",
+            "href": "/en/tests/explore/aesthetic-core-test/results/clean-girl"
+          }
+        ],
+        [
+          {
+            "text": "Coastal Grandmother",
+            "art": {
+              "type": "image",
+              "src": "/images/entertainment/aesthetic-core-test/zh/style-coastal-grandmother.webp",
+              "alt": "Blue stripes, a pitcher and a straw hat."
+            }
+          },
+          {
+            "text": "Faded blue stripes and breezy linen."
+          },
+          {
+            "text": "Read guide",
+            "href": "/en/tests/explore/aesthetic-core-test/results/coastal-grandmother"
+          }
+        ],
+        [
+          {
+            "text": "Goblincore",
+            "art": {
+              "type": "image",
+              "src": "/images/entertainment/aesthetic-core-test/zh/style-goblincore.webp",
+              "alt": "Red mushrooms among ferns."
+            }
+          },
+          {
+            "text": "Earthy greens and uneven natural shapes."
+          },
+          {
+            "text": "Read guide",
+            "href": "/en/tests/explore/aesthetic-core-test/results/goblincore"
+          }
+        ],
+        [
+          {
+            "text": "Cyberpunk",
+            "art": {
+              "type": "image",
+              "src": "/images/entertainment/aesthetic-core-test/zh/style-cyberpunk.webp",
+              "alt": "A glowing arch against a dark skyline."
+            }
+          },
+          {
+            "text": "Bright neon edges against dark surfaces."
+          },
+          {
+            "text": "Read guide",
+            "href": "/en/tests/explore/aesthetic-core-test/results/cyberpunk"
+          }
+        ]
+      ]
+    },
+    "compare": {
+      "label": "Compare",
+      "title": "Similar looks, different details",
+      "headers": [
+        "Situation",
+        "Difference"
+      ],
+      "rows": [
+        [
+          {
+            "text": "Light rooms"
+          },
+          {
+            "text": "Clean Girl leaves space around objects. Coastal Grandmother adds stripes and linen."
+          }
+        ],
+        [
+          {
+            "text": "Nature motifs"
+          },
+          {
+            "text": "Cottagecore favours neat florals. Goblincore follows the irregular edges of a forest floor."
+          }
+        ]
+      ]
+    },
+    "faq": [
+      [
+        "Which styles are included?",
+        "Cottagecore, Dark Academia, Clean Girl, Coastal Grandmother, Goblincore and Cyberpunk. These six are a starting point."
+      ],
+      [
+        "Do I choose pictures?",
+        "You choose between written descriptions. The pictures here illustrate the results."
+      ],
+      [
+        "What does 6/12 mean?",
+        "That style appeared 12 times and you chose it six times. It is a count, not a personality percentage."
+      ],
+      [
+        "What if several styles tie for first?",
+        "Every top style stays visible. Compare the details you like in each."
+      ],
+      [
+        "Does a style say anything about ability?",
+        "Book motifs tell us nothing about grades. Neon colours tell us nothing about technical skill."
+      ],
+      [
+        "Do I need new clothes or furniture?",
+        "No. Try a combination on paper with things you already have."
+      ],
+      [
+        "What if I cannot picture a scene?",
+        "Compare the details you understand, such as stripes or colour. Your picks can change on another day."
+      ],
+      [
+        "Do I need an account?",
+        "No. The quiz and full results are free. No photo or earlier test is required."
+      ]
+    ],
+    "answers": [
+      {
+        "type": "image",
+        "src": "/images/entertainment/aesthetic-core-test/zh/faq-styles.webp",
+        "alt": "Six circular previews of the styles."
+      },
+      {
+        "type": "image",
+        "src": "/images/entertainment/aesthetic-core-test/zh/faq-notes.webp",
+        "alt": "A page of notes and pattern samples."
+      },
+      {
+        "type": "image",
+        "src": "/images/entertainment/aesthetic-core-test/zh/faq-score.webp",
+        "alt": "Six marked boxes out of twelve."
+      },
+      {
+        "type": "image",
+        "src": "/images/entertainment/aesthetic-core-test/zh/faq-ties.webp",
+        "alt": "Two tallest columns share the lead."
+      },
+      {
+        "type": "image",
+        "src": "/images/entertainment/aesthetic-core-test/zh/faq-scope.webp",
+        "alt": "Style cards beside a symbol for looking."
+      },
+      {
+        "type": "image",
+        "src": "/images/entertainment/aesthetic-core-test/zh/faq-no-shopping.webp",
+        "alt": "Swatches beside a crossed-out shopping cart."
+      },
+      {
+        "type": "image",
+        "src": "/images/entertainment/aesthetic-core-test/zh/faq-imagination.webp",
+        "alt": "Several interpretations of blue stripes."
+      },
+      {
+        "type": "image",
+        "src": "/images/entertainment/aesthetic-core-test/zh/faq-free.webp",
+        "alt": "Open style cards and an unlocked padlock."
+      }
+    ],
+    "closing": {
+      "type": "image",
+      "src": "/images/entertainment/aesthetic-core-test/zh/closing-desk.webp",
+      "alt": "Six miniature designs arranged on a desk."
+    },
+    "finish": {
+      "title": "Ready to pick your palette?",
+      "intro": "Finish in one sitting. Refreshing clears your progress.",
+      "facts": [
+        "18 questions",
+        "5 min",
+        "Free · No sign-up"
+      ],
+      "short": "Start the quiz",
+      "primary": "Start the quiz"
+    }
+  }
+}
