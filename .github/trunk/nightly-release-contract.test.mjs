@@ -22,7 +22,7 @@ test("full Nightly checks keep their schedule and install from the frozen lockfi
   assert.match(workflow, /^on:\n  push:\n    branches: \[main\]\n  schedule:\n    - cron: "31 18 \* \* \*"$/m);
   for (const source of [job("full-regression"), job("browser-regression")]) {
     assert.match(source, /^    if: github.event_name == 'schedule'\n    runs-on: ubuntu-24\.04$/m);
-    assert.match(source, /^          node-version: 24$/m);
+    assert.match(source, /^          node-version: 24[.]24[.]0$/m);
     stepWithCommand(source, "corepack enable && pnpm install --frozen-lockfile");
   }
 });
