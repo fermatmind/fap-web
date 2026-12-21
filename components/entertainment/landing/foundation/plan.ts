@@ -12,6 +12,7 @@ type Table = {
     cells: {
       art?: Artwork;
       text: string;
+      balance?: boolean;
       image?: string;
       note?: string;
       href?: string;
@@ -50,6 +51,7 @@ export type PageModel = {
   version: string;
   hero: {
     title: string;
+    balance?: boolean;
     prompt: [string, string, string];
     intro: [string, string, string];
     facts: string[];

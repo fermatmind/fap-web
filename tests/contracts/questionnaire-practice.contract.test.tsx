@@ -6,6 +6,7 @@ import { isPracticeConfigurationValid } from "@/lib/questionnaires/practice";
 import { isQuestionnaireConfigurationValid, readQuestionnaireDraft, scoreQuestionnaire } from "@/lib/questionnaires/scoring";
 import { QuestionnairePracticeReport } from "@/components/questionnaires/QuestionnairePracticeReport";
 import { trackEvent } from "@/lib/analytics";
+import { QuestionnaireTakeContext } from "@/components/questionnaires/QuestionnaireTakeContext";
 import { QuestionnaireClient } from "@/components/questionnaires/QuestionnaireClient";
 
 vi.mock("@/lib/analytics", () => ({ trackEvent: vi.fn() }));
@@ -93,6 +94,33 @@ describe("standard-answer practice shared runtime", () => {
       for (const question of quiz.questions) expect(html).toContain(question.explanation![locale]);
       expect(html).toContain("JavaScript: typeof 3"); expect(html).not.toContain("data-practice-rank");
     }
+  });
+
+  it.each(["sales-aptitude", "financial-accounting", "attention-to-detail"])("copies the public practice entry once, including manual fallback: %s", async (slug) => {
+    Object.defineProperty(HTMLElement.prototype, "scrollIntoView", { configurable: true, value: vi.fn() });
+    vi.stubGlobal("scrollTo", vi.fn());
+    const copy = vi.fn().mockRejectedValueOnce(new Error("denied")).mockResolvedValue(undefined);
+    vi.stubGlobal("navigator", { clipboard: { writeText: copy } });
+    const { container } = render(
+      <QuestionnaireTakeContext.Provider value>
+        <QuestionnaireClient quiz={{ ...quiz, slug }} locale="zh" />
+      </QuestionnaireTakeContext.Provider>,
+    );
+    const start = await screen.findByRole("button", { name: "开始测试" });
+    await waitFor(() => expect(start).toBeEnabled());
+    fireEvent.click(start);
+    for (const [i, question] of quiz.questions.entries()) {
+      fireEvent.click(container.querySelector(`input[name="${question.id}"][value="${all[question.id as keyof typeof all]}"]`)!);
+      fireEvent.click(screen.getByRole("button", { name: i === 3 ? "查看完整结果" : "下一题" }));
+    }
+    const button = await screen.findByRole("button", { name: "复制测试链接" });
+    const entry = `${quiz.title.zh}\nhttps://fermatmind.com/zh/tests/explore/${slug}`;
+    fireEvent.click(button);
+    expect(await screen.findByLabelText("手动复制测试链接")).toHaveValue(entry);
+    fireEvent.click(button);
+    await waitFor(() => expect(copy).toHaveBeenCalledTimes(2));
+    expect(copy.mock.calls).toEqual([[entry], [entry]]);
+    await waitFor(() => expect(screen.queryByLabelText("手动复制测试链接")).toBeNull());
   });
 
   for (const locale of ["en", "zh"] as const) it(`runs the actual shared answer client without premature answers, then review, retake and practice next steps: ${locale}`, async () => {
