@@ -1,9 +1,9 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import styles from "./reading.module.css";
-export function Contents({ label }: { label: string }) {
+export function Contents({ label, initialLinks }: { label: string; initialLinks?: { id: string; title: string }[] }) {
   const ref = useRef<HTMLDetailsElement>(null);
-  const [links, setLinks] = useState<{ id: string; title: string }[]>([]);
+  const [links, setLinks] = useState<{ id: string; title: string }[]>(initialLinks ?? []);
   const [active, setActive] = useState("");
   useEffect(() => {
     const el = ref.current;

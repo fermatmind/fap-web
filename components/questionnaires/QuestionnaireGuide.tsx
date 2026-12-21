@@ -1,7 +1,7 @@
 import { publicGuideCopy } from "@/lib/questionnaires/discPublicGuide";
 import { SinsPortraits } from "@/components/questionnaires/SinsPortraits";
 import { resultSearchMetadata } from "@/lib/seo/resultSearchPolicy";
-import { usesEditorialGuide } from "@/lib/questionnaires/editorialGuides";
+import { publicReadingFamily, usesEditorialGuide } from "@/lib/questionnaires/editorialGuides";
 import { EditorialGuide } from "./EditorialGuide";
 import { liveArticles } from "@/lib/sevenSinsLocal/article";
 import { languageLinks, withPeers } from "@/lib/sevenSinsLocal/alternates";
@@ -792,7 +792,7 @@ export default async function QuestionnaireResultGuide({ params }: Props) {
   const languages = slug === "seven-sins-virtues-test" && languageLinks(locale, sinsTest + "/results/" + id, await liveArticles());
   if (editorial) {
     return <>
-      <EditorialGuide
+      <EditorialGuide readingFamily={publicReadingFamily(slug, id)} subject={id}
         locale={locale}
         title={publicProfile.title[locale]}
         summary={publicProfile.summary[locale]}

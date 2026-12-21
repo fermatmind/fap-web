@@ -16,6 +16,14 @@ const images: Record<string, string> = {
   eq: "eq/preview-relationship-management",
 };
 // Framework image remains the compact fallback. Use only published local artwork.
+const subjectImages: Record<string, Record<string, string>> = {
+  disc: {
+    "single-d": "disc/preview-moving-forward",
+    "single-i": "disc/preview/single-i",
+    "single-s": "disc/preview/single-s",
+    "single-c": "disc/preview/single-c",
+  },
+};
 const subjects: Record<string, string[]> = {
   "jung-archetypes": [
     "caregiver",
@@ -55,7 +63,7 @@ export function Illustration({
   subject?: string;
 }) {
   const art = subjectArt(family, subject);
-  const asset = images[family];
+  const asset = subjectImages[family]?.[subject] ?? images[family];
   if (!asset)
     return (
       <svg className={styles.art} viewBox="0 0 300 220" aria-hidden="true">
@@ -138,15 +146,18 @@ export function ReadingHero({
   );
 }
 export function Chapters({
+  initialLinks,
   children,
   locale,
 }: {
   children: ReactNode;
+  initialLinks?: { id: string; title: string }[];
   locale: DisplayLocale;
 }) {
   return (
     <div className={styles.columns}>
       <Contents
+        initialLinks={initialLinks}
         label={
           locale === "zh"
             ? "阅读目录"

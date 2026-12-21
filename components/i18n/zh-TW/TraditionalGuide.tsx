@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { EditorialGuide, GuideLinks } from "@/components/questionnaires/EditorialGuide";
 import { questionnaireGuidePath } from "@/lib/questionnaires/paths";
 import type { QuestionnaireProfile } from "@/lib/questionnaires/types";
-import { usesEditorialGuide } from "@/lib/questionnaires/editorialGuides";
+import { publicReadingFamily, usesEditorialGuide } from "@/lib/questionnaires/editorialGuides";
 
 type Props = {
   slug: string;
@@ -22,7 +22,7 @@ export function TraditionalGuide({ slug, entry, quizTitle, profile, profiles, la
       {languages}{originalIntro}{children}
     </article>;
   }
-  return <EditorialGuide locale="zh-TW" title={profile.title.zh} summary={profile.summary.zh}
+  return <EditorialGuide readingFamily={publicReadingFamily(slug, profile.id)} subject={profile.id} locale="zh-TW" title={profile.title.zh} summary={profile.summary.zh}
     entry={entry} quizTitle={quizTitle} guideLabel="完整公開指南" navigation={languages}
     sections={profile.sections}
     related={slug !== "bleach" && <GuideLinks heading={heading ?? "其他公開結果指南"} items={profiles.filter(item => item.id !== profile.id).map(item => ({

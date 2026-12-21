@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { usesEditorialGuide } from "@/lib/questionnaires/editorialGuides";
+import { publicReadingFamily, usesEditorialGuide } from "@/lib/questionnaires/editorialGuides";
 import profiles from "@/lib/questionnaires/editorialGuides.json";
 import { languages } from "@/lib/sevenSinsLocal/registry";
 import catalog from "@/lib/questionnaires/catalog.json";
@@ -32,5 +32,27 @@ describe("public guide editorial layout", () => {
     expect(usesEditorialGuide("xx", "seven-sins-virtues-test", "recognition-reading")).toBe(false);
     expect(usesEditorialGuide("zh-TW", "moon-phase", "first-quarter")).toBe(true);
     expect(usesEditorialGuide("en", "global-history-quiz", "ada-lovelace")).toBe(false);
+  });
+});
+
+describe("public reading family scope", () => {
+  it("only opts in the four single leader profiles in the three editorial locales", () => {
+    const surfaces = [];
+    for (const [slug, ids] of Object.entries(profiles)) {
+      for (const id of ids) {
+        for (const locale of new Set(["zh", "zh-TW", "en", ...languages])) {
+          if (usesEditorialGuide(locale, slug, id) && publicReadingFamily(slug, id)) {
+            surfaces.push([slug, id, locale]);
+          }
+        }
+      }
+    }
+    expect(surfaces).toHaveLength(12);
+    for (const [slug, id, locale] of surfaces) {
+      expect(slug).toBe("disc");
+      expect(id).toMatch(/^single-[disc]$/);
+      expect(["en", "zh", "zh-TW"]).toContain(locale);
+    }
+    expect(publicReadingFamily("disc", "future-profile")).toBeUndefined();
   });
 });
