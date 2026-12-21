@@ -105,10 +105,10 @@ describe("Mode A portfolio flagship landings", () => {
     const { entertainmentReaderPath } = await import("@/lib/entertainment/playRoutes.mjs");
     for (const slug of Object.keys(entries)) {
       const path = questionnairePath("zh-TW", slug);
-      const element = entertainmentReaderPath(path).includes("/play/")
-        ? await PlayPage({ params: Promise.resolve({ slug }) })
-        : await ExplorePage({ params: Promise.resolve({ path: path.split("/").slice(2) }) });
-      checkFlagshipLanding(renderToStaticMarkup(element), slug, path);
+      const render = () => entertainmentReaderPath(path).includes("/play/")
+        ? PlayPage({ params: Promise.resolve({ slug }) })
+        : ExplorePage({ params: Promise.resolve({ path: path.split("/").slice(2) }) });
+      checkFlagshipLanding(await checkLandingAndRenderFallback("zh-TW", render, slug), slug, path);
     }
   }, 120_000);
 
