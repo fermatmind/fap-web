@@ -3,8 +3,10 @@ import { renderToStaticMarkup } from "react-dom/server";
 import collection from "@/components/entertainment/landing/foundation/copy/collection.zh.json";
 import catalog from "@/lib/questionnaires/catalog.json";
 import { loadQuestionnaire } from "@/lib/questionnaires/loaders";
-import { usesCollectionCopy } from "@/components/entertainment/landing/foundation/admission";
+import { entertainmentActivityDefinitions } from "@/lib/entertainment/activityDefinitions";
+import { isEditionTarget, usesCollectionCopy } from "@/components/entertainment/landing/foundation/admission";
 import { hasInlineChoice } from "@/components/entertainment/landing/firstChoice";
+import Autobattler from "@/app/(localized)/[locale]/tests/play/autobattler-playstyle-quiz/page";
 import Explore from "@/app/(localized)/[locale]/tests/explore/[slug]/page";
 
 const active = catalog.filter(({ slug }) => usesCollectionCopy(slug, "zh"));
@@ -39,10 +41,7 @@ it.each(active.map((row) => row.slug))(
       q.title.zh,
     );
     expect(el.querySelectorAll(".deck .switch button")).toHaveLength(4);
-    expect(el.querySelector(".closing .go")).toBeTruthy();
-    expect(
-      el.querySelector(".questions img, .questions ~ .width .ent-media, .closing img"),
-    ).toBeNull();
+    checkTextOnlyFinish(el);
     const copy = collection[slug as keyof typeof collection];
     const balanced = Array.from(
       el.querySelectorAll(".balanced-label"),
@@ -116,3 +115,34 @@ it.each(active.map((row) => row.slug))(
         ).toBeTruthy();
   },
 );
+
+function checkTextOnlyFinish(el: HTMLElement) {
+  const faq = el.querySelector("[data-visual-faq]")!;
+  const finish = el.querySelector("[data-visual-finish]")!;
+  expect(faq.querySelector("details")).toBeTruthy();
+  expect(finish.querySelector(".go")).toBeTruthy();
+  const region = document.createRange();
+  region.setStartBefore(faq);
+  region.setEndAfter(finish);
+  expect(region.cloneContents().querySelector("picture, img")).toBeNull();
+}
+
+const otherEntries = entertainmentActivityDefinitions
+  .map((entry) => entry.slug)
+  .filter((slug) => isEditionTarget(slug, "en") && !usesCollectionCopy(slug, "zh"));
+
+it.each(otherEntries)("keeps FAQ and finish text-only on %s", async (slug) => {
+  const el = document.createElement("div");
+  el.innerHTML = renderToStaticMarkup(
+    await Explore({ params: Promise.resolve({ slug, locale: "zh" }) }),
+  );
+  checkTextOnlyFinish(el);
+});
+
+it("keeps the autobattler play route text-only from FAQ to finish", async () => {
+  const el = document.createElement("div");
+  el.innerHTML = renderToStaticMarkup(
+    await Autobattler({ params: Promise.resolve({ locale: "zh" }) }),
+  );
+  checkTextOnlyFinish(el);
+});
