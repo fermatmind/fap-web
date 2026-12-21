@@ -1,3 +1,4 @@
+import detailPilot from "./detailPilot.json";
 import { apiClient } from "@/lib/api-client";
 import { resolveCareerPublicApiTransport, sanitizeCareerTransportMessage } from "./careerInternalTransport";
 import { sampleCareerRead } from "./readDiagnostics";
@@ -22,8 +23,13 @@ export const CAREER_DETAIL_PROJECTION_CACHE_VERSION = "career.detail.page.v1";
 export const CAREER_DETAIL_LIGHTWEIGHT_PROJECTION_VERSION = "career.detail.page.v2";
 
 // Only canonical detail reads receive a server-generated pageRequestId.
-const pilot = new Set(["training-and-development-specialists", "general-and-operations-managers", "accountants-and-auditors", "graphic-designers", "paperhangers"]);
-const control = new Set(["public-relations-specialists", "barbers-hairstylists-and-cosmetologists", "film-and-video-editors-and-camera-operators", "airline-and-commercial-pilots", "medical-scientists"]);
+const pilot = new Map<string, Set<string>>(
+  Object.entries(detailPilot).map(([locale, slugs]) => [locale, new Set(slugs)]),
+);
+
+function isPilotPage(locale: string, slug: string): boolean {
+  return pilot.get(locale === "zh" ? "zh-CN" : locale)?.has(slug) ?? false;
+}
 
 function resolveProjectionContract(input: FetchCareerJobBundleInput, slug: string): string {
   const requested = input.projectionContract;
@@ -33,7 +39,7 @@ function resolveProjectionContract(input: FetchCareerJobBundleInput, slug: strin
   if (typeof window === "undefined") {
     const configured = process.env.FERMAT_CAREER_DETAIL_PROJECTION_CONTRACT;
     if (configured === CAREER_DETAIL_LIGHTWEIGHT_PROJECTION_VERSION ||
-        (!configured && input.pageRequestId && pilot.has(slug))) {
+        (!configured && input.pageRequestId && isPilotPage(input.locale, slug))) {
       return CAREER_DETAIL_LIGHTWEIGHT_PROJECTION_VERSION;
     }
   }
@@ -215,11 +221,11 @@ async function readCareerJobBundle(
         },
         onReadTiming: (timing) => {
           sample?.(timing);
-          if (input.pageRequestId && Date.now() < Date.parse("2026-12-23T00:00:00+08:00") &&
-              (pilot.has(normalizedSlug) || control.has(normalizedSlug))) {
+          if (input.pageRequestId && Date.now() < Date.parse("2026-12-25T00:00:00+08:00")) {
             const { attempt, phase, elapsedMs, headersMs, bodyMs, jsonMs, status, timedOut } = timing;
             console.info(JSON.stringify({
               event: "career_v2_canary", at: Date.now(), projectionContract,
+              locale: careerDetailApiLocale(input.locale), pid: process.pid,
               attempt, phase, elapsedMs, headersMs, bodyMs, jsonMs, status, timedOut,
             }));
           }

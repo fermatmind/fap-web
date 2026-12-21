@@ -3,7 +3,8 @@ export async function register() {
   if (process.env.NEXT_RUNTIME !== "nodejs" || !process.env.__NEXT_PRIVATE_STANDALONE_CONFIG) return;
 
   try {
-    const { warmRoutes } = await import("./instrumentation.node");
+    const { warmRoutes, startWebMemorySampler } = await import("./instrumentation.node");
+    startWebMemorySampler();
     await warmRoutes();
   } catch {
     // An optimization must not prevent a healthy worker from serving on demand.
