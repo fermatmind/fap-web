@@ -38,7 +38,7 @@ describe("entertainment AdSense rendering", () => {
       const doc = new DOMParser().parseFromString(html, "text/html");
       expect(doc.querySelectorAll("#questions ol > li")).toHaveLength(120);
       expect(html).toContain(faq);
-      expect(html.indexOf(locale === "zh" ? 'id="faq"' : faq) < html.indexOf('id="questions"')).toBe(mode === "enabled" && !!nonce);
+      expect(html.indexOf(faq) < html.indexOf('id="questions"')).toBe(mode === "enabled" && !!nonce);
     }
   });
 
