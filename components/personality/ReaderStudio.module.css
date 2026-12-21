@@ -1,0 +1,258 @@
+.banner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 32px;
+}
+.lead h1 {
+  font-size: clamp(1.85rem, 3.1vw, 2.9rem);
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  font-weight: 750;
+  text-wrap: balance;
+  margin: 0 0 18px;
+}
+.lead h1 span:first-child {
+  color: #234fe4;
+  margin-right: 0.2em;
+}
+.lead p,
+.lead blockquote,
+.lead span {
+  color: #263958;
+  line-height: 1.75;
+}
+.lead p {
+  margin: 10px 0;
+  font-size: 1.04rem;
+}
+.lead a {
+  color: #1d479f;
+}
+.lead > a,
+.lead .jump,
+.lead a[data-testid="mbti-personality-primary-cta"] {
+  background: #2454df;
+  color: white;
+  padding: 12px 20px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  border-radius: 32px;
+  font-weight: 650;
+  margin-top: 10px;
+}
+.lead .jump:hover,
+.lead > a:hover {
+  background: #163eb3;
+}
+.lead > div {
+  padding: 0;
+  margin-top: 12px;
+}
+.lead .legacy {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.legacy span {
+  color: #193b77;
+}
+.legacy img {
+  height: 58px;
+  width: 58px;
+}
+.legacy div {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.art {
+  width: 100%;
+  height: auto;
+  max-height: 340px;
+  object-fit: contain;
+}
+.panel {
+  padding: clamp(16px, 3vw, 38px);
+  background: white;
+  border: 1px solid #dbe4f1;
+  border-radius: 24px;
+  overflow-wrap: anywhere;
+  min-width: 0;
+  color: #253652;
+}
+.panel:empty {
+  display: none;
+}
+.panel p {
+  line-height: 1.85;
+  color: #263958;
+}
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-items: stretch;
+}
+.card {
+  background: linear-gradient(155deg, #d7f7f4, white 78%);
+  border: 1px solid #b0deda;
+  padding: 16px;
+  border-radius: 20px;
+  box-shadow: 0 9px 24px #1a416710;
+  min-width: 0;
+  color: #144848;
+}
+.card:nth-child(2) {
+  background: linear-gradient(155deg, #ebe4ff, white 78%);
+  border-color: #d4c7f6;
+  color: #4c3487;
+}
+.card a {
+  display: block;
+  font-size: 1.2rem;
+  font-weight: 750;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.card img {
+  width: 100%;
+  height: 138px;
+  object-fit: contain;
+}
+.card p {
+  font-size: 0.94rem;
+  line-height: 1.65;
+  margin: 6px 0;
+}
+.controls {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 14px 0;
+}
+.controls button,
+.controls select {
+  min-height: 44px;
+  border: 1px solid #cad6ed;
+  background: white;
+  color: #1c3963;
+  border-radius: 22px;
+  padding: 6px 14px;
+  font-weight: 600;
+}
+.controls button[aria-pressed="true"] {
+  background: #204ecf;
+  color: white;
+}
+@media (max-width: 800px) {
+  .banner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .art {
+    max-height: 225px;
+  }
+  .card {
+    padding: 11px;
+  }
+  .card img {
+    height: 94px;
+  }
+  .card p {
+    font-size: 0.88rem;
+  }
+  .card a {
+    font-size: 1rem;
+  }
+  .controls button {
+    padding: 6px 10px;
+  }
+}
+.actions {
+  grid-column: 1/-1;
+  min-width: 0;
+  color: #344569;
+}
+.actions > div {
+  padding: 0;
+}
+.actions a {
+  white-space: normal;
+  max-width: 100%;
+  color: #1f4681;
+}
+.actions p,
+.actions span {
+  color: #344569;
+}
+.actions a[data-testid="mbti-personality-primary-cta"] {
+  background: #204ecf;
+  color: white;
+}
+.lead h1 span {
+  line-height: inherit;
+}
+.lead > a {
+  margin-right: 10px;
+}
+@media (min-width: 1280px) {
+  .columns:has(> aside:nth-child(3):not(:empty)) {
+    grid-template-columns: 14rem minmax(0, 1fr) 17rem;
+  }
+}
+@media (max-width: 800px) {
+  .banner {
+    padding: 20px;
+  }
+  .lead h1 {
+    font-size: 1.7rem;
+  }
+  .lead p {
+    line-height: 1.65;
+    font-size: 1rem;
+  }
+  .lead .jump {
+    margin-top: 4px;
+  }
+  .lead > a {
+    padding: 9px 12px;
+    font-size: 0.9rem;
+  }
+  .actions {
+    padding-top: 8px;
+  }
+}
+
+@media (max-width: 800px) {
+  .atlas {
+    padding: 18px;
+  }
+  .atlas h1 {
+    font-size: 1.65rem;
+    line-height: 1.28;
+    text-wrap: balance;
+  }
+  .atlas p {
+    line-height: 1.65;
+  }
+  .atlas > div {
+    gap: 1rem;
+  }
+  .atlas > div > div:first-child {
+    display: contents;
+  }
+  .atlas > div > div:first-child > div:nth-child(2) {
+    order: 3;
+  }
+  .atlas .card {
+    padding: 8px;
+  }
+  .atlas select {
+    font-size: 0.82rem;
+    padding-inline: 5px;
+  }
+}

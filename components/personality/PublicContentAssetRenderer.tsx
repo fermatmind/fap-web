@@ -94,7 +94,7 @@ export function PublicContentAssetRenderer({
   const observation = asset.framework === "big_five" ? observationFor(asset.code,locale) : null;
   const Body = embedded ? Embedded : Chapters;
   const Hero = ReadingHero;
-  const Root = embedded || locale === "zh-TW" ? "div" : "main";
+  const Root = embedded ? "div" : "main";
   const Title = "h1";
   const testCta = frameworkCta(asset, locale);
   const visibleSections = asset.sections.filter(hasRenderableSectionBody).map(section=>{
@@ -128,7 +128,7 @@ export function PublicContentAssetRenderer({
   return (
     <Root className="bg-[var(--fm-bg)] text-[var(--fm-text)]" data-testid={`${asset.framework}-public-content-page`}>
       {!embedded && <section className="border-b border-[var(--fm-border)] bg-[var(--fm-surface)]">
-        <div className="mx-auto max-w-[1272px] px-5"><Hero family={asset.framework}>
+        <div className="mx-auto max-w-[1272px] px-5"><Hero family={asset.framework} subject={asset.code}>
           <div className="space-y-7">
             <div className="inline-flex items-center gap-2 rounded-full border border-[var(--fm-border)] bg-white px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-[var(--fm-text-muted)]">
               <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />

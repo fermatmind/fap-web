@@ -1,28 +1,26 @@
 .page {
   color: #163d40;
-  background: #faf9f5;
+  background: var(--fm-bg);
   font-size: 17px;
   line-height: 1.8;
   overflow-wrap: anywhere;
   padding-bottom: 64px;
 }
 .wrap {
-  max-width: 900px;
+  max-width: 1296px;
   margin: auto;
   padding: 0 clamp(18px, 5vw, 48px);
 }
 .typeCrossLink {
-  max-width: 900px;
+  max-width: 1296px;
   margin: 24px auto 0;
   padding: 0 clamp(18px, 5vw, 48px);
 }
 .page header {
-  background:
-    radial-gradient(ellipse at top right, #315e5b, transparent 70%), #102e34;
-  color: #fdfaf1;
-  padding-bottom: 42px;
+  color: #152343;
+  padding-bottom: 1.25rem;
 }
-.page nav {
+.wrap > nav {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
@@ -31,12 +29,12 @@
   padding: 20px 0 38px;
   font-size: 14px;
 }
-.page nav span {
+.wrap > nav span {
   display: flex;
   gap: 16px;
 }
-.page nav [aria-current] {
-  color: #ffcd92;
+.wrap > nav [aria-current] {
+  color: #264caa;
   text-decoration: none;
 }
 .page a {
@@ -47,20 +45,10 @@
 .page a:hover {
   text-decoration-thickness: 2px;
 }
-.page h1,
 .page h2 {
-  font-family: Georgia, "Songti SC", serif;
   line-height: 1.34;
   font-weight: 600;
   text-wrap: balance;
-}
-.page h1 {
-  font-size: clamp(30px, 4vw, 48px);
-  margin: 10px 0 16px;
-}
-.page header p:first-of-type {
-  font-size: clamp(19px, 3vw, 25px);
-  color: #ffdaa7;
 }
 .page h2 {
   font-size: clamp(23px, 3vw, 30px);
@@ -77,7 +65,7 @@
 .page small {
   font-size: 13px;
   letter-spacing: 0.08em;
-  color: #bae4dc;
+  color: #345581;
 }
 .sequence,
 .compare {
@@ -96,20 +84,20 @@
   border: 1px solid #779d954f;
   border-radius: 18px;
   padding: 16px;
-  background: #ffffff0d;
+  background: #fff;
   font-size: 16px;
 }
 .sequence strong {
   display: block;
   font-size: 32px;
-  color: #ffcc95;
+  color: #264caa;
 }
 .sequence a {
   text-decoration: none;
   height: 100%;
 }
 .sequence a:hover {
-  background: #ffffff21;
+  background: #edf3ff;
 }
 .page section {
   padding: 34px 0;
@@ -155,7 +143,7 @@
   .page {
     font-size: 16px;
   }
-  .page nav {
+  .wrap > nav {
     padding-bottom: 20px;
   }
   .page small {

@@ -1,3 +1,7 @@
+"use client";
+import {useState} from "react";
+import Image from "next/image";
+import studio from "./ReaderStudio.module.css";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import type { DisplayLocale } from "@/lib/i18n/locales";
@@ -102,6 +106,7 @@ export function MbtiHubTypeGuide({
   mbtiTestHref: string;
 }) {
   const copy = COPY[locale];
+  const [filter,setFilter]=useState("");
   const cognitiveTestHref = `/${locale}/tests/jung-cognitive-functions-test`;
   const profileHref = (typeCode: string) => `/${locale}/personality/${typeCode.toLowerCase()}`;
 
@@ -128,16 +133,18 @@ export function MbtiHubTypeGuide({
             </a>
           ))}
         </nav>
+        <div className={studio.controls}>{["",...MBTI_GUIDE_GROUPS].map(g=><button type="button" key={g} aria-pressed={filter===g} onClick={()=>setFilter(g)}>{g||{zh:"全部","zh-TW":"全部",en:"All"}[locale]}</button>)}</div>
         <ul className="mt-6 grid list-none gap-3 p-0 sm:grid-cols-2 xl:grid-cols-4">
           {MBTI_GUIDE_TYPES.map((type) => (
             <li
-              key={type.code}
+              key={type.code} hidden={!!filter&&filter!==type.group}
               className="flex h-full flex-col rounded-xl border border-[#e6e4ea] bg-[#fbfafc] p-4"
               data-testid={`personality-quick-type-${type.code}`}
             >
               <p className="m-0 text-xs font-semibold uppercase tracking-[0.12em] text-[#76598d]">
                 {type.group} · {GROUP_LABELS[type.group][locale]}
               </p>
+              <Image width={144} height={144} unoptimized className="mx-auto h-32 object-contain" alt="" src={`/images/mbti/result-portraits/${type.code.toLowerCase()}.webp`}/>
               <h3 className="mb-0 mt-1 text-lg font-semibold text-[#17112f]">
                 {type.code} · {type.nickname[locale]}
               </h3>

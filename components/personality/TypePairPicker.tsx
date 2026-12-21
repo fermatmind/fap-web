@@ -1,4 +1,5 @@
 "use client";
+import studio from "./ReaderStudio.module.css";
 import { useState } from "react";
 import Image from "next/image";
 import { MBTI_GUIDE_TYPES } from "@/lib/personality/mbtiTypeGuide";
@@ -19,13 +20,13 @@ export function TypePairPicker({
     locale === "en" ? "Compare" : locale === "zh" ? "对比" : "比較";
   return (
     <div className="min-w-0 text-center">
-      <div className="grid grid-cols-2 gap-3">
+      <div className={studio.pair}>
         {selection.map((code, i) => {
           const type = MBTI_GUIDE_TYPES.find((t) => t.code === code)!;
           return (
             <div
               key={i}
-              className="min-w-0 rounded-3xl border border-slate-200 bg-white/90 p-3 text-left"
+              className={studio.card}
             >
               <select
                 aria-label={compare + " " + (i + 1)}
@@ -58,6 +59,7 @@ export function TypePairPicker({
                 }
                 alt=""
               />
+              <div className="my-2 flex flex-wrap gap-1">{code.split("").map((c,j)=><span key={c} className={selection[1-i][j]!==c?"rounded-md bg-slate-800 px-2 py-1 text-white":"px-1 py-1"}>{c}</span>)}</div>
               <p className="text-sm leading-6 text-slate-700">
                 {type.focus[locale]}
               </p>
