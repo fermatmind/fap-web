@@ -28,6 +28,7 @@ import { ArchiveLandingLead } from "@/components/tests/ArchiveLandingReading";
 import { ExploreTestIntro } from "@/components/tests/ExploreTestIntro";
 import { QuestionnaireClient } from "@/components/questionnaires/QuestionnaireClient";
 import { QuestionnaireReport } from "@/components/questionnaires/QuestionnaireReport";
+import { traditionalGuideScore } from "@/lib/questionnaires/discPublicGuide";
 import { QuestionnaireResultReading } from "@/components/questionnaires/QuestionnaireResultReading";
 import { QuestionnaireTakeDocument, questionnaireTakeMetadata } from "@/components/questionnaires/QuestionnaireTakeDocument";
 import { QuestionnaireTakeEntry } from "@/components/questionnaires/QuestionnaireTakeEntry";
@@ -282,6 +283,7 @@ export async function LikertQuestionnairePage({ slug, take, profile }: Stage) {
     </li>)}</ol>
   </section> : null;
   const editorial = result && usesEditorialGuide("zh-TW", slug, result.id);
+  const guideScore = result && traditionalGuideScore(slug, result.id);
   if (result) return <TraditionalGuide slug={slug} entry={slug === "disc" ? `/zh-TW${DISC_LANDING_PATH}` : entry} quizTitle={quiz.title.zh}
     profile={result} profiles={quiz.profiles} languages={languages}
     originalIntro={<>
@@ -290,7 +292,7 @@ export async function LikertQuestionnairePage({ slug, take, profile }: Stage) {
     {(isModeABatchThree(slug) || isModeABatchFour(slug)) && <PublicGuideShare url={CANONICAL_SITE_URL + questionnaireGuidePath("zh-TW", slug, result.id)} locale="zh-TW" />}
     {!editorial && <p className="leading-8">{result.summary.zh}</p>}
     {slug === "character-strengths" && <PublicGuideShare url={CANONICAL_SITE_URL + questionnaireGuidePath("zh-TW", slug, result.id)} locale="zh-TW" />}
-    <QuestionnaireResultReading navigation={editorial ? false : undefined} quizSlug={slug} profile={result} locale="zh" traditional headingLevel={2} mode="guide" showSummary={false}
+    <QuestionnaireResultReading navigation={editorial ? false : undefined} quizSlug={slug} profile={guideScore ? {...result, scoreReading: {...result.scoreReading, zh: guideScore}} : result} locale="zh" traditional headingLevel={2} mode="guide" showSummary={false}
       sectionSupplement={slug === "moral-alignment" ? {
         sectionId: "comparison",
         content: <p>對照相鄰位置的解讀：

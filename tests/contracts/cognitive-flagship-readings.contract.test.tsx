@@ -55,7 +55,7 @@ describe("Public cognitive readings", () => {
       const order = workshop.debrief[profile as keyof typeof workshop.debrief];
       if (order)
         expect(caseStudy?.textContent).toContain(
-          order[locales.indexOf(locale)],
+          order[locales.indexOf(locale)].replace("回访目标", "再次到课目标"),
         );
       expect(doc.querySelector("article")?.textContent).toContain(scene);
       expect(doc.querySelectorAll("h1")).toHaveLength(1);

@@ -12,6 +12,7 @@ type GuideContent = {
   title: string;
   subtitle: string;
   intro: string[];
+  premise?: string;
   choices: { label: string; answer: string }[];
   sections: {
     title: string;
@@ -93,7 +94,13 @@ export default async function Guide({ params }: Params) {
         {data.sections.map(({ title, blocks }, i) => (
           <section key={title} id={"part-" + (i + 1)}>
             <h2>{title}</h2>
-            {i === 0 && <Example choices={data.choices} />}
+            {i === 0 && <>
+              {data.premise && <p>{data.premise}</p>}
+              <Example choices={data.choices} />
+              <noscript>
+                {data.choices.map(({label,answer}) => <details key={label}><summary>{label}</summary><p>{answer}</p></details>)}
+              </noscript>
+            </>}
             {blocks.map((block, k) =>
               "parts" in block ? (
                 <p key={k}>

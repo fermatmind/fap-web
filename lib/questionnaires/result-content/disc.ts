@@ -47,11 +47,65 @@ export function discResultProfile(profile: QuestionnaireProfile, reader = conten
     text("DISC有不同题本与报告系统。Everything DiSC官方说明包含12种风格，本版15份报告来自4个单项最高和11种最高并列组合，数量相近不表示模型相同。该官方来源仅用于辨别版本，不为本题本提供效度或认证。这里的建议是可选择的日常观察练习，不是诊断、招聘筛选或关系预测。", "DISC has different instruments and report systems. Everything DiSC describes 12 styles; this edition’s 15 reports come from 4 single-highest outcomes and 11 highest-tie combinations. They are not equivalent models. The official source helps distinguish editions and does not validate or certify this questionnaire. Suggestions here are optional everyday observations, without diagnostic, hiring or relationship-prediction authority.")));
   // Keep the separately sourced naming explanation available under its stable anchor.
   sections.push(...profile.sections.filter(s => s.id === "thai-four-animals-labels"));
-  return { ...profile, headline: editorial.headline, summary: editorial.summary, sections };
+  const result = { ...profile, headline: editorial.headline, summary: editorial.summary, sections };
+  if (tied) return result;
+  return legacyReading(result, reader !== content);
+
 }
 
 export const discReading = { attribute: "disc", select: discResultProfile, references: [{ title: { zh: "版本比较来源：Everything DiSC官方模型说明", en: "Edition comparison source: Everything DiSC’s official model explanation" }, url: "https://www.everythingdisc.com/what-is-disc/" }] };
 
 export function prepareDiscResultProfile(profile: QuestionnaireProfile): QuestionnaireProfile {
   return prepareSelectedResultProfile("disc", profile, discReading);
+}
+
+// Locale-specific editorial fields. Never alter the question bank or an input profile.
+function legacyReading(profile: QuestionnaireProfile, traditional: boolean) {
+  const letter = profile.id.slice(-1).toUpperCase();
+  const english = !traditional && ["D", "S"].includes(letter);
+  const chinese = traditional ? ["C", "D", "S"].includes(letter) : letter === "I";
+  if (!english && !chinese) return profile;
+  const lang = english ? "en" : "zh";
+  const choose = (en: string, tw: string, zh: string) => english ? en : traditional ? tw : zh;
+  const summary = {...profile.summary};
+  const opening = choose(
+    "Earlier 24-item version. Only the highest selection count leads. The current 60-item test cannot reproduce those counts.",
+    "這是舊版 24 題的解讀，重新開啟的是 60 題測驗，無法重現舊版次數。",
+    "这里解释旧版 24 题的计数。现在开测使用 60 题，无法还原旧次数。");
+  const old = summary[lang];
+  summary[lang] = opening + " " + (english ? old.replace(/^.*?attempt\. /, "") : old.replace(/^.*?。/, ""));
+  const numbers = choose(
+    "In D, I, S, C order, 7, 6, 6 and 5 add up to 24. Only D leads. The 6.25-point rule belongs to the 60-item form. A narrow lead cannot establish stability, an MBTI type or a career match.",
+    "假設 D、I、S、C 依序選了 7、6、6、5 次，合計 24 次，只有 D 最高。新版 60 題的 6.25 分規則在這裡不適用。領先幾次看不出類型穩不穩定，也不能換算成 MBTI 或職業適配度。",
+    "假设 D、I、S、C 依次选了 7、6、6、5 次，合计 24 次，只有 D 最高。若改为 6、7、6、5，才是 I 单独最高。60 题版的 6.25 分规则不适用于旧版。领先次数不能说明类型稳定性，也不能换算成 MBTI 或职业匹配率。");
+  const key = choose(
+    "Inskru’s 2021 classroom list pairs D, I, S and C with bull, eagle, mouse and bear. Comparing descriptions in JobCannon’s quiz gives bull for D and eagle for I again, but bear for steady support and mouse for careful checking. This second comparison is our interpretation.",
+    "Inskru 的課堂範例把 D、I、S、C 依序列為牛、鷹、鼠、熊。對照 JobCannon 的描述，牛和鷹仍相近，熊偏穩定，鼠偏細心。後一種比對是本文的解讀。",
+    "Inskru 的课堂图例按 D、I、S、C 依次列出牛、鹰、鼠、熊。对照 JobCannon 的描述，牛、鹰仍与 D、I 相近，熊偏稳定，鼠偏细致。后一组是本文按描述做的比较。");
+  const scope = choose(
+    "The earlier 24 pairs are separate from JobCannon’s 12 questions and from commercial DISC products. Use the examples to reflect, not to label anyone. Starting now opens the 60-item test.",
+    "舊版 24 題與 JobCannon 的 12 題、商業 DISC 量表各有不同，不能當成經驗證的泰國標準測驗，也別拿動物名稱替人定型。下方開啟的是 60 題版。",
+    "旧版 24 题与 JobCannon 的 12 题、商业 DISC 量表分别计分，不能当作经验证的泰国标准测验。别用动物名称给人定型。下方入口通往 60 题版。");
+  const sections = profile.sections.map(part => {
+    const title = {...part.title};
+    if (traditional && part.id === "editorial-experiment") title.zh = "本週做個小嘗試";
+    const paragraphs = part.paragraphs.map((item,index) => {
+      let value = item[lang];
+      if (part.id === "editorial-counts" && index === 1) value = numbers;
+      if (part.id === "thai-four-animals-labels") {
+        if (index === 0) value = key;
+        if (index === 2) value = scope;
+      }
+      if (traditional) value = value.replace("可自行復制", "可自行複製").replace("不會自動釋出", "不會自動公開").replace("二選一里","二選一裡");
+      if (english) value = value.replace(/organise/g, "organize");
+      return {...item,[lang]: value};
+    });
+    if (part.id === "editorial-comparison" && letter === "D") {
+      const extra = paragraphs[0];
+      extra[lang] += (english ? " " : "") + choose("Both might send a date. D asks whether to pencil it in today. S asks whose ride needs to change.", "同樣是通知聚會時間，D 先問今天能不能暫定，S 先問改期後誰得重新安排接送。", "");
+
+    }
+    return {...part,title,paragraphs};
+  });
+  return {...profile,summary,sections};
 }

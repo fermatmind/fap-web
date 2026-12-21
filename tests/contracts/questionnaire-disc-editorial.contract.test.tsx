@@ -80,3 +80,26 @@ describe("DISC evidence-led landing copy", () => {
     }
   });
 });
+
+describe("Earlier DISC public guides", () => {
+  it.each([
+    ["en", "single-d", "If D"],
+    ["en", "single-s", "If S"],
+    ["zh", "single-i", "如果 I"],
+  ] as const)("identifies both versions and resolves sources for %s %s", async (locale, profile, condition) => {
+    const guide = await import("@/components/questionnaires/QuestionnaireGuide");
+    const params = Promise.resolve({ locale, slug: "disc", profile });
+    const report = document.createElement("div");
+    report.innerHTML = renderToStaticMarkup(await guide.default({ params }));
+    const description = (await guide.generateMetadata({ params })).description;
+    expect(description).toContain(condition);
+    expect(description).toMatch(/24.*60/);
+    expect(report.textContent).toContain(description);
+    expect(report.textContent).not.toMatch(/highest (count|total) this time|you selected this direction|received the highest count|这次 I·表达带动拿到/);
+    expect(report.textContent).toContain(locale === "zh" ? "如果 I 比另外三个方向都高" : condition + " alone leads");
+    expect(report.querySelectorAll('a[href*="#disc-reference-"]')).toHaveLength(0);
+    for (const host of ["inskru.com", "jobcannon.io"]) {
+      expect(report.querySelectorAll('a[href^="https://' + host + '/"]')).toHaveLength(1);
+    }
+  });
+});

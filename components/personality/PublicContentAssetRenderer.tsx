@@ -42,12 +42,12 @@ function frameworkCta(asset: PersonalityPublicContentAsset, locale: AssetDisplay
   }
 
   return {
-    href: localizedPath("/tests/big-five-personality-test-ocean-model", locale === "zh-TW" ? "zh" : locale),
-    label: locale === "zh-TW" ? "開始大五人格免費測驗（簡體中文）" : locale === "zh" ? "开始大五人格免费测试" : "Start the free Big Five test",
+    href: "/"+locale+"/tests/big-five-personality-test-ocean-model",
+    label: locale === "zh-TW" ? "開始大五人格免費測驗" : locale === "zh" ? "开始大五人格免费测试" : "Start the free Big Five test",
   };
 }
 
-function SectionBody({ section, locale }: { section: PersonalityPublicContentSection; locale: AssetDisplayLocale }) {
+export function SectionBody({ section, locale }: { section: PersonalityPublicContentSection; locale: AssetDisplayLocale }) {
   // Traditional links have already been projected by the content authority.
   const renderLocale = locale === "zh-TW" ? undefined : locale;
   if (section.bodyHtml.trim()) {
@@ -91,12 +91,17 @@ export function PublicContentAssetRenderer({
   localizeTypeLinks?: boolean;
   sectionSupplement?: { sectionId: string; content: React.ReactNode };
 }) {
+  const observation = asset.framework === "big_five" ? observationFor(asset.code,locale) : null;
   const Body = embedded ? Embedded : Chapters;
-  const Hero = embedded ? Embedded : ReadingHero;
+  const Hero = ReadingHero;
   const Root = embedded || locale === "zh-TW" ? "div" : "main";
-  const Title = embedded ? "h2" : "h1";
+  const Title = "h1";
   const testCta = frameworkCta(asset, locale);
-  const visibleSections = asset.sections.filter(hasRenderableSectionBody);
+  const visibleSections = asset.sections.filter(hasRenderableSectionBody).map(section=>{
+    if(locale!=="zh-TW" || asset.framework!=="enneagram" || asset.entityType!=="hub") return section;
+    const project=(body:string)=>body.replace(/\/zh\/(articles\/enneagram-(?:personality-test-explained|workplace-friction-core-motivations)|tests\/enneagram-personality-test-nine-types\/technical-note)(?=["')#?])/g,"/zh-TW/$1");
+    return {...section,bodyMd:project(section.bodyMd),bodyHtml:project(section.bodyHtml)}
+  });
   const visibleFaq = asset.faq.filter((item) => item.question && item.answer);
   const visibleLinks = asset.internalLinks.filter((item) => item.label && item.href).map(item => {
     if (asset.framework !== "enneagram" || locale === "en") return item;
@@ -122,7 +127,7 @@ export function PublicContentAssetRenderer({
 
   return (
     <Root className="bg-[var(--fm-bg)] text-[var(--fm-text)]" data-testid={`${asset.framework}-public-content-page`}>
-      <section className="border-b border-[var(--fm-border)] bg-[var(--fm-surface)]">
+      {!embedded && <section className="border-b border-[var(--fm-border)] bg-[var(--fm-surface)]">
         <div className="mx-auto max-w-[1272px] px-5"><Hero family={asset.framework}>
           <div className="space-y-7">
             <div className="inline-flex items-center gap-2 rounded-full border border-[var(--fm-border)] bg-white px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-[var(--fm-text-muted)]">
@@ -153,13 +158,21 @@ export function PublicContentAssetRenderer({
           </div>
 
         </Hero></div>
-      </section>
+      </section>}
 
       <EnneagramEditorialSupplement asset={asset} locale={locale} />
 
       <div className={embedded?"grid min-w-0 gap-6":"mx-auto max-w-[1272px] px-5 pb-12"}>
         <Body locale={locale}>
         <div className="space-y-8">
+          {observation && <details className="my-4 rounded-2xl border bg-white p-5 leading-8">
+            <summary className="cursor-pointer font-semibold">{observation.label}</summary>
+            <p>{observation.prompt}</p>
+            <a className="underline" href={"/"+locale+"/personality/big-five/facets/"+observation.target}>{observation.link}</a>
+            {asset.entityType !== "facet_hub" && <a className="ml-3 underline" href={"/"+locale+"/personality/big-five/facets"}>{locale==="en"?"Explore individual facets":locale==="zh"?"查看具体面向":"查看個別面向"}</a>}
+          </details>}
+
+          {asset.framework==="enneagram" && asset.entityType==="hub" && <a href={"/"+locale+"/personality/enneagram/compare"}>{locale==="en"?"Compare two possible motivations":locale==="zh"?"对比两种候选动机":"比較兩種候選動機"}</a>}
           {visibleSections.map((section) => (
             <section
               key={section.key}
@@ -173,6 +186,8 @@ export function PublicContentAssetRenderer({
                 </h2>
               ) : null}
               <div className={section.title ? "mt-5" : undefined}>
+                {asset.entityType === "facet_hub" && section === visibleSections[0] &&
+                  <h3 id="facet-example">{locale==="en"?"Same mean, different patterns":locale==="zh"?"平均分相同，表现有何不同？":"平均分相同，表現有何不同？"}</h3>}
                 <SectionBody section={section} locale={locale} />
                 {sectionSupplement?.sectionId === section.key ? sectionSupplement.content : null}
               </div>
@@ -375,4 +390,20 @@ export function PublicContentAssetRenderer({
       </div>
     </Root>
   );
+}
+
+type Observation = {label: string; prompt: string; target: string; link: string};
+const groupExample: Record<AssetDisplayLocale,Observation> = {
+  en: {label:"Example only · Gregariousness",prompt:"At the same optional lunch, did you want company or time alone? Joining in might spark a conversation or cost you a quiet break. Sitting apart may help you recharge or mean missing a story. If you had to leave, you had no choice to compare. Look for an exception to each pattern.",target:"gregariousness",link:"E2 · Gregariousness"},
+  zh: {label:"举例看两端 · 合群性",prompt:"午休可以自由选座，你想跟大家坐还是独自休息？加入可能聊得投机，也可能消耗精力。独处能放松，也可能错过交流。各找一次反例。如果得赶车，这次就没法比较。",target:"gregariousness",link:"E2 · 合群性"},
+  "zh-TW": {label:"兩端的例子 · 合群性",prompt:"午休能自由選位時，你想跟大家坐，還是自己休息？一起吃可能聊得很開心，也可能費神。自己吃有空喘口氣，也可能錯過聊天的機會。兩邊各想一個反例。得趕車時就無法比較。",target:"gregariousness",link:"E2 · 合群性"}
+};
+const domainExamples:Record<string,Partial<Record<AssetDisplayLocale,Observation>>> = {
+  agreeableness: {
+    zh:{label:"宜人性练习 · 冲突让步",prompt:"同事请你代改表格。两人都有时间，也可以拒绝。意见不同时，你会先让一步还是商量分工？如果主管已经指定你接手，这次就看不出你是否愿意让步。一次代改不能判断高低。",link:"A4 · 冲突让步",target:"compliance"},
+    "zh-TW":{label:"宜人性練習 · 衝突讓步",prompt:"同級同事請你代改表格。兩人都有空，也都能婉拒。意見不同時，你會先讓一步，還是先談怎麼分工？如果主管已經指定你接手，這次就看不出你願不願意讓步。單看一次代改無法判斷高低。",link:"A4 · 衝突讓步",target:"compliance"}
+  }
+};
+function observationFor(code:string, locale:AssetDisplayLocale){
+  return domainExamples[code]?.[locale] ?? groupExample[locale];
 }

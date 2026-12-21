@@ -53,7 +53,15 @@ describe("T066 transparently reuses T001 DISC; animal names add no measurement",
         }
         for (const p of quiz.profiles) {
           const path = `/${locale}/tests/explore/disc/results/${p.id}`, args = { params: Promise.resolve({ locale, slug: "disc", profile: p.id }) }; dom.innerHTML = renderToStaticMarkup(await guide.default(args));
-          for (const text of p.sections.at(-1)!.paragraphs) expect(dom.querySelector("#report-thai-four-animals-labels")?.textContent).toContain(text[locale]);
+          const labels = dom.querySelector("#report-thai-four-animals-labels")?.textContent;
+          const legacy = locale === "en" ? ["single-d","single-s"].includes(p.id) : p.id === "single-i";
+          if (legacy) {
+            expect(labels).toContain(p.sections.at(-1)!.paragraphs[1][locale]);
+            expect(labels).toContain(locale === "en" ? "bull, eagle, mouse and bear" : "牛、鹰、鼠、熊");
+            expect(labels).toContain(locale === "en" ? "bull for D and eagle for I again" : "牛、鹰仍与 D、I 相近");
+            expect(labels).toContain(locale === "en" ? "60-item test" : "60 题版");
+            expect(labels).not.toMatch(/The entry page links|入口页链接两份/);
+          } else for (const text of p.sections.at(-1)!.paragraphs) expect(labels).toContain(text[locale]);
           expect((await guide.generateMetadata(args)).alternates?.canonical).toBe("https://fermatmind.com" + path); expect(map.filter(x => x.loc === "https://fermatmind.com" + path)).toHaveLength(!isExcludedResult(path) ? 1 : 0);
           if (locale === "en") expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);
         }

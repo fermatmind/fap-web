@@ -11,6 +11,9 @@
         "Use the same feedback for both hypotheses",
         "Record what you most want to protect",
         "Find a similar action with a different motive"
+      ],
+      "supportingSources": [
+        "type5"
       ]
     },
     {
@@ -22,13 +25,16 @@
         "Treat the main type as a candidate",
         "List its two neighbors",
         "Use repeated observations to test a wing"
+      ],
+      "supportingSources": [
+        "enneagram105"
       ]
     },
     {
       "id": "CB-E3",
       "source": "ennea",
       "question": "How might 4w5 and 4w3 approach the same project?",
-      "text": "In the Enneagram, 4w5 and 4w3 share Type 4’s focus on identity and meaning. With the same draft, feedback and deadline, 4w5 may protect time to think, while 4w3 may test expression with a small audience. Compare which evaluation matters, what delays the work, and how the person recovers. Reserve no conclusion for outward sociability alone.",
+      "text": "In the Enneagram, 4w5 and 4w3 share Type 4’s focus on identity and meaning. With the same draft, feedback and deadline, 4w5 may protect time to think, while 4w3 may test expression with a small audience. Compare which evaluation matters, what delays the work, and how the person recovers. Sociability alone can’t tell you which wing fits.",
       "steps": [
         "Hold the work and deadline constant",
         "Compare public feedback with private preparation",
@@ -48,14 +54,14 @@
     },
     {
       "id": "CB-E5",
-      "source": "type5",
       "question": "How do you test near-tied types over fourteen days?",
-      "text": "When Enneagram candidates are close, log motive evidence for fourteen days. After a small conflict, write down the observable event and your first thought, then name what you wanted to protect and what you feared losing. Find a similar action caused by a different motive. Compare patterns at the end of two weeks and keep uncertain cases unresolved.",
+      "text": "When Enneagram candidates are close, log motive evidence for fourteen days. After a conflict, write down the observable event and your first thought, then name what you wanted to protect and what you feared losing. Find a similar action caused by a different motive. Compare patterns at the end of two weeks and keep uncertain cases unresolved. Two weeks is our suggested exercise period. Three difficult comments give examples to compare, not a wing score.",
       "steps": [
         "Write the facts and first thought",
         "Separate what you protect from what you fear losing",
         "Review counterexamples after two weeks"
-      ]
+      ],
+      "editorialExample": true
     }
   ],
   "cues": [
@@ -87,7 +93,8 @@
           "Seek reassurance repeatedly or defer delivery",
           "Agree to respond later and make one small edit"
         ]
-      ]
+      ],
+      "note": "If the reader understands why the line matters and you still need a break, check time and energy before ruling out Five."
     },
     {
       "caption": "Same situation, different motives: Type 4 and Type 5",
@@ -116,36 +123,6 @@
           "Counterexample",
           "Withdraw from fatigue even when understood",
           "Withdraw from feeling unseen even with energy"
-        ]
-      ]
-    },
-    {
-      "caption": "4w5 and 4w3: same draft and deadline",
-      "columns": [
-        "Check",
-        "4w5 hypothesis",
-        "4w3 hypothesis"
-      ],
-      "rows": [
-        [
-          "Expression motive",
-          "Protect time to clarify meaning privately",
-          "Check that an audience receives the meaning"
-        ],
-        [
-          "Sensitive feedback",
-          "Being pressed to share unfinished thinking",
-          "Being visible but misunderstood"
-        ],
-        [
-          "Roadblock",
-          "No space to prepare",
-          "No feedback worth trusting"
-        ],
-        [
-          "Recovery",
-          "Set aside time alone, then share a section",
-          "Test a small section with one trusted reader"
         ]
       ]
     }

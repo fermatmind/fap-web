@@ -1,8 +1,9 @@
+import {Motives} from "./atlas/Motives";
 import {ReadingHero,Chapters} from "@/components/topics/reading/Reading";
 import reading from "@/components/topics/reading/reading.module.css";
 import type { ReactNode } from "react";
 import type { PersonalityPublicContentAsset } from "@/lib/cms/personality-public-content-assets";
-import { PublicContentAssetRenderer } from "@/components/personality/PublicContentAssetRenderer";
+import { PublicContentAssetRenderer, SectionBody } from "@/components/personality/PublicContentAssetRenderer";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { archetypeTerms, careerEvidence, readEncyclopedia, riasecTerms, sourceList } from "@/lib/encyclopedia/content";
@@ -85,6 +86,7 @@ function RiasecQuickCards({ table, locale }: { table: SeedPage["tables"][number]
     <ul className="grid gap-3 sm:grid-cols-2">
       {table.rows.map(([name, interest, example, neighbors, opposite]) => {
         const destination = table.destinations?.[name];
+        const activity = ({r:"realistic",i:"investigative",a:"artistic",s:"social",e:"enterprising",c:"conventional"} as Record<string,string>)[name[0].toLowerCase()];
         return <li key={name} className="space-y-2 rounded-2xl border border-slate-200 bg-white p-4">
           <h3 className="font-bold text-sky-900">{destination
             ? <a className="inline-flex min-h-11 items-center underline underline-offset-4" href={`/${locale}${destination}`}>{name}</a>
@@ -95,6 +97,7 @@ function RiasecQuickCards({ table, locale }: { table: SeedPage["tables"][number]
             <div className="flex gap-1"><dt>{neighborsLabel}</dt><dd>{neighbors}</dd></div>
             <div className="flex gap-1"><dt>{oppositeLabel}</dt><dd>{opposite}</dd></div>
           </dl>
+          {activity && <a className="inline-flex min-h-11 items-center underline" href={"/"+locale+"/learn/riasec/"+activity}>{locale==="en"?"Try the paper bridge task":locale==="zh"?"试做纸桥任务":"試做紙橋任務"}</a>}
         </li>;
       })}
     </ul>
@@ -226,6 +229,14 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset, c
               : <span key={crumb.path} className="flex gap-2"><a className="underline underline-offset-2" href={crumb.path}>{crumb.text}</a><span aria-hidden="true">/</span></span>)}
           </nav>
   );
+  const event = asset?.framework === "enneagram" && asset.entityType === "hub"
+    ? asset.sections.find(section => section.key === "shared_event") : undefined;
+  const remainder = asset && event ? {...asset, sections:asset.sections.filter(section => section !== event)} : asset;
+  const overviewId = event ? "overview-tables" : "evidence";
+  const wing = asset?.entityType === "wing" ? asset.code : undefined;
+  const reverse = wing?.split("w").reverse().join("w");
+  const sibling = wing && ENNEAGRAM_PUBLIC_ROUTE_ENTRIES.find(entry =>
+    entry.entityType === "wing" && entry.code.startsWith(wing[0]+"w") && entry.code !== wing);
   const intro = <>
           <div data-direct-answer className="rounded-2xl border border-sky-200 bg-sky-50 px-4 py-3 sm:p-5">
             <p className="text-xs font-bold text-sky-800">{labels.direct}</p>
@@ -234,17 +245,26 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset, c
           <ul className="flex flex-wrap gap-2 text-sm font-medium text-slate-700">
             {page.cues.map(cue => <li className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1" key={cue}>{cue}</li>)}
           </ul>
-          <a data-first-cta href="#evidence" className="flex min-h-11 items-center gap-2 self-start rounded-xl border border-sky-700 px-4 py-2 text-sm font-semibold text-sky-900 hover:bg-sky-50 sm:mt-1">
+          <a data-first-cta href={"#"+(event?.key ?? overviewId)} className="flex min-h-11 items-center gap-2 self-start rounded-xl border border-sky-700 px-4 py-2 text-sm font-semibold text-sky-900 hover:bg-sky-50 sm:mt-1">
             <span aria-hidden="true">↓</span>{labels.table}
           </a>
   </>;
   const content = (
         <div className="space-y-7">
-          <section id="evidence" className="scroll-mt-20 space-y-4">
+          {event && <section id={event.key}>
+            <h2 className="text-xl font-bold">{event.title}</h2>
+            <SectionBody section={event} locale={locale} />
+          </section>}
+          <section id={overviewId} className="scroll-mt-20 space-y-4">
             {page.tables.map((table, index) => seed.id === "riasec-overview" && index === 0
               ? <RiasecQuickCards key={table.caption} table={table} locale={locale} />
-              : <Table key={table.caption} table={table} locale={locale} mobileColumns={mobileColumns} />)}
+              : <Table key={table.caption} table={wing && index === 0 ? {...table,note:undefined} : table} locale={locale} mobileColumns={mobileColumns} />)}
           </section>
+          {reverse && sibling && <p>
+            {page.tables[0]?.note && <>{page.tables[0].note}<br /></>}
+            {locale === "en" ? "Switch the core first" : locale === "zh" ? "先对调主型" : "先交換主型"} · <a className="underline" href={prefix+"/personality/enneagram/wings/"+reverse}>{reverse}</a>
+            {" · "}{locale === "en" ? "Keep the core and compare wings" : locale === "zh" ? "固定主型，再比较两翼" : "主型不變，再比較兩翼"} · <a className="underline" href={prefix+"/personality/enneagram"+sibling.pathSuffix}>{sibling.code}</a>
+          </p>}
           {page.blocks.map(block => (
             <section key={block.id} id={block.id} data-citeable-block={block.id} className="rounded-2xl border border-slate-200 bg-white p-5">
               <h2 id={seed.id === "salary-methodology" ? salaryMarketAnchors[block.id] : undefined}
@@ -265,7 +285,8 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset, c
             </section>
           ))}
           {jobs.length > 0 && <CareerTaskVerificationCard {...evidenceProps} />}
-          {page.reflection && <ScenarioReflectionBox locale={locale} steps={page.reflection} showCareerWorksheet={!enneagramUpgrade} />}
+          {remainder && <PublicContentAssetRenderer asset={remainder} locale={locale} embedded localizeTypeLinks={enneagramUpgrade} />}
+          {page.reflection && <ScenarioReflectionBox locale={locale} steps={page.reflection} showCareerWorksheet={seed.family !== "enneagram"} />}
           <section className="rounded-2xl bg-slate-50 p-5">
             <h2 className="text-xl font-bold">{labels.tests}</h2>
             <p className="mt-2 leading-7">{labels.neutral}</p>
@@ -276,7 +297,6 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset, c
             </ul>
           </section>
           {beforeFaq}
-          {asset && <PublicContentAssetRenderer asset={asset} locale={locale} embedded localizeTypeLinks={enneagramUpgrade} />}
           <section id={asset && enneagramUpgrade ? "faq" : undefined} aria-labelledby="seed-faq-title">
             <h2 id="seed-faq-title" className="text-2xl font-bold">{labels.faq}</h2>
             <div className="mt-3 divide-y divide-slate-200">
@@ -316,7 +336,10 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset, c
           <ReadingHero family={seed.family}><h1 className="m-0 text-[30px] font-bold leading-[1.16] tracking-tight text-slate-950 sm:text-[44px]">{asset?.title ?? page.title}</h1>
           {intro}</ReadingHero>
         </header>
-        <Chapters locale={locale}>{content}</Chapters>
+        <Chapters locale={locale}>
+        {seed.family==="jung-archetypes" && <Motives id={seed.id} locale={locale}/>}
+        {seed.id==="riasec-overview" && <a className="inline-block py-4 font-semibold underline" href={prefix+"/learn/riasec/code"}>{locale==="en"?"Try a different Holland code order":locale==="zh"?"试试三字码换序":"試試何倫碼換序"}</a>}
+        {content}</Chapters>
       </main>
       )}
     </>
