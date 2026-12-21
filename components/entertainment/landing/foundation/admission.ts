@@ -153,8 +153,21 @@ const approved = new Set<string>([
   "zh/typing-speed",
   "zh/weekend-pace",
 ]);
+const publishedEditions = new Set([
+  "en/aesthetic-core-test",
+  "zh-TW/aesthetic-core-test",
+  "en/temperament",
+  "zh-TW/temperament",
+]);
+
+export function isEditionTarget(slug: string, lang: string) {
+  return (lang === "en" || lang === "zh-TW") &&
+    !protectedEntries.has(slug) && approved.has("zh/" + slug);
+}
+
 export function admitted(slug: string, lang: string) {
   if (protectedEntries.has(slug)) return false;
+  if (isEditionTarget(slug, lang) && publishedEditions.has(lang + "/" + slug)) return true;
   return process.env.NEXT_PUBLIC_ENT_ACTIVITY_PREVIEW === "1" ||
     approved.has(lang + "/" + slug);
 }

@@ -6,7 +6,7 @@ import type { ReactNode } from "react";
 export async function checkLandingAndRenderFallback(locale: string, render: () => Promise<ReactNode>, slug?: string) {
   const html = renderToStaticMarkup(await render());
   const admission = await import("@/components/entertainment/landing/foundation/admission");
-  if (locale !== "zh" || (slug && !admission.admitted(slug, locale))) {
+  if (slug ? !admission.admitted(slug, locale) : locale !== "zh") {
     expect(html).not.toContain("data-ent-foundation");
     return html;
   }
