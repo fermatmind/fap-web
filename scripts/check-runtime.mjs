@@ -18,6 +18,10 @@ if (!Number.isInteger(detectedNodeMajor) || detectedNodeMajor !== REQUIRED_NODE_
   ]);
 }
 
+if (Number(process.versions.node.split(".")[1]) < 24) {
+  fail(["[check-runtime] Node.js 24.24.0 or a newer 24.x security release is required."]);
+}
+
 if (packageManagerUserAgent && !packageManagerUserAgent.startsWith("pnpm/")) {
   fail([
     `[check-runtime] Unsupported package manager: ${packageManagerUserAgent}`,

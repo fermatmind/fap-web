@@ -55,7 +55,7 @@ test("Nightly runs both complete browser modes in isolated shards only after Chr
 test("Nightly runs full non-browser checks with the history the contracts require", () => {
   const source = job("full-regression");
   assert.match(source, /actions\/checkout@[^\n]+\n        with:\n(?:          #[^\n]+\n)?          fetch-depth: 0/);
-  for (const command of ["pnpm audit --prod --audit-level high", "node --test .github/trunk/*.test.mjs"]) {
+  for (const command of ["pnpm audit --prod --audit-level moderate", "pnpm audit --audit-level high", "node --test .github/trunk/*.test.mjs"]) {
     assert.match(stepWithCommand(source, command).source, /^if: \$\{\{ !cancelled\(\) && steps\.dependencies\.outcome == 'success' \}\}/);
   }
   for (const command of ["pnpm test:a11y", "pnpm perf:audit:public"]) {

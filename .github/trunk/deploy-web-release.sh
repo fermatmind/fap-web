@@ -173,6 +173,9 @@ if [[ "$RELEASE_TRANSPORT_MODE" == "oss" ]]; then
 fi
 
 if [[ "$transport_status" -eq 0 ]]; then
+  if [[ "$PUBLIC_BASE_URL" == https://fermatmind.com || "$PUBLIC_BASE_URL" == https://staging.fermatmind.com ]]; then
+    bash .github/trunk/web-node-security.sh "$DEPLOY_USER@$DEPLOY_HOST" "${ssh_args[@]}"
+  fi
   installer_started=1
   set +e
   ssh "${ssh_args[@]}" "$DEPLOY_USER@$DEPLOY_HOST" \
