@@ -118,14 +118,12 @@ describe("quick games", () => {
         expect(graph.map((node: Record<string, string>) => node["@type"])).toEqual(["BreadcrumbList", "WebApplication", "FAQPage"]);
         expect(graph[0].itemListElement[2].item).toBe(meta.alternates?.canonical);
         expect(graph[1].url).toBe(meta.alternates?.canonical);
-        const released = l === "zh";
-        expect(!!doc.querySelector("[data-ent-foundation]")).toBe(released);
-        const questions = Array.from(doc.querySelectorAll(released ? "[data-ent-faq]" : "main > section > article")).map(article => ({
-          "@type": "Question", name: article.querySelector(released ? "summary" : "h3")?.textContent,
+        expect(doc.querySelector("[data-ent-foundation]")).toBeNull();
+        const questions = Array.from(doc.querySelectorAll("main > section > article")).map(article => ({
+          "@type": "Question", name: article.querySelector("h3")?.textContent,
           acceptedAnswer: { "@type": "Answer", text: article.querySelector("p")?.textContent },
         })).filter(q => q.acceptedAnswer.text);
-        if (released) expect(questions.length).toBeGreaterThanOrEqual(5);
-        else expect(questions).toHaveLength(2);
+        expect(questions).toHaveLength(2);
         expect(graph[2].mainEntity).toEqual(questions);
         if (i === 2) expect(doc.querySelectorAll("#questions ol > li")).toHaveLength(120);
       });

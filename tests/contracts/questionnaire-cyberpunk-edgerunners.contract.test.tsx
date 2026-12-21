@@ -93,19 +93,8 @@ describe("T048 original first-series Cyberpunk: Edgerunners character comparison
         const html = renderToStaticMarkup(await entry.default(props)); const meta = await entry.generateMetadata(props);
         expect(meta.title).toBe(quiz.seoTitle[locale]); expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${base}`);
         const dom = document.createElement("div"); dom.innerHTML = html;
-        for (const s of quiz.guide) for (const t of s.paragraphs) {
-          const expected = locale === "zh" && s.id === "privacy-next" && t === s.paragraphs[0]
-            ? "答案在浏览器内计数，不进入公开结果网址或活动统计载荷。刷新答题页或切换语言后需重新作答。复制的文字会列出你匹配到的角色名，附上一句夜城主题的邀请语和公开测试入口。并列时会列出全部并列角色，不附答卷或次数。"
-            : t[locale];
-          expect(dom.textContent).toContain(expected);
-        }
-        for (const f of quiz.faq) {
-          const expected = locale === "zh" && f.question.zh === "全文免费吗？复制会分享什么？"
-            ? "问卷和七份完整解读都免费，无需注册、填写邮箱或另做测试。复制的文字包含角色名、邀请语和公开测试入口，不含答卷或次数。"
-            : f.answer[locale];
-          expect(dom.textContent).toContain(expected);
-        }
-        expect(dom.textContent).not.toContain("自选复制只含角色名与公开说明链接");
+        for (const s of quiz.guide) for (const t of s.paragraphs) expect(dom.textContent).toContain(t[locale]);
+        for (const f of quiz.faq) expect(dom.textContent).toContain(f.answer[locale]);
         // The Chinese-name FAQ needs the primary Chinese naming source, not only the English cast page.
         expect(quiz.references?.map(r => r.url)).toContain("https://www.cyberpunk.net/zh-cn/edgerunners");
         for (const reference of quiz.references ?? []) expect(dom.querySelector(`a[href="${reference.url}"]`)?.textContent).toBe(reference.title[locale]);

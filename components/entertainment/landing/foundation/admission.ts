@@ -1,5 +1,24 @@
 // Content never grants release. The owner opts in a reviewed locale/slug.
 // The same build-time value must reach both the landing and the client runner.
+// Owner-frozen historical entries (177479397), including bulk previews.
+// Removing protection requires separate owner confirmation. See shared-ui-masters.md.
+const protectedEntries = new Set<string>([
+  "8-values-political",
+  "aura-color",
+  "chiikawa",
+  "cps-test",
+  "cyberpunk-edgerunners",
+  "friendship-quiz",
+  "global-history-quiz",
+  "gta-6-character-quiz",
+  "moral-alignment",
+  "political-coordinates",
+  "reaction-time-test",
+  "spirit-animal",
+  "tsundere-dere-type",
+  "would-you-rather",
+]);
+
 const collection = new Set<string>([
   "zh/abstract-reasoning",
   "zh/adult-age-preferences",
@@ -9,7 +28,6 @@ const collection = new Set<string>([
   "zh/aptitude-test",
   "zh/attachment-styles",
   "zh/attention-to-detail",
-  "zh/aura-color",
   "zh/avengers-character",
   "zh/barbie-character",
   "zh/bleach",
@@ -17,7 +35,6 @@ const collection = new Set<string>([
   "zh/bojack-horseman-character-quiz",
   "zh/chakra",
   "zh/character-strengths",
-  "zh/chiikawa",
   "zh/chinese-zodiac",
   "zh/communication-adaptability",
   "zh/communication-style",
@@ -25,7 +42,6 @@ const collection = new Set<string>([
   "zh/conflict-styles",
   "zh/connection-ideals",
   "zh/cultural-dimensions",
-  "zh/cyberpunk-edgerunners",
   "zh/death-note",
   "zh/dexter",
   "zh/difficult-person-test",
@@ -61,7 +77,6 @@ const collection = new Set<string>([
   "zh/love-type-16",
   "zh/male-archetype-test",
   "zh/maturity-test",
-  "zh/moral-alignment",
   "zh/moral-dilemma-test",
   "zh/morality-6",
   "zh/music-taste-test",
@@ -91,13 +106,11 @@ const collection = new Set<string>([
   "zh/socionics",
   "zh/south-park",
   "zh/space-marine-chapter",
-  "zh/spirit-animal",
   "zh/stranger-things",
   "zh/stupidity-test",
   "zh/superpower-test",
   "zh/synesthesia-test",
   "zh/temperament",
-  "zh/tsundere-dere-type",
   "zh/twilight-character",
   "zh/values",
   "zh/what-dog-breed-am-i",
@@ -109,12 +122,11 @@ const collection = new Set<string>([
   "zh/zodiac-sign-quiz",
 ]);
 export function usesCollectionCopy(slug: string, lang: string) {
-  return collection.has(lang + "/" + slug);
+  return !protectedEntries.has(slug) && collection.has(lang + "/" + slug);
 }
 
 const approved = new Set<string>([
   ...collection,
-  "zh/8-values-political",
   "zh/aesthetic-core-test",
   "zh/aphantasia-test",
   "zh/apology-language",
@@ -123,13 +135,9 @@ const approved = new Set<string>([
   "zh/changan-history-quiz",
   "zh/color-season",
   "zh/conservatism",
-  "zh/cps-test",
   "zh/data-entry",
   "zh/dream-train",
-  "zh/friendship-quiz",
-  "zh/global-history-quiz",
   "zh/grammar-test",
-  "zh/gta-6-character-quiz",
   "zh/inkblot-personality-quiz",
   "zh/life-path-number",
   "zh/love-personality",
@@ -138,17 +146,15 @@ const approved = new Set<string>([
   "zh/natal-chart",
   "zh/nine-star-ki",
   "zh/patronus-quiz",
-  "zh/political-coordinates",
-  "zh/reaction-time-test",
   "zh/rice-purity-test",
   "zh/sbti-test",
   "zh/soldier-poet-king-quiz",
   "zh/ten-key-test",
   "zh/typing-speed",
   "zh/weekend-pace",
-  "zh/would-you-rather",
 ]);
 export function admitted(slug: string, lang: string) {
+  if (protectedEntries.has(slug)) return false;
   return process.env.NEXT_PUBLIC_ENT_ACTIVITY_PREVIEW === "1" ||
     approved.has(lang + "/" + slug);
 }

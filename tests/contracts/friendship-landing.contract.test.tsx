@@ -1,5 +1,3 @@
-import * as admission from "@/components/entertainment/landing/foundation/admission";
-import { beforeEach } from "vitest";
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import Page, { generateMetadata } from "@/app/(localized)/[locale]/tests/play/friendship-quiz/page";
@@ -14,25 +12,7 @@ vi.mock("@/lib/site", async importOriginal => ({
 vi.mock("@/components/friendship/FriendshipClient", () => ({ default: ({ locale }: { locale: string }) => <div data-testid="live-game" data-locale={locale}>Live game</div> }));
 afterEach(() => { cleanup(); vi.unstubAllEnvs(); });
 
-it("uses the inline zh friendship game with matching public FAQs", async () => {
-  const { container } = render(await Page({ params: Promise.resolve({ locale: "zh" }) }));
-  expect(container.querySelectorAll("[data-ent-foundation] h1")).toHaveLength(1);
-  expect(screen.getByTestId("live-game")).toHaveAttribute("data-locale", "zh");
-  expect(container.querySelector("[data-ent-start]")).toHaveAttribute("href", "#ent-activity");
-  const graph = JSON.parse(container.querySelector('script[type="application/ld+json"]')!.textContent!)["@graph"];
-  const faq = Array.from(container.querySelectorAll("[data-ent-faq]"));
-  expect(faq.length).toBeGreaterThanOrEqual(5);
-  expect(graph[1].mainEntity).toEqual(faq.map(item => ({
-    "@type": "Question", name: item.querySelector("summary")?.textContent,
-    acceptedAnswer: { "@type": "Answer", text: item.querySelector("p")?.textContent },
-  })));
-});
-
-describe("friendship search intent and one canonical tool (fallback)", () => {
-  beforeEach(() => {
-    const gate = vi.spyOn(admission, "admitted").mockReturnValue(false);
-    return () => { gate.mockRestore(); };
-  });
+describe("friendship search intent and one canonical tool", () => {
   it.each(["en", "zh", "zh-TW"] as const)("keeps one %s tool, localized handoffs and the existing canonical pair", async locale => {
     vi.stubEnv("NEXT_PUBLIC_SITE_URL", "https://fermatmind.com");
     const { container } = render(await Page({ params: Promise.resolve({ locale }) }));
