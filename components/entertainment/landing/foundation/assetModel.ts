@@ -15,13 +15,14 @@ const href = z
   .string()
   .regex(/^\/(?:[a-zA-Z0-9-]+\/)*[a-zA-Z0-9-]+(?:#[\w-]+)?$/);
 const link = z.strictObject({ text, href });
-const art = z
+export const artSchema = z
   .discriminatedUnion("type", [
     z.strictObject({
       type: z.literal("image"),
       src: file,
       mobile: file.optional(),
       alt: text,
+      caption: text.optional(),
     }),
     z.strictObject({
       type: z.literal("bars"),
@@ -38,6 +39,7 @@ const art = z
     (a) => a.type === "image" || a.rows.every(([, value]) => value <= a.max),
     "Chart value exceeds axis",
   );
+const art = artSchema;
 const card = z.strictObject({ title: text, text, art: art.optional() });
 const pair = z.tuple([text, text]);
 const table = z

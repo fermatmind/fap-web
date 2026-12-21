@@ -72,10 +72,10 @@ function Grid({
                   scope={j ? undefined : "row"}
                   data-heading={data.headers[j]}
                 >
-                  {art && <Media art={art} />}
+                  {art && <Media art={art} square />}
                   {href ? (
                     <a href={href}>
-                      {image && (
+                      {image && !art && (
                         <Image
                           unoptimized
                           width={68}
@@ -108,7 +108,7 @@ function Benefits({ data: b }: { data: PageModel["benefits"] }) {
         {b.features.map((f) => (
           <article key={f.title} data-ent-deliverable="">
             {f.art ? (
-              <Media art={f.art} />
+              <Media art={f.art} square />
             ) : (
               <Image
                 unoptimized

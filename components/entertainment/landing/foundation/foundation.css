@@ -1377,6 +1377,15 @@
   display: grid;
   grid-template-columns: 100%;
 }
+/* Reserve space for the illustration, wrapped copy and attribution.
+   The square card is a minimum, not a clipping boundary. */
+.ent-foundation .paper:has([data-ent-illustrated]) {
+  container-type: inline-size;
+}
+.ent-foundation .front .face:has([data-ent-illustrated]) {
+  aspect-ratio: auto;
+  min-height: max(100cqw, calc(56.25cqw + 158px));
+}
 .ent-foundation .demoScore figure .example-art {
   max-width: 356px;
   margin: auto;

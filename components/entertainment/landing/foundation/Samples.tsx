@@ -4,11 +4,13 @@ import type { Artwork, ContentPack } from "./assetModel";
 import { Media } from "./Artwork";
 import { SampleDeck } from "./SampleDeck";
 export function ExampleCard({
+  illustrated,
   cover,
   sample,
   art,
   lang,
 }: {
+  illustrated?: boolean;
   cover?: string;
   art?: Artwork;
   lang?: string;
@@ -16,9 +18,13 @@ export function ExampleCard({
 }) {
   const [, title, text] = sample;
   return (
-    <div className="example-art" aria-live="polite">
+    <div
+      className="example-art"
+      aria-live="polite"
+      data-ent-illustrated={illustrated || undefined}
+    >
       {art ? (
-        <Media art={art} />
+        <Media art={art} eager={illustrated} />
       ) : cover ? (
         <Media art={{ type: "image", src: cover, alt: title }} />
       ) : null}
@@ -39,6 +45,7 @@ export function ExampleCard({
 }
 export function Samples({
   samples,
+  illustrated,
   cover,
   items,
   caption = "示例",
@@ -46,6 +53,7 @@ export function Samples({
   lang = "zh",
 }: {
   samples?: string[][];
+  illustrated?: boolean;
   cover?: string;
   items?: ContentPack["samples"];
   caption?: string;
@@ -64,6 +72,7 @@ export function Samples({
         labels={choices.map((s) => s[0])}
       >
         <ExampleCard
+          illustrated={illustrated}
           lang={lang}
           cover={cover}
           art={items?.[index].art}

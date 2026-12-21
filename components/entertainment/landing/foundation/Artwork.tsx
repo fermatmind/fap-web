@@ -1,18 +1,32 @@
 import Image from "next/image";
 import type { Artwork } from "./assetModel";
-export function Media({ art }: { art: Artwork }) {
+export function Media({
+  art,
+  eager = false,
+  square = false,
+}: {
+  art: Artwork;
+  eager?: boolean;
+  square?: boolean;
+}) {
   if (art.type === "image")
     return (
-      <picture className="ent-media">
-        {art.mobile && <source media="(max-width:760px)" srcSet={art.mobile} />}
-        <Image
-          unoptimized
-          width={640}
-          height={360}
-          src={art.src}
-          alt={art.alt}
-        />
-      </picture>
+      <>
+        <picture className="ent-media">
+          {art.mobile && (
+            <source media="(max-width:760px)" srcSet={art.mobile} />
+          )}
+          <Image
+            unoptimized
+            width={640}
+            height={square ? 640 : 360}
+            loading={eager ? "eager" : "lazy"}
+            src={art.src}
+            alt={art.alt}
+          />
+        </picture>
+        {art.caption && <span>{art.caption}</span>}
+      </>
     );
   return (
     <div className="ent-bars" role="group" aria-label={art.alt}>
