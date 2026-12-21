@@ -5,9 +5,13 @@ import { editorialReadingMinutes } from "@/lib/content/articleEditorial";
 import type { QuestionnaireSection } from "@/lib/questionnaires/types";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import "@/app/article-editorial.css";
+import { Chapters, ReadingHero } from "@/components/topics/reading/Reading";
+import reading from "@/components/topics/reading/reading.module.css";
 import styles from "./EditorialGuide.module.css";
 
 type Props = {
+  readingFamily?: string;
+  subject?: string;
   locale: DisplayLocale;
   title: string;
   summary?: string;
@@ -50,9 +54,38 @@ type LayoutProps = Omit<Props, "sections" | "prefix" | "guideLabel"> & {
   tocLabel?: string;
 };
 
-export function GuideLayout({ locale, language = locale, title, summary, entry, quizTitle, headings, labels,
+export function GuideLayout({ readingFamily, subject, locale, language = locale, title, summary, entry, quizTitle, headings, labels,
   guideLabel, duration, tocLabel, navigation, related, schema, children }: LayoutProps) {
   const testLink = <Link prefetch={false} href={entry}>{quizTitle}</Link>;
+  if (readingFamily) {
+    return (
+      <main className={reading.shell} data-language={language} data-public-guide="editorial">
+        {schema}
+        <ReadingHero family={readingFamily} subject={subject}>
+          <h1>{title}</h1>
+          {summary && <p>{summary}</p>}
+          <div className="mt-4 flex flex-wrap items-center gap-3 text-sm">
+            <Link prefetch={false} className={reading.cta} href={entry}>{quizTitle}</Link>
+            {duration && <span>{duration}</span>}
+            {guideLabel && <span>{guideLabel}</span>}
+          </div>
+          {navigation}
+        </ReadingHero>
+        <Chapters locale={locale} initialLinks={headings.map(({ id, text }) => ({ id, title: text }))}>
+          <article data-testid="article-detail-content">{children}</article>
+          <aside aria-label={labels[0]}>
+            <dl className="mb-6 flex flex-wrap gap-x-8 gap-y-3 rounded-2xl bg-white p-6 text-sm">
+              <div><dt>{labels[1]}</dt><dd>{testLink}</dd></div>
+              {duration && <div><dt>{labels[2]}</dt><dd>{duration}</dd></div>}
+              <div><dt>{labels[3]}</dt><dd>{headings.length}</dd></div>
+              {guideLabel && <div><dt>{labels[4]}</dt><dd>{guideLabel}</dd></div>}
+            </dl>
+            {related}
+          </aside>
+        </Chapters>
+      </main>
+    );
+  }
   return (
     <main className={`fm-article-page ${styles.guide}`} data-language={language} data-public-guide="editorial">
       {schema}
