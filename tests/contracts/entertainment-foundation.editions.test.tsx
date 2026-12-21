@@ -21,8 +21,16 @@ it("isolates eligible languages, approved content and published routes", () => {
       expect(["questionnaire","story","game"]).toContain(resolveSource(slug,lang));
       expect(foundationEnabled(slug, "zh")).toBe(true);
       expect(isEditionTarget(slug, "zh")).toBe(false);
-      expect(foundationEnabled(slug,lang)).toBe(samples.includes(slug));
-      expect(Boolean(readEdition(slug,lang))).toBe(samples.includes(slug));
+      expect(foundationEnabled(slug,lang)).toBe(true);
+      const pack = readEdition(slug,lang)!;
+      expect(pack.samples).toHaveLength(4);
+      expect(pack.faq!.length).toBeGreaterThanOrEqual(2);
+      expect(pack.scoring?.art).toBeDefined();
+      const files = (value: unknown) => Array.from(JSON.stringify(value).matchAll(/"(?:src|mobile)":"([^"]+)"/g), m=>m[1]);
+      if (lang === "en") {
+        expect(files(pack)).toEqual(files(readEdition(slug,"zh-TW")));
+        for (const file of files(pack)) expect(existsSync("public"+file),file).toBe(true);
+      }
     }
   }
 });

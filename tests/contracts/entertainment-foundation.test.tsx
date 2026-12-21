@@ -343,8 +343,7 @@ it("keeps unapproved pages on the original landing even when sample assets exist
   for (const {slug} of entertainmentActivityDefinitions)
     for (const lang of ["zh","en","zh-TW"])
       expect(foundationEnabled(slug,lang)).toBe(
-        resolveSource(slug,lang)==="classic" || (lang === "zh" && released.has(slug)) ||
-          (["en", "zh-TW"].includes(lang) && ["temperament", "aesthetic-core-test"].includes(slug)),
+        resolveSource(slug,lang)==="classic" || released.has(slug),
       );
   for (const lang of languages) expect(foundationEnabled("seven-sins-virtues-test",lang)).toBe(false);
   const data = await content("ja");
