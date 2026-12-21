@@ -42,6 +42,11 @@ for (const slug of samples) {
       const html = renderToStaticMarkup(<NativeLanding data={{slug,lang,engine:"archetype",title:"Test",intro:"Intro"}}><button>Start</button></NativeLanding>);
       expect(html).toContain(pack.hero!.title);
       expect(html).toContain("FAQPage");
+      const page = document.createElement("div");
+      page.innerHTML = html;
+      expect(page.querySelector(".questions details")).toBeTruthy();
+      expect(page.querySelector(".closing .go")).toBeTruthy();
+      expect(page.querySelector(".questions img, .questions ~ .width .ent-media, .closing img")).toBeNull();
       expect(html).toContain("ent-bars");
       expect(html.match(/data-ent-sample-choice=/g)).toHaveLength(4);
       return files;
