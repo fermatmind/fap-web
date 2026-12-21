@@ -631,6 +631,12 @@
   color: #204b9b;
   text-underline-offset: 4px;
 }
+/* Reserve full punctuation width for bilingual names ending in parentheses. */
+.ent-foundation .lead h1.balanced-label,
+.ent-foundation .bands tbody a.balanced-label {
+  text-spacing-trim: space-all;
+  text-wrap: balance;
+}
 .ent-foundation .bands tbody a {
   display: flex;
   align-items: center;
@@ -1784,6 +1790,26 @@
 }
 .ent-foundation .guide table .ent-media {
   max-width: 68px;
+}
+.ent-foundation .bands th .ent-media {
+  flex: none;
+  width: 68px;
+}
+@media (max-width: 760px) {
+  .ent-foundation .bands th .ent-media {
+    position: absolute;
+    top: 22px;
+    left: 0;
+    width: 56px;
+  }
+  .ent-foundation .bands th .ent-media img {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+  .ent-foundation .bands tbody tr:has(th .ent-media) {
+    min-height: 100px;
+  }
 }
 .ent-foundation .ent-bars {
   display: grid;

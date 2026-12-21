@@ -1,3 +1,4 @@
+import { worked } from "@/components/entertainment/landing/scoreExample";
 import { checkLandingAndRenderFallback } from "../fixtures/questionnaires/landingRollout";
 import { expectGuideLanguages } from "../fixtures/questionnaires/guideLanguages";
 import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
@@ -133,4 +134,10 @@ describe("T076 original gender-neutral Egen-Teto first-move edition", () => {
       }
     } finally { vi.unstubAllEnvs(); vi.resetModules(); }
   });
+});
+
+it("uses all 18 choices and keeps both directions in the Chinese tie example", () => {
+  const [, example] = worked(quiz, "zh", quiz.directions.map(d => ({ id: d.id, range: d.title.zh })));
+  expect(example).toMatch(/18 题.*Egen.*10 票.*Teto.*8 票.*各有 9 票.*同时保留/);
+  expect(example).not.toContain("其余各项");
 });

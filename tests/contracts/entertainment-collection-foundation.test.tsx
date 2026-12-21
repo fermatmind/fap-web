@@ -32,6 +32,17 @@ it.each(active.map((row) => row.slug))(
     );
     expect(el.querySelectorAll(".deck .switch button")).toHaveLength(4);
     const copy = collection[slug as keyof typeof collection];
+    const balanced = Array.from(
+      el.querySelectorAll(".balanced-label"),
+      (node) => node.textContent,
+    );
+    const expected =
+      slug === "values"
+        ? [q.title.zh]
+        : slug === "jujutsu-kaisen-character"
+          ? [q.profiles.find((profile) => profile.id === "nobara-kugisaki")!.title.zh]
+          : [];
+    expect(balanced).toEqual(expected);
     const schema = JSON.parse(
       el.querySelector("#" + slug + "-landing-schema")!.textContent!,
     );

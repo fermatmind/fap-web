@@ -228,6 +228,24 @@ export function worked(
     const name = (id: string) => labels.find((p) => p.id === id)?.range;
     const left = name(a.directionId) ?? t("A", "甲", "甲"),
       right = name(b.directionId) ?? t("B", "乙", "乙");
+    const total = quiz.questions.length;
+    if (
+      lang === "zh" &&
+      quiz.kind === "directional" &&
+      quiz.directions.length === 2 &&
+      total % 2 === 0 &&
+      quiz.questions.every((q) =>
+        [a, b].every((choice) =>
+          q.options.some((option) => option.directionId === choice.directionId),
+        ),
+      )
+    ) {
+      const half = total / 2;
+      return [
+        "只改一道题，怎样追平两票的差距？",
+        `假设答完 ${total} 题后，「${left}」有 ${half + 1} 票，「${right}」有 ${half - 1} 票。把其中一次选择从前者改为后者，两边就各有 ${half} 票。两种倾向并列，结果会同时保留。`,
+      ];
+    }
     return [
       t(
         "How can changing one answer close a two-vote gap?",

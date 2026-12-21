@@ -64,7 +64,7 @@ function Grid({
       <tbody>
         {data.rows.map(({ id, cells }, i) => (
           <tr key={i} id={id}>
-            {cells.map(({ art, image, note, text, href }, j) => {
+            {cells.map(({ art, image, note, text, href, balance }, j) => {
               const Cell = j ? "td" : "th";
               return (
                 <Cell
@@ -72,9 +72,10 @@ function Grid({
                   scope={j ? undefined : "row"}
                   data-heading={data.headers[j]}
                 >
-                  {art && <Media art={art} square />}
+                  {art && !href && <Media art={art} square />}
                   {href ? (
-                    <a href={href}>
+                    <a href={href} className={balance ? "balanced-label" : undefined}>
+                      {art && <Media art={art} square />}
                       {image && !art && (
                         <Image
                           unoptimized
@@ -460,7 +461,7 @@ export function Landing({
                 classic
                 lead={
                   <>
-                    <h1>{h.title}</h1>
+                    <h1 className={h.balance ? "balanced-label" : undefined}>{h.title}</h1>
                     <div className="agePrompt">
                       {h.prompt[0]}
                       <em>{h.prompt[1]}</em>

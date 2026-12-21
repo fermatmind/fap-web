@@ -1,6 +1,7 @@
 import { completionGapEditorial } from "@/components/questionnaires/CompletionGapEditorial";
 import { attachGallery } from "./collectionArt";
 import galleries from "./copy/collectionArt.json";
+import labels from "./copy/collectionLabels.zh.json";
 import collection from "./copy/collection.zh.json";
 import sessionCopy from "./copy/collectionSession.zh.json";
 import references from "./copy/collectionReferences.json";
@@ -189,8 +190,13 @@ export async function collectionLanding(
         intro: "请留出连续作答的时间，刷新页面后要重新开始。",
       },
     });
+    const labelOptions: { balanceTitle?: boolean; balanceProfiles?: string[] } =
+      labels[slug as keyof typeof labels];
+    if (labelOptions?.balanceTitle) page.hero.balance = true;
     if (!inline)
       page.atlas!.rows.forEach((row, i) => {
+        if (labelOptions?.balanceProfiles?.includes(profiles[i].id))
+          row.cells[0].balance = true;
         row.cells[0].image = edit?.profiles[i]?.image?.src;
         row.cells[0].href = questionnaireGuidePath("zh", slug, profiles[i].id);
       });
