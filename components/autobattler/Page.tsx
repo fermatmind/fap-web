@@ -88,7 +88,7 @@ export function ToolPage({ locale, adSlot }: { locale: string; adSlot?: string }
       },
     ],
   });
-  if (foundationEnabled(slug, l) && l!=="zh")return <NativeLanding data={{slug,lang:l,title:m.H1,intro:m.Meta,engine:"arena",count:18,profiles:c.profiles.map(x=>[x.name,x.line])}}><div data-board="" className={s.page}><Arena locale={l} embedded /></div></NativeLanding>;
+  if (foundationEnabled(slug, l) && l!=="zh")return <NativeLanding schema={items => <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema(items)).replace(/</g,"\\u003c")}}/>} guideAd={adSlot && <GuideAd slot={adSlot} locale={l} />} data={{slug,lang:l,title:m.H1,intro:m.Meta,engine:"arena",count:18,profiles:c.profiles.map(x=>[x.name,x.line])}}><div data-board="" className={s.page}><Arena locale={l} embedded /></div></NativeLanding>;
   if (foundationEnabled(slug, l) && l === "zh") return <GameExample guideAd={adSlot && <GuideAd slot={adSlot} locale={l} />} slug={slug} title="自走棋打法人格测试" intro={m.Meta} faq={c.faq} profiles={c.profiles.map(x=>[x.name,x.line])} schema={items => <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema(items)).replace(/</g,"\\u003c")}}/>}><div data-board="" className={s.page}><Arena locale={l} embedded /></div></GameExample>;
   return (
     <CollectionLayout slug={slug} lang={l} attributes={{ className: s.page }}

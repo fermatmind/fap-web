@@ -103,7 +103,20 @@ it.each(traditionalBespokeStorySlugs)("keeps the original editorial, scoring and
   const params = Promise.resolve({ slug });
   const index = !isArchivedEntertainmentPath(`/zh-TW/tests/explore/${slug}`);
   expect(await landingMetadata({ params })).toMatchObject({ robots: { index, follow: true } });
-  render(await Landing({ params }));
+  const admission = await import("@/components/entertainment/landing/foundation/admission");
+  if (admission.admitted(slug, "zh-TW")) {
+    const current = render(await Landing({ params }));
+    expect(current.container.querySelector("[data-ent-foundation] h1")).toBeTruthy();
+    expect(current.container.querySelector("[data-ent-start]")).toHaveAttribute("href", "#ent-activity");
+    expect(current.container.querySelectorAll("[data-ent-sample-choice]")).toHaveLength(4);
+    current.unmount();
+  }
+  const gate = vi.spyOn(admission, "admitted").mockReturnValue(false);
+  try {
+    render(await Landing({ params }));
+  } finally {
+    gate.mockRestore();
+  }
   expect(screen.getByRole("heading", { name: quiz.title.zh })).toBeVisible();
   const form = screen.getByRole("button", { name: "開始測驗" }).closest("form");
   expect(form).toHaveAttribute("action", `/zh-TW/tests/explore/${slug}/take`);

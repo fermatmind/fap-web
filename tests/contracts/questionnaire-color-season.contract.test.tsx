@@ -112,7 +112,7 @@ describe("T084 original visible seasonal-palette preferences", () => {
     try {
       for (const locale of ["en", "zh"] as const) {
         const props = { params: Promise.resolve({ locale, slug: quiz.slug }) }, path = `/${locale}/tests/explore/color-season`;
-        const html = await checkLandingAndRenderFallback(locale, () => entry.default(props)), metadata = await entry.generateMetadata(props);
+        const html = await checkLandingAndRenderFallback(locale, () => entry.default(props), quiz.slug), metadata = await entry.generateMetadata(props);
         expect(metadata.title).toBe(quiz.seoTitle[locale]); expect(metadata.description).toBe(quiz.description[locale]); expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${path}`);
         expect(html).toContain(quiz.instructions![locale]);
         const entryDom = document.createElement("div"); entryDom.innerHTML = html;
