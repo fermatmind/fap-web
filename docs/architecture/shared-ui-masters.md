@@ -23,6 +23,9 @@
 
 ### 娱乐测试
 
+- **站主二次授权保护（2026-12-21）**　以下 14 款沿用 `177479397` 的简中、繁中、英文独立测试入口，与七宗罪同级保护。后续修改页面、文案、图片、题本、计分、作答、结果、分享或影响其输出的共享依赖前，须说明具体产品、语种、模块及差异，取得站主明确二次授权。批量启用、翻译、预览开关与已有内容包均不构成授权。保护由 `foundation/admission.ts` 及契约测试约束，保留未启用的内容与图片，禁止据此推定上线。
+  - `political-coordinates`、`8-values-political`、`tsundere-dere-type`、`chiikawa`、`global-history-quiz`、`gta-6-character-quiz`、`friendship-quiz`、`cyberpunk-edgerunners`、`reaction-time-test`、`cps-test`、`would-you-rather`、`spirit-animal`、`aura-color`、`moral-alignment`。
+
 - 视觉基准是简中、繁中、英文的 `/<locale>/tests/explore/mental-age`。核心测试仅供技术组织方式参考。核对 `tests/explore/[slug]`、`tests/play/[slug]` 和产品入口。旧预览或原型说明不能代替真实路由。
 - 公共目录为 `components/entertainment/landing/foundation/`。从 `sources.ts`、`rollout.ts`、`admission.ts` 核实来源及启用状态。心理年龄保留 classic 路径。内容包适用分支由 `Native.tsx` 或 `Representative.tsx` 调用 `assets.ts` 的 authored，在 `assetModel.ts` 中通过 applyContent 合并，再由 `Landing.tsx` 等组件渲染。核实实际入口，不能因存在 JSON 键就判定已接入。
 - 简中集合页以 `usesCollectionCopy` 为准。文字来自 `copy/collection.zh.json`，独立插画来自 `copy/collectionArt.json` 的 slug 键。先由 `authored` 校验并装配文案、建立图鉴链接，再由 `collectionArt.ts` 的 `attachGallery` 只叠加媒体，保留样张原句、链接和未配置位置的默认素材。集合页不读取旧内容包中的示范稿。

@@ -220,7 +220,6 @@ it("keeps unapproved pages on the original landing even when sample assets exist
     "aptitude-test",
     "attachment-styles",
     "attention-to-detail",
-    "aura-color",
     "avengers-character",
     "barbie-character",
     "bleach",
@@ -228,7 +227,6 @@ it("keeps unapproved pages on the original landing even when sample assets exist
     "bojack-horseman-character-quiz",
     "chakra",
     "character-strengths",
-    "chiikawa",
     "chinese-zodiac",
     "communication-adaptability",
     "communication-style",
@@ -236,7 +234,6 @@ it("keeps unapproved pages on the original landing even when sample assets exist
     "conflict-styles",
     "connection-ideals",
     "cultural-dimensions",
-    "cyberpunk-edgerunners",
     "death-note",
     "dexter",
     "difficult-person-test",
@@ -272,7 +269,6 @@ it("keeps unapproved pages on the original landing even when sample assets exist
     "love-type-16",
     "male-archetype-test",
     "maturity-test",
-    "moral-alignment",
     "moral-dilemma-test",
     "morality-6",
     "music-taste-test",
@@ -302,13 +298,11 @@ it("keeps unapproved pages on the original landing even when sample assets exist
     "socionics",
     "south-park",
     "space-marine-chapter",
-    "spirit-animal",
     "stranger-things",
     "stupidity-test",
     "superpower-test",
     "synesthesia-test",
     "temperament",
-    "tsundere-dere-type",
     "twilight-character",
     "values",
     "what-dog-breed-am-i",
@@ -319,7 +313,6 @@ it("keeps unapproved pages on the original landing even when sample assets exist
     "word-skills",
     "zodiac-sign-quiz",
 
-    "8-values-political",
     "aesthetic-core-test",
     "aphantasia-test",
     "apology-language",
@@ -328,13 +321,9 @@ it("keeps unapproved pages on the original landing even when sample assets exist
     "changan-history-quiz",
     "color-season",
     "conservatism",
-    "cps-test",
     "data-entry",
     "dream-train",
-    "friendship-quiz",
-    "global-history-quiz",
     "grammar-test",
-    "gta-6-character-quiz",
     "inkblot-personality-quiz",
     "life-path-number",
     "love-personality",
@@ -343,15 +332,12 @@ it("keeps unapproved pages on the original landing even when sample assets exist
     "natal-chart",
     "nine-star-ki",
     "patronus-quiz",
-    "political-coordinates",
-    "reaction-time-test",
     "rice-purity-test",
     "sbti-test",
     "soldier-poet-king-quiz",
     "ten-key-test",
     "typing-speed",
     "weekend-pace",
-    "would-you-rather",
   ]);
   for (const slug of released) expect(foundationEnabled(slug, "zh")).toBe(true);
   for (const {slug} of entertainmentActivityDefinitions)
@@ -365,4 +351,35 @@ it("keeps unapproved pages on the original landing even when sample assets exist
   vi.stubEnv("NEXT_PUBLIC_ENT_ACTIVITY_PREVIEW","1");
   expect(foundationEnabled("flower","en")).toBe(true);
   expect(foundationEnabled("seven-sins-virtues-test","zh")).toBe(false);
+});
+
+it("preserves the owner-frozen historical entries even in bulk preview", async () => {
+  const { admitted, usesCollectionCopy } = await import("@/components/entertainment/landing/foundation/admission");
+  const { foundationEnabled } = await import("@/components/entertainment/landing/foundation/rollout");
+  const protectedSlugs = [
+    "8-values-political",
+    "aura-color",
+    "chiikawa",
+    "cps-test",
+    "cyberpunk-edgerunners",
+    "friendship-quiz",
+    "global-history-quiz",
+    "gta-6-character-quiz",
+    "moral-alignment",
+    "political-coordinates",
+    "reaction-time-test",
+    "spirit-animal",
+    "tsundere-dere-type",
+    "would-you-rather",
+  ];
+  for (const preview of [undefined, "1"]) {
+    vi.stubEnv("NEXT_PUBLIC_ENT_ACTIVITY_PREVIEW", preview);
+    for (const slug of protectedSlugs) {
+      for (const lang of ["zh", "zh-TW", "en"]) {
+        expect(admitted(slug, lang), slug).toBe(false);
+        expect(usesCollectionCopy(slug, lang), slug).toBe(false);
+        expect(foundationEnabled(slug, lang), slug).toBe(false);
+      }
+    }
+  }
 });

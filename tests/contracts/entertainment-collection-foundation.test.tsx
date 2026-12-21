@@ -9,9 +9,17 @@ import Explore from "@/app/(localized)/[locale]/tests/explore/[slug]/page";
 
 const active = catalog.filter(({ slug }) => usesCollectionCopy(slug, "zh"));
 it("keeps the reviewed collection isolated", () => {
-  expect(active).toHaveLength(106);
+  const archivedCopy = [
+    "aura-color",
+    "chiikawa",
+    "cyberpunk-edgerunners",
+    "moral-alignment",
+    "spirit-animal",
+    "tsundere-dere-type",
+  ];
+  expect(active).toHaveLength(100);
   expect(Object.keys(collection).sort()).toEqual(
-    active.map((q) => q.slug).sort(),
+    [...active.map((q) => q.slug), ...archivedCopy].sort(),
   );
   for (const { slug } of active) {
     expect(usesCollectionCopy(slug, "en")).toBe(false);
