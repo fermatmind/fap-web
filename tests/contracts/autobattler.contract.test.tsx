@@ -92,7 +92,7 @@ describe("autobattler", () => {
       );
       const html = renderToStaticMarkup(<ToolPage locale={l} />);
       expect(html.match(/<h1/g)).toHaveLength(1);
-      if (l === "zh") {
+      {
         const doc = new DOMParser().parseFromString(html, "text/html");
         expect(doc.querySelector("[data-ent-foundation] [data-board]")).toBeTruthy();
         const faq = Array.from(doc.querySelectorAll("[data-ent-faq]"));
@@ -102,7 +102,7 @@ describe("autobattler", () => {
           "@type": "Question", name: item.querySelector("summary")?.textContent,
           acceptedAnswer: { "@type": "Answer", text: item.querySelector("p")?.textContent },
         })));
-      } else expect(html.match(/<details/g)).toHaveLength(6);
+      }
       expect(html).toContain(c.profiles[9].name);
     });
   }

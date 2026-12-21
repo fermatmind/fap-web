@@ -79,7 +79,7 @@ describe("Known-time Nakshatra reference tool and27original full cultural readin
       const entry = await import("@/app/(localized)/[locale]/tests/explore/[slug]/page"), guide = await import("@/app/(localized)/[locale]/tests/explore/[slug]/results/[profile]/page"), maps = appendFunSitemapEntries([]);
       for (const locale of ["en", "zh"] as const) {
         const path = `/${locale}/tests/explore/${quiz.slug}`, props = { params: Promise.resolve({ locale, slug: quiz.slug }) };
-        const dom = domOf(await checkLandingAndRenderFallback(locale, () => entry.default(props))), meta = await entry.generateMetadata(props);
+        const dom = domOf(await checkLandingAndRenderFallback(locale, () => entry.default(props), quiz.slug)), meta = await entry.generateMetadata(props);
         expect(dom.querySelector("h1")?.textContent).toBe(quiz.title[locale]); expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${path}`);
         expect(maps.filter(e => e.loc === `https://fermatmind.com${path}`)).toHaveLength(1);
         expect(dom.querySelectorAll("#nakshatra-all-guides + p + ul a")).toHaveLength(27);

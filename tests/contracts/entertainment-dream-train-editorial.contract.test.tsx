@@ -47,7 +47,7 @@ describe("DreamTrain: actual branching story and bilingual editorial", () => {
    vi.stubEnv("NEXT_PUBLIC_SITE_URL", "https://fermatmind.com");
    const entry=await import("@/app/(localized)/[locale]/tests/play/[slug]/page");
    const props={params:Promise.resolve({locale,slug:"dream-train"})};
-   const meta=await entry.generateMetadata(props);const dom=document.createElement("div");dom.innerHTML=await checkLandingAndRenderFallback(locale, () => entry.default(props));
+   const meta=await entry.generateMetadata(props);const dom=document.createElement("div");dom.innerHTML=await checkLandingAndRenderFallback(locale, () => entry.default(props), "dream-train");
    expect(dom.querySelector("h1")?.textContent).toBe(quiz.title[locale]);expect(meta.title).toBe(quiz.seo.title[locale]);expect(meta.description).toBe(quiz.seo.description[locale]);
    expect(dom.querySelectorAll('[aria-labelledby="quiz-faq"] h3')).toHaveLength(12);expect(dom.querySelector("#play")?.textContent).toContain(locale === "zh" ? "会变车票" : "changing-ticket scene");expect(dom.querySelectorAll('script[type="application/ld+json"]')).toHaveLength(2);
    expect(meta.alternates?.canonical).toBe(`https://fermatmind.com/${locale}/tests/explore/dream-train`);

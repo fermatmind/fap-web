@@ -1,4 +1,11 @@
+import { strengthsCurrentEntryCopy } from "@/components/questionnaires/StrengthsLandingEditorial";
+import { musicCurrentEntryCopy } from "@/components/questionnaires/MusicLandingEditorial";
+import { frictionCurrentEntryCopy } from "@/components/questionnaires/FrictionLandingEditorial";
 import { foundationEnabled } from "@/components/entertainment/landing/foundation/rollout";
+import { notFound } from "next/navigation";
+import { isQuestionnaireConfigurationValid } from "@/lib/questionnaires/scoring";
+import { QuestionnairePpsAttribution } from "@/components/questionnaires/QuestionnairePpsAttribution";
+import { peoplePleaserCurrentEntryCopy } from "@/components/questionnaires/PeoplePleaserLandingEditorial";
 import { usesCollectionCopy } from "./admission";
 import { MoonDate } from "./MoonDate";
 import type { ReactNode } from "react";
@@ -206,15 +213,24 @@ export function nativePlan(d: Product): PageModel {
     },
   };
 }
+const entryNormalizers: Partial<Record<string, typeof peoplePleaserCurrentEntryCopy>> = {
+  "people-pleaser": peoplePleaserCurrentEntryCopy,
+  "character-strengths": strengthsCurrentEntryCopy,
+  "difficult-person-test": frictionCurrentEntryCopy,
+  "music-taste-test": musicCurrentEntryCopy,
+};
+
 export function NativeLanding({
   data,
   children,
   supplement,
+  guideAd,
   schema,
 }: {
   data: Product;
   children: ReactNode;
   supplement?: ReactNode;
+  guideAd?: ReactNode;
   schema?: ReactNode | ((faq: [string, string][]) => ReactNode);
 }) {
   const edition = readEdition(data.slug, data.lang);
@@ -228,6 +244,11 @@ export function NativeLanding({
       ["archetype-counts", "archetype-ties", "archetype-metaphor"].includes(data.guideIds?.[i] ?? ""),
     );
     if (guides?.length) page.reading.notes = [...guides, ...(edition.reading?.notes ?? [])];
+    const normalize = entryNormalizers[data.slug];
+    if (data.lang === "en" && normalize && data.notes)
+      page.reading.notes = data.notes.map(([title, body]) => [
+        normalize(title, "en"), normalize(body, "en"),
+      ]);
   }
   if (edition && !schema && (data.lang === "en" || data.lang === "zh-TW")) {
     schema = (
@@ -268,6 +289,7 @@ export function NativeLanding({
       ) : null}
       operation={children}
       supplement={supplement}
+      guideAd={guideAd}
       deck={
         <Samples
           lang={data.lang}
@@ -347,7 +369,12 @@ export async function nativeRoute(
   } else {
     const localizedQuiz = await localized?.();
     const q = await loadQuestionnaire(slug);
-    if (!q) throw Error(slug);
+    // Validate closed projections before reading nested guide and profile arrays.
+    // Calculators use their own validators in QuestionnairePage.
+    if (!q || (
+      ["mini-friction", "spq92", "ptq15"].includes(q.kind) &&
+      !isQuestionnaireConfigurationValid(q)
+    )) notFound();
     if (usesCollectionCopy(slug, lang)) {
       const { collectionLanding } = await import("./CollectionLanding");
       return collectionLanding(q, nativePlan);
@@ -479,6 +506,7 @@ export async function nativeRoute(
   }
   return (
     <NativeLanding data={data}>
+      {slug === "people-pleaser" && <QuestionnairePpsAttribution locale={locale} traditional={lang === "zh-TW"} />}
       <NativeSession>
         {slug === "moon-phase" && <MoonDate lang={lang} />}
         {lang === "zh-TW" ? (
