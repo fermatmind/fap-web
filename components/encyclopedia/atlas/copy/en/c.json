@@ -1,0 +1,27 @@
+{
+  "title": "DISC C · Auditing a requirement",
+  "lead": "Run a failing case against the acceptance rule. Under time pressure, prioritize errors that force rework.",
+  "scene": "What counts as a prompt reply?",
+  "rows": [
+    [
+      "Define",
+      "Count two hours within the stated service window.",
+      "State when the clock starts."
+    ],
+    [
+      "Boundary",
+      "Compare 119 and 121 minutes.",
+      "Minute 120 counts. At 121 minutes the reply is late."
+    ],
+    [
+      "Stop",
+      "Run one overnight case.",
+      "Defer low-impact exceptions."
+    ]
+  ],
+  "end": "Count only 9 a.m. to 5 p.m. on workdays. A request received Monday at 4:30 p.m. is due by 10:30 a.m. Tuesday if both days are workdays. A reply at 10:30 counts. Deliver one repeatable check. C favors verification and D favors action. Extra checks can delay learning once a rule is stable.",
+  "mode": "choice",
+  "labels": [],
+  "ref": [],
+  "note": "Compare actions in one setting. The 60-item profile cannot decide hiring."
+}

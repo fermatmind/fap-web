@@ -1,3 +1,4 @@
+import { atlas, addresses } from "./atlas";
 import manifest from "@/core-encyclopedia-kb/manifest.json";
 import { CANONICAL_SITE_URL } from "@/lib/site";
 import { encyclopediaAlternates, encyclopediaLocales } from "./registry";
@@ -22,7 +23,7 @@ export function encyclopediaSitemapEntries() {
     return encyclopediaLocales.map(locale => ({
       loc: CANONICAL_SITE_URL + entry.canonicalPaths[locale], lastmod: manifest.modified, alternates,
     }));
-  });
+  }).concat(Object.keys(atlas).flatMap(path => encyclopediaLocales.map(locale => ({ loc: CANONICAL_SITE_URL + "/" + locale + path, lastmod: manifest.modified, alternates: addresses(path) }))));
 }
 
 export function learnSitemapEntries() {

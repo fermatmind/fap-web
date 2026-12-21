@@ -78,6 +78,7 @@ export function traditionalPath(pathname: string): string | null {
   if (path === "/career/match" || path === "/tests/explore/career-match") return `/zh-TW${path}`;
   if (path === "/career") return "/zh-TW/career";
   if (path === "/career/tests") return "/zh-TW/career/tests";
+  if (/^\/(?:personality\/enneagram\/compare|learn\/(?:disc(?:\/(?:[disc]|legend|profile))?|eq(?:\/(?:self-awareness|regulation|empathy|relationship-management))?|iq-(?:tasks|scale)|jung-cognitive-functions(?:\/compare\/(?:ni-vs-ne|si-vs-se|ti-vs-te|fi-vs-fe))?|riasec\/(?:code|realistic|investigative|artistic|social|enterprising|conventional)))$/u.test(path)) return `/zh-TW${path}`;
   if (path === "/learn/riasec" || /^\/career\/interests\/[riaec]$/u.test(path) ||
     isTraditionalCombinationInterestPath(path)) return `/zh-TW${path}`;
   if (prefix === "zh-TW" && /^\/career\/interests\/[a-z]{1,3}$/u.test(path)) return `/zh-TW${path}`;

@@ -1,0 +1,39 @@
+{
+  "title": "DISC ties and close scores",
+  "lead": "On the 60-item version compare every unrounded score with the maximum. Include gaps of 6.25 or less.",
+  "scene": "Why can S fall outside a close D/I pair?",
+  "rows": [
+    [
+      "80 / 75 / 70 / 60",
+      "80 − 70 = 10",
+      "Read D and I only. Do not chain from I."
+    ],
+    [
+      "80 / 80 / 73.75 / 60",
+      "80 − 73.75 = 6.25",
+      "D and I tie. S just qualifies."
+    ],
+    [
+      "80 / 73.749 / 70 / 60",
+      "80 − 73.749 = 6.251",
+      "D alone. Rounding first changes the group."
+    ]
+  ],
+  "end": "Boundary example: enter 70.23, 63.98, 30 and 20 in order. I is exactly 6.25 points below D. Read them together, without calling it a tie.",
+  "mode": "profile",
+  "labels": [
+    "Enter four scores from 0 to 100",
+    "Within 6.25 of the maximum",
+    "Tie at the top",
+    "One highest score",
+    "Outside the group (> 6.25):"
+  ],
+  "ref": [],
+  "note": "On FermatMind’s 60-item form each raw point is worth 100/60 scale points. With D at 57 and I at 54, their scores are 70 and 65. If I drops to 53, the gap grows to about 6.67. With S and C lower, only D qualifies. Exactly 6.25 is a calculator example. Check the raw totals for a tie. These scores cannot determine hiring.",
+  "intro": "In the initial example, D scores 80, I scores 75 and S scores 70. S is ten points below the maximum, so only D and I qualify. Use four unrounded scale scores. Counts from the old 24-item form do not apply.",
+  "columns": [
+    "Example scores D/I/S/C (0–100)",
+    "Gap from maximum",
+    "Read together"
+  ]
+}

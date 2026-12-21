@@ -21,9 +21,15 @@ describe("self-understanding reading directory", () => {
       const section = container.querySelector(`#${resource.id}`)!;
       expect(section).not.toBeNull();
       const links = within(section as HTMLElement).getAllByRole("link");
-      expect(links).toHaveLength(4);
+      const next: Record<string,string[]> = {
+        disc:["learn/disc"], riasec:["learn/riasec/code"], jung:["learn/jung-cognitive-functions"],
+        enneagram:["personality/enneagram/compare"], iq:["learn/iq-scale","learn/iq-tasks"], eq:["learn/eq"]
+      };
+      const atlas = next[resource.id] ?? [];
+      expect(links).toHaveLength(4 + atlas.length);
+      expect(links.slice(3,-1).map(link=>link.getAttribute("href")).sort()).toEqual(atlas.map(p=>"/"+locale+"/"+p).sort());
       expect(links.slice(0, 3).map((link) => link.getAttribute("href"))).toEqual(resource.paths.map((path) => `/${locale}${path.href}`));
-      expect(links[3]).toHaveAttribute("href", `/${locale}${resource.testHref}`);
+      expect(links.at(-1)).toHaveAttribute("href", `/${locale}${resource.testHref}`);
       expect(links.slice(0, 3).every((link) => !link.getAttribute("href")?.match(/\/topics\/(iq|eq|riasec)/))).toBe(true);
     }
     const result = await axe(container);

@@ -1,0 +1,67 @@
+{
+  "title": "Compare two Enneagram candidates",
+  "lead": "You want one extra day for a draft. Test two explanations for your request, changing just one condition at a time.",
+  "scene": "Would you still delay the same draft if one concern disappeared?",
+  "rows": [
+    [
+      "1 · Standards",
+      "The draft meets the agreed standard. Would you still ask for another day?",
+      "Compliance may require it."
+    ],
+    [
+      "2 · Support",
+      "Someone else is covering the support request. Would you still ask for another day?",
+      "It may simply be your shift."
+    ],
+    [
+      "3 · Recognition",
+      "This submission won’t affect your review. Would you still ask for another day?",
+      "A bonus can drive urgency."
+    ],
+    [
+      "4 · Voice",
+      "Your wording will stay intact. Would you still ask for another day?",
+      "Missing permission to quote a source could still delay submission."
+    ],
+    [
+      "5 · Information",
+      "All required information is available. Would you still ask for another day?",
+      "A novice needs time."
+    ],
+    [
+      "6 · Risk",
+      "A fallback is ready if the plan fails. Would you still ask for another day?",
+      "High stakes warrant review."
+    ],
+    [
+      "7 · Options",
+      "You can switch approaches after submitting. Would you still ask for another day?",
+      "A pilot may require flexibility."
+    ],
+    [
+      "8 · Control",
+      "You have final say on the draft. Would you still ask for another day?",
+      "Your role may require a decision."
+    ],
+    [
+      "9 · Harmony",
+      "Disagreement won’t damage the partnership. Would you still ask for another day?",
+      "You might actually agree."
+    ]
+  ],
+  "end": "Keep the draft and deadline fixed. For Type 1, suppose the draft meets the standard. Would you still ask for another day? Return to the original draft. For Type 4, suppose your voice stays intact. Would you delay now? If a required sign-off is missing, you might wait in either case. Record evidence against both guesses. Both guesses could fit, or neither. If the deadline is fixed, agree on what can be delivered first.",
+  "mode": "pair",
+  "labels": [
+    "Candidate A",
+    "Candidate B",
+    "Change only this condition, holding the other one fixed:",
+    "Return to the original draft. Now change only this condition:"
+  ],
+  "ref": [],
+  "note": "Find one supporting episode and one exception for each candidate. Second place does not determine a wing. Compare nine motivations. The 105 items do not yield independent wing scores.",
+  "columns": [
+    "Possible concern",
+    "Change one condition",
+    "Another explanation"
+  ]
+}

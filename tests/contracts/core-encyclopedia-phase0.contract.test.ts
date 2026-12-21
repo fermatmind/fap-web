@@ -140,7 +140,10 @@ describe("Core encyclopedia manifest and Phase 0 preservation", () => {
     expect(glossary.riasec.R["zh-TW"]).toBe("現實型（又稱實作型）");
     expect(glossary.riasec.S["zh-TW"]).toContain("社交型");
     expect(glossary.riasec.C["zh-TW"]).toContain("事務型");
-    expect(learnSitemapEntries()).toHaveLength(51);
+    const learn = learnSitemapEntries();
+    const existing = learn.filter(e => encyclopediaEntry(new URL(e.loc).pathname.split("/")[1],new URL(e.loc).pathname));
+    expect(existing).toHaveLength(51);
+    expect(learn).toHaveLength(51 + 26 * 3);
   });
   it("closes each three-member Jung motive group and every overview destination", () => {
     const archetypes = publishedJungArchetypes();
