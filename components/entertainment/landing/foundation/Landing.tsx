@@ -549,9 +549,6 @@ export function Landing({
                 {f.items.map(([q, a], i) => (
                   <VisualQuestion marker key={q} question={q} open={i < 3}>
                     {a}
-                    {p.assets?.answers?.[i] && (
-                      <Media art={p.assets.answers[i]} />
-                    )}
                   </VisualQuestion>
                 ))}
               </VisualFAQ>
@@ -561,11 +558,6 @@ export function Landing({
             ),
             closing: (
               <>
-                {p.assets?.closing && (
-                  <div className="width">
-                    <Media art={p.assets.closing} />
-                  </div>
-                )}
                 <VisualFinish
                   classic
                   title={end.title}

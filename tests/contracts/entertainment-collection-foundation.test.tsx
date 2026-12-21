@@ -39,6 +39,10 @@ it.each(active.map((row) => row.slug))(
       q.title.zh,
     );
     expect(el.querySelectorAll(".deck .switch button")).toHaveLength(4);
+    expect(el.querySelector(".closing .go")).toBeTruthy();
+    expect(
+      el.querySelector(".questions img, .questions ~ .width .ent-media, .closing img"),
+    ).toBeNull();
     const copy = collection[slug as keyof typeof collection];
     const balanced = Array.from(
       el.querySelectorAll(".balanced-label"),
