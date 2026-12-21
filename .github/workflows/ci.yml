@@ -130,9 +130,11 @@ jobs:
           node-version: 24
       - if: needs.classify.outputs.deploy == 'true'
         run: .github/trunk/install-dependencies.sh
-      - name: Audit locked runtime dependencies
-        if: needs.classify.outputs.deploy == 'true' && (contains(needs.classify.outputs.classification, 'package.json') || contains(needs.classify.outputs.classification, 'pnpm-lock.yaml') || needs.classify.outputs.infrastructure == 'true')
-        run: pnpm audit --prod --audit-level high
+      - name: Audit locked runtime and development dependencies
+        if: needs.classify.outputs.deploy == 'true'
+        run: |
+          pnpm audit --prod --audit-level moderate
+          pnpm audit --audit-level high
       - name: Check client WebView API compatibility
         if: needs.classify.outputs.application == 'true' || needs.classify.outputs.content == 'true' || needs.classify.outputs.infrastructure == 'true'
         run: pnpm check:browser-apis
