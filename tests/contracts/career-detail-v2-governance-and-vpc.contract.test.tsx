@@ -1,3 +1,4 @@
+import detailPilot from "@/lib/career/api/detailPilot.json";
 import { readFileSync } from "node:fs";
 import { renderToStaticMarkup } from "react-dom/server";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -266,6 +267,14 @@ describe("AN-P3 / CAR-03B: Server-only VPC internal API transport adapter", () =
     ).toBe("fetch failed [career-internal-api]/api/v0.5/career/jobs/actors");
   });
 
+  it("keeps exactly 1046 distinct locale/page pairs", () => {
+    expect(Object.keys(detailPilot).sort()).toEqual(["en", "zh-CN", "zh-TW"]);
+    for (const [locale, pages] of Object.entries(detailPilot)) {
+      expect(pages.length).toBe(locale === "en" ? 348 : 349);
+      expect(new Set(pages).size).toBe(pages.length);
+    }
+  });
+
   it("limits the pilot to detail requests and respects v1 rollback", async () => {
     vi.stubEnv("FERMAT_CAREER_DETAIL_PROJECTION_CONTRACT", "");
     vi.stubGlobal("window", undefined);
@@ -276,6 +285,9 @@ describe("AN-P3 / CAR-03B: Server-only VPC internal API transport adapter", () =
     });
     const base = { slug: "paperhangers", locale: "en" };
     const detail = { ...base, pageRequestId: "server-detail" };
+    const slug = detailPilot["zh-CN"].find(job => !detailPilot.en.includes(job))!;
+    expect(slug).toBeTruthy();
+    for (const locale of ["zh", "en", "unknown"]) await fetchCareerJobBundle({ ...detail, slug, locale });
     await fetchCareerJobBundle(base);
     for (const locale of ["zh", "zh-TW", "en"]) await fetchCareerJobBundle({ ...detail, locale });
     await fetchCareerJobBundle({ ...detail, slug: "medical-scientists" });
@@ -283,7 +295,7 @@ describe("AN-P3 / CAR-03B: Server-only VPC internal API transport adapter", () =
     vi.stubEnv("FERMAT_CAREER_DETAIL_PROJECTION_CONTRACT", "career.detail.page.v1");
     await fetchCareerJobBundle(detail);
     expect(urls.map(url => url.includes("projection_contract=career.detail.page.v2")))
-      .toEqual([false, true, true, true, false, false, false]);
+      .toEqual([true, false, false, false, true, true, true, false, false, false]);
   });
 
   it("supports opting into career.detail.page.v2 via projectionContract or server env", async () => {

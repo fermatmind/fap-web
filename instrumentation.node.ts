@@ -16,3 +16,20 @@ export async function warmRoutes() {
   }
   console.info("[startup] selected routes loaded");
 }
+
+export function startWebMemorySampler() {
+  const worker = globalThis as typeof globalThis & { webMemoryInterval?: NodeJS.Timeout };
+  if (worker.webMemoryInterval) return;
+
+  function sample() {
+    const { rss, heapUsed, external, arrayBuffers } = process.memoryUsage();
+    console.info(JSON.stringify({
+      event: "web_worker_memory", at: Date.now(), pid: process.pid,
+      uptimeSeconds: Math.floor(process.uptime()), rss, heapUsed, external, arrayBuffers,
+    }));
+  }
+
+  worker.webMemoryInterval = setInterval(sample, 60_000);
+  worker.webMemoryInterval.unref();
+  sample();
+}
