@@ -267,6 +267,20 @@ describe("AN-P3 / CAR-03B: Server-only VPC internal API transport adapter", () =
     ).toBe("fetch failed [career-internal-api]/api/v0.5/career/jobs/actors");
   });
 
+  it("keeps a successful detail read when timing output fails", async () => {
+    vi.stubGlobal("window", undefined);
+    vi.spyOn(Date, "now").mockReturnValue(Date.parse("2026-12-21T17:00:00+08:00"));
+    const logger = vi.spyOn(console, "info").mockImplementation(() => { throw new Error("log unavailable"); });
+    const payload = { bundle_kind: "career_job_detail", identity: { canonical_slug: "paperhangers" } };
+    vi.stubGlobal("fetch", async () => Response.json(payload));
+    try {
+      expect(await fetchCareerJobBundle({ slug: "paperhangers", locale: "en", pageRequestId: "detail" })).toEqual(payload);
+      expect(logger).toHaveBeenCalledWith(expect.stringContaining("career_v2_canary"));
+    } finally {
+      vi.restoreAllMocks();
+    }
+  });
+
   it("keeps exactly 1046 distinct locale/page pairs", () => {
     expect(Object.keys(detailPilot).sort()).toEqual(["en", "zh-CN", "zh-TW"]);
     for (const [locale, pages] of Object.entries(detailPilot)) {

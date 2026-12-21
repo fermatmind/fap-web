@@ -23,10 +23,14 @@ export function startWebMemorySampler() {
 
   function sample() {
     const { rss, heapUsed, external, arrayBuffers } = process.memoryUsage();
-    console.info(JSON.stringify({
-      event: "web_worker_memory", at: Date.now(), pid: process.pid,
-      uptimeSeconds: Math.floor(process.uptime()), rss, heapUsed, external, arrayBuffers,
-    }));
+    try {
+      console.info(JSON.stringify({
+        event: "web_worker_memory", at: Date.now(), pid: process.pid,
+        uptimeSeconds: Math.floor(process.uptime()), rss, heapUsed, external, arrayBuffers,
+      }));
+    } catch {
+      // Diagnostics must never interrupt a worker or a page read.
+    }
   }
 
   worker.webMemoryInterval = setInterval(sample, 60_000);

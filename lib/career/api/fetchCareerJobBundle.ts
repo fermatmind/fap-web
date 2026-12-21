@@ -221,13 +221,17 @@ async function readCareerJobBundle(
         },
         onReadTiming: (timing) => {
           sample?.(timing);
-          if (input.pageRequestId && Date.now() < Date.parse("2026-12-25T00:00:00+08:00")) {
+          if (typeof window === "undefined" && input.pageRequestId && Date.now() < Date.parse("2026-12-25T00:00:00+08:00")) {
             const { attempt, phase, elapsedMs, headersMs, bodyMs, jsonMs, status, timedOut } = timing;
-            console.info(JSON.stringify({
-              event: "career_v2_canary", at: Date.now(), projectionContract,
-              locale: careerDetailApiLocale(input.locale), pid: process.pid,
-              attempt, phase, elapsedMs, headersMs, bodyMs, jsonMs, status, timedOut,
-            }));
+            try {
+              console.info(JSON.stringify({
+                event: "career_v2_canary", at: Date.now(), projectionContract,
+                locale: careerDetailApiLocale(input.locale), pid: process.pid,
+                attempt, phase, elapsedMs, headersMs, bodyMs, jsonMs, status, timedOut,
+              }));
+            } catch {
+              // Diagnostics must never interrupt a worker or a page read.
+            }
           }
           if (!trace) return;
           const { serverTiming, ...measurement } = timing;
