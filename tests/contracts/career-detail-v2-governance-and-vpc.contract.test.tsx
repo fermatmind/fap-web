@@ -69,9 +69,11 @@ afterEach(() => {
   vi.unstubAllEnvs();
 });
 
+// Load the published fixture under its transport budget, separate from the render assertion.
+const v1Raw = (await publishedCareerPage("zh")) as unknown as Record<string, unknown>;
+
 describe("AN-P3: Career detail v2 lightweight projection parity", () => {
-  it("renders byte-for-byte identical HTML for career.detail.page.v2 vs v1 while stripping duplicate block prose", async () => {
-    const v1Raw = (await publishedCareerPage("zh")) as unknown as Record<string, unknown>;
+  it("renders byte-for-byte identical HTML for career.detail.page.v2 vs v1 while stripping duplicate block prose", () => {
     const v2Raw = buildLightweightV2FromV1(v1Raw);
 
     const v1JsonSize = Buffer.byteLength(JSON.stringify(v1Raw));
