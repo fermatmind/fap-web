@@ -1,4 +1,6 @@
 import { completionGapEditorial } from "@/components/questionnaires/CompletionGapEditorial";
+import { attachGallery } from "./collectionArt";
+import galleries from "./copy/collectionArt.json";
 import collection from "./copy/collection.zh.json";
 import sessionCopy from "./copy/collectionSession.zh.json";
 import references from "./copy/collectionReferences.json";
@@ -225,6 +227,13 @@ export async function collectionLanding(
         short ?? (profiles[i]?.sections[0]?.title.zh || title),
       ];
     });
+    const illustrations = attachGallery(
+      page,
+      Object.hasOwn(galleries, slug)
+        ? galleries[slug as keyof typeof galleries]
+        : undefined,
+      samples,
+    );
     const portraits = edit?.profiles.slice(0, 4).map((item) => item.image);
     return (
       <Landing
@@ -242,16 +251,18 @@ export async function collectionLanding(
         }
         deck={
           <Samples
+            illustrated={Boolean(illustrations)}
             samples={samples}
             items={
-              portraits?.length === 4 && portraits.every(Boolean)
+              illustrations ??
+              (portraits?.length === 4 && portraits.every(Boolean)
                 ? samples.map(([label, name, text], i) => ({
                     label,
                     title: name,
                     text,
                     art: { type: "image", ...portraits[i]! },
                   }))
-                : undefined
+                : undefined)
             }
             caption="预览"
             method="查看计分示例"

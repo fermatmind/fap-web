@@ -25,7 +25,9 @@
 
 - 视觉基准是简中、繁中、英文的 `/<locale>/tests/explore/mental-age`。核心测试仅供技术组织方式参考。核对 `tests/explore/[slug]`、`tests/play/[slug]` 和产品入口。旧预览或原型说明不能代替真实路由。
 - 公共目录为 `components/entertainment/landing/foundation/`。从 `sources.ts`、`rollout.ts`、`admission.ts` 核实来源及启用状态。心理年龄保留 classic 路径。内容包适用分支由 `Native.tsx` 或 `Representative.tsx` 调用 `assets.ts` 的 authored，在 `assetModel.ts` 中通过 applyContent 合并，再由 `Landing.tsx` 等组件渲染。核实实际入口，不能因存在 JSON 键就判定已接入。
-- 内容任务只写获派的 `components/entertainment/landing/foundation/copy/assets.json` 中的 `语言/slug` 键和授权的 `public/images/entertainment/<slug>/<语言>/` 新素材。图片题、计算器、游戏等保留原交互和引擎。字段缺失交工程，不修改题本、计分或上线名单。
+- 简中集合页以 `usesCollectionCopy` 为准。文字来自 `copy/collection.zh.json`，独立插画来自 `copy/collectionArt.json` 的 slug 键。先由 `authored` 校验并装配文案、建立图鉴链接，再由 `collectionArt.ts` 的 `attachGallery` 只叠加媒体，保留样张原句、链接和未配置位置的默认素材。集合页不读取旧内容包中的示范稿。
+- 集合插画只写获派的图片键和 `public/images/entertainment/<slug>/{shared,zh,zh-TW,en}/` 对应文件。无字图用 shared，有文字或文化差异时用 locales 下对应语言的 source。每种语言须独立提供 alt，未配置该语言时保留母版原状。新语言素材不会改变上线名单。参考 `spirit-animal`、`logical-reasoning` 的图表和 FAQ。执行 `pnpm exec vitest run tests/contracts/entertainment-collection-art.test.tsx tests/contracts/entertainment-collection-foundation.test.tsx` 后，再按下方顺序做浏览器验收。
+- 其余使用完整内容包的页面，内容任务只写获派的 `components/entertainment/landing/foundation/copy/assets.json` 中的 `语言/slug` 键和授权的 `public/images/entertainment/<slug>/<语言>/` 新素材。图片题、计算器、游戏等保留原交互和引擎。字段缺失交工程，不修改题本、计分或上线名单。
 - 沿页面顺序核对首屏事实、样张、开答、目录、成果、说明、方法图、解读、图鉴、对比、FAQ、底部入口及手机悬浮栏。检查 `data-ent-foundation`、实际内容和交互接续。核对 `tests/contracts/entertainment-foundation.*.tsx`。本机 `NEXT_PUBLIC_ENT_ACTIVITY_PREVIEW=1` 仅用于候选预览，禁止据此判定生产启用。
 
 ### 博客、人格与职业引擎
