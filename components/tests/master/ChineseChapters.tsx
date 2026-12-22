@@ -1,6 +1,6 @@
-import { order } from "@/content/tests/iq-master/entries/order";
-import { chinese } from "@/content/tests/iq-master/entries/chinese";
-import { sections } from "@/content/tests/iq-master/entries/sections.zh";
+import { order } from "@/content/iq-master/entries/order";
+import { chinese } from "@/content/iq-master/entries/chinese";
+import { sections } from "@/content/iq-master/entries/sections.zh";
 import {CareerScience} from "./CareerScience";
 import {ArchetypeReasons} from "./ArchetypeReasons";
 import {DiscReasons} from "./DiscReasons";

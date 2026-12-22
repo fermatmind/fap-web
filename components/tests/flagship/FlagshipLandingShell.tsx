@@ -1,5 +1,5 @@
-import { chinese } from "@/content/tests/iq-master/entries/chinese";
-import type { Guide } from "@/content/tests/iq-master/entries/schema";
+import { chinese } from "@/content/iq-master/entries/chinese";
+import type { Guide } from "@/content/iq-master/entries/schema";
 import {ArrowRight} from "lucide-react";
 import heroLabels from "@/content/tests/iq-master/hero.zh.json";
 import {counts} from "../master/catalog";

@@ -1,5 +1,5 @@
-import { chinese } from "@/content/tests/iq-master/entries/chinese";
-import { guides } from "@/content/tests/iq-master/entries/guides.zh";
+import { chinese } from "@/content/iq-master/entries/chinese";
+import { guides } from "@/content/iq-master/entries/guides.zh";
 import Link from "next/link";
 import {ArrowRight} from "lucide-react";
 import css from "./closing.module.css";

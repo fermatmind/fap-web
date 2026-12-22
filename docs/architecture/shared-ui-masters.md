@@ -21,7 +21,7 @@
 - 按产品查 `content/tests/flagship/` 等真实内容入口。六项核心测试首屏 H1、元数据标题及版本按钮遵循仓库产品归属规则，核对 `lib/tests/assessmentLandingUi.ts` 及现有表单助手。题本、版本可用性、计分、报告与 CMS 权限保持原归属。
 - 对照同产品获批版本的首屏、版本选择、样例、开答和章节，复用外壳时核对 `tests/contracts/flagship-landing-shell.contract.test.ts`。
 
-- 11 款落地页的静态内容入口见 `content/tests/iq-master/entries/`。八款章节型页面按 `order.ts` 核对简中章节，`chinese.ts` 聚合简中配置，产品同名文件提供繁中和英文配置。三语沿用 `Edition` 的导航、章节覆盖和阅读指引字段。未覆盖的位置保留产品原有内容，职业测试简中沿用完整章节标题。
+- 11 款落地页的静态内容入口见 `content/iq-master/entries/`。八款章节型页面按 `order.ts` 核对简中章节，`chinese.ts` 聚合简中配置，产品同名文件提供繁中和英文配置。三语沿用 `Edition` 的导航、章节覆盖和阅读指引字段。未覆盖的位置保留产品原有内容，职业测试简中沿用完整章节标题。
 - IQ 在 `iq.ts` 按模块维护三语文字。MBTI 在 `mbti.ts` 取用现有语种字典组装导航和职业表。AI 职业替代测试按 `job.<locale>.ts` 取用各语种配置。人物肖像由 `media.ts` 复用原有路径解析器。新增内容先检查对应组件实际消费的字段，动态计算、产品交互及 SEO 仍由原调用方负责。
 
 ### 娱乐测试

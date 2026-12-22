@@ -1,4 +1,4 @@
-import { landingPortraits } from "@/content/tests/iq-master/entries/media";
+import { landingPortraits } from "@/content/iq-master/entries/media";
 import type { Copy, Language } from "./copy";
 import Image from "next/image";
 // Erford et al. (2025), Table 5. Use the percentages as published for both columns.

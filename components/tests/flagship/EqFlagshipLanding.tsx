@@ -1,4 +1,4 @@
-import { entry as localizedCopy } from "@/content/tests/iq-master/entries/eq";
+import { entry as localizedCopy } from "@/content/iq-master/entries/eq";
 import {EqScience} from "../master/EqScience";
 import {EqReasons} from "../master/EqReasons";
 import { EqChoiceEn, EqChoiceTw } from "../master/EqChoice";

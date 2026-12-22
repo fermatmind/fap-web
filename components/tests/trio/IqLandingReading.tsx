@@ -1,4 +1,4 @@
-import { landingPortraits } from "@/content/tests/iq-master/entries/media";
+import { landingPortraits } from "@/content/iq-master/entries/media";
 import { iqAnText } from "@/lib/iq/landingAnPreview";
 import Image from "next/image";
 import type { ReactNode } from "react";

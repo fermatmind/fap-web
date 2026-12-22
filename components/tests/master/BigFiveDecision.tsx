@@ -1,4 +1,4 @@
-import { steps } from "@/content/tests/iq-master/entries/big5-practice";
+import { steps } from "@/content/iq-master/entries/big5-practice";
 import Link from "next/link";
 import {editions} from "@/content/tests/flagship/big5";
 import {DecisionGuide} from "./DecisionGuide";

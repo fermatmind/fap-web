@@ -1,4 +1,4 @@
-import { entry as localizedCopy } from "@/content/tests/iq-master/entries/disc";
+import { entry as localizedCopy } from "@/content/iq-master/entries/disc";
 import {DiscReasons} from "../master/DiscReasons";
 import { DiscChoiceEn, DiscChoiceTw } from "../master/DiscChoice";
 import dimensionStyle from "../master/dimensions.module.css";

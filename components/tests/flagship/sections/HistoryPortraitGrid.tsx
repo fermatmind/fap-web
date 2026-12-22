@@ -1,4 +1,4 @@
-import { landingPortraits } from "@/content/tests/iq-master/entries/media";
+import { landingPortraits } from "@/content/iq-master/entries/media";
 import { wording } from "@/content/tests/flagship/enneagram-personality-test-nine-types/wording";
 import { validatePortraits } from "@/lib/tests/flagshipValidation";
 import Image from "next/image";

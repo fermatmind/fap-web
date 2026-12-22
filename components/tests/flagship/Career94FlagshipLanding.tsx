@@ -1,4 +1,4 @@
-import { entry as localizedCopy } from "@/content/tests/iq-master/entries/career";
+import { entry as localizedCopy } from "@/content/iq-master/entries/career";
 import {CareerScience} from "../master/CareerScience";
 import {CareerReasons} from "../master/CareerReasons";
 import { careerChoiceEn, careerChoiceTw } from "../master/CareerChoice";
