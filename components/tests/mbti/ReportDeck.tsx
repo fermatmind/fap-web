@@ -1,10 +1,10 @@
 "use client";
 
+import { landingPortraits } from "@/content/tests/iq-master/entries/media";
 import { useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, Sparkle } from "lucide-react";
-import { getMbtiResultPortrait } from "@/lib/mbti/resultPortrait";
 import { mbtiFunctionStacks } from "@/lib/mbti/landingTypeDynamics";
 import {
   mbtiLandingAxes,
@@ -139,8 +139,7 @@ export function ReportDeck({
                 <div className="fm-mbti-deck-art">
                   <Sparkle className="fm-mbti-deck-star" size={26} fill="currentColor" />
                   <Image
-                    src={getMbtiResultPortrait(type)!}
-                    alt=""
+                    src={landingPortraits.mbti.src(type)} alt={landingPortraits.mbti.alt}
                     width={360}
                     height={520}
                     sizes="(max-width: 550px) 145px, 210px"

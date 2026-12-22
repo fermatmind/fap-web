@@ -1,14 +1,10 @@
+import { steps } from "@/content/tests/iq-master/entries/big5-practice";
 import Link from "next/link";
 import {editions} from "@/content/tests/flagship/big5";
 import {DecisionGuide} from "./DecisionGuide";
 import s from "./decisionGuide.module.css";
 
-const practice=[
-  [3,"读公开样张","比较尽责性 39、秩序感 77 和自律续航 5，圈出最意外的差别。"],
-  [5,"对照两次经历","回想一次按时和一次延迟开工的任务，列出当时的准备条件。"],
-  [8,"完成一个小步骤","拿一份还没动笔的周报，先写三条进展，暂时不排版。"],
-  [4,"留下记录","写下计划和实际开始时间、卡住的环节及下次要核对的条件。"]
-] as const;
+const practice=steps.zh;
 
 export function BigFiveDecision(){
   const {slots,more,socialExperiment}=editions.zh;
@@ -116,12 +112,7 @@ export function BigFiveTwDecision(){
     </div>
     <Effects locale="zh-TW" caption="盡責性與不同結果的關聯 · 用同一刻度比較三項估計值" labels={["學業表現","工作表現","職涯變項平均"]} note="圖中只顯示 0 至 0.50，相關係數的完整範圍為 −1 至 1。0.20 不代表業績提高 20%。各研究的受測者和問卷不同，無法據此推算費馬 90 題測驗的預測準確度。"/>
     <p><a href="https://doi.org/10.1177/2515245919847202">Funder 與 Ozer（2019）</a>以 0.05、0.10、0.20、0.30 說明極小、小、中等與大的相關。他們討論的是 r，圖中用的是校正後的 ρ，只能大致比較。交接偶爾晚幾分鐘或許影響不大，天天都晚幾分鐘，影響就可能累積。</p>
-    <Practice title="花 20 分鐘，把盡責性分數用在一次練習裡" unit="分鐘" steps={[
-      [3,"讀範例報告","對照盡責性、條理性和自律的百分等級 39、77、5，圈出最意外的落差。"],
-      [5,"比較兩次經驗","回想一次準時、一次延後開始的任務，列出當時準備好了哪些資料。"],
-      [8,"完成一個小步驟","開啟一份還沒動筆的週報，先寫三項進度，暫時不排版。"],
-      [4,"留下紀錄","寫下預計和實際開始的時間、卡在哪一步，以及下次想核對的條件。"]
-    ]}/>
+    <Practice title="花 20 分鐘，把盡責性分數用在一次練習裡" unit="分鐘" steps={steps["zh-TW"]}/>
   </DecisionGuide>;
 }
 
@@ -159,11 +150,6 @@ export function BigFiveEnDecision(){
     </div>
     <Effects locale="en" caption="Conscientiousness and outcomes · Three estimates on one scale" labels={["Academic","Job performance","Work average"]} note="The chart shows 0 to 0.50 of the full −1 to 1 range. A correlation of 0.20 doesn’t mean a 20% performance gain. These studies used different questionnaires and populations, so they can’t establish how accurately FermatMind’s 90 questions predict individual outcomes."/>
     <p><a href="https://doi.org/10.1177/2515245919847202">Funder and Ozer (2019)</a> used 0.05, 0.10, 0.20 and 0.30 to illustrate very small, small, medium and large correlations. Their examples use r. The chart shows corrected correlations (ρ), so the comparison is approximate. A handoff that runs a few minutes late may matter little once, but the delays can add up over months.</p>
-    <Practice title="A 20-minute exercise in following through" unit="min" steps={[
-      [3,"Read the sample","Compare Conscientiousness (43rd percentile), Orderliness (77th) and Self Discipline (5th). Circle the gap that surprises you most."],
-      [5,"Recall two tasks","Think of one you started on time and one you started late. What did you have ready each time?"],
-      [8,"Take one small step","Open a blank weekly update. Write three points about your progress before you touch the formatting."],
-      [4,"Make a note","Record your planned and actual start times, where you got stuck and one condition to check next time."]
-    ]}/>
+    <Practice title="A 20-minute exercise in following through" unit="min" steps={steps["en"]}/>
   </DecisionGuide>;
 }
