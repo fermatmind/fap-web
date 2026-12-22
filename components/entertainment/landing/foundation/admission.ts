@@ -1,3 +1,4 @@
+import { archiveLandingEnabled } from "./archiveScope";
 // Content never grants release. The owner opts in a reviewed locale/slug.
 // The same build-time value must reach both the landing and the client runner.
 // Owner-frozen historical entries (177479397), including bulk previews.
@@ -413,6 +414,7 @@ export function isEditionTarget(slug: string, lang: string) {
 
 export function admitted(slug: string, lang: string) {
   if (protectedEntries.has(slug)) return false;
+  if (archiveLandingEnabled(slug, lang)) return true;
   if (isEditionTarget(slug, lang) && publishedEditions.has(lang + "/" + slug)) return true;
   return process.env.NEXT_PUBLIC_ENT_ACTIVITY_PREVIEW === "1" ||
     approved.has(lang + "/" + slug);
