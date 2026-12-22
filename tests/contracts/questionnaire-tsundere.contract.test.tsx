@@ -145,8 +145,8 @@ describe("T031 original four-cultural-expression reflection", () => {
         const html = await checkLandingAndRenderFallback(locale, () => entry.default(props), quiz.slug), metadata = await entry.generateMetadata(props);
         expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${path}`);
         if (locale === "en") {
-          expect(metadata.title).toEqual({ absolute: "Free Dere Type Test: Are You Tsundere? (16 Questions)" });
-          expect(metadata.description).toBe("See how you show you care in 16 everyday situations. Compare tsundere, kuudere, dandere and deredere. Free results, no sign-up.");
+          expect(metadata.title).toEqual({ absolute: "Free Dere Type Test: Tsundere, Kuudere, Dandere or Deredere?" });
+          expect(metadata.description).toBe("Free 16-question Dere Type Quiz: see how tsundere, kuudere, dandere & deredere combine into 27 profiles with a radar chart & 3 PNG share cards. No sign-up.");
           const dom = document.createElement("div");
           dom.innerHTML = html;
           for (const id of ["dere-scene-preview", "dere-result-preview"]) {
