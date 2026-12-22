@@ -1,3 +1,4 @@
+import { archiveSessionCopy } from "@/components/entertainment/landing/foundation/archiveSessionCopy";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -28,9 +29,9 @@ for (const {slug,hash,mapping} of fixtures) describe(slug,()=>{
   vi.stubEnv("NEXT_PUBLIC_SITE_URL", "https://fermatmind.com");
   const route=await import("@/app/(localized)/[locale]/tests/play/[slug]/page");const props={params:Promise.resolve({locale,slug})};
   const dom=document.createElement("div");dom.innerHTML=renderToStaticMarkup(await route.default(props));const editorial=additionalStoryEditorials[slug]!;
-  for(const section of editorial.sections)for(const p of section.paragraphs)expect(dom.textContent?.replace(/\s*\[\d+\]/g, "")).toContain(p[locale].replace(/\s*\[\d+\]/g,""));
-  for(const f of editorial.faq)expect(dom.textContent).toContain(f.answer[locale]);
-  expect(dom.querySelector("#play")?.textContent).toContain(editorial.instructions[locale]);expect(dom.querySelectorAll("[data-explore-start]")).toHaveLength(1);
+  for(const section of editorial.sections)for(const p of section.paragraphs)expect(dom.textContent?.replace(/\s*\[\d+\]/g, "")).toContain(archiveSessionCopy(p[locale],locale).replace(/\s*\[\d+\]/g,""));
+  for(const f of editorial.faq)expect(dom.textContent).toContain(archiveSessionCopy(f.answer[locale],locale));
+  expect(dom.querySelector("#play")?.textContent).toContain(archiveSessionCopy(editorial.instructions[locale],locale));expect(dom.querySelectorAll("[data-explore-start]")).toHaveLength(1);
   expect(dom.querySelectorAll('#play input:not([type="hidden"])')).toHaveLength(0);expect(dom.querySelector("#play form")?.getAttribute("action")).toBe(`/${locale}/tests/explore/${quiz.slug}/take`);expect([...dom.querySelectorAll<HTMLInputElement>('#play input[type="hidden"]')].map(input => [input.name, input.value])).toEqual([["start", "1"]]);expect(dom.querySelectorAll("main")).toHaveLength(1);
   expect(dom.textContent).toContain(locale === "zh" ? "四篇完整画像与公开指南" : "Four complete portraits and public guides");
   for(const result of quiz.results){expect(dom.querySelector(`a[href="/${locale}/tests/explore/${slug}/results/${result.id}"]`)).not.toBeNull();expect(dom.textContent).toContain(result.summary[locale]);}

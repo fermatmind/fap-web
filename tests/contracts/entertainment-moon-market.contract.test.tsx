@@ -1,3 +1,4 @@
+import { archiveSessionCopy } from "@/components/entertainment/landing/foundation/archiveSessionCopy";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -35,9 +36,9 @@ describe("moon-market: authored branching fiction, not tally scoring", () => {
   const route=await import("@/app/(localized)/[locale]/tests/play/[slug]/page");const props={params:Promise.resolve({locale,slug:quiz.slug})};
   const dom=document.createElement("div");dom.innerHTML=renderToStaticMarkup(await route.default(props));
   const editorial=additionalStoryEditorials[quiz.slug]!;
-  for(const section of editorial.sections)for(const p of section.paragraphs)expect(dom.textContent?.replace(/\s*\[\d+\]/g, "")).toContain(p[locale].replace(/\s*\[\d+\]/g,""));
-  for(const item of editorial.faq)expect(dom.textContent).toContain(item.answer[locale]);
-  expect(dom.querySelector(".explore-intro-meta")?.textContent).toContain("2–4");
+  for(const section of editorial.sections)for(const p of section.paragraphs)expect(dom.textContent?.replace(/\s*\[\d+\]/g, "")).toContain(archiveSessionCopy(p[locale],locale).replace(/\s*\[\d+\]/g,""));
+  for(const item of editorial.faq)expect(dom.textContent).toContain(archiveSessionCopy(item.answer[locale],locale));
+  expect(dom.querySelector("[data-hero-facts]")?.textContent).toContain("2–4");
   expect(dom.querySelectorAll("[data-explore-start]")).toHaveLength(1);expect(dom.querySelectorAll('#play input:not([type="hidden"])')).toHaveLength(0);expect(dom.querySelector("#play form")?.getAttribute("action")).toBe(`/${locale}/tests/explore/${quiz.slug}/take`);expect([...dom.querySelectorAll<HTMLInputElement>('#play input[type="hidden"]')].map(input => [input.name, input.value])).toEqual([["start", "1"]]);
   expect(dom.textContent).not.toMatch(/retains every highest tie|本次结果会保留并完整显示所有最高并列/);
   for(const result of quiz.results)expect(dom.querySelector(`a[href="/${locale}/tests/explore/${quiz.slug}/results/${result.id}"]`)).not.toBeNull();

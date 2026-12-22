@@ -70,7 +70,8 @@ it.each(["woodland-animal", "house-of-doors"])("renders and completes the Taiwan
   expect(await landingMetadata({ params })).toMatchObject({ robots: { index, follow: true } });
   expect(await portraitMetadata({ params: portrait })).toMatchObject({ robots: { index, follow: true } });
   render(await Landing({ params }));
-  expect(screen.getByRole("heading", { name: quiz.title.zh })).toBeVisible();
+  expect(screen.getByRole("heading", { level: 1, name: quiz.title.zh })).toBeVisible();
+  fireEvent.click(screen.getByText("故事背景與玩法"));
   expect(screen.getByText(editorial.sections[0].paragraphs[0].zh)).toBeVisible();
   const startForm = screen.getByRole("button", { name: "開始測驗" }).closest("form");
   expect(startForm).toHaveAttribute("action", `/zh-TW/tests/explore/${slug}/take`);
@@ -117,7 +118,7 @@ it.each(traditionalBespokeStorySlugs)("keeps the original editorial, scoring and
   } finally {
     gate.mockRestore();
   }
-  expect(screen.getByRole("heading", { name: quiz.title.zh })).toBeVisible();
+  expect(screen.getByRole("heading", { level: 1, name: quiz.title.zh })).toBeVisible();
   const form = screen.getByRole("button", { name: "開始測驗" }).closest("form");
   expect(form).toHaveAttribute("action", `/zh-TW/tests/explore/${slug}/take`);
   const links = screen.getAllByRole("link").map(link => link.getAttribute("href"));

@@ -1,3 +1,14 @@
+import {
+  type WrittenCoordinationQuiz,
+  isWrittenCoordinationConfigurationValid,
+} from "@/lib/questionnaires/writtenCoordination";
+import { archiveSessionCopy } from "./archiveSessionCopy";
+import { WrittenCoordinationGrid } from "@/components/questionnaires/WrittenCoordinationGrid";
+import { leadershipCurrentEntryCopy } from "@/components/questionnaires/LeadershipLandingEditorial";
+import { isQuestionnaireConfigurationValid } from "@/lib/questionnaires/scoring";
+import { learningCurrentEntryCopy } from "@/components/questionnaires/LearningLandingEditorial";
+import { procrastinationCurrentEntryCopy } from "@/components/questionnaires/ProcrastinationLandingEditorial";
+import catalog from "@/lib/entertainment/catalog.json";
 import { archiveText } from "./archiveText";
 import { archiveNotice } from "./archiveNotices";
 import { notFound } from "next/navigation";
@@ -24,6 +35,8 @@ import en from "./copy/archiveEditorial.en.json";
 
 type Row = [string, string];
 type Editorial = {
+  instructions?: string;
+  label?: string;
   notice?: string[];
   faq?: string[][];
   sources?: string[][];
@@ -64,7 +77,19 @@ export async function archiveLanding(
     lang === "zh-TW" && !input && !story
       ? await loadTraditionalAssessmentText()
       : (x: string) => x;
-  const display = (s: string) => archiveText(slug, lang, s);
+  const corrected = (s: string) =>
+    archiveText(
+      slug,
+      lang,
+      slug === "leadership-style"
+        ? leadershipCurrentEntryCopy(s, locale)
+        : slug === "learning-style"
+          ? learningCurrentEntryCopy(s, locale)
+          : slug === "procrastinator-type-test"
+            ? procrastinationCurrentEntryCopy(s, locale)
+            : s,
+    );
+  const display = (s: string) => archiveSessionCopy(corrected(s), lang);
   const txt = (v: { zh: string; en: string }) => display(tr(v[locale]));
   const prompt = questions[slug][lang];
   const product: Product = { slug, lang, title: "", intro: "", engine: "" };
@@ -75,6 +100,7 @@ export async function archiveLanding(
     reading: Row[],
     features: Row[],
     links: string[];
+  let library: ReactNode;
   let refs = edit.sources ?? [];
   const guide = t("看解读", "查看解讀", "Read guide");
   const more = t("延伸阅读", "延伸閱讀", "Further reading");
@@ -90,6 +116,11 @@ export async function archiveLanding(
           ).requireTraditionalStoryQuiz(slug)
         : await loadFunQuiz(slug);
     if (!q) notFound();
+    const card = catalog.find((c) => c.slug === slug);
+    const count =
+      card && card.minQuestionCount !== card.questionCount
+        ? card.minQuestionCount + "–" + card.questionCount
+        : String(card?.questionCount ?? q.questions.length);
     const branch = q.mechanism === "branch";
     const r = q.results;
     product.title = tr(q.title[locale]);
@@ -99,7 +130,7 @@ export async function archiveLanding(
     product.count = branch ? undefined : q.questions.length;
     product.facts = [
       branch
-        ? t("分支故事", "分支故事", "Branching story")
+        ? count + t(" 次选择", " 次選擇", " choices")
         : q.questions.length + t(" 个场景", " 個情境", " scenes"),
       q.minutes + t(" 分钟", " 分鐘", " min"),
       free,
@@ -164,6 +195,35 @@ export async function archiveLanding(
     reading = r.slice(0, 3).map((p) => [txt(p.title), txt(p.experiment)]);
     if (r.length > 3) product.profiles[3][1] += " " + txt(r[3].experiment);
     product.notes = r.map((p) => [txt(p.title), txt(p.tradeoff)]);
+    const editorial =
+      lang === "zh-TW"
+        ? (
+            await (
+              await import("@/lib/i18n/zh-TW/legacyStories")
+            ).loadTraditionalLegacyStory(slug)
+          )?.editorial
+        : (await import("@/components/entertainment/AdditionalStoryEditorials"))
+            .additionalStoryEditorials[slug];
+    if (editorial)
+      library = (
+        <details data-ent-boundary>
+          <summary>
+            {t(
+              "故事背景与玩法",
+              "故事背景與玩法",
+              "Story background and choices",
+            )}
+          </summary>
+          {editorial.sections.map((section) => (
+            <div key={section.id}>
+              <h3>{txt(section.title)}</h3>
+              {section.paragraphs.map((p, i) => (
+                <p key={i}>{txt(p)}</p>
+              ))}
+            </div>
+          ))}
+        </details>
+      );
     links = r.map((p) => resultPath(lang, slug, p.id));
     entry = (
       <StoryTakeEntry
@@ -172,13 +232,22 @@ export async function archiveLanding(
         displayLocale={lang}
         landingInstructions={{
           ...q.introduction,
-          [locale]: txt(q.introduction),
+          [locale]: edit.instructions
+            ? display(edit.instructions)
+            : txt(q.introduction),
         }}
       />
     );
   } else {
-    const q = input ?? (await loadQuestionnaire(slug));
-    if (!q) notFound();
+    const raw = await loadQuestionnaire(slug);
+    if (!raw || !isQuestionnaireConfigurationValid(raw)) notFound();
+    const q =
+      input ??
+      (slug === "delulu-test" || slug === "written-coordination-practice"
+        ? (
+            await import("@/lib/questionnaires/result-content/readings")
+          ).prepareQuestionnaireResultReadings(raw)
+        : raw);
     const profiles = q.profiles;
     const first = profiles[0];
     const sections = first.sections.map<Row>((section) => [
@@ -203,7 +272,99 @@ export async function archiveLanding(
       edit.faq?.map(([a, b]): Row => [a, b]) ??
       q.faq.map((f) => [txt(f.question), txt(f.answer)]);
     product.profiles = profiles.map((p) => [txt(p.title), txt(p.summary)]);
-    product.notes = notes;
+    const guideIds = [
+      "facet-scoring",
+      "facet-reading",
+      "facet-comparison",
+      "ctl-scoring",
+      "ctl-complete",
+      "ctl-edition",
+    ];
+    const dedicated = q.kind === "cbi" || slug === "work-role-reflection";
+    const chosen = q.guide.map(
+      (g, i) =>
+        dedicated ||
+        guideIds.includes(g.id) ||
+        (["mote-type", "skills-audit"].includes(slug) && i < 3),
+    );
+    const parts = notes.filter((_, i) => chosen[i]);
+    product.notes = notes.filter((_, i) => !chosen[i]);
+    const full =
+      slug === "distributed-work-choices" ||
+      slug === "written-coordination-practice";
+    library = (
+      <>
+        {parts.length > 0 && (
+          <section aria-labelledby="archive-method-guide">
+            <h2 id="archive-method-guide">
+              {t(
+                "计分与解读细节",
+                "計分與解讀細節",
+                "Scoring and interpretation details",
+              )}
+            </h2>
+            {parts.map(([title, text]) =>
+              ["multiple-intelligences", "culture-fit", "work-ethics"].includes(
+                slug,
+              ) ? (
+                <p key={title}>{text}</p>
+              ) : (
+                <div className="questionnaire-method-part" key={title}>
+                  <h3>{title}</h3>
+                  <p>{text}</p>
+                </div>
+              ),
+            )}
+          </section>
+        )}
+        {full &&
+          profiles.map((p) => (
+            <details
+              data-ent-boundary
+              key={p.id}
+              data-written-full-guide={
+                slug === "written-coordination-practice" ? p.id : undefined
+              }
+              data-distributed-full-guide={
+                slug === "distributed-work-choices" ? p.id : undefined
+              }
+            >
+              <summary>{txt(p.title)}</summary>
+              {p.id === "map" &&
+                isWrittenCoordinationConfigurationValid(raw) && (
+                  <WrittenCoordinationGrid
+                    grid={
+                      lang === "zh-TW"
+                        ? {
+                            ...raw.coordination.grid,
+                            instructions: {
+                              ...raw.coordination.grid.instructions,
+                              zh: display(
+                                (input as WrittenCoordinationQuiz | null)
+                                  ?.coordination?.grid.instructions.zh ??
+                                  "每個可通行的水平或垂直路段都算一個街段，可雙向通行，不能斜走。B2–B3 和 C4–D4 封閉。第 1 列在北、A 欄在西。這是等長路段的虛構示意圖。",
+                              ),
+                            },
+                          }
+                        : raw.coordination.grid
+                    }
+                    locale={locale}
+                    idPrefix="written-guide-grid"
+                    traditional={lang === "zh-TW"}
+                  />
+                )}
+              {p.sections.map((sec, i) => (
+                <div key={i}>
+                  <h3>{txt(sec.title)}</h3>
+                  {sec.paragraphs.map((t, j) => (
+                    <p key={j}>{txt(t)}</p>
+                  ))}
+                </div>
+              ))}
+            </details>
+          ))}
+      </>
+    );
     links = profiles.map((p) => questionnaireGuidePath(lang, slug, p.id));
     focus = txt(q.introduction);
     const rule = q.guide.findIndex((g) => /^(?:.*-)?scoring$/.test(g.id));
@@ -223,6 +384,15 @@ export async function archiveLanding(
         : example + txt(first.scoreReading);
     takeaway = copy?.interpretation ?? sentence(notes.at(-1)![1]);
     const practice = q.kind === "practice";
+    if (practice) {
+      const idx = q.guide.findIndex((g) =>
+        ["counts", "practice-counts", "practice-count"].includes(g.id),
+      );
+      if (idx >= 0) {
+        method = notes[idx][1];
+        product.notes = product.notes.filter((row) => row !== notes[idx]);
+      }
+    }
     steps = [
       practice
         ? t(
@@ -339,6 +509,10 @@ export async function archiveLanding(
       />
     );
   }
+  product.faq = product.faq?.map(([title, answer]) => [
+    display(title),
+    display(answer),
+  ]);
   product.intro = display(product.intro);
   method = display(method);
   const page = plan(product);
@@ -382,6 +556,22 @@ export async function archiveLanding(
         ),
   };
   const atlas = page.atlas!;
+  if (
+    [
+      "locus-of-control",
+      "growth-mindset-fixed-mindset",
+      "social-intelligence-test",
+    ].includes(slug)
+  )
+    atlas.title = t("完整连续读法", "完整連續讀法", "Read the full continuum");
+  if (slug === "arabic-personality-compass")
+    atlas.title = t("12份完整说明", "12 份完整說明", "Twelve full guides");
+  if (slug === "spell-school-elective")
+    atlas.title = t(
+      "四篇完整画像与公开指南",
+      "四篇完整介紹與公開指南",
+      "Four complete portraits and public guides",
+    );
   atlas.headers.push(more);
   atlas.rows.forEach((row, i) =>
     row.cells.push({ text: guide, href: links[i] }),
@@ -419,8 +609,9 @@ export async function archiveLanding(
       }
       operation={
         <>
+          {edit.label && <p>{edit.label}</p>}
           {edit.notice?.map((s, i) => (
-            <p key={i}>{s}</p>
+            <p key={i}>{display(s)}</p>
           ))}
           {entry}
           {tool}
@@ -439,6 +630,7 @@ export async function archiveLanding(
       }
       editorial={
         <>
+          {library}
           {attribution}
           {edit.related?.map((link, i) => (
             <p key={link}>
