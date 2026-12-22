@@ -26,7 +26,8 @@
 
 ### 娱乐测试
 
-- 归档落地页由 `archiveScope.ts` 限定 153 款问卷、97 款故事和三种语种，仍受 `admission.ts` 保护优先级约束。`Native.tsx` 分派到 `ArchiveLanding.tsx`，复用心理年龄的 Landing、Samples 和阅读模块。开场提问来自 `copy/archivePrompts.json`，三语问答、来源及提示补充来自 `copy/archiveEditorial.*.json`，其余读取对应题本、指南和既有本地化文案。沿用原表单前往独立 `/take?start=1`，结果链接来自各自的路径函数。分支故事按选择推进，不显示固定题数。保留 Weton 独立历法工具。母版准入与 SEO 归档策略相互独立，不启用新图片。
+- 归档落地页由 `archiveScope.ts` 限定 153 款问卷、97 款故事和三种语种，仍受 `admission.ts` 保护优先级约束。`Native.tsx` 分派到 `ArchiveLanding.tsx`，复用心理年龄的 Landing、Samples 和阅读模块。开场提问来自 `copy/archivePrompts.json`，三语问答、来源及提示补充来自 `copy/archiveEditorial.*.json`，其余读取对应题本、指南和既有本地化文案。沿用原表单前往独立 `/take?start=1`，结果链接来自各自的路径函数。分支故事按选择推进，不显示固定题数。保留 Weton 独立历法工具。母版准入与 SEO 归档策略相互独立。
+- 归档页在组装文案和结果链接后由 `archiveArt.ts` 读取 `copy/archiveArt.json`。按 slug 选配，未配置沿用原展示。`images` 按文件名提供 zh、zh-TW、en 三语 alt，共用 `public/images/entertainment/<slug>/shared/`，`directory-cover` 仅引用本产品目录封面。四张不同的 `samples` 按样张顺序排列，`benefits` 三项允许空位，`atlas` 按结果 ID 匹配。计分可选 `method` 图片或三语 `charts` 原生条形图。FAQ 与底部不配图。
 
 - 落地页与心理年龄三语保持一致。FAQ 只展示问答，底部直接展示开答区。既有 `answers`、`closing` 配图配置与压缩素材保留备用，落地页不渲染这两处配图。
 

@@ -1,3 +1,4 @@
+import { attachArchiveArt } from "./archiveArt";
 import {
   type WrittenCoordinationQuiz,
   isWrittenCoordinationConfigurationValid,
@@ -101,6 +102,7 @@ export async function archiveLanding(
     features: Row[],
     links: string[];
   let library: ReactNode;
+  let resultIds: string[];
   let refs = edit.sources ?? [];
   const guide = t("看解读", "查看解讀", "Read guide");
   const more = t("延伸阅读", "延伸閱讀", "Further reading");
@@ -123,6 +125,7 @@ export async function archiveLanding(
         : String(card?.questionCount ?? q.questions.length);
     const branch = q.mechanism === "branch";
     const r = q.results;
+    resultIds = r.map((v) => v.id);
     product.title = tr(q.title[locale]);
     product.intro = copy?.lead ?? txt(q.description);
     product.version = q.version;
@@ -249,6 +252,7 @@ export async function archiveLanding(
           ).prepareQuestionnaireResultReadings(raw)
         : raw);
     const profiles = q.profiles;
+    resultIds = profiles.map((v) => v.id);
     const first = profiles[0];
     const sections = first.sections.map<Row>((section) => [
       txt(section.title),
@@ -594,6 +598,7 @@ export async function archiveLanding(
     title,
     edit.previews?.[i + 1] ?? text,
   ]);
+  const items = attachArchiveArt(page, samples, resultIds);
   return (
     <Landing
       archive
@@ -622,6 +627,8 @@ export async function archiveLanding(
         <Samples
           lang={lang}
           samples={samples}
+          illustrated={Boolean(items)}
+          items={items}
           caption={page.native!.sampleLabel}
           method={page.scoring.label}
         />
