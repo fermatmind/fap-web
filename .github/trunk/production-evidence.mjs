@@ -175,12 +175,14 @@ export function githubProductionEvidence(repository) {
     const receipt=readArchive(validation[0])('trunk-validation.json');
     if(receipt.sha!==proof.sha||receipt.result!=='success'||String(receipt.ci_run_id)!==String(ci.id))throw new Error('Invalid skip validation receipt');
     if(proof.reason==='docs_rules_tests_only'&&receipt.classification?.deploy===false)return;
-    if(!['already_accepted','stale_accepted_ancestor'].includes(proof.reason)||!sha(proof.accepted_sha)||proof.accepted_run_id===run.id)throw new Error('Unknown skip disposition');
+    if(!['already_accepted','stale_accepted_ancestor','ingress_only'].includes(proof.reason)||!sha(proof.accepted_sha)||proof.accepted_run_id===run.id)throw new Error('Unknown skip disposition');
     const acceptedRun=api(`actions/runs/${proof.accepted_run_id}`);
     const acceptedJobs=api(`actions/runs/${proof.accepted_run_id}/attempts/1/jobs?per_page=100`);
     if(acceptedJobs.total_count!==acceptedJobs.jobs?.length) throw new Error('Incomplete accepted job inventory');
     const accepted=await reader(acceptedRun,resolveAcceptedActivation(acceptedJobs.jobs));
     if(accepted!==proof.accepted_sha||(proof.reason==='already_accepted'?proof.sha!==accepted:!sha(proof.sha)))throw new Error('Invalid accepted skip baseline');
+    if(proof.reason==='ingress_only' && (!receipt.classification?.apply_public_ingress ||
+      !(await import('./ingress-only.mjs')).gatewayDiff(accepted,proof.sha))) throw new Error('Invalid ingress-only evidence');
     if(proof.reason==='stale_accepted_ancestor') execFileSync('git',['merge-base','--is-ancestor',proof.sha,accepted],{stdio:'ignore'});
   };
   return reader;
