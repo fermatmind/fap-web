@@ -5,7 +5,7 @@ import type { PageModel } from "./plan";
 const file = z.string().regex(/^[a-z0-9][a-z0-9_-]*\.(webp|avif)$/);
 const source = z.strictObject({ file, mobile: file.optional() });
 const image = z.strictObject({
-  shared: source.optional(),
+  shared: z.union([source, z.literal("directory-cover")]).optional(),
   locales: z.record(
     z.string(),
     z.strictObject({
@@ -40,6 +40,13 @@ export function resolveImage(
   const { alt, caption, source: local } = entry.locales[lang];
   const src = local ?? entry.shared;
   if (!src) throw Error("Missing artwork source for " + slug + "/" + lang);
+  if (src === "directory-cover")
+    return artSchema.parse({
+      type: "image",
+      src: "/images/test-covers/" + slug + ".webp",
+      alt,
+      caption,
+    });
   const root =
     "/images/entertainment/" + slug + "/" + (local ? lang : "shared") + "/";
   return artSchema.parse({
@@ -51,7 +58,7 @@ export function resolveImage(
   });
 }
 
-// Called only on the fresh localized collection model after links and portraits.
+// Called only on the fresh localized landing model after links and portraits.
 // Never import editorial fields, translated headings or admission from artwork.
 export function attachGallery(
   page: PageModel,
