@@ -27,8 +27,8 @@ export async function generateMetadata(props: Props) {
   if (locale !== "en" || slug !== "tsundere-dere-type" || !metadata.alternates?.canonical) return metadata;
   return {
     ...metadata,
-    title: { absolute: "Free Dere Type Test: Are You Tsundere? (16 Questions)" },
-    description: "See how you show you care in 16 everyday situations. Compare tsundere, kuudere, dandere and deredere. Free results, no sign-up.",
+    title: { absolute: "Free Dere Type Test: Tsundere, Kuudere, Dandere or Deredere?" },
+    description: "Free 16-question Dere Type Quiz: see how tsundere, kuudere, dandere & deredere combine into 27 profiles with a radar chart & 3 PNG share cards. No sign-up.",
   };
 }
 export default async function ExplorePage(props: Props) {
