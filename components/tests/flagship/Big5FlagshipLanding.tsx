@@ -1,11 +1,11 @@
+import { landingPortraits } from "@/content/tests/iq-master/entries/media";
+import { entry as localizedCopy } from "@/content/tests/iq-master/entries/big5";
 import {BigFiveReasons} from "../master/BigFiveReasons";
 import { BigFiveChoiceEn, BigFiveChoiceTw } from "../master/BigFiveChoice";
 import dimensionStyle from "../master/dimensions.module.css";
 import enEntry from "@/content/tests/iq-master/opening.en.json";
 import twEntry from "@/content/tests/iq-master/opening.zh-TW.json";
 import openingStyle from "../master/opening.module.css";
-import enNavigation from "@/content/tests/iq-master/big5-nav.en.json";
-import twNavigation from "@/content/tests/iq-master/big5-nav.zh-TW.json";
 import {BigFiveAccuracy} from "../master/BigFiveAccuracy";
 import {Journey,SampleLink} from "../master/Journey";
 import { HistoryCases } from "../master/HistoryCases";
@@ -28,7 +28,7 @@ import { validateFlagshipVariants, validatePortraits } from "@/lib/tests/flagshi
 import Link from "next/link";
 
 import { findHistoryPerson, historyPeople } from "@/lib/entertainment/global-history/people";
-import { globalHistoryPortraitPath, globalHistoryResultPath } from "@/lib/entertainment/global-history/config";
+import { globalHistoryResultPath } from "@/lib/entertainment/global-history/config";
 import { defineFlagshipLanding } from "./FlagshipLandingShell";
 import { FlagshipFirstQuestionCard } from "./FlagshipFirstQuestionCard";
 import { FlagshipFaqSchema } from "./FlagshipFaqSection";
@@ -164,7 +164,7 @@ function Portraits({ lead }: { lead: string }) {
       const id = "source-" + personId;
       return <li key={personId} data-flagship-portrait={personId} className={s.person}>
         <div className={base.zhRolePortrait}>
-          <Image src={globalHistoryPortraitPath(personId)} alt="" width={108} height={108}/>
+          <Image src={landingPortraits.history.src(personId)} alt={landingPortraits.history.alt} width={108} height={108}/>
           <h3><button type="button" popoverTarget={id} aria-label={shortName+words.viewTheHistoricalSource}>{shortName}</button></h3>
         </div>
         <div className={base.zhRoleCardCopy}><strong>{words.observation}{interest}</strong><p>{activity}</p></div>
@@ -263,39 +263,26 @@ const Big5FlagshipLanding = defineFlagshipLanding(function configure({primaryCta
   const headings = big5Chapters.map(({id,title,label},i):ChapterHeading => ({
     id,title,question:label,number:String(i+1).padStart(2,"0"),tone:i===9?"dark":i===3||i===5?"warm":undefined,
   })) as unknown as Thirteen<ChapterHeading>;
+  const edition = locale==="en" ? localizedCopy.en : localizedCopy["zh-TW"];
   return {
     locale,root:"div",className:s.landing,attributes:{"data-big5-flagship":true,...(locale==="zh"?{}:{"data-big5-edition":locale})},
     brand:words.bigFive,primaryCta,toc:words.onThisPage,sections:words.sections,
     localized:locale!=="zh" ? {
-      labels:locale==="en" ? enNavigation : twNavigation,
-      finish:locale==="en"?{
-        intro:"Traits, facets and percentile ranks",links:[
-          ["See three contrasting facet profiles","#trio-insight"],["Preview the Big Five report","/en/reports/samples/big5"],
-          ["Compare the five traits","#trio-exploration"],["Explore the global reference sample","#big5-standardization"],
-          ["Understand changes between tests","#big5-retest"],["See how traits play out at work","#big5-application"],
-          ["Compare the six facets of Extraversion","#big5-model"],["Compare questionnaires and versions","#reading-choice"]
-        ]
-      }:{
-        intro:"五項特質、面向與百分等級",links:[
-          ["看三組面向的差異","#trio-insight"],["免費預覽五大人格報告","/zh-TW/reports/samples/big5"],
-          ["對照五項特質","#trio-exploration"],["了解中文參照樣本","#big5-standardization"],
-          ["了解重測差異","#big5-retest"],["對照工作情境","#big5-application"],
-          ["比較外向性的六個面向","#big5-model"],["比較人格問卷與版本","#reading-choice"]
-        ]
-      },
+      labels: edition.navigation,
+      finish:edition.guide,
       sections:body=>({
-        "trio-insight":{...headings.find(h=>h.id==="trio-insight")!,lead:locale==="en"?"Answer 90 questions to see all five trait scores and a brief interpretation for free. If a score surprises you, the optional full report breaks each trait down into six facets. Follow one sample report to see how a single facet can explain a specific moment better than the overall score.":"答完 90 題，就能免費查看五項特質的分數和基本解讀。哪一項跟你認識的自己不太一樣？選購完整報告後，可以把這項特質拆成六個面向來看。以下用同一份公開報告範例，看看總分可能漏掉哪些細節。",body:body["trio-insight"]},
+        "trio-insight":{...headings.find(h=>h.id==="trio-insight")!,lead:edition.sections["trio-insight"].lead,body:body["trio-insight"]},
         "big5-standardization":{...headings[10],
-          lead:locale==="en" ? "An online Big Five test can help you spot patterns in how you feel and behave. When reading your 90-question report, check who you’re compared with and which situations you had in mind. How much you can rely on the scores depends on evidence for this questionnaire, the people taking it and the decision at hand." : "線上五大人格測驗能幫你整理平常的行為和感受。讀費馬 90 題報告時，先確認跟誰比較，再回想哪些情境影響了作答。分數有多穩定、能用來做哪些判斷，還要看這份問卷針對哪些族群和用途做過研究。",
+          lead:edition.sections["big5-standardization"].lead,
           body:body["big5-standardization"]},
         "big5-start":{...headings[9],lead:big5Chapters[9].lead,body:body["big5-start"]},
         "big5-scoring":{
-          title:locale==="en" ? "How are Big Five scores calculated?" : "五大人格測驗的分數怎麼算？",question:locale==="en" ? "From mean to percentile" : "平均分數怎麼換算成百分等級？",
-          lead:locale==="en" ? "FermatMind groups your 90 answers into 30 facets. It averages six facet scores for each of the five traits. How that average appears in your report depends on whether a suitable reference group is available." : "費馬五大人格測驗先用 90 題算出 30 個面向的平均分數，再將每個維度下的六個面向取平均。報告會依有沒有合適的參照樣本，採用不同的換算方式。",
+          title:edition.sections["big5-scoring"].title,question:edition.sections["big5-scoring"].question,
+          lead:edition.sections["big5-scoring"].lead,
           body:body["big5-scoring"],
         },
         "trio-exploration":{
-          title:locale==="en"?"What do the Big Five trait scores mean?":"五大人格各維度的分數代表什麼？",question:locale==="en"?"Is higher better?":"分數越高越好嗎？",
+          title:edition.sections["trio-exploration"].title,question:edition.sections["trio-exploration"].question,
           body:body["trio-exploration"],className:dimensionStyle.section,
         },
         ...(locale==="en" ? {

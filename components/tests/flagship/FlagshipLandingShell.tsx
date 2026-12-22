@@ -1,11 +1,6 @@
+import { chinese } from "@/content/tests/iq-master/entries/chinese";
+import type { Guide } from "@/content/tests/iq-master/entries/schema";
 import {ArrowRight} from "lucide-react";
-import archetypesNav from "@/content/tests/iq-master/archetypes-nav.zh.json";
-import discNav from "@/content/tests/iq-master/disc-nav.zh.json";
-import eqNav from "@/content/tests/iq-master/eq-nav.zh.json";
-import enneagramNav from "@/content/tests/iq-master/enneagram-nav.zh.json";
-import big5Nav from "@/content/tests/iq-master/big5-nav.zh.json";
-import cognitiveNav from "@/content/tests/iq-master/cognitive-nav.zh.json";
-import hollandNav from "@/content/tests/iq-master/holland-nav.zh.json";
 import heroLabels from "@/content/tests/iq-master/hero.zh.json";
 import {counts} from "../master/catalog";
 import {ChineseChapters,readingPlan,order} from "../master/ChineseChapters";
@@ -49,7 +44,7 @@ export type FlagshipLandingConfiguration = {
   chapters: Thirteen<ChapterHeading>;
   localized?: {
     labels: Readonly<Record<string,string>>;
-    finish?:{intro:string;links:readonly [string,string][];anchorOrder?:readonly number[]};
+    finish?: Guide;
     sections: (body: Record<string,ReactNode>) => Record<string,Pick<ChapterHeading,"title"|"question"|"tone"> & {body:ReactNode;className?:string;lead?:string;leadId?:string}>;
   };
   renderChapters: (closing: ReactNode) => Record<string, ReactNode>;
@@ -77,10 +72,7 @@ export function FlagshipLandingShell({ configuration }: { configuration: Flagshi
   if(product && c.locale==="zh"){
     const body=c.renderChapters(null), last=c.chapters[12], action=c.primaryCta;
     const plan=readingPlan(product,c.chapters,body);
-    const navigation: Partial<Record<typeof product, Readonly<Record<string, string>>>> = {
-      holland: hollandNav, cognitive: cognitiveNav, big5: big5Nav, enneagram: enneagramNav, eq: eqNav, disc: discNav, archetypes: archetypesNav,
-    };
-    const shortTitles = navigation[product];
+    const shortTitles: Readonly<Record<string, string>> = chinese[product].navigation;
     // Keep the Chinese opening limited to a title, summary, two actions and trust facts.
     const count = product === "archetypes" ? 48 : counts[product];
     const [access, duration] = heroLabels.facts[product];
@@ -108,7 +100,7 @@ export function FlagshipLandingShell({ configuration }: { configuration: Flagshi
            {...c.heroOptions} headerAttributes={{...c.heroOptions?.headerAttributes,"data-master-hero":product,"data-testid":"entry-hero"}}/>
        })}
        start={<>{c.afterHero}{c.firstQuestion}</>}
-       nav={[...plan,last].map(n=>({id:n.id,label:shortTitles?.[n.id] ?? n.title}))}
+       nav={[...plan,last].map(n=>({id:n.id,label:shortTitles[n.id] ?? n.title}))}
        faqTitle={last.title} faqIntro={last.question} faqId={last.id}
        faq={c.faq.map((f,i)=>({q:f.question,a:f.answer,id:c.faqAnchorPrefix?c.faqAnchorPrefix+"-"+(i+1):undefined}))}
        faqLead={product==="archetypes"?body[last.id]:null} after={product==="archetypes"?null:body[last.id]} closing={c.closing} closingId={c.closingId}

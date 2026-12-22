@@ -1,9 +1,10 @@
+import { landingPortraits } from "@/content/tests/iq-master/entries/media";
 import { HistoryCases } from "../../master/HistoryCases";
 import Image from "next/image";
 import Link from "next/link";
 import { storyTitles } from "@/content/tests/flagship/disc/storyTitles";
 import type { DiscChapter, DiscFlagshipContent } from "@/content/tests/flagship/schema";
-import { globalHistoryPortraitPath, globalHistoryResultPath } from "@/lib/entertainment/global-history/config";
+import { globalHistoryResultPath } from "@/lib/entertainment/global-history/config";
 import { findHistoryPerson, historyPeople } from "@/lib/entertainment/global-history/people";
 import { validatePortraits } from "@/lib/tests/flagshipValidation";
 import base from "../../holland-flagship.module.css";
@@ -44,7 +45,7 @@ export function DiscStories({ chapter, locale }: { chapter: DiscChapter; locale:
           if (!record || !displayName || !prompt) throw new Error("Missing DISC story details for " + personId);
           return <li key={personId} className={styles.person} data-flagship-portrait={personId}>
             <div className={base.zhRolePortrait}>
-              <Image src={globalHistoryPortraitPath(personId)} alt="" width={108} height={108}/>
+              <Image src={landingPortraits.history.src(personId)} alt={landingPortraits.history.alt} width={108} height={108}/>
               <h3><button type="button" popoverTarget={id} aria-label={displayName+" · "+t.open}>{displayName}</button></h3>
             </div>
             <div className={base.zhRoleCardCopy}>

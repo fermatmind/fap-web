@@ -1,8 +1,7 @@
+import { entry as localizedCopy } from "@/content/tests/iq-master/entries/disc";
 import {DiscReasons} from "../master/DiscReasons";
 import { DiscChoiceEn, DiscChoiceTw } from "../master/DiscChoice";
 import dimensionStyle from "../master/dimensions.module.css";
-import enNavigation from "@/content/tests/iq-master/disc-nav.en.json";
-import twNavigation from "@/content/tests/iq-master/disc-nav.zh-TW.json";
 import { FlagshipPrimaryLink } from "./FlagshipHero";
 import { DiscDefinition } from "../master/DiscDefinition";
 import { Value } from "../master/Opening";
@@ -74,31 +73,20 @@ export const DiscFlagshipLanding = defineFlagshipLanding(function configure({ co
     id, title, question: label, tone, number: String(index + 1).padStart(2, "0"),
   })) as unknown as Thirteen<ChapterHeading>;
   const entry = locale === "en" ? enEntry.disc : twEntry.disc;
+  const edition = locale==="en" ? localizedCopy.en : localizedCopy["zh-TW"];
   return {
     locale, brand, toc, sections, hero, primaryCta, className: `${local.landing} ${disc.landing}`, attributes: { "data-disc-landing": "2", "data-profile-landing": "disc" },
     localized:locale!=="zh" ? {
-      labels:locale==="en" ? enNavigation : twNavigation,
-      finish:locale==="en"?{
-        intro:"Free results, score gaps and retesting",
-        links:[["See a sample D / I report","/en/reports/samples/disc?version=2"],["Check how to resume","#disc-steps"],
-          ["See the scoring example","#questionnaire-method"],["How styles are grouped","#questionnaire-reading-scope"],
-          ["Compare the four styles","#disc-directions"],["Explore the limits of self-report","#disc-evidence"],
-          ["Compare DISC versions","#reading-choice"],["See how context affects scores","#disc-context"]],
-      }:{
-        intro:"免費結果、分差與重測",
-        links:[["預覽 D / I 報告範例","/zh-TW/reports/samples/disc?version=2"],["了解續答條件","#disc-steps"],
-          ["看分數換算範例","#questionnaire-method"],["了解組合規則","#questionnaire-reading-scope"],
-          ["比較四種行為","#disc-directions"],["了解自評的限制","#disc-evidence"],
-          ["比較不同版本","#reading-choice"],["對照換職前後的情境","#disc-context"]],
-      },
+      labels: edition.navigation,
+      finish:edition.guide,
       sections:body=>({
-        "disc-examples":{...slots.find(h=>h.id==="disc-examples")!,lead:locale==="en"?"After 60 questions, your free report shows four scores. Your highest score points to the behavior you report most often. Compare the other three with that score. Only Influence (I) changes between the first two sample profiles. In the third, all four scores are close.":"答完 60 題，先看免費報告中的四項自評分數。最高分代表你最常採取的做法，再把另外三項分別和最高分比較。以下三份模擬答卷中，前兩份只有 I 的分數不同，第三份的四項分數都很接近。",body:body["disc-examples"]},
-        "disc-evidence":{...slots[11],question:locale==="en"?"Self-ratings, score gaps and retesting":"行為自評、分數差距與重測",
-          lead:locale==="en"?"FermatMind’s DISC test describes how often you recall working in particular ways over the past three months. Your four self-ratings can help you spot habits. To judge whether you can meet a deadline or lead a team, consider the difficulty of the work, the resources available and your track record.":"費馬 DISC 測驗能幫你整理近三個月和別人共事時常用的做法。四項自評分數可以說明你習慣怎麼推動工作。至於能否如期交件、帶好團隊，還要看任務難度、可用資源和實際表現。",body:body["disc-evidence"]},
-        "disc-steps":{...slots[9],lead:locale==="en" ? "Allow 5–8 minutes for the 60-question DISC questionnaire. No account is needed. Think back over the past three months and rate how often you acted each way when working with others." : "DISC 測驗共 60 題，約需 5–8 分鐘，免註冊。回想近三個月和別人一起完成任務的經驗，依你採取各種做法的頻率作答。",body:body["disc-steps"]},
+        "disc-examples":{...slots.find(h=>h.id==="disc-examples")!,lead:edition.sections["disc-examples"].lead,body:body["disc-examples"]},
+        "disc-evidence":{...slots[11],question:edition.sections["disc-evidence"].question,
+          lead:edition.sections["disc-evidence"].lead,body:body["disc-evidence"]},
+        "disc-steps":{...slots[9],lead:edition.sections["disc-steps"].lead,body:body["disc-steps"]},
         "questionnaire-method":{
-          title:locale==="en" ? "How are DISC scores calculated?" : "DISC 測驗的四項分數怎麼算？",question:locale==="en" ? "From raw totals to a 0–100 scale" : "從作答頻率到報告分數",
-          lead:locale==="en" ? "The 60-question DISC test scores D, I, S and C separately. Each dimension has 15 questions. Eleven are scored directly and four in reverse." : "答完 60 題後，系統會分別計算 D、I、S、C 四個向度的分數。每個向度各有 15 題，其中 11 題正向計分，4 題反向計分。",
+          title:edition.sections["questionnaire-method"].title,question:edition.sections["questionnaire-method"].question,
+          lead:edition.sections["questionnaire-method"].lead,
           body:body["questionnaire-method"],
         },
         "disc-directions":{

@@ -1,3 +1,4 @@
+import { job } from "@/content/tests/iq-master/entries/job.zh";
 import {JobReading} from "./JobReading";
 import {JobPractice} from "./JobPractice";
 import {JobScience} from "./JobScience";
@@ -64,10 +65,10 @@ export function JobPage({ locale }: { locale: "zh" }) {
             action:pack.hero.primaryCta, intro:pack.hero.subtitle,
             facts:[...heroLabels.facts.job,heroLabels.anonymous],
           }}>
-            <CoreMasterShell product="job" locale={locale} readingOnly trust={["最多 16 题","免注册","免费查看分工建议"]}
+            <CoreMasterShell product="job" locale={locale} readingOnly trust={job.trust}
               nav={[...plan.map(c=>({id:c.id,label:titles[c.id] ?? c.title})),{id:"faq",label:jobNav.faq}]}
-              faq={pack.faqs} faqTitle="AI 职业替代测试常见问题"
-              closing={{title:"从最近四周的任务开始，看看 AI 能帮你做什么",subtitle:"选出常做的任务，估计各项工时。最多回答 16 题，免费查看哪些步骤可以试用 AI、哪些决定需要自己把关。"}}
+              faq={pack.faqs} faqTitle={job.faqTitle}
+              closing={job.closing}
               end={<a href="#job-find">{pack.hero.primaryCta}</a>}
               >
               <ChineseChapters plan={plan}/>

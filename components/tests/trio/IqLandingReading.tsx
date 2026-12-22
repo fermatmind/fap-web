@@ -1,10 +1,10 @@
+import { landingPortraits } from "@/content/tests/iq-master/entries/media";
 import { iqAnText } from "@/lib/iq/landingAnPreview";
 import Image from "next/image";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import {
   globalHistoryAtlasPath,
-  globalHistoryPortraitPath,
   globalHistoryResultPath,
 } from "@/lib/entertainment/global-history/config";
 import { findHistoryPerson } from "@/lib/entertainment/global-history/people";
@@ -177,7 +177,7 @@ export function IqLandingReading({ part, locale, scoreIntro, scoreExplanations, 
           return <article key={id} className={styles.iqFigureCard}>
             <Link href={globalHistoryResultPath(locale, id)} prefetch={false} aria-labelledby={headingId} aria-describedby={historyNarrative ? `${headingId}-estimate` : undefined}>
               <div className={styles.iqFigurePortrait}>
-                <Image src={globalHistoryPortraitPath(id)} alt="" width={96} height={96} sizes="(max-width: 740px) 72px, 96px" />
+                <Image src={landingPortraits.history.src(id)} alt={landingPortraits.history.alt} width={96} height={96} sizes="(max-width: 740px) 72px, 96px" />
               </div>
               <h3 id={headingId}>{name}</h3>
               {historyNarrative ? <p id={`${headingId}-estimate`} data-cox-estimate>

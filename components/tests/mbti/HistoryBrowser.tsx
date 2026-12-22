@@ -1,10 +1,10 @@
 "use client";
+import { landingPortraits } from "@/content/tests/iq-master/entries/media";
 import { useState, useEffect } from "react";
 
 import Image from "next/image";
 import Link from "next/link";
 import {
-  globalHistoryPortraitPath,
   globalHistoryResultPath,
 } from "@/lib/entertainment/global-history/config";
 
@@ -100,8 +100,7 @@ export function HistoryBrowser({
             key={x.id}
           >
             <Image
-              src={globalHistoryPortraitPath(x.id)}
-              alt=""
+              src={landingPortraits.history.src(x.id)} alt={landingPortraits.history.alt}
               width={300}
               height={300}
             />
