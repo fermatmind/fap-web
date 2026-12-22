@@ -1,6 +1,7 @@
 """Offline only. Pipe deduplicated 'yandex|baidu IP' pairs on stdin.
 Default checks without writing. --write replaces only the reviewed source snapshot.
 """
+import argparse
 import concurrent.futures as futures
 import ipaddress as ip
 import json
@@ -26,7 +27,10 @@ SOURCES = {
     "apple": ("search.developer.apple.com/applebot", 8),
     "duck": ("duckduckgo.com/duckassistbot", 50),
     "shap": ("docs.parallel.ai/resources/shapbot", 12),
-    "mirendil": ("crawler.mirendil.dev/ips", 8),
+    "mirendil": ("crawler.mirendil.dev/ips", 24),
+    "kimi": ("www.kimi.ai/policies/kimibot", 4),
+    "kimisearch": ("www.kimi.ai/policies/kimi-searchbot", 4),
+    "kimiuser": ("www.kimi.ai/policies/kimi-user", 4),
 }
 SUFFIX = {"baidu": (".baidu.com", ".baidu.jp"), "yandex": (".yandex.ru", ".yandex.net", ".yandex.com")}
 
@@ -63,9 +67,32 @@ def verify(pair):
     return None
 
 
-def main():
-    old = CONFIG.read_text()
+def previous_peers(old):
+    # DNS peers in the checked-in snapshot are collapsed into CIDRs.
+    # Expand only bounded DNS pools, and verify every address from scratch.
     pairs = set()
+    for provider in SUFFIX:
+        block = old.split("geo $fm_net_" + provider + " {", 1)[1].split("}", 1)[0]
+        for raw in re.findall(r"^  (\S+) 1;", block, re.M):
+            net = ip.ip_network(raw)
+            if not net.is_global or len(pairs) + net.num_addresses > 2048:
+                raise ValueError("unsafe DNS seed range")
+            pairs.update((provider, addr) for addr in net)
+        if not any(k == provider for k, _ in pairs):
+            raise ValueError("empty DNS pool: " + provider)
+    return pairs
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    out = parser.add_mutually_exclusive_group()
+    out.add_argument("--write", action="store_true")
+    out.add_argument("--candidate", type=Path, help="offline renewal to a separate path")
+    args = parser.parse_args()
+    old = CONFIG.read_text()
+    if args.candidate and args.candidate.resolve() == CONFIG.resolve():
+        parser.error("candidate must be separate from the managed source")
+    pairs = previous_peers(old) if args.candidate else set()
     for line in sys.stdin:
         name, text = line.split()
         addr = ip.ip_address(text)
@@ -79,6 +106,11 @@ def main():
         for result in pool.map(verify, sorted(pairs, key=str)):
             if result:
                 data[result[0]].add(result[1])
+        if args.candidate:
+            pending = [(k, a) for k, a in pairs if ip.ip_network(a) not in data[k]]
+            for result in pool.map(verify, pending):
+                if result:
+                    data[result[0]].add(result[1])
     data["you"] = {ip.ip_network("68.67.112.0/24")}  # https://you.com/docs/youbot
     begin, end = "# BEGIN verified networks", "# END verified networks"
     before, tail = old.split(begin)
@@ -95,11 +127,14 @@ def main():
                 lines.append(f"  {net} 1;")
         lines.append("}")
     new = before + begin + "\n".join(lines) + "\n" + end + after
-    if sys.argv[1:] == ["--write"]:
-        with tempfile.NamedTemporaryFile(dir=CONFIG.parent, mode="w", delete=False) as out:
+    if args.write or args.candidate:
+        target = args.candidate or CONFIG
+        if CONFIG.read_text() != old:
+            raise RuntimeError("managed source changed during refresh")
+        with tempfile.NamedTemporaryFile(dir=target.parent, mode="w", delete=False) as out:
             out.write(new)
         os.chmod(out.name, CONFIG.stat().st_mode)
-        os.replace(out.name, CONFIG)
+        os.replace(out.name, target)
 
 
 if __name__ == "__main__":

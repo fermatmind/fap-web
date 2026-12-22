@@ -149,7 +149,7 @@ check_shadow() {
 base=/en/career/example
 check_shadow 'unknown document' "$base" -H 'X-Fixture-Elapsed: 86399'
 before="$(wc -l < "$shadow")"
-for header in "X-Fixture-Expired: 1" "X-Fixture-Elapsed: 86400"; do
+for header in "X-Fixture-Expired: 1" "X-Fixture-Elapsed: 93600"; do
   [[ "$(probe "$base" -H "$header" -A ShapBot)" == 200 ]]
   [[ "$(wc -l < "$shadow")" == "$before" ]]
 done
@@ -182,13 +182,17 @@ for agent in KeenableBot RiverBot Reflectionbot SemrushBot DataForSeoBot DotBot 
   check_shadow 'commercial none' "$base" -A "$agent"
 done
 grep -q 'commercial none REJECTED_DRY_RUN 200' "$shadow"
-for pair in baidu:Baiduspider yandex:YandexBot mirendil:MirendilBot shap:ShapBot; do
+for pair in kimi:KimiBot kimisearch:Kimi-SearchBot kimiuser:Kimi-User baidu:Baiduspider yandex:YandexBot mirendil:MirendilBot shap:ShapBot; do
   net="${pair%:*}"
   peer="$(awk -v name="\$fm_net_$net" '$1=="geo" {found=$2==name} found && /^  [0-9]+[.]/ {split($1,a,"/");print a[1];exit}' "$CONFIG")"
   [[ -n "$peer" ]]
   if [[ "$net" == shap ]]; then shap_peer="$peer"; continue; fi
   lane=trusted
   if [[ "$net" == shap || "$net" == mirendil ]]; then lane="$net"; fi
+  if [[ "$net" == mirendil ]]; then
+    for i in {1..4}; do check_shadow "mirendil mirendil" "$base" -A MirendilBot -H "X-Fixture-IP: $peer"; done
+    tail -1 "$shadow" | grep -q "REJECTED_DRY_RUN 200"
+  fi
   check_shadow "$net $lane" "$base" -A "${pair#*:}" -H "X-Fixture-IP: $peer"
 done
 for i in {1..10}; do
@@ -213,7 +217,10 @@ done
 for ua in 'Shap-User/1.0' 'NotShapBot/1.0' 'BytedanceWebview' 'ParallelBot/1.0' 'Meta-WebIndexer' 'FermatMind-Release-Verification/1.0'; do
   [[ "$(probe "$base" -A "$ua" -H "X-Fixture-IP: $other")" == 200 ]]
 done
-for i in {1..101}; do
+check_shadow "unverified_mirendil ai_observe" "$base" -A MirendilBot
+check_shadow "unverified_kimi ai_observe" "$base" -A KimiBot
+check_shadow "prefetch unknown flight" "$base" -H "Next-Router-Prefetch: 1" -A Mozilla
+for i in {1..105}; do
   [[ "$(probe "/en/career/test-$i" -H 'X-Fixture-IP: 192.0.2.150')" == 200 ]]
 done
 grep -q 'document none REJECTED_DRY_RUN 200' "$shadow"

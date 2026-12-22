@@ -24,10 +24,17 @@ if(import.meta.url===`file://${process.argv[1]}`) {
   const baseline=await resolveProductionBaseline(process.env.GITHUB_REPOSITORY);
   const isAncestor=(a,b)=>spawnSync('git',['merge-base','--is-ancestor',a,b]).status===0;
   const active=process.env.ACTIVE_SHA;
-  const reason=activeDisposition(sha,baseline.sha,active,isAncestor);
+  let reason=activeDisposition(sha,baseline.sha,active,isAncestor);
   if(active && active!==baseline.sha) {
     const installed=await githubProductionEvidence(process.env.GITHUB_REPOSITORY).installed(active,baseline);
     if(installed.sha!==active) throw new Error('UNVERIFIED_ACTIVE_INSTALLATION');
+  }
+  if(reason==='forward_candidate' && active) {
+    const {gatewayDiff}=await import('./ingress-only.mjs');
+    if(gatewayDiff(active,sha)) {
+      if(active!==baseline.sha || process.env.INGRESS_SELECTED!=='true') throw new Error('INGRESS_BASELINE_HOLD');
+      reason='ingress_only';
+    }
   }
   const deploy=reason==='forward_candidate';
   appendFileSync(process.env.GITHUB_OUTPUT,`deploy=${deploy}\nskip=${!deploy}\nreason=${reason}\naccepted_sha=${baseline.sha}\naccepted_run_id=${baseline.runId}\n`);
