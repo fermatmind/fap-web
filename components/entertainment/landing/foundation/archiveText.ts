@@ -34,6 +34,8 @@ const connection: Record<string, string> = {
   "river-crossing": "聯繫",
 };
 const wording = {
+  畫格里: "畫格裡",
+  題本里: "題本裡",
   節慶里: "節慶裡",
   普通東西里: "普通東西裡",
   安靜的連線者: "默默牽線的人",
@@ -79,6 +81,14 @@ export function archiveText(slug: string, lang: string, value: string) {
       .replace("題本、結果讀法與使用範圍", "展開詳細解讀")
       .replace("Questionnaire, reading guide and scope", "More detail");
   if (lang !== "zh-TW") return value;
+  if (slug === "written-coordination-practice")
+    value = value
+      .replaceAll("A至E列", "A 至 E 欄")
+      .replaceAll("1至5行", "1 至 5 列")
+      .replaceAll("同列從第4行向第2行", "同一欄從第 4 列向第 2 列")
+      .replaceAll("第1行在北", "第 1 列在北")
+      .replaceAll("A列在西", "A 欄在西")
+      .replaceAll("列字母和行數字", "欄的字母和列的數字");
   let text = connection[slug]
     ? value.replaceAll("連線", connection[slug])
     : value;

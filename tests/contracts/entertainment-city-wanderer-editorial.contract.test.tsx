@@ -37,12 +37,14 @@ describe("CityWanderer: actual six-choice game and bilingual editorial", () => {
   });
 });
 
- it.each(["en","zh"] as const)("real play route preserves metadata and selects the bespoke city-wanderer page: %s", async locale=>{
+ it.each(["en","zh"] as const)("real play route preserves metadata and uses the Foundation city-wanderer page: %s", async locale=>{
    vi.stubEnv("NEXT_PUBLIC_SITE_URL", "https://fermatmind.com");
    const entry=await import("@/app/(localized)/[locale]/tests/play/[slug]/page");
    const props={params:Promise.resolve({locale,slug:"city-wanderer"})};
    const meta=await entry.generateMetadata(props);const dom=document.createElement("div");dom.innerHTML=renderToStaticMarkup(await entry.default(props));
    expect(dom.querySelector("h1")?.textContent).toBe(quiz.title[locale]);expect(meta.title).toBe(quiz.seo.title[locale]);expect(meta.description).toBe(quiz.seo.description[locale]);
-   expect(dom.querySelectorAll('[aria-labelledby="quiz-faq"] h3')).toHaveLength(12);expect(dom.querySelector("#play")?.textContent).toContain(locale === "zh" ? "虚构街区" : "imagined neighborhood");expect(dom.querySelectorAll('script[type="application/ld+json"]')).toHaveLength(2);
+   expect(dom.querySelectorAll('[data-faq-panel] details')).toHaveLength(12);expect(dom.querySelector("#play")?.textContent).toContain(locale === "zh" ? "虚构街区" : "imagined neighborhood");const graph = JSON.parse(dom.querySelector('script[type="application/ld+json"]')!.textContent!)["@graph"];
+   expect(graph.map((item: { "@type": string }) => item["@type"])).toEqual(["WebApplication", "FAQPage", "BreadcrumbList"]);
+   expect(graph[1].mainEntity).toHaveLength(12);
    expect(meta.alternates?.canonical).toBe(`https://fermatmind.com/${locale}/tests/explore/city-wanderer`);
  });

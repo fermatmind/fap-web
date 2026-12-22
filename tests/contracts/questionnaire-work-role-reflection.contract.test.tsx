@@ -1,3 +1,4 @@
+import { archiveSessionCopy } from "@/components/entertainment/landing/foundation/archiveSessionCopy";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -157,8 +158,8 @@ describe("Original role-context inventory without proficiency tiers", () => {
         expect(metadata.title).toBe(quiz.seoTitle[locale]); expect(metadata.description).toBe(quiz.description[locale]);
         expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${base}`);
         const dom = document.createElement("div"); dom.innerHTML = entryHtml;
-        const method = dom.querySelector('[aria-labelledby="questionnaire-method"]');
-        for (const section of quiz.guide) for (const paragraph of section.paragraphs) expect(method?.textContent).toContain(paragraph[locale]);
+        const method = dom.querySelector('[aria-labelledby="archive-method-guide"]');
+        for (const section of quiz.guide) for (const paragraph of section.paragraphs) expect(method?.textContent).toContain(archiveSessionCopy(paragraph[locale],locale));
         expect(renderToStaticMarkup(<MoreTests locale={locale} />)).toContain(`href="${base}"`);
         for (const profile of quiz.profiles) {
           const path = `${base}/results/${profile.id}`, gp = { params: Promise.resolve({ locale, slug: quiz.slug, profile: profile.id }) };
