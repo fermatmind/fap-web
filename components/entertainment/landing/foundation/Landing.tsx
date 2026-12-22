@@ -331,6 +331,7 @@ function Body({
 // Only the engineering adapters supply artwork and session handlers. Locale assets contain data only.
 export function Landing({
   page: p,
+  archive,
   operation,
   editorial,
   supplement,
@@ -342,6 +343,7 @@ export function Landing({
   resume,
 }: {
   page: PageModel;
+  archive?: boolean;
   operation?: ReactNode;
   editorial?: ReactNode;
   supplement?: ReactNode;
@@ -435,7 +437,7 @@ export function Landing({
     );
   }
   return (
-    <div className="ent-foundation">
+    <div className="ent-foundation" data-ent-archive={archive || undefined}>
       <div
         className="wrap front"
         dir={p.lang === "ar" ? "rtl" : undefined}

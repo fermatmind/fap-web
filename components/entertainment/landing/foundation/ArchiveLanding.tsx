@@ -596,6 +596,7 @@ export async function archiveLanding(
   ]);
   return (
     <Landing
+      archive
       page={page}
       schema={
         <ExploreLandingSchema

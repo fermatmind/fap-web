@@ -760,6 +760,10 @@
     grid-template-columns: 1fr;
     grid-auto-rows: auto;
   }
+  /* A viewport-width insertion must not expand the single reading track. */
+  .ent-foundation[data-ent-archive] .guide .trio {
+    grid-template-columns: minmax(0, 1fr);
+  }
   .ent-foundation .trio h3 {
     display: inline;
     margin-left: 14px;
