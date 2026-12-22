@@ -1,3 +1,4 @@
+import { archiveLandingEnabled } from "./archiveScope";
 import { strengthsCurrentEntryCopy } from "@/components/questionnaires/StrengthsLandingEditorial";
 import { musicCurrentEntryCopy } from "@/components/questionnaires/MusicLandingEditorial";
 import { frictionCurrentEntryCopy } from "@/components/questionnaires/FrictionLandingEditorial";
@@ -323,6 +324,10 @@ export async function nativeRoute(
     return null;
   const src = resolveSource(slug, lang);
   if (!src || !["questionnaire", "story"].includes(src)) return null;
+  if (archiveLandingEnabled(slug, lang)) {
+    const { archiveLanding } = await import("./ArchiveLanding");
+    return archiveLanding(slug, lang, src === "story", nativePlan, localized);
+  }
   const locale = lang === "en" ? "en" : "zh";
   const tr =
     lang === "zh-TW" ? await loadTraditionalAssessmentText() : (s: string) => s;

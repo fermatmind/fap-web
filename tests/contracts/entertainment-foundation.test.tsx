@@ -1,3 +1,4 @@
+import { archiveLandingEnabled } from "@/components/entertainment/landing/foundation/archiveScope";
 import { readFileSync } from "node:fs";
 import { afterEach, it, expect, vi } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -343,7 +344,7 @@ it("keeps unapproved pages on the original landing even when sample assets exist
   for (const {slug} of entertainmentActivityDefinitions)
     for (const lang of ["zh","en","zh-TW"])
       expect(foundationEnabled(slug,lang)).toBe(
-        resolveSource(slug,lang)==="classic" || released.has(slug),
+        resolveSource(slug,lang)==="classic" || released.has(slug) || archiveLandingEnabled(slug, lang),
       );
   for (const lang of languages) expect(foundationEnabled("seven-sins-virtues-test",lang)).toBe(false);
   const data = await content("ja");
