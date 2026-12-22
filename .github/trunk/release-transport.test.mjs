@@ -91,6 +91,7 @@ if (operation === "head-object") {
 if (operation !== "put-object") process.exit(2);
 const count = (fs.existsSync(attempts) ? Number(fs.readFileSync(attempts, "utf8")) : 0) + 1;
 fs.writeFileSync(attempts, String(count));
+fs.appendFileSync(marker + ".routes", args[args.indexOf("-e") + 1] + "\\n");
 if (process.env.MOCK_OSS_MODE === "transient_put" && count === 1) process.exit(124);
 if (process.env.MOCK_OSS_MODE !== "missing_after_failure") fs.writeFileSync(marker, "committed");
 process.exit(["ambiguous_put", "missing_after_failure"].includes(process.env.MOCK_OSS_MODE) ? 42 : 0);
@@ -148,6 +149,12 @@ process.exit(["ambiguous_put", "missing_after_failure"].includes(process.env.MOC
       if (mode === "wrong_region") {
         assert.match(result.stderr, /OSS endpoint does not match/);
         assert.equal(result.stdout, "");
+      }
+      if (mode === "normal" || mode === "accelerated" || mode === "transient_put" || mode === "ambiguous_put") {
+        for (const variant of ["staging", "production"]) {
+          const routes = readFileSync(path.join(root, variant + ".routes"), "utf8").trim().split("\n");
+          assert.deepEqual(routes, mode === "transient_put" ? [endpoint, "https://oss-accelerate.aliyuncs.com"] : [endpoint]);
+        }
       }
       if (mode === "transient_put") {
         assert.match(result.stderr, /oss_transport_status=retry_unverified variant=staging/);

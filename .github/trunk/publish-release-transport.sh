@@ -19,7 +19,7 @@ fi
 
 staging_archive="$STAGING_RELEASE_ARCHIVE"
 production_archive="$PRODUCTION_RELEASE_ARCHIVE"
-ossutil_args=(-e "$OSS_PUBLIC_ENDPOINT" --region "$OSS_REGION" --mode StsToken \
+ossutil_common=(--region "$OSS_REGION" --mode StsToken \
   --connect-timeout 10 --read-timeout 60 --retry-times 2)
 staging_artifact_digest="$(jq -r '.objects.staging.github_artifact_digest' "$RELEASE_TRANSPORT_RECEIPT")"
 production_artifact_digest="$(jq -r '.objects.production.github_artifact_digest' "$RELEASE_TRANSPORT_RECEIPT")"
@@ -36,6 +36,9 @@ head_object() {
 
 publish_one() {
   local variant="$1" archive="$2" key archive_sha bytes head_output put_status attempt
+  local put_timeout=5m
+  if [[ "$oss_transport_route" == regional ]]; then put_timeout=120s; fi
+  local ossutil_args=(-e "$OSS_PUBLIC_ENDPOINT" "${ossutil_common[@]}")
   key="$(jq -r --arg variant "$variant" '.objects[$variant].object_key' "$RELEASE_TRANSPORT_RECEIPT")"
   archive_sha="$(jq -r --arg variant "$variant" '.objects[$variant].archive_sha256' "$RELEASE_TRANSPORT_RECEIPT")"
   bytes="$(jq -r --arg variant "$variant" '.objects[$variant].bytes' "$RELEASE_TRANSPORT_RECEIPT")"
@@ -53,7 +56,7 @@ publish_one() {
   for attempt in 1 2; do
     put_status=0
     echo "oss_transport_phase=put variant=$variant attempt=$attempt"
-    timeout --signal=TERM --kill-after=5s 5m ossutil "${ossutil_args[@]}" \
+    timeout --signal=TERM --kill-after=5s "$put_timeout" ossutil "${ossutil_args[@]}" \
       api put-object --bucket "$OSS_BUCKET" --key "$key" --body "file://$archive" --forbid-overwrite \
       --metadata "sha256=$archive_sha" --metadata "release-sha=$GITHUB_SHA" \
       --metadata "release-variant=$variant" || put_status=$?
@@ -69,6 +72,18 @@ publish_one() {
     if (( attempt == 2 )); then
       echo "oss_transport_status=unverified variant=$variant" >&2
       return 1
+    fi
+    # Keep the same immutable key and retry budget. Check again via the
+    # accelerated endpoint before retrying a potentially committed upload.
+    if [[ "$oss_transport_route" == regional ]]; then
+      put_timeout=5m
+      ossutil_args[1]="https://oss-accelerate.aliyuncs.com"
+      echo "oss_transport_fallback=accelerated variant=$variant"
+      if head_object "$key" "$head_output"; then
+        verify_head_output "$head_output" "$bytes" "$archive_sha" "$GITHUB_SHA" "$variant"
+        echo "oss_transport_status=verified_existing variant=$variant"
+        return
+      fi
     fi
     echo "oss_transport_status=retry_unverified variant=$variant" >&2
   done
