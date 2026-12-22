@@ -1,4 +1,4 @@
-import { entry as localizedCopy } from "@/content/tests/iq-master/entries/archetypes";
+import { entry as localizedCopy } from "@/content/iq-master/entries/archetypes";
 import {ArchetypeReasons} from "../master/ArchetypeReasons";
 import { ArchetypeDecisionTw, ArchetypeDecisionEn } from "../master/ArchetypeDecision";
 import { ArchetypeChoiceEn, ArchetypeChoiceTw } from "../master/ArchetypeChoice";

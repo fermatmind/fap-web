@@ -1,5 +1,5 @@
-import { translations } from "@/content/tests/iq-master/entries/job.zh";
-import type { JobBenefitsCopy } from "@/content/tests/iq-master/entries/schema";
+import { translations } from "@/content/iq-master/entries/job.zh";
+import type { JobBenefitsCopy } from "@/content/iq-master/entries/schema";
 import { Value } from "@/components/tests/master/Opening";
 import { JobExampleLink } from "./Job45";
 import s from "./job-benefits.module.css";

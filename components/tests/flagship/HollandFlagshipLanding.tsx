@@ -1,4 +1,4 @@
-import { entry as localizedCopy } from "@/content/tests/iq-master/entries/holland";
+import { entry as localizedCopy } from "@/content/iq-master/entries/holland";
 import {HollandReasons} from "../master/HollandReasons";
 import { hollandChapterText } from "@/content/tests/flagship/holland";
 import matrixStyle from "../master/dimensions.module.css";

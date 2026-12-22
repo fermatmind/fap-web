@@ -1,5 +1,5 @@
 "use client";
-import { landingPortraits } from "@/content/tests/iq-master/entries/media";
+import { landingPortraits } from "@/content/iq-master/entries/media";
 import { useState, useEffect } from "react";
 
 import Image from "next/image";

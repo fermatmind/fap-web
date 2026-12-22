@@ -1,4 +1,4 @@
-import { job, translations } from "@/content/tests/iq-master/entries/job.zh-TW";
+import { job, translations } from "@/content/iq-master/entries/job.zh-TW";
 import { Fragment } from "react";
 import {JobScienceTw} from "@/components/ai-suite/job45/LocalizedJobScience";
 import {JobReasons} from "@/components/ai-suite/job45/JobReasons";

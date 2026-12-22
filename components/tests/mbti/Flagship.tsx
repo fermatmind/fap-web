@@ -1,4 +1,4 @@
-import { tables } from "@/content/tests/iq-master/entries/mbti";
+import { tables } from "@/content/iq-master/entries/mbti";
 import {
   Check,
   BookOpen,

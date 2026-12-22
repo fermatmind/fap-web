@@ -1,4 +1,4 @@
-import { entry as localizedCopy } from "@/content/tests/iq-master/entries/cognitive";
+import { entry as localizedCopy } from "@/content/iq-master/entries/cognitive";
 import {CognitiveReasons} from "@/components/tests/master/CognitiveReasons";
 import matrixStyle from "@/components/tests/master/dimensions.module.css";
 import enOpening from "@/content/tests/iq-master/opening.en.json";

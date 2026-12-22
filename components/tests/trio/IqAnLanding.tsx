@@ -1,4 +1,4 @@
-import { iqCopy } from "@/content/tests/iq-master/entries/iq";
+import { iqCopy } from "@/content/iq-master/entries/iq";
 import {targets} from "../decision/targets";
 import {iqLayout} from "../master/catalog";
 import labels from "@/content/tests/iq-master/layout.zh.json";

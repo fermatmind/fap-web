@@ -1,4 +1,4 @@
-import { entry as localizedCopy } from "@/content/tests/iq-master/entries/enneagram";
+import { entry as localizedCopy } from "@/content/iq-master/entries/enneagram";
 import {EnneagramReasons} from "../master/EnneagramReasons";
 import { EnneagramChoiceEn, EnneagramChoiceTw } from "../master/EnneagramChoice";
 import enEntry from "@/content/tests/iq-master/opening.en.json";

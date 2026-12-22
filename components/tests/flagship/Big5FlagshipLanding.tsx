@@ -1,5 +1,5 @@
-import { landingPortraits } from "@/content/tests/iq-master/entries/media";
-import { entry as localizedCopy } from "@/content/tests/iq-master/entries/big5";
+import { landingPortraits } from "@/content/iq-master/entries/media";
+import { entry as localizedCopy } from "@/content/iq-master/entries/big5";
 import {BigFiveReasons} from "../master/BigFiveReasons";
 import { BigFiveChoiceEn, BigFiveChoiceTw } from "../master/BigFiveChoice";
 import dimensionStyle from "../master/dimensions.module.css";

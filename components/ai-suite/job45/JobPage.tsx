@@ -1,4 +1,4 @@
-import { job } from "@/content/tests/iq-master/entries/job.zh";
+import { job } from "@/content/iq-master/entries/job.zh";
 import {JobReading} from "./JobReading";
 import {JobPractice} from "./JobPractice";
 import {JobScience} from "./JobScience";

@@ -1,4 +1,4 @@
-import { landingPortraits } from "@/content/tests/iq-master/entries/media";
+import { landingPortraits } from "@/content/iq-master/entries/media";
 import { HistoryCases } from "../../master/HistoryCases";
 import Image from "next/image";
 import Link from "next/link";
