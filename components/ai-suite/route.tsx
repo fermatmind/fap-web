@@ -16,13 +16,17 @@ import { packs } from "./packs";
 function read(locale: ProductionLocale, slug: AiSuiteSlug): ToolPageProps {
   const source = packs[locale];
   const page = source.guide.pages[slug];
+  const shared =
+    page && "methodHeading" in page
+      ? { ...source.guide.shared, method: page.methodHeading }
+      : source.guide.shared;
   return {
     locale,
     toolPack: source[slug] as unknown as ToolPageProps["toolPack"],
     sharedPack: source.shared,
     directory: slug === "will-ai-replace-my-job" ? directory : undefined,
     guide: page
-      ? ({ page, shared: source.guide.shared } as ToolPageProps["guide"])
+      ? ({ page, shared } as ToolPageProps["guide"])
       : undefined,
     allToolTitles: Object.fromEntries(
       ALL_AI_SUITE_SLUGS.map((s) => [s, source[s].hero.h1]),

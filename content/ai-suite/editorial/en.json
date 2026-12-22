@@ -233,7 +233,7 @@
     },
     "ai-attractiveness-test": {
       "summary": "Use one front-facing photo to get a 0–100 harmony score and five measurements. Check the overlay before comparing scores. A slight turn or hidden hairline can change the geometry.",
-      "title": "What goes into the score?",
+      "title": "How Face Symmetry and Proportions Affect Your Score",
       "lead": "These weights describe our own geometry game. They say nothing about your worth or how attractive someone finds you.",
       "grid": [
         [
@@ -288,28 +288,28 @@
       ],
       "faq": [
         [
-          "Is this a beauty rating?",
-          "The score measures closeness to our geometric references. Expression and individual preferences are outside its scope."
+          "Is a facial harmony score the same as a beauty score?",
+          "No. The 0–100 score shows how closely five measurements in this photo match the tool’s reference proportions. It has no pass mark and gives you no ranking against other people."
         ],
         [
-          "Do you rank me against others?",
-          "No. There is no population percentile."
+          "Can an AI face rater tell me how attractive I am?",
+          "No. The tool measures geometry in a still image. It cannot predict how someone will respond to your expression, personality or style."
         ],
         [
-          "Is a higher score always better?",
-          "No. Choose the photo that suits your purpose."
+          "Why does my attractiveness score change between photos?",
+          "Turning slightly can make one cheek look narrower. A different hairline estimate can change both face length and facial thirds. Compare the measurement lines before comparing scores."
         ],
         [
-          "Can I test the golden ratio?",
-          "This tool compares five proportions. It does not apply one universal golden ratio."
+          "Does this test use the golden ratio to measure my face?",
+          "No. It combines symmetry, eye spacing, facial thirds, face length relative to cheek width and jaw width relative to cheek width. It does not calculate a single golden ratio for your face."
         ],
         [
-          "Can I use glasses?",
-          "Remove frames if they hide the eye corners."
+          "Do glasses or camera angles affect face symmetry measurements?",
+          "Yes. Thick frames can hide the corners of your eyes, and a tilted camera can change apparent distances. Face the camera at eye level and try a second photo without glasses."
         ],
         [
-          "Can I share without my photo?",
-          "Yes. The default card leaves out your portrait."
+          "Can I rate my face without uploading a photo or giving my email?",
+          "Yes. Choose a photo on your device. Your browser processes it locally and shows all five measurements for free. You can save a results card without including your portrait."
         ]
       ],
       "notes": "MediaPipe locates 478 facial landmarks. The five weighted scores are combined and rounded for display. Pose, lens distance and the estimated hairline can change the result.",
@@ -334,7 +334,7 @@
     },
     "ai-face-shape-detector": {
       "summary": "Compare your forehead, cheeks, jaw and face length. The result keeps a second possibility so you can try styles for both outlines.",
-      "title": "Which of the six outlines looks closest?",
+      "title": "What Face Shape Do I Have? Compare Six Common Shapes",
       "lead": "Find the widest part first. Then follow the jaw from the ear to the chin.",
       "grid": [
         [
@@ -395,28 +395,28 @@
       ],
       "faq": [
         [
-          "Can two shapes fit?",
-          "Yes. Real outlines often share features."
+          "Why does the face shape detector show two possible matches?",
+          "You can share features with more than one outline. The tool compares six shapes and shows the two closest matches. A gap of eight points or less flags a close result. The scores are not probabilities."
         ],
         [
-          "What separates heart from diamond?",
-          "Look at whether the forehead or cheekbones are wider."
+          "How can I tell a heart-shaped face from a diamond-shaped face?",
+          "Compare your forehead with your cheekbones. A heart shape tends to be broader at the forehead, while a diamond shape is widest at the cheekbones. Both can taper toward the chin."
         ],
         [
-          "Will a beard matter?",
-          "It may obscure the jaw. Treat that measurement with caution."
+          "Can a beard or bangs affect my face shape result?",
+          "Yes. Bangs can hide the temples, and a beard can obscure the jawline. Pull hair away from your forehead and check where the outline falls along your jaw."
         ],
         [
-          "Does a selfie work?",
-          "Yes. Step back to reduce wide-angle distortion."
+          "How can I find my face shape from a selfie without downloading an app?",
+          "Open the tool in your browser and choose a clear, front-facing selfie. Keep the camera at eye level, your chin level and your cheeks visible. Your photo stays on your device."
         ],
         [
-          "Can I order glasses from these numbers?",
-          "No. Ratios in a picture cannot provide frame dimensions."
+          "What glasses suit my face shape, and can these numbers give my frame size?",
+          "Try rounded frames to soften angular lines or more defined corners for contrast with a curved jaw. Photo ratios cannot give frame sizes in millimeters. Check the bridge and temple fit in person."
         ],
         [
-          "Do I have to follow the style tips?",
-          "No. They are starting points for trying things on."
+          "How can I choose a haircut for my face shape?",
+          "Compare both suggested outlines. For a softer jawline, try layers that end below the chin. To highlight cheekbones, try face-framing pieces near them. Hair texture and how you part your hair matter too."
         ]
       ],
       "notes": "The tool compares six sets of shape rules using landmark widths, length and jaw angle. A gap of eight points or less signals a close match, not a probability.",
@@ -441,13 +441,13 @@
     },
     "ai-color-analysis": {
       "summary": "Start with one daylight photo. Compare a recommended palette with nearby seasons, try colors against your face and save swatches for shopping.",
-      "title": "Find your palette among 12 seasons",
-      "lead": "Choose a shade you already own. Compare it with a neighboring season at the same brightness before changing the depth.",
+      "title": "What Season Am I? Compare the 12 Color Seasons",
+      "lead": "Your color season is a starting point for choosing clothes and makeup. Compare two shades at a similar brightness to see whether warmer or cooler colors suit you better.",
       "grid": [
         [
           "light-spring",
           "Light and warm",
-          "Try peach with cream and a mint scarf."
+          "Try a peach tee under a cream jacket. Swap peach for cool pink in the same light."
         ],
         [
           "warm-spring",
@@ -462,7 +462,7 @@
         [
           "light-summer",
           "Light and cool",
-          "Try powder blue with a soft rose collar."
+          "Try a powder blue shirt with pale denim. Compare it with a warmer mint shirt."
         ],
         [
           "cool-summer",
@@ -477,7 +477,7 @@
         [
           "soft-autumn",
           "Muted and warm",
-          "Try sage with oatmeal and a muted rust accent."
+          "Pair an oatmeal sweater with a muted rust scarf, then try a cooler dusty rose."
         ],
         [
           "warm-autumn",
@@ -492,7 +492,7 @@
         [
           "deep-winter",
           "Deep and cool",
-          "Compare burgundy and cool midnight blue."
+          "Wear a midnight blue jacket over white. Compare it with a warm espresso jacket."
         ],
         [
           "cool-winter",
@@ -526,31 +526,31 @@
       ],
       "faq": [
         [
-          "Is this a photo test?",
-          "Yes. You can also try a sample before choosing your own photo."
+          "Is this a photo-based color analysis or a color quiz?",
+          "This tool samples skin, hair and eye colors from a photo. A color quiz uses your answers instead. If you prefer to try the photo tool without a selfie, start with the sample."
         ],
         [
-          "Why do my results change indoors?",
-          "A warm bulb changes the sampled colors. White balance can only partly compensate."
+          "Why does my color season change in different lighting?",
+          "Warm bulbs can make skin look more golden, and a bright window behind you can deepen shadows. Face a window in indirect daylight and turn off filters before comparing photos."
         ],
         [
-          "Can I correct a sample?",
-          "Yes. Move the skin, iris or hair point and compare the new palette."
+          "How can I check my skin undertone and adjust the color samples?",
+          "Move the skin sample to an evenly lit part of your cheek, away from glare or blush. Check the iris and hair samples too. Compare warm peach and cool pink beside your face at similar brightness."
         ],
         [
-          "Can I wear colors outside my season?",
-          "Yes. Try them in shoes, accessories or layers."
+          "Can I wear colors outside my recommended season?",
+          "Yes. Try a favorite shade in a skirt or bag, or pair it with a color from your palette near your face. See which combination you prefer."
         ],
         [
-          "What do the hex codes mean?",
-          "They describe the digital swatches. Fabric and screen colors can differ."
+          "How can I use my color palette and hex codes for clothes and makeup?",
+          "Save your palette and use a hex code to find a similar digital shade. Compare the actual fabric or lipstick in daylight, since screen settings, fabric texture and your natural lip color can change the effect."
         ],
         [
-          "Why compare two seasons?",
-          "The closest options can share brightness while differing in warmth or saturation."
+          "What if I’m between two color seasons?",
+          "Compare your suggested season with the two nearby palettes. If Light Spring and Light Summer both look close, try peach and powder blue in the same light. Keep the shades you like from either palette."
         ]
       ],
-      "notes": "The tool uses CIE Lab and HSV color measurements to compare warmth, depth and chroma. The 12-season palettes are styling suggestions, sensitive to light and sampling.",
+      "notes": "The tool uses CIE Lab and HSV color measurements to compare warmth, depth and chroma. The 12-season palettes are styling suggestions, sensitive to light and sampling. A photo records colors under one set of lighting and camera settings. In-person services, including Korean personal color consultations, may use physical fabric drapes under controlled lighting. Check your suggested shades in daylight before buying.",
       "summaryCards": [
         [
           "Season",
@@ -568,11 +568,12 @@
           "Manual sampling",
           "Adjust skin, iris and hair"
         ]
-      ]
+      ],
+      "methodHeading": "How to Take a Personal Color Test From a Photo"
     },
     "ai-age-guesser": {
       "summary": "How old do I look in this photo? See a visual age range, optionally compare it with your age, or hide the answer and let a friend guess.",
-      "title": "Why can two photos look years apart?",
+      "title": "Why Do I Look Older or Younger in Different Photos?",
       "lead": "Use the same camera and change one condition at a time. These are photo experiments, not separate model scores.",
       "grid": [
         [
@@ -627,28 +628,28 @@
       ],
       "faq": [
         [
-          "Does this find my actual age?",
-          "No. It estimates the age impression of one photo."
+          "How accurately can AI guess my age from a photo?",
+          "It estimates how old you look in one picture. Use a clear, front-facing photo of just one person. Lighting, expression and camera angle can change the estimate, and your actual age may fall outside the range."
         ],
         [
-          "Why a range?",
-          "The model returns weights for eight age bands rather than an exact birthday."
+          "Why does the age detector show a range instead of one exact age?",
+          "The model assigns weights to eight age bands. The display combines the strongest band with a span of four years on either side of the rounded estimate. This range has no statistical confidence level."
         ],
         [
-          "Do I need to enter my age?",
-          "No. It is optional for the comparison."
+          "Can I use this face age calculator without entering my birthday?",
+          "Yes. A photo is enough. You can optionally enter your age in years to see the difference. Leave it blank to play the guessing game."
         ],
         [
           "Is visual age the same as mental age?",
-          "No. The mental age quiz asks about everyday choices."
+          "No. Visual age describes how old you look in a photo. The mental age quiz uses your answers about everyday choices and needs no photo."
         ],
         [
           "Can I use this for age verification?",
-          "No. Never use this for access or identity decisions."
+          "No. A photo estimate cannot establish age or identity. Never use it to decide whether someone can access a service or meet an age requirement."
         ],
         [
-          "Does the card show my photo?",
-          "Only if you choose to include it. Get permission before sharing another person’s photo."
+          "Is my selfie uploaded, saved or included on my results card?",
+          "Your browser processes the selfie on your device. The site does not upload or store it. Your saved card includes the photo only if you choose to add it. Check the preview before sharing."
         ]
       ],
       "notes": "An age-only GoogLeNet model weights eight age-band midpoints. The rounded center plus or minus four years is combined with the leading band, with display limits of 1 and 95. This game does not measure health.",
