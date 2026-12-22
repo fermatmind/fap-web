@@ -36,7 +36,7 @@ head_object() {
 
 publish_one() {
   local variant="$1" archive="$2" key archive_sha bytes head_output put_status attempt
-  local put_timeout=5m
+  local put_timeout=5m put_route="$oss_transport_route"
   if [[ "$oss_transport_route" == regional ]]; then put_timeout=120s; fi
   local ossutil_args=(-e "$OSS_PUBLIC_ENDPOINT" "${ossutil_common[@]}")
   key="$(jq -r --arg variant "$variant" '.objects[$variant].object_key' "$RELEASE_TRANSPORT_RECEIPT")"
@@ -55,7 +55,7 @@ publish_one() {
   # A timed-out PUT may have committed. Reconcile by HEAD before one bounded retry.
   for attempt in 1 2; do
     put_status=0
-    echo "oss_transport_phase=put variant=$variant attempt=$attempt"
+    echo "oss_transport_phase=put variant=$variant attempt=$attempt route=$put_route bytes=$bytes"
     timeout --signal=TERM --kill-after=5s "$put_timeout" ossutil "${ossutil_args[@]}" \
       api put-object --bucket "$OSS_BUCKET" --key "$key" --body "file://$archive" --forbid-overwrite \
       --metadata "sha256=$archive_sha" --metadata "release-sha=$GITHUB_SHA" \
@@ -76,6 +76,7 @@ publish_one() {
     # Keep the same immutable key and retry budget. Check again via the
     # accelerated endpoint before retrying a potentially committed upload.
     if [[ "$oss_transport_route" == regional ]]; then
+      put_route=accelerated
       put_timeout=5m
       ossutil_args[1]="https://oss-accelerate.aliyuncs.com"
       echo "oss_transport_fallback=accelerated variant=$variant"
