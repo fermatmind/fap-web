@@ -413,7 +413,7 @@ jobs:
           remote_candidate="/tmp/fap-web-public-ingress-${GITHUB_RUN_ID}-${DEPLOY_SHA}.conf"
           scp -o BatchMode=yes -o StrictHostKeyChecking=yes -P "$DEPLOY_PORT" deploy/openresty/fap-web-public.conf "$DEPLOY_USER@$DEPLOY_HOST:$remote_candidate"
           ssh -o BatchMode=yes -o StrictHostKeyChecking=yes -p "$DEPLOY_PORT" "$DEPLOY_USER@$DEPLOY_HOST" \
-            "OPENRESTY_CONTAINER='$OPENRESTY_CONTAINER' OPENRESTY_CONFIG_ROOT='$OPENRESTY_CONFIG_ROOT' OPENRESTY_MANAGED_FILES='$OPENRESTY_MANAGED_FILES' OPENRESTY_PRIMARY_FILE='$OPENRESTY_PRIMARY_FILE' OPENRESTY_BACKUP_DIR='$OPENRESTY_BACKUP_DIR' EXPECTED_CONFIG_SET_SHA256='$current_sha' CANDIDATE_CONFIG='$remote_candidate' EXPECTED_CANDIDATE_SHA256='$candidate_sha' RELEASE_ID='${GITHUB_RUN_ID}-${DEPLOY_SHA}' bash -s -- apply" \
+            "OPENRESTY_CONTAINER='$OPENRESTY_CONTAINER' OPENRESTY_CONFIG_ROOT='$OPENRESTY_CONFIG_ROOT' OPENRESTY_MANAGED_FILES='$OPENRESTY_MANAGED_FILES' OPENRESTY_PRIMARY_FILE='$OPENRESTY_PRIMARY_FILE' OPENRESTY_BACKUP_DIR='$OPENRESTY_BACKUP_DIR' RETAINED_WEB='$RETAINED_WEB' EXPECTED_CONFIG_SET_SHA256='$current_sha' CANDIDATE_CONFIG='$remote_candidate' EXPECTED_CANDIDATE_SHA256='$candidate_sha' RELEASE_ID='${GITHUB_RUN_ID}-${DEPLOY_SHA}' bash -s -- apply" \
             < scripts/ops/web-public-ingress.sh
           node scripts/ops/probe-web-public-ingress.mjs --base-url "$PUBLIC_BASE_URL" --enforce
 
