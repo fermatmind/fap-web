@@ -251,6 +251,7 @@ jobs:
     outputs:
       retained_web: ${{ steps.order.outputs.reason == 'ingress_only' && steps.order.outputs.active || '' }}
       disposition: ${{ steps.order.outputs.reason }}
+      unchanged_ingress: ${{ steps.gateway.outputs.matched }}
     environment: production-web-auto
     env:
       DEPLOY_HOST: ${{ secrets.WEB_NODE1_DEPLOY_HOST || vars.WEB_NODE1_DEPLOY_HOST }}
@@ -331,6 +332,18 @@ jobs:
           CONTENT_RELEASE_REVALIDATE_REDIS_URL: ${{ secrets.CONTENT_RELEASE_REVALIDATE_REDIS_URL }}
           CONTENT_RELEASE_REVALIDATE_REDIS_TOKEN: ${{ secrets.CONTENT_RELEASE_REVALIDATE_REDIS_TOKEN }}
         run: .github/trunk/deploy-web-release.sh
+      - id: gateway
+        name: Verify already applied parent ingress after Web activation
+        if: steps.activation.outcome == 'success' && needs.policy.outputs.ingress == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ACTIVE_SHA: ${{ steps.order.outputs.active }}
+        run: |
+          set -euo pipefail
+          # Expand positional parameters only in the remote shell.
+          # shellcheck disable=SC2016
+          live="$(timeout 20s ssh -o BatchMode=yes -o StrictHostKeyChecking=yes -p "$DEPLOY_PORT" "$DEPLOY_USER@$DEPLOY_HOST"             'set -- /opt/*/openresty/conf.d/*.conf; test "$#" = 1 && test "${1##*/}" = fermatmind.com.conf && sha256sum < "$1"' || true)"
+          LIVE_HASH="${live%% *}" node .github/trunk/retained-ingress.mjs >> "$GITHUB_OUTPUT"
       - name: Record end-to-end timing
         if: always()
         env:
@@ -363,7 +376,7 @@ jobs:
   ingress:
     name: Apply changed ingress config after exact production smoke
     needs: [policy, production]
-    if: needs.production.result == 'success' && needs.policy.outputs.ingress == 'true' && (needs.production.outputs.disposition == 'forward_candidate' || needs.production.outputs.disposition == 'ingress_only')
+    if: needs.production.result == 'success' && needs.production.outputs.unchanged_ingress != 'true' && needs.policy.outputs.ingress == 'true' && (needs.production.outputs.disposition == 'forward_candidate' || needs.production.outputs.disposition == 'ingress_only')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     environment: production
