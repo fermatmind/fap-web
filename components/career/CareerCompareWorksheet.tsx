@@ -23,8 +23,8 @@ export type CareerWorksheetScenario = {
   tasks: [{ label: string; prompt: string }, { label: string; prompt: string }];
 };
 
-export function CareerCompareWorksheet({ traditional = false, locale = 'zh', embedded = false, scenario }: {
-  traditional?: boolean; locale?: Locale; embedded?: boolean; scenario?: CareerWorksheetScenario;
+export function CareerCompareWorksheet({ traditional = false, locale = 'zh', embedded = false, active = true, scenario }: {
+  traditional?: boolean; locale?: Locale; embedded?: boolean; active?: boolean; scenario?: CareerWorksheetScenario;
 }) {
   const copy = (zh: string, tw: string, en: string) => traditional ? tw : locale === 'en' ? en : zh;
   const tasks = scenario?.tasks ?? designTasks.map(task => ({
@@ -115,8 +115,9 @@ export function CareerCompareWorksheet({ traditional = false, locale = 'zh', emb
         </Link>
       </div>
     </section>
-    <div className={styles.printRecord} data-worksheet-print>
+    <div className={styles.printRecord} data-worksheet-print={active ? true : undefined}>
       <h2>{scenario?.title ?? copy('职业小试做 · 工业设计师与平面设计师', '職涯小試作 · 工業設計師與平面設計師', 'Career exercise · Industrial and graphic design')}</h2>
+      {scenario && <p>{scenario.brief}</p>}
       {tasks.map(task => <div key={task.label}><h3>{task.label}</h3><p>{task.prompt}</p></div>)}
       <p>{copy(REFLECTION_PROMPT, '哪一步你願意再做一遍？哪項工作條件還需要核實？', 'Which step would you repeat? What working condition do you still need to check?')}</p>
       <dl>

@@ -65,8 +65,8 @@ function Salary({ page, metricKey, displayLocale }: { page: CareerPage; metricKe
 
 export type CareerCompareOption = Record<DisplayLocale, string> & { slug: string };
 
-export function CareerCompare({ locale, displayLocale = locale, initialSlots, embedded = false, scenario, options }: {
-  locale: Locale; displayLocale?: DisplayLocale; initialSlots?: [Slot, Slot]; embedded?: boolean; scenario?: CareerWorksheetScenario; options?: CareerCompareOption[];
+export function CareerCompare({ locale, displayLocale = locale, initialSlots, embedded = false, active = true, scenario, options }: {
+  locale: Locale; displayLocale?: DisplayLocale; initialSlots?: [Slot, Slot]; embedded?: boolean; active?: boolean; scenario?: CareerWorksheetScenario; options?: CareerCompareOption[];
 }) {
   const zh = locale === 'zh';
   const traditional = displayLocale === 'zh-TW';
@@ -279,7 +279,7 @@ export function CareerCompare({ locale, displayLocale = locale, initialSlots, em
         <p><strong>{scenario?.title ?? copy('同一只水杯，两种设计任务', 'One cup, two design tasks', '同一個水杯，兩種設計任務')}</strong><span>{scenario?.brief ?? copy('画杯盖草图，或做一张清洗说明海报。', 'Sketch a lid or create a cleaning guide.', '畫杯蓋草圖，或做一張清洗說明海報。')}</span></p>
         <a href="#career-compare-worksheet">{copy('开始 15 分钟小试做', 'Start the 15-minute exercise', '開始 15 分鐘小試作')} <span aria-hidden="true">↓</span></a>
       </div> : null}
-      {showWorksheet ? <CareerCompareWorksheet traditional={traditional} locale={locale} embedded={embedded} scenario={scenario} /> : null}
+      {showWorksheet ? <CareerCompareWorksheet traditional={traditional} locale={locale} embedded={embedded} active={active} scenario={scenario} /> : null}
       {!embedded ? <aside className="mt-8 border-t border-slate-200 pt-5 text-sm leading-6 text-slate-700">
         <h2 className="mb-2 text-lg font-bold text-slate-900">{copy('接下来，找一条真实招聘核对', 'Next, check a real job posting', '接下來，找一則實際職缺來核對')}</h2>
         <p>{copy('选一个你在意的差异，用当地招聘信息核对任务、作品要求或资格。比较薪资时，请先核对地区、年份和统计口径。', 'Pick a difference you care about and check local postings for tasks, portfolio requirements or credentials. Before comparing pay, check the region, year and measure.', '選一項你在意的差異，用當地職缺資訊核對工作任務、作品要求或資格。比較薪資時，請先核對地區、年份與統計口徑。')}</p>

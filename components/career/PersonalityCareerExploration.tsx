@@ -1,3 +1,5 @@
+import { personalityCareerTasks } from '@/lib/career/personalityCareerTasks';
+import { CAREER_COMPARE_ROWS } from '@/lib/career/compare';
 import Link from 'next/link';
 import { ArrowDown, ArrowRight, Compass } from 'lucide-react';
 import { EmbeddedCareerCompare, type EmbeddedComparison } from '@/components/career/EmbeddedDesignCareerCompare';
@@ -6,12 +8,34 @@ import { buttonVariants } from '@/components/ui/button';
 import type { CareerScene, PersonalityCareerCard } from '@/lib/career/personalityCareerExploration';
 import type { DisplayLocale } from '@/lib/i18n/locales';
 
+// Reuse the same validated public revision for the two exercise columns.
+function comparisonSnapshot(card: PersonalityCareerCard) {
+  const { content, hero, seo, displayLocale } = card.page;
+  const keys = new Set<string>(CAREER_COMPARE_ROWS.slice(1).flatMap(row => row.copyKeys));
+  const blocks = content.blocks.filter(block => block.availability === 'available').map(block => ({
+    ...block,
+    items: block.items.filter(item => item.availability === 'available' && keys.has(item.copyKey)),
+  })).filter(block => block.items.length);
+  const duties = content.blocks.find(block => block.availability === 'available' &&
+    block.items.some(item => item.copyKey === 'career.item.responsibilities-block' && item.availability === 'available'));
+  if (!duties) return undefined;
+  const items = personalityCareerTasks(card.page).map(item => ({
+    ...item, copyKey: 'career.item.responsibilities-block',
+  }));
+  return { hero, seo, displayLocale, content: { ...content, displayLocale: displayLocale ?? content.displayLocale, blocks: [
+    { ...duties, id: duties.id + '-tasks', items },
+    ...blocks,
+  ] } };
+}
+
 export function PersonalityCareerExploration({ locale, type, title, intro, cards, scene }: {
   locale: DisplayLocale; type: string; title: string; intro: string; cards: PersonalityCareerCard[]; scene?: CareerScene;
 }) {
   const zh = locale === 'zh';
   const tw = locale === 'zh-TW';
   const pick = (en: string, cn: string, traditional: string) => tw ? traditional : zh ? cn : en;
+  if (!cards.length) return null;
+  const heading = cards.length === scene?.examples.length ? title : cards.map(card=>card.page.content.subject.name).join(" · ");
   const id = `${type.toLowerCase()}-career-exploration`;
   const [first, second] = scene?.examples ?? [];
   const firstCard = cards.find(card => card.slug === first?.slug);
@@ -20,8 +44,8 @@ export function PersonalityCareerExploration({ locale, type, title, intro, cards
   const comparison: EmbeddedComparison | undefined = scene && firstCard && secondCard && firstPrompt?.[locale] && secondPrompt?.[locale] ? {
     id: `${id}-compare`,
     pair: [
-      { slug: firstCard.slug, name: firstCard.page.content.subject.name },
-      { slug: secondCard.slug, name: secondCard.page.content.subject.name },
+      { slug: firstCard.slug, name: firstCard.page.content.subject.name, snapshot: comparisonSnapshot(firstCard) },
+      { slug: secondCard.slug, name: secondCard.page.content.subject.name, snapshot: comparisonSnapshot(secondCard) },
     ],
     worksheet: {
       title: scene.comparison.title[locale] ?? title,
@@ -39,18 +63,17 @@ export function PersonalityCareerExploration({ locale, type, title, intro, cards
         <p className="m-0 flex items-center gap-2 text-sm font-semibold text-[#164760]">
           <Compass aria-hidden="true" size={18} /> {pick('Career exploration', '职业探索', '職涯探索')} · {type}
         </p>
-        <h3 id={`${id}-title`} className="mt-2 text-2xl font-bold leading-tight text-slate-950">{title}</h3>
+        <h3 id={`${id}-title`} className="mt-2 text-2xl font-bold leading-tight text-slate-950">{heading}</h3>
         <p className="mt-3 text-base leading-7 text-slate-800">{intro}</p>
         {comparison ? <a href={`#${comparison.id}`} className="mt-2 inline-flex min-h-11 items-center gap-2 font-semibold text-[#134d70] underline underline-offset-4">
           {pick('Jump to the career comparison and exercise', '直接看职业对比与试做', '跳至職涯比較與試做')} <ArrowDown aria-hidden="true" size={16} />
         </a> : null}
       </div>
-      {cards.length > 0 ? (
-        <>
+
           <p className="text-sm leading-6 text-slate-700">
             {pick('These profiles illustrate different tasks. Holland codes describe the U.S. occupations in O*NET. Check the region, year, and scope of each pay figure.', '下列职业是工作任务示例。霍兰德代码来自 O*NET 美国职业档案；薪资请看对应地区、年份及统计范围。', '以下職業用來對照工作任務。何倫碼來自 O*NET 美國職業資料；薪資請看地區、年份和統計範圍。')}
           </p>
-          <ul aria-label={title} className="m-0 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
+          <ul aria-label={heading} className={`m-0 grid list-none gap-4 p-0 ${cards.length>1?"sm:grid-cols-2":""} ${cards.length>2?"lg:grid-cols-3":""}`}>
             {cards.map(card => (
               <li key={card.slug} data-career-exploration-card className="min-w-0 space-y-3 rounded-2xl border border-slate-200 bg-white p-4 sm:p-5">
                 <h4 className="m-0 text-lg font-bold leading-snug">
@@ -63,11 +86,16 @@ export function PersonalityCareerExploration({ locale, type, title, intro, cards
                 </div>
                 <p data-career-card-description className="text-sm leading-6 text-slate-700">{card.page.content.subject.summary}</p>
                 <p className="border-l-2 border-[#e5ab70] pl-3 text-sm font-semibold leading-6 text-slate-900">{card.question[locale]}</p>
+                <details className="space-y-3">
+                <summary className="cursor-pointer text-sm font-semibold">{pick("Daily work, pay and sources","日常任务、薪资参考与来源","日常任務、薪資參考與來源")}</summary>
                 <div>
-                  <h5 className="m-0 text-sm font-bold">{pick('3 daily tasks', '3 项日常任务', '3 項日常工作')}</h5>
+                  <h5 className="m-0 text-sm font-bold">{card.fromProfile ? pick('Work examples', '工作示例', '工作實例') : pick('3 daily tasks', '3 项日常任务', '3 項日常工作')}</h5>
                   <ul className="mt-2 list-disc space-y-1 pl-5 text-sm leading-6 text-slate-700">
                     {card.tasks.map(task => <li data-career-card-task key={task}>{task}</li>)}
                   </ul>
+                  {card.fromProfile && <Link className="text-sm underline" href={card.href.split('#')[0]} prefetch={false}>
+                    {pick('Source · ','职责来源 · ','工作內容來源 · ')}{card.page.content.subject.name}
+                  </Link>}
                   <CareerEvidenceLine content={card.page.content} sourceRefs={card.taskSourceRefs} />
                 </div>
                 <dl className="space-y-3 border-t border-slate-200 pt-3 text-sm leading-6 [overflow-wrap:anywhere]">
@@ -93,20 +121,12 @@ export function PersonalityCareerExploration({ locale, type, title, intro, cards
                     );
                   })}
                 </dl>
+                </details>
               </li>
             ))}
           </ul>
-        </>
-      ) : <p role="status" className="text-sm text-slate-700">{pick('Career profiles are temporarily unavailable. Try again later.', '职业档案暂不可读，请稍后重试。', '暫時無法讀取職業資料，請稍後再試。')}</p>}
-      {comparison ? (tw
-        ? <section id={comparison.id} className="scroll-mt-24 space-y-3 rounded-xl border p-5">
-          <h4 className="font-bold">{comparison.worksheet.title}</h4>
-          <p>{comparison.worksheet.brief}</p>
-          <ol className="list-decimal space-y-2 pl-5">
-            {comparison.worksheet.tasks.map(task => <li key={task.label}><strong>{task.label}：</strong>{task.prompt}</li>)}
-          </ol>
-        </section>
-        : <EmbeddedCareerCompare locale={locale} comparison={comparison} />) : null}
+
+      {comparison ? <EmbeddedCareerCompare key={locale + id} locale={locale} comparison={comparison} /> : null}
       <div className="rounded-xl bg-[#f8f2e9] p-4 sm:p-5">
         <p className="mb-3 text-sm leading-6 text-slate-800">{pick('Still deciding what you want to do more often at work? Start with your career interests.', '还没想好自己想多做哪些工作活动？可以先从职业兴趣开始。', '還不確定自己想多做哪類工作？可以先探索職業興趣。')}</p>
         <Link href={`/${locale}/tests/holland-career-interest-test-riasec`}

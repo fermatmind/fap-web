@@ -143,10 +143,10 @@ describe("WEB-01 personality A/T comparison homepage module", () => {
 
     expect(pageSource).toContain("listPersonalityComparisons(locale)");
     expect(pageSource).toContain("comparisonGroups={comparisonList.groups}");
-    expect(pageSource).toContain("comparisonHrefByBaseType");
-    expect(pageSource).toContain("crossComparisonsByBaseType");
-    expect(pageSource).toContain('item.comparisonType === "mbti_cross_type"');
-    expect(pageSource).toContain("comparisonLabel(item)");
+    expect(pageSource).toMatch(/item\.comparisonType\s*===\s*"mbti_at_comparison"/);
+    expect(pageSource).toMatch(/item\.comparisonType\s*===\s*"mbti_cross_type"/);
+    expect(pageSource).toContain("variants={variants}");
+    expect(pageSource).toContain("pairs={pairs}");
     expect(pageSource).not.toContain('id="personality-comparisons"');
     expect(pageSource).not.toContain('data-testid="personality-at-comparison-module"');
     expect(pageSource).not.toContain("personality-cross-type-comparison-card");

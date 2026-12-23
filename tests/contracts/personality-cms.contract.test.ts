@@ -1073,7 +1073,8 @@ describe("personality cms adapter contract", () => {
 
     expect(indexSource).toContain("TypeGroupBrowse");
     expect(indexSource).toContain("personality-type-group-browse");
-    expect(indexSource).toContain("personality-type-directory");
+    expect(indexSource).toContain("<MbtiHubTypeGuide");
+    expect(read("components/personality/MbtiHubTypeGuide.tsx")).toContain("personality-type-directory");
     expect(indexSource).not.toContain("PersonalityHeroExecutiveSummary");
     expect(indexSource).not.toContain("ScenarioIntelligenceMatrix");
     expect(detailSource).not.toContain("personality-detail-landing-summary");

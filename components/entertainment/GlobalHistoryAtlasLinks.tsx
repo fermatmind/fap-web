@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { historyAtlasCopy } from "@/lib/entertainment/global-history/atlas";
@@ -31,12 +32,13 @@ export function GlobalHistoryTypeFigures({ locale, type }: { locale: DisplayLoca
   return <section aria-label={heading} data-history-type-figures={code} className="my-8 rounded-2xl border p-5">
     <h2>{heading}</h2>
     <p>{resultCopy(
-      "下面是费马以人物经历和作品为依据的传记解读，供比较具体做法。",
-      "以下是費馬依人物經歷和作品所做的傳記解讀，供比較具體做法。",
-      "FermatMind uses episodes from these lives and works to illustrate an editorial interpretation.",
+      "以下解读取材于人物经历与作品，不能据此确定本人的人格类型。",
+      "以下解讀取材於人物經歷與作品，無法據此確定本人的人格類型。",
+      "These readings draw on biographies and published works. They cannot establish anyone’s personality type.",
     )[locale]}</p>
     <ul className="grid gap-3 sm:grid-cols-2">
       {figures.map(({ person, result, detail }) => <li className="rounded-lg border p-3" key={person.id}>
+        <Image unoptimized alt="" src={`/images/global-history/${person.id}.jpg`} width={62} height={62}/>
         <Link className="font-semibold underline" href={globalHistoryResultPath(locale, person.id)} prefetch={false}>
           {displayHistoryPerson(person, locale).name[lang]}
         </Link>

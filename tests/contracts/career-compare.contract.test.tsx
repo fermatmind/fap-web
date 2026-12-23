@@ -12,6 +12,8 @@ import { DESIGN_COMPARE_HREF, DESIGN_COMPARE_LABEL } from '@/lib/career/designCo
 import { CareerRiasecExploreLink } from '@/components/career/CareerRiasecExploreLink';
 import { CareerCompare } from '@/components/career/CareerCompare';
 import { EmbeddedCareerCompare, EmbeddedDesignCareerCompare } from '@/components/career/EmbeddedDesignCareerCompare';
+import { PersonalityCareerExploration } from '@/components/career/PersonalityCareerExploration';
+import { getPersonalityCareerScene } from '@/lib/career/personalityCareerExploration';
 import { CareerCompareWorksheet } from '@/components/career/CareerCompareWorksheet';
 import { hasAnalyticsConsent } from '@/lib/consent/store';
 import { trackCareerToolEvent } from '@/lib/career/toolTracking';
@@ -305,6 +307,67 @@ describe('design comparison pilot', () => {
       fireEvent.change(notes, { target: { value: 'Compare the lid and the visual guide.' } });
       expect(trackCareerToolEvent).toHaveBeenLastCalledWith('career_worksheet_started', expect.objectContaining({ locale: 'en' }));
     } finally { print.mockRestore(); }
+  });
+
+  it.each(['zh', 'zh-TW', 'en'] as const)('keeps the original pair and notes on %s MBTI pages', locale => {
+    const scene = getPersonalityCareerScene('intj')!;
+    const cards = scene.examples.map(({ slug, question }) => ({
+      slug, question, page: normalizeCareerPage(bundle(slug, locale).career_page, locale, slug)!,
+      onet: '15-0000.00', interests: 'IC', occupationalCategory: 'O*NET-SOC',
+      href: '/' + locale + '/career/jobs/' + slug, fromProfile: true,
+      tasks: ['Published task for ' + slug], taskSourceRefs: [],
+    }));
+    const props = { locale, type: 'INTJ', scene, title: scene.title[locale]!, intro: scene.intro[locale]! };
+    const { rerender } = render(<PersonalityCareerExploration {...props} cards={cards.slice(1)} />);
+    expect(document.getElementById('intj-career-exploration-compare')).toBeNull();
+    rerender(<PersonalityCareerExploration {...props} cards={cards} />);
+    const toggle = screen.getByRole('button', { expanded: false });
+    fireEvent.click(toggle);
+    expect(apiClient.getPublic).not.toHaveBeenCalled();
+    const table = screen.getByTestId('career-compare-table');
+    expect(Array.from(table.querySelectorAll('thead th[id]'), th => th.id)).toEqual(
+      scene.examples.slice(0, 2).map(entry => 'compare-' + entry.slug));
+    const form = document.getElementById('career-compare-worksheet')!;
+    const tasks = form.querySelectorAll('ul > li');
+    scene.comparison.prompts.forEach((prompt, i) => expect(tasks[i]).toHaveTextContent(prompt[locale]!));
+    const notes = form.querySelector('textarea')!;
+    fireEvent.change(notes, {target: {value: 'check the timestamps'}});
+    fireEvent.click(toggle);
+    expect(form).not.toBeVisible();
+    expect(document.querySelector('[data-worksheet-print]')).toBeNull();
+    fireEvent.click(toggle);
+    expect(form).toBeVisible();
+    expect(notes).toHaveValue('check the timestamps');
+    expect(form.querySelector('[data-worksheet-print]')).toHaveTextContent(scene.comparison.brief[locale]!);
+    expect(apiClient.getPublic).not.toHaveBeenCalled();
+  });
+
+  it.each(['matching', 'wrong locale', 'wrong job'])('checks both MBTI snapshots before display: %s', async mode => {
+    respond();
+    const first = 'statisticians';
+    const second = 'mathematicians';
+    const locale = mode === 'wrong locale' ? 'zh' : 'en';
+    const slug = mode === 'wrong job' ? 'lodging-managers' : second;
+    const left = normalizeCareerPage(bundle(first).career_page, 'en', first)!;
+    const right = normalizeCareerPage(bundle(slug, locale).career_page, locale, slug)!;
+    expect(left).toBeTruthy();
+    expect(right).toBeTruthy();
+    render(<EmbeddedCareerCompare locale="en" comparison={{
+      id: 'intj-career-exploration-compare',
+      pair: [{ slug: first, snapshot: left }, { slug: second, snapshot: right }],
+      worksheet: {
+        title: 'Compare inference and modeling', brief: 'Review a shipping log.',
+        tasks: [{ label: first, prompt: 'Check the missing timestamps.' },
+          { label: second, prompt: 'Write the constraints.' }],
+      },
+    }} />);
+    expect(apiClient.getPublic).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByRole('button', { name: 'Open comparison and 15-minute exercise' }));
+    const table = await screen.findByTestId('career-compare-table');
+    expect(apiClient.getPublic).toHaveBeenCalledTimes(mode === 'matching' ? 0 : 2);
+    expect(Array.from(table.querySelectorAll('thead th[id]'), th => th.id)).toEqual(['compare-' + first, 'compare-' + second]);
+    expect(table).not.toHaveTextContent('lodging-managers');
+    expect(document.querySelector('[data-worksheet-print]')).toHaveTextContent('Write the constraints.');
   });
 
   it('retries a configured non-design pair and prints its own task prompts', async () => {

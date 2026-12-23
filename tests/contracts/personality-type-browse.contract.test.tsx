@@ -1,3 +1,5 @@
+import { renderToStaticMarkup } from "react-dom/server";
+import { MbtiHubTypeGuide } from "@/components/personality/MbtiHubTypeGuide";
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
@@ -67,41 +69,25 @@ describe("personality type browse contract", () => {
     expect(payload.familyGroups[0]?.cards.map((card) => card.typeCode).slice(0, 2)).toEqual(["INTJ-A", "INTJ-T"]);
     expect(pageSource).toContain('id="type-groups"');
     expect(pageSource).toContain('data-testid="personality-type-group-browse"');
-    expect(pageSource).toContain('data-testid="personality-type-directory"');
-    expect(pageSource).toContain("formatTypeLabel(type)");
-    expect(pageSource).toContain("TYPE_ICONS[typeGroup.baseTypeCode]");
-    expect(pageSource).toContain("INTJ: DraftingCompass");
-    expect(pageSource).toContain("ESFP: Drama");
-    expect(pageSource).toContain('data-testid="personality-type-image"');
-    expect(pageSource).toContain('data-testid="personality-type-code-fallback"');
-    expect(pageSource).toContain("crossComparisonsByBaseType");
-    expect(pageSource).toContain('item.comparisonType === "mbti_cross_type"');
-    expect(pageSource).toContain("comparisonLabel(item)");
-    expect(pageSource).not.toContain("{typeGroup.baseTypeCode}</h3>");
-    expect(pageSource).toContain("formatDisplayNameText");
-    expect(pageSource).toContain("formatDisplayNameText(typeGroup.displayName)");
-    expect(pageSource).toContain('Array.from(displayName).join(" ")');
-    expect(pageSource).not.toContain("{group.groupKey} {group.title}");
-    expect(pageSource).toContain("grid auto-rows-fr gap-4 md:grid-cols-2 xl:grid-cols-4");
-    expect(pageSource).toContain('className="flex h-full flex-col gap-2"');
-    expect(pageSource).toContain("flex min-h-[8.75rem] flex-1 flex-col rounded-xl");
-    expect(pageSource).not.toContain("group flex min-h-[8.75rem] flex-col rounded-xl");
-    expect(pageSource).not.toContain("hover:-translate-y-0.5 hover:border-[#d4c9df] hover:shadow-md");
-    expect(pageSource).toContain("mt-auto flex flex-wrap gap-2 pt-5");
-    expect(pageSource).toContain("flex min-w-0 flex-1 flex-col items-center");
-    expect(pageSource).toContain("w-full text-center font-sans text-base font-semibold tracking-[0.08em]");
-    expect(pageSource).toContain("w-full text-center font-sans text-[0.95rem] font-semibold tracking-[0.03em]");
-    expect(pageSource).toContain("inline-flex w-fit max-w-full flex-wrap items-center gap-2 whitespace-nowrap");
-    expect(pageSource).not.toContain("mt-2 inline-flex w-fit max-w-full flex-wrap items-center gap-2 whitespace-nowrap");
-    expect(pageSource).toContain("clickablePillMotion");
-    expect(pageSource).toContain("hover:scale-110");
-    expect(pageSource).toContain("focus-visible:scale-110");
-    expect(pageSource).toContain("hover:shadow-[0_8px_18px_rgba(33,119,140,0.18)]");
-    expect(pageSource).not.toContain('className="h-3.5 w-px bg-current/20"');
-    expect(pageSource).toContain("h-20 w-14 shrink-0");
-    expect(pageSource).toContain("inline-flex h-11 w-[4.75rem] shrink-0 items-center justify-center rounded-full border");
-    expect(pageSource).toContain("text-sm font-semibold leading-none");
-    expect(pageSource).not.toContain("type.baseTypeCode.split");
+    expect(pageSource).toContain("<MbtiHubTypeGuide");
+    const variants = Object.fromEntries(payload.familyGroups.flatMap(group =>
+      group.cards.map(card => [card.typeCode, card.href])
+    ));
+    const html = renderToStaticMarkup(<MbtiHubTypeGuide locale="zh" variants={variants}
+      mbtiTestHref="/zh/tests/mbti-personality-test-16-personality-types" />);
+    const doc = new DOMParser().parseFromString(html, "text/html");
+    expect([...doc.querySelectorAll("#type-quick-guide > section")].map(section => section.id))
+      .toEqual(["nt", "nf", "sj", "sp"]);
+    for (const group of payload.familyGroups) {
+      const section = doc.getElementById(group.groupKey.toLowerCase());
+      expect(section?.querySelectorAll("article")).toHaveLength(4);
+      for (const card of group.cards) {
+        const base = card.typeCode.split("-")[0];
+        const link = section?.querySelector(`article details a[href="${card.href}"]`);
+        expect(link?.textContent).toBe(`${card.typeCode} 是什么意思？`);
+        expect(link?.closest("article")?.querySelector("strong")?.textContent).toBe(base);
+      }
+    }
   });
 
   it("removes theme navigation from the personality index", () => {

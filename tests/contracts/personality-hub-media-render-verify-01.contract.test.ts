@@ -1,3 +1,6 @@
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { MbtiHubTypeGuide } from "@/components/personality/MbtiHubTypeGuide";
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
@@ -52,20 +55,27 @@ describe("PERSONALITY-HUB-MEDIA-RENDER-VERIFY-01", () => {
     );
   });
 
-  it("renders hub personality images with decorative portraits, dimensions, priority, lazy loading, and code fallback", () => {
-    const source = read("app/(localized)/[locale]/personality/page.tsx");
-
-    expect(source).toContain('from "next/image"');
-    expect(source).toContain('data-testid="personality-type-image"');
-    expect(source).toContain('data-testid="personality-type-code-fallback"');
-    expect(source).toContain('alt=""');
-    expect(source).toContain("width={56}");
-    expect(source).toContain("height={80}");
-    expect(source).toContain('const imageUrl = portrait ?? type?.imageUrl');
-    expect(source).toContain("const isPriorityImage = groupIndex === 0 && typeIndex < 4");
-    expect(source).toContain('data-loading-strategy={isPriorityImage ? "priority" : "lazy"}');
-    expect(source).toContain('priority: true');
-    expect(source).toContain('loading: "lazy" as const');
+  it("prioritizes four decorative hero portraits and lazy-loads all 16 bundled card portraits", () => {
+    const html = renderToStaticMarkup(createElement(MbtiHubTypeGuide, {
+      locale: "en", mbtiTestHref: "/en/tests/mbti-personality-test-16-personality-types",
+    }));
+    const doc = new DOMParser().parseFromString(html, "text/html");
+    const heroes = doc.querySelectorAll("#type-directory img");
+    const cards = doc.querySelectorAll('img[data-testid="personality-type-image"]');
+    expect(heroes).toHaveLength(4);
+    expect(cards).toHaveLength(16);
+    for (const image of [...heroes, ...cards]) {
+      const card = image.closest("article");
+      const code = image.closest("a")?.querySelector("strong,b")?.textContent?.toLowerCase();
+      const src = image.getAttribute("src");
+      expect(src).toBe(`/images/mbti/result-portraits/${code}.webp`);
+      expect(fs.existsSync(path.join(ROOT, "public", src!))).toBe(true);
+      expect(image.getAttribute("alt")).toBe("");
+      expect(image.getAttribute("width")).toBe(card ? "200" : "156");
+      expect(image.getAttribute("height")).toBe(card ? "230" : "200");
+      if (card) expect(image.getAttribute("loading")).toBe("lazy");
+      else expect(image.getAttribute("loading")).not.toBe("lazy");
+    }
   });
 
   it("renders a bundled portrait with backend detail hero media fallback in HTML with dimensions and fallback", () => {

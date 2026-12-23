@@ -205,12 +205,14 @@ describe("A4 MBTI hub type guide", () => {
     expect(doc.querySelectorAll(`a[href^="/${locale}/personality/"]`).length).toBe(16);
     expect(doc.querySelector('a[href="#meaning"]')).not.toBeNull();
     expect(doc.querySelector('a[href="#growth_edges"]')).not.toBeNull();
-    expect(doc.querySelector('a[href="#type-directory"]')).not.toBeNull();
+    expect(doc.querySelector('a[href="#sources_and_method"]')).not.toBeNull();
     expect(doc.querySelector(`a[href="${mbtiTestHref}"]`)).not.toBeNull();
-    expect(doc.querySelector(`a[href="/${locale}/tests/jung-cognitive-functions-test"]`)).not.toBeNull();
-    expect(doc.querySelector('[data-testid="personality-hub-reading-guide"]')).not.toBeNull();
-    expect(doc.querySelectorAll('[data-testid="personality-hub-type-quick-guide"] a[href]')).toHaveLength(20);
-    expect(doc.querySelectorAll('[data-testid="personality-hub-reading-guide"] a[href]')).toHaveLength(5);
+    expect(doc.querySelector('#type-directory input[type="search"]')).not.toBeNull();
+    for (const group of ["nt", "nf", "sj", "sp"]) {
+      expect(doc.querySelector(`nav a[href="#${group}"]`)).not.toBeNull();
+      expect(doc.querySelectorAll(`#${group} article details`)).toHaveLength(4);
+    }
+    expect(doc.querySelectorAll('[data-testid="personality-hub-type-quick-guide"] article > a[href]')).toHaveLength(16);
     for (const link of typeLinks) {
       expect(link.getAttribute("href")).not.toMatch(/[?#]/);
     }

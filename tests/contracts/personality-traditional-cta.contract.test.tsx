@@ -16,7 +16,12 @@ vi.mock("@/lib/cms/personality", async (original) => ({
     }],
     sections: [],
   }),
-  listPersonalityComparisons: async () => ({ groups: [{ key: "fixture", title: "對照", items: [] }] }),
+  listPersonalityComparisons: async (locale: string) => ({
+    groups: [{ key: "fixture", title: "對照", items: [
+      { comparisonType: "mbti_at_comparison", baseTypeCode: "INTJ", href: `/${locale}/personality/intj-a-vs-intj-t` },
+      { comparisonType: "mbti_cross_type", baseTypeCodes: ["INTJ", "INTP"], href: `/${locale}/personality/intj-vs-intp` },
+    ] }],
+  }),
 }));
 
 const destination = "/zh-TW/tests/mbti-personality-test-16-personality-types";
@@ -50,9 +55,29 @@ describe("Traditional MBTI personality reading CTA", () => {
     expectTraditionalCta(renderToStaticMarkup(<TraditionalMbtiCurrentReader reader={reader} />));
   });
 
-  it("links the Traditional personality hub to the same canonical test", async () => {
-    const tree = await PersonalityPage({ params: Promise.resolve({ locale: "zh-TW" }) });
-    expectTraditionalCta(renderToStaticMarkup(tree));
+  it.each(["zh-TW", "zh", "en"])("keeps localized gallery test links on the %s hub", async (locale) => {
+    const tree = await PersonalityPage({ params: Promise.resolve({ locale }) });
+    const doc = new DOMParser().parseFromString(renderToStaticMarkup(tree), "text/html");
+    const test = `/${locale}/tests/mbti-personality-test-16-personality-types`;
+    const at = `/${locale}/personality/intj-a-vs-intj-t`;
+    const cross = `/${locale}/personality/intj-vs-intp`;
+    expect(doc.querySelectorAll(`article details a[href="${at}"]`)).toHaveLength(1);
+    expect(doc.querySelectorAll(`article details a[href="${cross}"]`)).toHaveLength(2);
+    for (const code of ["INTJ", "INTP"]) {
+      const card = doc.querySelector(`[data-testid="personality-quick-type-${code}"]`);
+      expect(card?.querySelector(`details a[href="${cross}"]`)?.textContent).toBe(
+        locale === "zh-TW" ? "INTJ 與 INTP 的差別" : locale === "zh" ? "INTJ 和 INTP 的区别" : "INTJ vs INTP",
+      );
+    }
+    expect(doc.querySelector(`#similar-types a[href="${cross}"]`)).not.toBeNull();
+    expect(doc.querySelector(`#browse a[href="${cross}"]`)).not.toBeNull();
+    const primary = doc.querySelectorAll(`#type-directory a[href="${test}"]`);
+    expect(primary).toHaveLength(1);
+    if (locale === "zh-TW") expect(primary[0].textContent).toBe("還不確定自己的類型？免費做 MBTI 人格測驗 →");
+    for (const form of ["mbti_144", "mbti_93"]) {
+      expect(doc.querySelectorAll(`a[href="${test}/take?form=${form}"]`)).toHaveLength(1);
+    }
+    expect(doc.querySelector(`a[href="/${locale}/tests/jung-cognitive-functions-test"]`)).not.toBeNull();
   });
 
   it.each([

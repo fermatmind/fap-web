@@ -15,6 +15,7 @@ import { getPersonalityCareerScene, readPersonalityCareerExamples } from "@/lib/
 import {
   MbtiComparisonFaq,
   MbtiReaderAside,
+  ReaderShortcut,
   MbtiReaderColumns,
   MbtiReaderHero,
   MbtiReaderMobileNav,
@@ -124,11 +125,11 @@ export async function loadTraditionalMbtiCurrentReader(slug: string) {
   };
 }
 
-async function TraditionalIntjCareerExploration() {
-  const scene = getPersonalityCareerScene("intj");
+async function TraditionalCareerExploration({ slug }: { slug: string }) {
+  const scene = getPersonalityCareerScene(slug);
   if (!scene?.title["zh-TW"] || !scene.intro["zh-TW"]) return null;
   const cards = await readPersonalityCareerExamples("zh-TW", scene);
-  return <PersonalityCareerExploration locale="zh-TW" type="INTJ" title={scene.title["zh-TW"]}
+  return <PersonalityCareerExploration locale="zh-TW" type={slug.toUpperCase()} title={scene.title["zh-TW"]}
     intro={scene.intro["zh-TW"]} cards={cards} scene={scene} />;
 }
 
@@ -194,7 +195,7 @@ export function TraditionalMbtiCurrentReader({ reader }: {
         footer={kind === "detail" ? <div className="px-7 pb-7 sm:px-10 sm:pb-10 lg:px-14">{testLink}</div> : undefined}
       >
 
-        {kind === "comparison" ? testLink : null}
+        {kind === "comparison" ? testLink : reader.sections.find(section=>section.key==="quick_answer")?.content}
       </MbtiReaderHero>
 
       <MbtiReaderMobileNav aria-label="閱讀目錄">
@@ -213,9 +214,10 @@ export function TraditionalMbtiCurrentReader({ reader }: {
               </li>
             ))}
           </MbtiReaderToc>
+          {slug&&<ReaderShortcut slug={slug} locale="zh-TW"/>}
         </MbtiReaderAside>
         <MbtiReaderSections data-testid={kind === "comparison" ? "personality-comparison-primary-sections" : "personality-detail-v85-primary-sections"}>
-          {reader.sections.map(section => {
+          {reader.sections.filter(section=>kind!=="detail"||section.key!=="quick_answer").map(section => {
             if (section.key === "meaning" && cognitiveFunctionSupplement && section.bodyMd && section.projectionSection) {
               const { after } = splitMarkdownBeforeAtSuffixHeading(section.bodyMd);
               if (after) {
@@ -234,8 +236,8 @@ export function TraditionalMbtiCurrentReader({ reader }: {
               <div key={section.key}>
                 {section.content}
                 {section.key === "meaning" ? cognitiveFunctionSupplement : null}
-                {reader.canonical === "/zh-TW/personality/intj" && section.key === "work_style"
-                  ? <TraditionalIntjCareerExploration /> : null}
+                {kind === "detail" && slug && /^[ei][sn][tf][jp]$/.test(slug) && section.key === "work_style"
+                  ? <TraditionalCareerExploration slug={slug} /> : null}
               </div>
             );
           })}

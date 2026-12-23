@@ -157,11 +157,12 @@ describe("mbti entry surface contract", () => {
   it("wires personality index with entry tracking and the type directory", () => {
     const source = read("app/(localized)/[locale]/personality/page.tsx");
 
-    expect(source).toContain('<AnalyticsPageViewTracker eventName="landing_view"');
+    expect(source).toMatch(/<AnalyticsPageViewTracker\s+eventName="landing_view"/);
     expect(source).toContain('entrySurface: "mbti_personality_index"');
     expect(source).toContain('sourcePageType: "personality_index"');
     expect(source).toContain('data-testid="personality-type-group-browse"');
-    expect(source).toContain('data-testid="personality-type-directory"');
+    expect(source).toContain("<MbtiHubTypeGuide");
+    expect(read("components/personality/MbtiHubTypeGuide.tsx")).toContain('data-testid="personality-type-directory"');
     expect(source).toContain("buildPersonalityHubPayload({");
     expect(source).toContain('targetAction: "entry_view"');
     expect(source).not.toContain('data-testid="personality-two-main-doors"');

@@ -11,7 +11,8 @@ describe("personality entry main action contract", () => {
 
   it("keeps the personality index focused on the direct type directory", () => {
     expect(source).toContain('data-testid="personality-type-group-browse"');
-    expect(source).toContain('data-testid="personality-type-directory"');
+    expect(source).toContain("<MbtiHubTypeGuide");
+    expect(read("components/personality/MbtiHubTypeGuide.tsx")).toContain('data-testid="personality-type-directory"');
     expect(source).not.toContain("看懂你的人格类型");
     expect(source).not.toContain("我还不知道自己的类型");
     expect(source).not.toContain("先做一次 MBTI 测试");
