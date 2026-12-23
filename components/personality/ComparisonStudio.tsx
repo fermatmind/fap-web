@@ -73,6 +73,17 @@ const labels = {
     "Gap",
   ],
 };
+const profileTestLinks: Partial<Record<DisplayLocale, Record<string, string>>> =
+  {
+    en: {
+      INFP: "Wondering if you’re INFP? Take the free test",
+      INFJ: "Could you be INFJ? Take the free test",
+    },
+    "zh-TW": {
+      INFP: "想知道自己是不是 INFP？做免費性格測試",
+      INFJ: "想知道自己是不是 INFJ？做免費人格測驗",
+    },
+  };
 const axes = ["EI", "SN", "TF", "JP", "AT"];
 function ReportCard({
   code,
@@ -205,7 +216,7 @@ function ReportCard({
             : "/" + locale + "/tests/mbti-personality-test-16-personality-types"
         }
       >
-        {pair ? link : l[11]}
+        {pair ? link : (profileTestLinks[locale]?.[code] ?? l[11])}
         <span aria-hidden>↗</span>
       </a>
     </article>

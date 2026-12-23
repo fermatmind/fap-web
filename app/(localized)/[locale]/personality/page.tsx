@@ -235,6 +235,13 @@ function Finish({ locale }: { locale: DisplayLocale }) {
       <h2>
         {t("你是哪一种人格？", "你是哪一種人格？", "Which type are you?")}
       </h2>
+      {locale === "en" && (
+        <p>
+          Both versions explore the four Myers-Briggs preference pairs.
+          FermatMind offers an independent self-assessment, separate from the
+          official MBTI® instrument.
+        </p>
+      )}
       <a href={take + "mbti_144"}>
         {t("144 题完整版", "144 題完整版", "Full test · 144 questions")} →
       </a>
@@ -242,6 +249,14 @@ function Finish({ locale }: { locale: DisplayLocale }) {
         {t("93 题快速版", "93 題快速版", "Quick test · 93 questions")} →
       </a>
       <p>
+        {locale === "zh-TW" && (
+          <Link
+            href="/zh-TW/tests/explore/introvert-extrovert"
+            prefetch={false}
+          >
+            只想了解自己偏內向還是外向？做 10 題 I 人 E 人測驗 →
+          </Link>
+        )}
         <a href={"/" + locale + "/tests/jung-cognitive-functions-test"}>
           {t(
             "探索荣格认知功能",

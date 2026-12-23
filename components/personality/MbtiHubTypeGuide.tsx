@@ -63,8 +63,8 @@ export function MbtiHubTypeGuide({
             <a href={mbtiTestHref} lang={locale}>
               {text(
                 "还不知道自己的类型？免费测一下",
-                "還不知道自己的類型？免費測一下",
-                "Unsure of your type? Take the free test",
+                "還不確定自己的類型？免費做 MBTI 人格測驗",
+                "Take the free 16 personality types test",
               )}{" "}
               →
             </a>
@@ -155,7 +155,15 @@ export function MbtiHubTypeGuide({
                         (k) =>
                           variants[k] && (
                             <a key={k} href={variants[k]}>
-                              {k.replace("-VS-", " × ")}
+                              {k.includes("-VS-")
+                                ? k.replace("-VS-", " vs ") +
+                                  text(" 的区别", " 的差別", "")
+                                : k +
+                                  text(
+                                    " 是什么意思？",
+                                    " 是什麼意思？",
+                                    " meaning",
+                                  )}
                             </a>
                           ),
                       )}
@@ -163,7 +171,11 @@ export function MbtiHubTypeGuide({
                         .filter(([a, b]) => x.code === a || x.code === b)
                         .map(([a, b, href]) => (
                           <a href={href} key={href}>
-                            {a} × {b}
+                            {text(
+                              a + " 和 " + b + " 的区别",
+                              a + " 與 " + b + " 的差別",
+                              a + " vs " + b,
+                            )}
                           </a>
                         ))}
                     </details>

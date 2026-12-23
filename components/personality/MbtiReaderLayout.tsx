@@ -1,3 +1,4 @@
+import { readingGuide } from "@/lib/personality/mbtiReadingGuide";
 import { MBTI_GUIDE_TYPES } from "@/lib/personality/mbtiTypeGuide";
 import { MBTI_ENTRY_TEST_SLUG } from "@/lib/mbti/entryTracking";
 import { ComparisonStudio } from "./ComparisonStudio";
@@ -49,7 +50,8 @@ export function MbtiReaderHero({
   const codes = slug.toUpperCase().split("-VS-");
   const valid = codes.every((c) => /^[EI][NS][TF][JP](-[AT])?$/.test(c));
   const lead =
-    summary?.match(/^.*?(?:[。！？]|[.!?](?=\s|$)|\n)/u)?.[0] || summary;
+    summary?.match(/^.*?(?:[。！？]|(?<!\bvs)[.!?](?=\s|$)|\n)/iu)?.[0] ||
+    summary;
   const rest = summary?.slice(lead?.length).trim();
   const pair = kind === "comparison";
   const base = codes[0].slice(0, 4),
@@ -78,33 +80,11 @@ export function MbtiReaderHero({
           ? text("自我确信型", "自信型", "Assertive")
           : text("动荡型", "動盪型", "Turbulent"))
       : names[0] + text("型", "型", "");
-  const differing = [...base]
-    .filter((x, i) => pair && x !== codes[1][i])
-    .map((x) =>
-      ["EI", "SN", "TF", "JP"]
-        .find((a) => a.includes(x))
-        ?.split("")
-        .join("/"),
-    )
-    .join(" · ");
-  const focus = MBTI_GUIDE_TYPES.find((t) => t.code === base)?.focus[locale];
-  const scene = suffix
-    ? focus +
-      (locale === "en" ? " " : "") +
-      text(
-        "如果有人追问理由，你对自己的判断还有多少把握？",
-        "如果有人追問原因，你對自己的判斷還有多少信心？",
-        "How confident do you feel when someone asks you to explain your choice?",
-      )
-    : pair
-      ? text(
-          "先看看你们在哪些偏好上有所不同",
-          "先看看彼此有哪些偏好不同",
-          "Start with the preferences that differ",
-        ) +
-        " · " +
-        differing
-      : focus;
+  const guide =
+    valid && codes[0] !== codes[1] ? readingGuide(codes, locale) : undefined;
+  const scene =
+    guide?.scene ??
+    MBTI_GUIDE_TYPES.find((t) => t.code === base)?.focus[locale];
   return (
     <>
       <section
@@ -134,12 +114,14 @@ export function MbtiReaderHero({
               children
             ) : (
               <a href="#reader-start">
-                {text("阅读解读", "閱讀解析", "Read the guide")} ↓
+                {guide?.action ??
+                  text("阅读解读", "閱讀解析", "Read the guide")}{" "}
+                ↓
               </a>
             )}
             {pair ? (
               <a href="#reader-start">
-                {text("查看对照", "查看對照", "Compare")} ↓
+                {guide?.action ?? text("查看对照", "查看對照", "Compare")} ↓
               </a>
             ) : (
               <a href={atHref}>{at} ↗</a>
@@ -162,6 +144,9 @@ export function MbtiReaderHero({
               </a>
             )}
             {locale === "zh-TW" && !suffix && <a href={atHref}>{at}</a>}
+            {guide?.related && (
+              <a href={guide.related.href}>{guide.related.label}</a>
+            )}
             {footer}
             {locale === "zh-TW" && (
               <a
