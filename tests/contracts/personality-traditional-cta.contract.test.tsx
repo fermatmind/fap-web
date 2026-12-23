@@ -65,13 +65,15 @@ describe("Traditional MBTI personality reading CTA", () => {
     expect(doc.querySelectorAll(`article details a[href="${cross}"]`)).toHaveLength(2);
     for (const code of ["INTJ", "INTP"]) {
       const card = doc.querySelector(`[data-testid="personality-quick-type-${code}"]`);
-      expect(card?.querySelector(`details a[href="${cross}"]`)?.textContent).toContain("INTJ × INTP");
+      expect(card?.querySelector(`details a[href="${cross}"]`)?.textContent).toBe(
+        locale === "zh-TW" ? "INTJ 與 INTP 的差別" : locale === "zh" ? "INTJ 和 INTP 的区别" : "INTJ vs INTP",
+      );
     }
     expect(doc.querySelector(`#similar-types a[href="${cross}"]`)).not.toBeNull();
     expect(doc.querySelector(`#browse a[href="${cross}"]`)).not.toBeNull();
     const primary = doc.querySelectorAll(`#type-directory a[href="${test}"]`);
     expect(primary).toHaveLength(1);
-    if (locale === "zh-TW") expect(primary[0].textContent).toContain("免費測一下");
+    if (locale === "zh-TW") expect(primary[0].textContent).toBe("還不確定自己的類型？免費做 MBTI 人格測驗 →");
     for (const form of ["mbti_144", "mbti_93"]) {
       expect(doc.querySelectorAll(`a[href="${test}/take?form=${form}"]`)).toHaveLength(1);
     }

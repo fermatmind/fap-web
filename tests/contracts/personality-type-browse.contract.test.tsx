@@ -84,7 +84,7 @@ describe("personality type browse contract", () => {
       for (const card of group.cards) {
         const base = card.typeCode.split("-")[0];
         const link = section?.querySelector(`article details a[href="${card.href}"]`);
-        expect(link?.textContent).toBe(card.typeCode);
+        expect(link?.textContent).toBe(`${card.typeCode} 是什么意思？`);
         expect(link?.closest("article")?.querySelector("strong")?.textContent).toBe(base);
       }
     }
