@@ -15,12 +15,6 @@ describe("MBTI career task projection", () => {
     const directOnly = ["en/intj", "en/isfj", "en/estp", "en/estj", "en/entj"];
     const all = Object.keys(scenes).flatMap(type => ["en", "zh", "zh-TW"].map(locale => locale + "/" + type));
     expect(enabled.sort()).toEqual(all.filter(key => !directOnly.includes(key)).sort());
-    const snapshots = Object.keys(scenes).flatMap(type =>
-      getPersonalityCareerScene(type)?.comparison.snapshotLocales?.map(locale => locale + "/" + type) ?? []);
-    expect(snapshots.sort()).toEqual([
-      ...["entj","esfj","esfp","estj","estp","infj","intj","isfj","istj","istp"].map(t => "zh/" + t),
-      ...["enfj","enfp","entp","esfj","esfp","intp","isfp","istj","istp"].map(t => "en/" + t),
-    ].sort());
     expect(getPersonalityCareerScene("infp-a")).toBeUndefined();
     expect(getPersonalityCareerScene("infp-vs-intp")).toBeUndefined();
   });

@@ -30,6 +30,20 @@ describe("Career tools use consent and independent task units", () => {
     trackCareerToolEvent("career_worksheet_started", { locale: "zh", toolRunId: run });
     expect(trackEvent).not.toHaveBeenCalled();
   });
+  it.each(["zh", "zh-TW", "en"])("limits embedded attribution to the public %s profile", language => {
+    const original = window.location.href;
+    try {
+      const path = "/" + language + "/personality/intj";
+      window.history.replaceState(null, "", path + "?note=private#career-compare-worksheet");
+      window.localStorage.setItem("fm_consent_v1", JSON.stringify({ analytics: "granted" }));
+      trackCareerToolEvent("career_compare_entered", { locale: language === "en" ? "en" : "zh", toolRunId: run });
+      expect(trackEvent).toHaveBeenCalledWith("career_compare_entered",
+        expect.objectContaining({ locale: language, landing_path: path }));
+      expect(JSON.stringify(trackEvent.mock.calls)).not.toContain("private");
+    } finally {
+      window.history.replaceState(null, "", original);
+    }
+  });
   it("emits only task metadata, and keeps requests distinct from confirmed copy", () => {
     window.localStorage.setItem("fm_consent_v1", JSON.stringify({ analytics: "granted" }));
     trackCareerToolEvent("career_worksheet_copy_succeeded", { locale: "zh", toolRunId: run, outputFormat: "text" });

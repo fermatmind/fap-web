@@ -12,7 +12,7 @@ export type CareerScene = {
   title: LocalizedCopy;
   intro: LocalizedCopy;
   examples: Array<{ slug: string; question: LocalizedCopy }>;
-  comparison: { snapshotLocales?: readonly string[]; title: LocalizedCopy; brief: LocalizedCopy; prompts: LocalizedCopy[] };
+  comparison: { title: LocalizedCopy; brief: LocalizedCopy; prompts: LocalizedCopy[] };
 };
 
 const scenes: Record<string, CareerScene> = sceneCopy;

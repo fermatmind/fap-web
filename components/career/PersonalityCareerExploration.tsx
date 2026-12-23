@@ -10,7 +10,7 @@ import type { DisplayLocale } from '@/lib/i18n/locales';
 
 // Reuse the same validated public revision for the two exercise columns.
 function comparisonSnapshot(card: PersonalityCareerCard) {
-  const { content, hero, seo } = card.page;
+  const { content, hero, seo, displayLocale } = card.page;
   const keys = new Set<string>(CAREER_COMPARE_ROWS.slice(1).flatMap(row => row.copyKeys));
   const blocks = content.blocks.filter(block => block.availability === 'available').map(block => ({
     ...block,
@@ -22,7 +22,7 @@ function comparisonSnapshot(card: PersonalityCareerCard) {
   const items = personalityCareerTasks(card.page).map(item => ({
     ...item, copyKey: 'career.item.responsibilities-block',
   }));
-  return { hero, seo, content: { ...content, blocks: [
+  return { hero, seo, displayLocale, content: { ...content, displayLocale: displayLocale ?? content.displayLocale, blocks: [
     { ...duties, id: duties.id + '-tasks', items },
     ...blocks,
   ] } };
@@ -41,12 +41,11 @@ export function PersonalityCareerExploration({ locale, type, title, intro, cards
   const firstCard = cards.find(card => card.slug === first?.slug);
   const secondCard = cards.find(card => card.slug === second?.slug);
   const [firstPrompt, secondPrompt] = scene?.comparison.prompts ?? [];
-  const reuseProfiles = scene?.comparison.snapshotLocales?.includes(locale);
   const comparison: EmbeddedComparison | undefined = scene && firstCard && secondCard && firstPrompt?.[locale] && secondPrompt?.[locale] ? {
     id: `${id}-compare`,
     pair: [
-      { slug: firstCard.slug, name: firstCard.page.content.subject.name, snapshot: reuseProfiles ? comparisonSnapshot(firstCard) : undefined },
-      { slug: secondCard.slug, name: secondCard.page.content.subject.name, snapshot: reuseProfiles ? comparisonSnapshot(secondCard) : undefined },
+      { slug: firstCard.slug, name: firstCard.page.content.subject.name, snapshot: comparisonSnapshot(firstCard) },
+      { slug: secondCard.slug, name: secondCard.page.content.subject.name, snapshot: comparisonSnapshot(secondCard) },
     ],
     worksheet: {
       title: scene.comparison.title[locale] ?? title,
@@ -127,15 +126,7 @@ export function PersonalityCareerExploration({ locale, type, title, intro, cards
             ))}
           </ul>
 
-      {comparison ? (tw
-        ? <section id={comparison.id} className="scroll-mt-24 space-y-3 rounded-xl border p-5">
-          <h4 className="font-bold">{comparison.worksheet.title}</h4>
-          <p>{comparison.worksheet.brief}</p>
-          <ol className="list-decimal space-y-2 pl-5">
-            {comparison.worksheet.tasks.map(task => <li key={task.label}><strong>{task.label}：</strong>{task.prompt}</li>)}
-          </ol>
-        </section>
-        : <EmbeddedCareerCompare locale={locale} comparison={comparison} />) : null}
+      {comparison ? <EmbeddedCareerCompare key={locale + id} locale={locale} comparison={comparison} /> : null}
       <div className="rounded-xl bg-[#f8f2e9] p-4 sm:p-5">
         <p className="mb-3 text-sm leading-6 text-slate-800">{pick('Still deciding what you want to do more often at work? Start with your career interests.', '还没想好自己想多做哪些工作活动？可以先从职业兴趣开始。', '還不確定自己想多做哪類工作？可以先探索職業興趣。')}</p>
         <Link href={`/${locale}/tests/holland-career-interest-test-riasec`}
