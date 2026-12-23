@@ -7,6 +7,7 @@ import sceneCopy from './personalityCareerScenes.json';
 
 type LocalizedCopy = Record<Locale, string> & Partial<Record<"zh-TW", string>>;
 export type CareerScene = {
+  profileTaskLocales?: readonly string[];
   title: LocalizedCopy;
   intro: LocalizedCopy;
   examples: Array<{ slug: string; question: LocalizedCopy }>;
@@ -22,9 +23,9 @@ export function getPersonalityCareerScene(slug: string): CareerScene | undefined
 export async function readPersonalityCareerExamples(locale: DisplayLocale, scene: CareerScene) {
   const examples = scene.examples.flatMap(({ slug, question }) => {
     const evidence = getReleasedCareerInterestEvidence(slug);
-    return evidence ? [{ slug, question, onet: evidence.onet, interests: evidence.interest }] : [];
+    return evidence && question[locale]?.trim() ? [{ slug, question, onet: evidence.onet, interests: evidence.interest }] : [];
   });
-  return readCareerExamples(locale, examples);
+  return readCareerExamples(locale, examples, scene.profileTaskLocales?.includes(locale) ?? false);
 }
 
 type CareerExample = {
@@ -36,34 +37,54 @@ type CareerExample = {
 
 export type PersonalityCareerCard = CareerExample & {
   page: CareerPage;
+  fromProfile: boolean;
   tasks: string[];
   taskSourceRefs: string[];
   href: string;
   occupationalCategory: string;
 };
 
-async function readCareerExamples(locale: DisplayLocale, examples: CareerExample[]): Promise<PersonalityCareerCard[]> {
+async function readCareerExamples(locale: DisplayLocale, examples: CareerExample[], allowProfileTasks: boolean): Promise<PersonalityCareerCard[]> {
   const candidates = await Promise.all(examples.map(async (example) => {
     const read = await readPublishedCareerTaskPage(locale, example.slug, 'server-cache');
     if (read.state !== 'ready' || !read.page.content.subject.summary) return null;
     const { page } = read;
-    const taskItems = careerCompareItems(page, ['career.item.responsibilities-block']).filter(item => {
+    const duties = careerCompareItems(page, ['career.item.responsibilities-block']);
+    const taskItems = duties.filter(item => {
       return item.type === 'list' && Array.isArray(item.data.entries) &&
         page.content.sources.some(source => item.sourceRefs.includes(source.id) &&
           source.url?.match(/^https:\/\/(?:www\.)?onetonline\.org\/link\/(?:details|summary|custom)\/([\d.-]+)(?:[/?#]|$)/u)?.[1] === example.onet);
     });
-    const entries = taskItems.flatMap(item => Array.isArray(item.data.entries) ? item.data.entries : []);
-    const tasks = [...new Set(entries.filter((entry): entry is string => typeof entry === 'string')
-      .map(entry => entry.trim()).filter(Boolean))].slice(0, 3);
-    if (tasks.length !== 3) return null;
+    const sourced = collectTasks(taskItems);
+    const fromProfile = sourced.size < 3;
+    if (fromProfile && !allowProfileTasks) return null;
+    const published = fromProfile ? collectTasks(duties) : sourced;
+    if (!published.size) return null;
     return {
-      ...example, page, tasks,
-      taskSourceRefs: [...new Set(taskItems.flatMap(item => item.sourceRefs))],
+      ...example, page, tasks: [...published.keys()], fromProfile,
+      taskSourceRefs: [...new Set([...published.values()].flat())],
       href: `/${locale}/career/jobs/${example.slug}#fit`,
       occupationalCategory: `O*NET-SOC ${example.onet}`,
     };
   }));
   return candidates.filter(card => card !== null);
+}
+
+function collectTasks(rows: ReturnType<typeof careerCompareItems>) {
+  const published = new Map<string, string[]>();
+  for (const row of rows) {
+    const values = row.type === 'list' ? row.data.entries : row.type === 'prose' ? row.data.paragraphs : null;
+    if (!Array.isArray(values)) continue;
+    for (const value of values) {
+      if (typeof value !== 'string') continue;
+      const text = value.trim();
+      if (!text || /^(?:暂无|暫無|待补|待補)|^(?:not available|insufficient evidence|no data|placeholder|tbd|n\/a)\b/i.test(text)) continue;
+      if (!published.has(text)) published.set(text, row.sourceRefs);
+      if (published.size === 3) break;
+    }
+    if (published.size === 3) break;
+  }
+  return published;
 }
 
 export function personalityCareerItemList(cards: PersonalityCareerCard[], title: string) {

@@ -67,10 +67,13 @@ export function PersonalityCareerExploration({ locale, type, title, intro, cards
                 <details className="space-y-3">
                 <summary className="cursor-pointer text-sm font-semibold">{pick("Daily work, pay and sources","日常任务、薪资参考与来源","日常任務、薪資參考與來源")}</summary>
                 <div>
-                  <h5 className="m-0 text-sm font-bold">{pick('3 daily tasks', '3 项日常任务', '3 項日常工作')}</h5>
+                  <h5 className="m-0 text-sm font-bold">{card.fromProfile ? pick('Work examples', '工作示例', '工作實例') : pick('3 daily tasks', '3 项日常任务', '3 項日常工作')}</h5>
                   <ul className="mt-2 list-disc space-y-1 pl-5 text-sm leading-6 text-slate-700">
                     {card.tasks.map(task => <li data-career-card-task key={task}>{task}</li>)}
                   </ul>
+                  {card.fromProfile && <Link className="text-sm underline" href={card.href.split('#')[0]} prefetch={false}>
+                    {pick('Source · ','职责来源 · ','工作內容來源 · ')}{card.page.content.subject.name}
+                  </Link>}
                   <CareerEvidenceLine content={card.page.content} sourceRefs={card.taskSourceRefs} />
                 </div>
                 <dl className="space-y-3 border-t border-slate-200 pt-3 text-sm leading-6 [overflow-wrap:anywhere]">

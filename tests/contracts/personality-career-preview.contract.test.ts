@@ -7,7 +7,7 @@ import { getReleasedCareerInterestEvidence } from "@/lib/career/interestRelease"
 import scenes from "@/lib/career/personalityCareerScenes.json";
 
 describe("editorial career scenes on MBTI profiles", () => {
-  it("binds three distinct confirmed careers and a bilingual exercise to each enabled type", () => {
+  it("binds three distinct confirmed careers and a trilingual exercise to each enabled type", () => {
     expect(Object.keys(scenes)).toHaveLength(16);
     for (const [type, scene] of Object.entries(scenes)) {
       expect(type).toMatch(/^[ie][sn][tf][jp]$/);
@@ -15,7 +15,7 @@ describe("editorial career scenes on MBTI profiles", () => {
       const slugs = new Set<string>();
       const codes = new Set<string>();
       expect(scene.comparison.prompts).toHaveLength(2);
-      for (const locale of ["zh", "en"] as const) {
+      for (const locale of ["zh", "zh-TW", "en"] as const) {
         expect(scene.title[locale]).not.toBe("");
         expect(scene.intro[locale]).not.toBe("");
         expect(scene.comparison.title[locale]).not.toBe("");

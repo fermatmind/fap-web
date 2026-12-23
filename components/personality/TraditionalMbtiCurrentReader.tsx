@@ -125,11 +125,11 @@ export async function loadTraditionalMbtiCurrentReader(slug: string) {
   };
 }
 
-async function TraditionalIntjCareerExploration() {
-  const scene = getPersonalityCareerScene("intj");
+async function TraditionalCareerExploration({ slug }: { slug: string }) {
+  const scene = getPersonalityCareerScene(slug);
   if (!scene?.title["zh-TW"] || !scene.intro["zh-TW"]) return null;
   const cards = await readPersonalityCareerExamples("zh-TW", scene);
-  return <PersonalityCareerExploration locale="zh-TW" type="INTJ" title={scene.title["zh-TW"]}
+  return <PersonalityCareerExploration locale="zh-TW" type={slug.toUpperCase()} title={scene.title["zh-TW"]}
     intro={scene.intro["zh-TW"]} cards={cards} scene={scene} />;
 }
 
@@ -236,8 +236,8 @@ export function TraditionalMbtiCurrentReader({ reader }: {
               <div key={section.key}>
                 {section.content}
                 {section.key === "meaning" ? cognitiveFunctionSupplement : null}
-                {reader.canonical === "/zh-TW/personality/intj" && section.key === "work_style"
-                  ? <TraditionalIntjCareerExploration /> : null}
+                {kind === "detail" && slug && /^[ei][sn][tf][jp]$/.test(slug) && section.key === "work_style"
+                  ? <TraditionalCareerExploration slug={slug} /> : null}
               </div>
             );
           })}
