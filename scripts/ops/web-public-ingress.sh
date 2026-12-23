@@ -93,7 +93,9 @@ active_history_release() {
 
 prepare_history_ingress() {
   local release main assets previous connections files limit
-  release="$(active_history_release "${RELEASE_ID#*-}")"
+  local web_sha="${RETAINED_WEB:-${RELEASE_ID#*-}}"
+  [[ "$web_sha" =~ ^[a-f0-9]{40}$ ]] || fail "invalid Web revision"
+  release="$(active_history_release "$web_sha")"
   [[ "$release" == /* && "$release" != *$'\n'* ]] || fail "expected one active Next.js release for the ingress SHA"
   local bundle_dir="$release/.next/history-ingress"
   local avatar_source="$release/public/images/global-history"
@@ -112,6 +114,11 @@ prepare_history_ingress() {
   (( files >= 2 * connections )) || fail "worker file descriptor limit is too small"
   limit="$(systemctl show docker.service -p LimitNOFILE --value)"
   [[ "$limit" == infinity || "$limit" =~ ^[1-9][0-9]*$ && "$limit" -ge "$files" ]] || fail "Docker service hard file descriptor limit is too small"
+  if [[ -n "${RETAINED_WEB:-}" ]]; then
+    cmp -s "$main" "$bundle_dir/nginx.conf" || fail "retained nginx main drift"
+    sudo -n test -d "$assets/current" || fail "retained history assets missing"
+    return 0
+  fi
   # The live main config is a read-only file bind. Keep its inode so the
   # running container sees the validated candidate at the next reload.
   if ! cmp -s "$main" "$bundle_dir/nginx.conf"; then
