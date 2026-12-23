@@ -1,3 +1,6 @@
+import localesBySlug from "@/lib/personality/mbtiGuideLocales.json";
+import gallery from "@/lib/personality/mbtiGalleryCopy.json";
+
 import { describe, expect, it } from "vitest";
 import { readingGuide } from "@/lib/personality/mbtiReadingGuide";
 import slugs from "./mbti-reader-slugs.json";
@@ -44,3 +47,60 @@ describe.each(["zh", "zh-TW", "en"] as const)(
     });
   },
 );
+
+describe("localized MBTI reading intents", () => {
+  it("uses canonical routes and the selected locale only", () => {
+    const scopes: Record<string, string[]> = localesBySlug;
+    for (const [slug, locales] of Object.entries(scopes)) {
+      expect(slugs).toContain(slug);
+      expect(new Set(locales).size).toBe(locales.length);
+      for (const locale of locales)
+        expect(["en", "zh", "zh-TW"]).toContain(locale);
+    }
+    for (const locale of ["zh", "zh-TW", "en"] as const) {
+      const counts = { base: 0, suffix: 0, same: 0, cross: 0 };
+      expect(gallery[locale].intro).toContain("MBTI");
+      for (const slug of slugs) {
+        const codes = slug.toUpperCase().split("-VS-");
+        const [first, second] = codes;
+        const guide = readingGuide(codes, locale)!;
+        const active = !!scopes[slug]?.includes(locale);
+        const family = second
+          ? first.includes("-")
+            ? "same"
+            : "cross"
+          : first.includes("-")
+            ? "suffix"
+            : "base";
+        if (active) counts[family]++;
+        if (family === "base") {
+          expect(guide.action).toMatch(
+            active ? /四个字母|四個字母|stand for/ : /什么人格|什麼人格|mean/,
+          );
+          for (const part of guide
+            .related!.href.split("/")
+            .pop()!
+            .split("-vs-"))
+            expect(guide.related!.label).toContain(part.toUpperCase());
+        } else if (family === "suffix") {
+          expect(guide.action.endsWith(locale === "en" ? "?" : "？")).toBe(
+            active,
+          );
+          if (active && first.endsWith("-T"))
+            expect(guide.scene).toMatch(/思考|Thinking/);
+        } else {
+          expect(/[?？]/.test(guide.scene!)).toBe(active);
+          if (active)
+            for (const code of codes) expect(guide.scene).toContain(code);
+        }
+      }
+      expect(counts).toEqual(
+        {
+          zh: { base: 9, suffix: 26, same: 13, cross: 12 },
+          "zh-TW": { base: 9, suffix: 30, same: 13, cross: 41 },
+          en: { base: 15, suffix: 26, same: 13, cross: 102 },
+        }[locale],
+      );
+    }
+  });
+});

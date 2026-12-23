@@ -1,4 +1,5 @@
 import type { DisplayLocale } from "@/lib/i18n/locales";
+import guideLocales from "./mbtiGuideLocales.json";
 import gallery from "./mbtiGalleryCopy.json";
 
 // Published routes for the one-letter contrasts used by the directory's pair notes.
@@ -14,15 +15,35 @@ const contrasts = [
   "esfp-vs-estp",
 ];
 
+// Personality reading copy only. Evidence is scoped to a locale and the published
+// route order (MBTI-DEMAND520-20261223). Keep other locales on their existing copy.
+const localizedGuides: Record<string, readonly string[]> = guideLocales;
+
 export function readingGuide(codes: string[], locale: DisplayLocale) {
   const [first, second] = codes;
   const [base, suffix] = first.split("-");
   if (second && base === second.slice(0, 4) && !suffix) return;
   const t = (zh: string, tw: string, en: string) =>
     locale === "en" ? en : locale === "zh-TW" ? tw : zh;
+  const slugKey = codes.join("-vs-").toLowerCase();
+  const localized = localizedGuides[slugKey]?.includes(locale);
   const path = (slug: string) =>
     "/" + locale + "/personality/" + slug.toLowerCase();
   if (second && suffix) {
+    if (localized) {
+      return {
+        scene: t(
+          `同样收到修改意见，${first} 和 ${second} 面对压力时有什么区别？A 型可能仍相信原来的判断，T 型可能先回想自己漏掉了什么。两人都可能改得很仔细。`,
+          `同樣收到修改建議，${first} 和 ${second} 面對壓力時有什麼差別？A 型可能仍對自己的判斷有信心，T 型可能先回頭確認自己漏了什麼。兩人都可能改得很仔細。`,
+          `How do ${first} and ${second} respond to criticism? An Assertive person may feel confident deciding which edits to make. A Turbulent person may first wonder what they missed. Both can revise just as carefully.`,
+        ),
+        action: t(
+          "看 A 和 T 的区别",
+          "看 A 與 T 的差別",
+          "Compare A and T under stress",
+        ),
+      };
+    }
     return {
       scene: t(
         "同一份提案被退回，A 型可能仍相信原来的判断，T 型可能更在意自己漏掉了什么。两者都可能认真修改。",
@@ -80,6 +101,40 @@ export function readingGuide(codes: string[], locale: DisplayLocale) {
     };
     const left = examples[base[i]],
       right = examples[second[i]];
+    if (localized) {
+      const question = [
+        t(
+          "遇到难题时，两种人格会怎么理清思路？",
+          "碰到難題時，兩種類型會怎麼整理想法？",
+          "How do they work through a problem?",
+        ),
+        t(
+          "接手新项目时，两种人格会先关注什么？",
+          "接手新專案時，兩種類型會先留意什麼？",
+          "What do they notice first on a new project?",
+        ),
+        t(
+          "有人申请破例时，两种人格会先考虑什么？",
+          "有人希望破例時，兩種類型會先考慮什麼？",
+          "How do they weigh a request for an exception?",
+        ),
+        t(
+          "安排周末出游时，怎么分辨这两种人格？",
+          "規劃週末出遊時，怎麼分辨這兩種類型？",
+          "How might they plan a weekend trip differently?",
+        ),
+      ][i];
+      return {
+        scene:
+          question +
+          t(
+            `${base} 可能${left}，${second} 可能${right}。`,
+            `${base} 可能${left}，${second} 可能${right}。`,
+            ` ${base} may ${left}, while ${second} may ${right}.`,
+          ),
+        action: t("查看区别", "看差別", "Key differences") + " " + diff,
+      };
+    }
     return {
       scene:
         locale === "en"
@@ -89,6 +144,27 @@ export function readingGuide(codes: string[], locale: DisplayLocale) {
     };
   }
   if (suffix) {
+    if (localized) {
+      const assertive = suffix === "A";
+      return {
+        scene: assertive
+          ? t(
+              "比如，有人质疑你的方案，你可能对原来的判断仍有把握，同时愿意听听对方发现了什么。",
+              "例如，有人質疑你的提案，你可能仍對自己的判斷有信心，也願意聽聽對方發現了什麼。",
+              "If someone challenges your proposal, you might still trust your judgment and ask what they noticed. Being Assertive leaves room for changing your mind.",
+            )
+          : t(
+              "比如，别人只提了一处修改建议，你可能会重新检查整份方案。这里的后缀 T 描述自我评价，别把它和四字母中表示思考的 T 混淆。",
+              "例如，別人只提了一個修改建議，你可能會重新檢查整份提案。結尾的 T 描述自我評價，和四個字母中表示思考的 T 不同。",
+              "One suggested edit might prompt you to review your whole proposal. The final T means Turbulent. Only a T in the third position stands for Thinking.",
+            ),
+        action: t(
+          `${first} 的 ${suffix} 代表什么？`,
+          `${first} 的 ${suffix} 是什麼意思？`,
+          `What does ${first} mean?`,
+        ),
+      };
+    }
     return {
       scene:
         suffix === "A"
@@ -108,6 +184,27 @@ export function readingGuide(codes: string[], locale: DisplayLocale) {
   const slug = contrasts.find((s) =>
     s.split("-vs-").includes(base.toLowerCase()),
   );
+  if (localized && slug) {
+    const other = slug
+      .toUpperCase()
+      .split("-VS-")
+      .find((item) => item !== base);
+    return {
+      action: t(
+        `${base} 四个字母代表什么？`,
+        `${base} 四個字母是什麼意思？`,
+        `What does ${base} stand for?`,
+      ),
+      related: {
+        href: path(slug),
+        label: t(
+          `怎么区分 ${base} 和 ${other}？`,
+          `${base} 和 ${other} 怎麼分辨？`,
+          `How to tell ${base} and ${other} apart`,
+        ),
+      },
+    };
+  }
   return {
     action: t(
       base + " 是什么人格？",
