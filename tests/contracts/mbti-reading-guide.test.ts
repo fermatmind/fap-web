@@ -15,7 +15,8 @@ describe.each(["zh", "zh-TW", "en"] as const)(
       for (const slug of bases) {
         const guide = readingGuide([slug.toUpperCase()], locale);
         expect(guide?.action).toContain(slug.toUpperCase());
-        const link = guide?.related?.href ?? "";
+        if (!guide?.related) throw new Error(`Missing comparison for ${locale}/${slug}`);
+        const link = guide.related.href;
         expect(link).toMatch(new RegExp("^/" + locale + "/personality/"));
         const target = link.split("/").pop()!;
         expect(slugs).toContain(target);
@@ -88,11 +89,11 @@ describe("localized MBTI reading intents", () => {
           expect(guide.action).toMatch(
             active ? /四个字母|四個字母|stand for/ : /什么人格|什麼人格|mean/,
           );
-          for (const part of guide
-            .related!.href.split("/")
+          if (!guide.related) throw new Error(`Missing comparison for ${locale}/${first}`);
+          for (const part of guide.related.href.split("/")
             .pop()!
             .split("-vs-"))
-            expect(guide.related!.label).toContain(part.toUpperCase());
+            expect(guide.related.label).toContain(part.toUpperCase());
         } else if (family === "suffix") {
           expect(guide.action.endsWith(locale === "en" ? "?" : "？")).toBe(
             active,

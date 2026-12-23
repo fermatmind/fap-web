@@ -20,11 +20,10 @@ describe("bilingual personality test version disclosure", () => {
     const formCode = new URL(href, "https://fermatmind.com").searchParams.get("form");
     const form = resolveMbtiFormMeta(formCode);
     expect(formCode).toBe(DEFAULT_MBTI_FORM_CODE);
-    expect(screen.getByTestId("mbti-personality-version-note")).toHaveTextContent(
-      locale === "zh"
-        ? `${form.questionCount} 题 · 约 ${form.estimatedMinutes} 分钟。`
-        : `${form.questionCount} questions · About ${form.estimatedMinutes} minutes.`
-    );
+    expect(form.questionCount).toBe(144);
+    expect(form.estimatedMinutes).toBe(15);
+    const note = screen.getByTestId("mbti-personality-version-note");
+    expect(note.textContent).toBe(screen.getByRole("link").textContent);
     expect(screen.getByRole("link", { name: locale === "zh" ? "比较 93 题与 144 题版本" : "Compare 93- and 144-question versions" })).toHaveAttribute(
       "href", `/${locale}/tests/mbti-personality-test-16-personality-types#choose-version`
     );

@@ -36,7 +36,12 @@ describe("SEO-FREE-TEST-SECONDARY-CTA-04 contract", () => {
     expect(careerTests).toContain('test: "霍兰德职业兴趣测试（60 题）", path: "/tests/holland-career-interest-test-riasec"');
     expect(careerTests).toContain('test: "霍蘭德職業興趣測驗（60 題）", path: "/tests/holland-career-interest-test-riasec"');
     expect(careerTests).toContain("只想整理喜欢的活动，可以看霍兰德 60 题");
-    expect(read("app/(localized)/[locale]/personality/page.tsx")).toContain("开始 MBTI 免费测试");
+    const hub = read("app/(localized)/[locale]/personality/page.tsx");
+    expect(hub).toContain("<MbtiHubTypeGuide");
+    expect(hub).toContain("/tests/mbti-personality-test-16-personality-types");
+    const gallery = read("components/personality/MbtiHubTypeGuide.tsx");
+    expect(gallery).toContain("href={mbtiTestHref}");
+    expect(gallery).toContain("还不知道自己的类型？免费测一下");
     expect(read("components/personality/PersonalityMobileDecisionBar.tsx")).toContain("开始 MBTI 免费测试");
     expect(read("app/(localized)/[locale]/topics/[slug]/page.tsx")).toContain("开始 MBTI 免费测试");
     expect(read("components/personality/PublicContentAssetRenderer.tsx")).toContain("开始大五人格免费测试");
