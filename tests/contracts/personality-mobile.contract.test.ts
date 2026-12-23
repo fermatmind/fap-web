@@ -44,7 +44,12 @@ describe("personality mobile contract", () => {
 
     expect(pageSource).toContain("<TypeGroupBrowse");
     expect(pageSource).toContain('data-testid="personality-type-group-browse"');
-    expect(pageSource).toContain('data-testid="personality-type-directory"');
+    expect(pageSource).toContain("<MbtiHubTypeGuide");
+    expect(read("components/personality/MbtiHubTypeGuide.tsx")).toContain('data-testid="personality-type-directory"');
+    const gallery = read("components/personality/MbtiGallery.module.css").replace(/\s/g, "");
+    expect(gallery).toContain("grid-template-columns:repeat(4,minmax(0,1fr))");
+    expect(gallery).toMatch(/@media.*?\.rail\{[^}]*overflow-x:auto[^}]*scroll-snap-type:xmandatory/);
+    expect(gallery).toContain("scroll-snap-align:start");
     expect(pageSource).not.toContain("<TypeNavigatorWorkbench");
     expect(pageSource).not.toContain("<CareerIntelligencePreview");
     expect(quickLocateSource).toContain('id="personality-quick-locate"');

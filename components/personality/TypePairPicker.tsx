@@ -1,36 +1,64 @@
 "use client";
-import studio from "./ReaderStudio.module.css";
 import { useState } from "react";
 import Image from "next/image";
-import { MBTI_GUIDE_TYPES } from "@/lib/personality/mbtiTypeGuide";
+import { MBTI_GUIDE_TYPES as types } from "@/lib/personality/mbtiTypeGuide";
+import { getMbtiResultPortrait } from "@/lib/mbti/resultPortrait";
 import type { DisplayLocale } from "@/lib/i18n/locales";
+import gallery from "@/lib/personality/mbtiGalleryCopy.json";
+import s from "./MbtiGallery.module.css";
 
 export function TypePairPicker({
   locale,
   pairs,
+  withIndex = false,
 }: {
   locale: DisplayLocale;
   pairs: string[][];
+  withIndex?: boolean;
 }) {
   const [selection, setSelection] = useState(["INTJ", "INTP"]);
-  const link = pairs.find(
+  const [left, right] = selection;
+  const copy = gallery[locale];
+  const t = (zh: string, tw: string, en: string) =>
+    locale === "en" ? en : locale === "zh-TW" ? tw : zh;
+  const target = pairs.find(
     ([a, b]) => selection.includes(a) && selection.includes(b) && a !== b,
   );
-  const compare =
-    locale === "en" ? "Compare" : locale === "zh" ? "对比" : "比較";
+  const diff = copy.axes
+    .filter((_, i) => left[i] !== right[i])
+    .map((axis) => axis.split("").join(" / "))
+    .join(" · ");
+  const terms: Record<string, string[]> = copy.terms;
+  const cell = (letter: string) => (
+    <td>
+      <b>
+        {letter} {terms[letter][0]}
+      </b>
+      <span>{terms[letter][1]}</span>
+    </td>
+  );
   return (
-    <div className="min-w-0 text-center">
-      <div className={studio.pair}>
-        {selection.map((code, i) => {
-          const type = MBTI_GUIDE_TYPES.find((t) => t.code === code)!;
-          return (
-            <div
-              key={i}
-              className={studio.card}
-            >
+    <div className={s.compare} id="axes">
+      <div id="similar-types">
+        <h2>{t("对比两种人格", "對比兩種人格", "Compare two types")}</h2>
+        <p aria-live="polite">
+          {left} {t("与", "與", "and")} {right}{" "}
+          {t("的不同偏好", "的不同偏好", "differ on")} · {diff}
+        </p>
+        <div className={s.actors}>
+          {selection.map((code, i) => (
+            <div key={i}>
+              <Image
+                unoptimized
+                src={getMbtiResultPortrait(code)!}
+                width={168}
+                height={200}
+                alt=""
+              />
               <select
-                aria-label={compare + " " + (i + 1)}
-                className="min-h-11 w-full rounded-xl border border-indigo-200 bg-indigo-50 px-2 font-bold text-indigo-950"
+                aria-label={
+                  t("选择类型", "選擇類型", "Select type") + " " + (i + 1)
+                }
                 value={code}
                 onChange={(e) =>
                   setSelection(
@@ -38,48 +66,97 @@ export function TypePairPicker({
                   )
                 }
               >
-                {MBTI_GUIDE_TYPES.map((t) => (
+                {types.map((x) => (
                   <option
-                    key={t.code}
-                    value={t.code}
-                    disabled={selection[1 - i] === t.code}
+                    key={x.code}
+                    disabled={selection[1 - i] === x.code}
+                    value={x.code}
                   >
-                    {t.code} · {t.nickname[locale]}
+                    {x.code} {x.nickname[locale]}
                   </option>
                 ))}
               </select>
-              <Image
-                className="mx-auto h-32 w-full object-contain"
-                width={144}
-                height={144}
-                src={
-                  "/images/mbti/result-portraits/" +
-                  code.toLowerCase() +
-                  ".webp"
-                }
-                alt=""
-              />
-              <div className="my-2 flex flex-wrap gap-1">{code.split("").map((c,j)=><span key={c} className={selection[1-i][j]!==c?"rounded-md bg-slate-800 px-2 py-1 text-white":"px-1 py-1"}>{c}</span>)}</div>
-              <p className="text-sm leading-6 text-slate-700">
-                {type.focus[locale]}
-              </p>
             </div>
-          );
-        })}
+          ))}
+        </div>
+        <table aria-label={left + " vs " + right}>
+          <tbody>
+            {copy.labels.map((label, i) => (
+              <tr key={label} data-different={left[i] !== right[i]}>
+                {cell(left[i])}
+                <th scope="row">{label}</th>
+                {cell(right[i])}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        {target && (
+          <a className={s.primary} href={target[2]}>
+            {t("查看完整对比", "查看完整對比", "See full comparison")} →
+          </a>
+        )}
       </div>
-      <a
-        href={link?.[2] || "#type-directory"}
-        className="mt-4 inline-flex min-h-11 items-center font-semibold text-indigo-800"
-      >
-        {link
-          ? compare + " " + selection.join(" / ")
-          : locale === "en"
-            ? "All types"
-            : locale === "zh"
-              ? "全部类型"
-              : "全部類型"}{" "}
-        →
-      </a>
+      {withIndex && (
+        <>
+          <div className={s.suffix}>
+            <strong>{t("A/T 怎么读？", "A/T 怎麼讀？", "What is A/T?")}</strong>
+            <p>
+              {copy.suffix}{" "}
+              <a href="https://www.16personalities.com/articles/our-theory">
+                16Personalities ↗
+              </a>
+            </p>
+          </div>
+          <details open id="browse">
+            <summary>
+              {t("全部对比索引", "全部對比索引", "All comparisons")}
+            </summary>
+            <p>
+              {t(
+                "选一个类型，再选想对比的对象。",
+                "選一個類型，再選想對比的對象。",
+                "Choose a type, then select a comparison.",
+              )}
+            </p>
+            <div className={s.index}>
+              <div className={s.keys}>
+                {types.map(({ code, group }) => (
+                  <button
+                    key={code}
+                    data-group={group}
+                    type="button"
+                    aria-pressed={code === left}
+                    onClick={() =>
+                      setSelection([code, code === right ? left : right])
+                    }
+                  >
+                    {code}
+                  </button>
+                ))}
+              </div>
+              <div>
+                <h3>
+                  {left} ·{" "}
+                  {types.find((x) => x.code === left)?.nickname[locale]}
+                </h3>
+                <div className={s.links}>
+                  {pairs
+                    .filter(([a, b]) => a === left || b === left)
+                    .map(([a, b, href]) => (
+                      <a
+                        key={href}
+                        href={href}
+                        aria-current={target?.[2] === href ? "true" : undefined}
+                      >
+                        {a} × {b}
+                      </a>
+                    ))}
+                </div>
+              </div>
+            </div>
+          </details>
+        </>
+      )}
     </div>
   );
 }

@@ -23,6 +23,7 @@ import { CrossTypeDetailedSections } from "@/components/personality/CrossTypeDet
 import {
   MbtiComparisonFaq,
   MbtiReaderAside,
+  ReaderShortcut,
   MbtiReaderColumns,
   MbtiReaderHero,
   MbtiReaderMobileNav,
@@ -1331,9 +1332,8 @@ function PersonalityComparisonPage({
               eventProperties={{ ...mbtiEntryViewTrackingProps, target_action: "start_test" }}
               className="inline-flex rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#5f447e] shadow-sm transition hover:bg-white/90"
             >
-              {formatMbtiTestCtaLabel(locale)}
+              {locale==="zh"?"免费测 MBTI":"Free MBTI test"}
             </TrackedEntryCtaLink>
-            <MbtiTestVersionNote locale={locale} />
           </>
         ) : null}
       </MbtiReaderHero>
@@ -1343,6 +1343,7 @@ function PersonalityComparisonPage({
       <MbtiReaderColumns kind="comparison">
         <MbtiReaderAside data-testid="personality-comparison-section-map">
           <ComparisonReaderToc links={readerLinks} locale={locale} />
+          <ReaderShortcut slug={comparison.comparisonSlug} locale={locale}/>
         </MbtiReaderAside>
         <MbtiReaderSections data-testid="personality-comparison-primary-sections">
           {quickAnswerBody && !hasCurrentReaderSections ? (
@@ -1796,7 +1797,7 @@ export default async function PersonalityDetailPage({
   const intentLinks = hasV85Sections
     ? buildV85PersonalitySectionShortcuts(locale, v85Sections)
     : legacyIntentLinks;
-  const personalityBrowseHref = localizedPath(`/personality/${detail.canonicalTypeCode.toLowerCase()}-a-vs-${detail.canonicalTypeCode.toLowerCase()}-t`, locale);
+  const personalityBrowseHref = localizedPath(`/personality/${detail.routeSlug.slice(0,4)}-a-vs-${detail.routeSlug.slice(0,4)}-t`, locale);
   const portrait = getMbtiResultPortrait(detail.displayType);
   const heroImageUrl = portrait ?? detail.heroImageUrl;
   const baseDisplayType = detail.displayType.replace(/-[AT]$/i, "");
@@ -2003,6 +2004,7 @@ export default async function PersonalityDetailPage({
                 </li>
               ))}
             </MbtiReaderToc>
+            <ReaderShortcut slug={detail.routeSlug} locale={locale}/>
           </MbtiReaderAside>
           <MbtiReaderSections data-testid="personality-detail-v85-primary-sections">
             {hasCurrentReaderSections ? renderedProjectionSections : renderedLeadingProjectionSections}

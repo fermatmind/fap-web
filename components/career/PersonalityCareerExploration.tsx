@@ -12,6 +12,8 @@ export function PersonalityCareerExploration({ locale, type, title, intro, cards
   const zh = locale === 'zh';
   const tw = locale === 'zh-TW';
   const pick = (en: string, cn: string, traditional: string) => tw ? traditional : zh ? cn : en;
+  if (!cards.length) return null;
+  const heading = cards.length === scene?.examples.length ? title : cards.map(card=>card.page.content.subject.name).join(" · ");
   const id = `${type.toLowerCase()}-career-exploration`;
   const [first, second] = scene?.examples ?? [];
   const firstCard = cards.find(card => card.slug === first?.slug);
@@ -39,18 +41,17 @@ export function PersonalityCareerExploration({ locale, type, title, intro, cards
         <p className="m-0 flex items-center gap-2 text-sm font-semibold text-[#164760]">
           <Compass aria-hidden="true" size={18} /> {pick('Career exploration', '职业探索', '職涯探索')} · {type}
         </p>
-        <h3 id={`${id}-title`} className="mt-2 text-2xl font-bold leading-tight text-slate-950">{title}</h3>
+        <h3 id={`${id}-title`} className="mt-2 text-2xl font-bold leading-tight text-slate-950">{heading}</h3>
         <p className="mt-3 text-base leading-7 text-slate-800">{intro}</p>
         {comparison ? <a href={`#${comparison.id}`} className="mt-2 inline-flex min-h-11 items-center gap-2 font-semibold text-[#134d70] underline underline-offset-4">
           {pick('Jump to the career comparison and exercise', '直接看职业对比与试做', '跳至職涯比較與試做')} <ArrowDown aria-hidden="true" size={16} />
         </a> : null}
       </div>
-      {cards.length > 0 ? (
-        <>
+
           <p className="text-sm leading-6 text-slate-700">
             {pick('These profiles illustrate different tasks. Holland codes describe the U.S. occupations in O*NET. Check the region, year, and scope of each pay figure.', '下列职业是工作任务示例。霍兰德代码来自 O*NET 美国职业档案；薪资请看对应地区、年份及统计范围。', '以下職業用來對照工作任務。何倫碼來自 O*NET 美國職業資料；薪資請看地區、年份和統計範圍。')}
           </p>
-          <ul aria-label={title} className="m-0 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
+          <ul aria-label={heading} className={`m-0 grid list-none gap-4 p-0 ${cards.length>1?"sm:grid-cols-2":""} ${cards.length>2?"lg:grid-cols-3":""}`}>
             {cards.map(card => (
               <li key={card.slug} data-career-exploration-card className="min-w-0 space-y-3 rounded-2xl border border-slate-200 bg-white p-4 sm:p-5">
                 <h4 className="m-0 text-lg font-bold leading-snug">
@@ -63,6 +64,8 @@ export function PersonalityCareerExploration({ locale, type, title, intro, cards
                 </div>
                 <p data-career-card-description className="text-sm leading-6 text-slate-700">{card.page.content.subject.summary}</p>
                 <p className="border-l-2 border-[#e5ab70] pl-3 text-sm font-semibold leading-6 text-slate-900">{card.question[locale]}</p>
+                <details className="space-y-3">
+                <summary className="cursor-pointer text-sm font-semibold">{pick("Daily work, pay and sources","日常任务、薪资参考与来源","日常任務、薪資參考與來源")}</summary>
                 <div>
                   <h5 className="m-0 text-sm font-bold">{pick('3 daily tasks', '3 项日常任务', '3 項日常工作')}</h5>
                   <ul className="mt-2 list-disc space-y-1 pl-5 text-sm leading-6 text-slate-700">
@@ -93,11 +96,11 @@ export function PersonalityCareerExploration({ locale, type, title, intro, cards
                     );
                   })}
                 </dl>
+                </details>
               </li>
             ))}
           </ul>
-        </>
-      ) : <p role="status" className="text-sm text-slate-700">{pick('Career profiles are temporarily unavailable. Try again later.', '职业档案暂不可读，请稍后重试。', '暫時無法讀取職業資料，請稍後再試。')}</p>}
+
       {comparison ? (tw
         ? <section id={comparison.id} className="scroll-mt-24 space-y-3 rounded-xl border p-5">
           <h4 className="font-bold">{comparison.worksheet.title}</h4>

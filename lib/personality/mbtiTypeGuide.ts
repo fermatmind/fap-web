@@ -106,7 +106,7 @@ export const MBTI_GUIDE_TYPES: readonly MbtiGuideType[] = [
   {
     code: "ENFJ",
     group: "NF",
-    nickname: { en: "Protagonist", zh: "主人公", "zh-TW": "主角" },
+    nickname: { en: "Protagonist", zh: "主人公", "zh-TW": "主人公" },
     focus: {
       en: "Attends to group atmosphere and growth, often aligning direction and relationships.",
       zh: "关注团队氛围与人的成长，常主动协调方向与关系。",

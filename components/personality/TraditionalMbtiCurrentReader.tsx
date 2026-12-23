@@ -15,6 +15,7 @@ import { getPersonalityCareerScene, readPersonalityCareerExamples } from "@/lib/
 import {
   MbtiComparisonFaq,
   MbtiReaderAside,
+  ReaderShortcut,
   MbtiReaderColumns,
   MbtiReaderHero,
   MbtiReaderMobileNav,
@@ -194,7 +195,7 @@ export function TraditionalMbtiCurrentReader({ reader }: {
         footer={kind === "detail" ? <div className="px-7 pb-7 sm:px-10 sm:pb-10 lg:px-14">{testLink}</div> : undefined}
       >
 
-        {kind === "comparison" ? testLink : null}
+        {kind === "comparison" ? testLink : reader.sections.find(section=>section.key==="quick_answer")?.content}
       </MbtiReaderHero>
 
       <MbtiReaderMobileNav aria-label="閱讀目錄">
@@ -213,9 +214,10 @@ export function TraditionalMbtiCurrentReader({ reader }: {
               </li>
             ))}
           </MbtiReaderToc>
+          {slug&&<ReaderShortcut slug={slug} locale="zh-TW"/>}
         </MbtiReaderAside>
         <MbtiReaderSections data-testid={kind === "comparison" ? "personality-comparison-primary-sections" : "personality-detail-v85-primary-sections"}>
-          {reader.sections.map(section => {
+          {reader.sections.filter(section=>kind!=="detail"||section.key!=="quick_answer").map(section => {
             if (section.key === "meaning" && cognitiveFunctionSupplement && section.bodyMd && section.projectionSection) {
               const { after } = splitMarkdownBeforeAtSuffixHeading(section.bodyMd);
               if (after) {
