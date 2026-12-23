@@ -1,3 +1,5 @@
+import { personalityCareerTasks } from '@/lib/career/personalityCareerTasks';
+import { CAREER_COMPARE_ROWS } from '@/lib/career/compare';
 import Link from 'next/link';
 import { ArrowDown, ArrowRight, Compass } from 'lucide-react';
 import { EmbeddedCareerCompare, type EmbeddedComparison } from '@/components/career/EmbeddedDesignCareerCompare';
@@ -5,6 +7,26 @@ import { CareerEvidenceLine } from '@/components/career/display/CareerEvidenceLi
 import { buttonVariants } from '@/components/ui/button';
 import type { CareerScene, PersonalityCareerCard } from '@/lib/career/personalityCareerExploration';
 import type { DisplayLocale } from '@/lib/i18n/locales';
+
+// Reuse the same validated public revision for the two exercise columns.
+function comparisonSnapshot(card: PersonalityCareerCard) {
+  const { content, hero, seo } = card.page;
+  const keys = new Set<string>(CAREER_COMPARE_ROWS.slice(1).flatMap(row => row.copyKeys));
+  const blocks = content.blocks.filter(block => block.availability === 'available').map(block => ({
+    ...block,
+    items: block.items.filter(item => item.availability === 'available' && keys.has(item.copyKey)),
+  })).filter(block => block.items.length);
+  const duties = content.blocks.find(block => block.availability === 'available' &&
+    block.items.some(item => item.copyKey === 'career.item.responsibilities-block' && item.availability === 'available'));
+  if (!duties) return undefined;
+  const items = personalityCareerTasks(card.page).map(item => ({
+    ...item, copyKey: 'career.item.responsibilities-block',
+  }));
+  return { hero, seo, content: { ...content, blocks: [
+    { ...duties, id: duties.id + '-tasks', items },
+    ...blocks,
+  ] } };
+}
 
 export function PersonalityCareerExploration({ locale, type, title, intro, cards, scene }: {
   locale: DisplayLocale; type: string; title: string; intro: string; cards: PersonalityCareerCard[]; scene?: CareerScene;
@@ -19,11 +41,12 @@ export function PersonalityCareerExploration({ locale, type, title, intro, cards
   const firstCard = cards.find(card => card.slug === first?.slug);
   const secondCard = cards.find(card => card.slug === second?.slug);
   const [firstPrompt, secondPrompt] = scene?.comparison.prompts ?? [];
+  const reuseProfiles = scene?.comparison.snapshotLocales?.includes(locale);
   const comparison: EmbeddedComparison | undefined = scene && firstCard && secondCard && firstPrompt?.[locale] && secondPrompt?.[locale] ? {
     id: `${id}-compare`,
     pair: [
-      { slug: firstCard.slug, name: firstCard.page.content.subject.name },
-      { slug: secondCard.slug, name: secondCard.page.content.subject.name },
+      { slug: firstCard.slug, name: firstCard.page.content.subject.name, snapshot: reuseProfiles ? comparisonSnapshot(firstCard) : undefined },
+      { slug: secondCard.slug, name: secondCard.page.content.subject.name, snapshot: reuseProfiles ? comparisonSnapshot(secondCard) : undefined },
     ],
     worksheet: {
       title: scene.comparison.title[locale] ?? title,

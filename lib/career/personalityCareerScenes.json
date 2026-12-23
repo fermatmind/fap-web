@@ -1,14 +1,14 @@
 {
   "intj": {
     "title": {
-      "zh": "比较三种分析交付",
+      "zh": "比较统计推断、数学建模和供货安排",
       "en": "Compare three kinds of analytical work",
-      "zh-TW": "比較三種分析工作"
+      "zh-TW": "比較統計推論、數學建模與供貨安排"
     },
     "intro": {
-      "zh": "如果你偏好先把目标想清楚，可以用它来问工作条件：任务允许多少独立分析时间，谁复核假设，最后交付统计说明还是数学模型？拿两份真实招聘说明，圈出每周要做的任务和入职要求。类型和美国市场统计都不能预测个人收入。",
+      "zh": "你更愿意解释统计结果、建立数学模型，还是调整库存和发货计划？找两份招聘说明，圈出日常任务、入职要求和可独立分析的时间。人格类型和美国劳动力市场统计都不能预测个人收入。",
       "en": "If you prefer to define the goal before starting, turn that preference into questions about the job: how much time is set aside for analysis, who reviews the assumptions, and is the deliverable a statistical note or a mathematical model? Mark the recurring tasks and entry requirements in two real job postings. Type and U.S. labor statistics cannot predict your pay.",
-      "zh-TW": "如果你習慣先釐清目標，可以拿這項偏好來問工作條件：有多少時間能專心分析？誰審查假設？最後要交統計說明還是數學模型？找兩份實際職缺，圈出例行工作和入職條件。人格類型和美國行情都不能預測你的薪資。"
+      "zh-TW": "你想解釋統計結果、建立數學模型，還是調整庫存與出貨計畫？找兩則徵才資訊，圈出例行工作和應徵條件，再看看有多少時間能專心分析。人格類型和美國薪資統計都無法預測你的個人薪資。"
     },
     "examples": [
       {
@@ -43,23 +43,30 @@
         "zh-TW": "試做：統計推論與數學建模"
       },
       "brief": {
-        "zh": "假设一组发货记录显示周五延误较多，但有些仓库缺少时间记录。团队还想知道，在固定装车能力下调整发货批次会怎样。",
+        "zh": "假设周五发货延误较多，但部分仓库缺少发货时间记录。仓库每小时最多装车 60 箱，每批最多发 40 箱。团队想知道调整批次能否减少延误。",
         "en": "Suppose shipping records show more delays on Fridays, but some warehouses are missing timestamps. The team also wants to understand how changing dispatch batches would affect delays with fixed loading capacity.",
-        "zh-TW": "假設出貨紀錄顯示週五延誤較多，但有些倉庫缺少時間戳記。團隊也想知道，在裝車容量固定的情況下，改變出貨批次有沒有幫助。"
+        "zh-TW": "假設週五出貨延誤較多，但部分倉庫沒有記下出貨時間。倉庫每小時最多能裝載 60 箱，每批最多出貨 40 箱。團隊想知道調整批次能否減少延誤。"
       },
       "prompts": [
         {
           "zh": "写出一个比较不同日期延误率的方法，以及缺失记录可能怎样改变结论。",
           "en": "Write down one way to compare delay rates across days and how missing timestamps might change the conclusion.",
-          "zh-TW": "提出一種比較各日延誤比例的方法，說明缺漏紀錄可能如何反轉結論。"
+          "zh-TW": "提出一種比較各天出貨延誤率的方法，說明缺漏的紀錄可能如何影響結論。"
         },
         {
-          "zh": "把装车能力和发货批次写成两个约束，说明哪种条件会使排程不可行。",
+          "zh": "写出每小时和每批的发货限制，再举一个无法按时完成的安排，说明违反了哪项限制。",
           "en": "Express loading capacity and dispatch batches as two constraints, and explain what would make a schedule infeasible.",
-          "zh-TW": "將裝車容量和出貨批次寫成兩項限制，找出一個讓排程不可行的反例。"
+          "zh-TW": "寫出每小時的裝載上限和每批的出貨上限，再舉一個無法如期出貨的例子，說明哪一項限制讓排程行不通。"
         }
+      ],
+      "snapshotLocales": [
+        "zh"
       ]
-    }
+    },
+    "profileTaskLocales": [
+      "zh",
+      "zh-TW"
+    ]
   },
   "istj": {
     "title": {
@@ -92,8 +99,8 @@
       {
         "slug": "document-management-specialists",
         "question": {
-          "zh": "文件有三个版本时，你会先查哪一条修订记录？",
-          "en": "When a document has three versions, which revision record would you check first?",
+          "zh": "同一份文件有三个版本，你会查哪条修订记录来确认最近一次改了什么、由谁核准？",
+          "en": "A document has three versions. Which revision entry would you check to see what changed most recently and who approved it?",
           "zh-TW": "兩份文件只差一行，你怎麼確認哪一版已經核准？"
         }
       }
@@ -120,21 +127,27 @@
           "en": "Flag the reading to recheck and write down one measurement condition to record.",
           "zh-TW": "指出哪個讀值需要複測，並寫下一項要記錄的量測條件。"
         }
+      ],
+      "snapshotLocales": [
+        "zh",
+        "en"
       ]
     },
     "profileTaskLocales": [
-      "zh-TW"
+      "zh-TW",
+      "zh",
+      "en"
     ]
   },
   "istp": {
     "title": {
-      "zh": "先找哪个故障线索",
-      "en": "Choose which fault to investigate first",
+      "zh": "从故障排查到设备验收",
+      "en": "Investigate a fault or verify an equipment change",
       "zh-TW": "從故障現象找出線索"
     },
     "intro": {
-      "zh": "比较诊断时如何从一个现象缩小范围。观察你更愿意查看控制信号、复现症状，还是选择合适的检测方式。",
-      "en": "Compare how each role narrows down a fault. Would you rather inspect a control signal, reproduce a symptom, or choose a way to test for defects?",
+      "zh": "机器人停机和卡车异响都需要从记录中找原因。设备变更后，还要设计测试来确认是否符合要求。你更愿意做哪一步？",
+      "en": "Robot technicians and truck mechanics use operating records to narrow down a fault. Validation engineers test whether an equipment change meets its specifications. Which task would you try first?",
       "zh-TW": "維修人員從異常紀錄找原因，驗證人員則要確認設備變更後是否符合規格。"
     },
     "examples": [
@@ -165,13 +178,13 @@
     ],
     "comparison": {
       "title": {
-        "zh": "比较机器人与汽车故障诊断",
-        "en": "Compare robot and vehicle diagnosis",
+        "zh": "比较机器人停机与卡车异响的排查方法",
+        "en": "Compare a robot shutdown with a truck noise",
         "zh-TW": "比較機器人與車輛的異常紀錄"
       },
       "brief": {
-        "zh": "虚构记录：一台模型机器人只在转弯时停下，一台玩具车只在加速时异响。用纸面记录推理。",
-        "en": "Fictional logs: a model robot stops only when turning, and a toy vehicle makes a noise only when accelerating. Work through the evidence on paper.",
+        "zh": "假设机器人只在转弯时停机，柴油卡车只在加速时出现异响。维修人员想知道异响与发动机转速还是车速有关。只用纸面记录推理。",
+        "en": "Imagine a robot that stops only when turning and a diesel truck that makes a noise only when accelerating. The mechanic wants to know whether the noise tracks engine speed or road speed. Use only the existing logs.",
         "zh-TW": "假設一台模型機器人只在轉彎時停下，另一輛玩具車只在加速時發出異音。請用紙上紀錄推理。"
       },
       "prompts": [
@@ -181,14 +194,20 @@
           "zh-TW": "選出一項訊號紀錄，說明什麼結果會推翻你的猜測。"
         },
         {
-          "zh": "选一项能区分两种汽车故障假设的纸面检查，说明为什么先做它。",
-          "en": "Choose one paper-based check to separate two hypotheses and explain why it goes first.",
+          "zh": "怎样比较已有记录中的发动机转速、车速和异响出现的时间，来区分这两种解释？",
+          "en": "How would you compare engine speed, road speed, and the timing of the noise in the logs to distinguish the two explanations?",
           "zh-TW": "列出兩個可能原因，選一筆能幫你區分兩者的紀錄。"
         }
+      ],
+      "snapshotLocales": [
+        "zh",
+        "en"
       ]
     },
     "profileTaskLocales": [
-      "zh-TW"
+      "zh-TW",
+      "zh",
+      "en"
     ]
   },
   "infj": {
@@ -246,15 +265,19 @@
           "zh-TW": "分別針對課業負擔、先修規定與畢業時程各問一個問題。"
         },
         {
-          "zh": "把这句话准确转述给第三方，标出一处仍不确定的意思。",
+          "zh": "把学生的原话转述给选课顾问，保留“轻一点”的歧义。写下你还需要向学生确认的问题。",
           "en": "Restate the request for a third party and flag one point that remains uncertain.",
           "zh-TW": "向第三人轉述這句話，指出一處仍不確定的意思。"
         }
+      ],
+      "snapshotLocales": [
+        "zh"
       ]
     },
     "profileTaskLocales": [
       "en",
-      "zh-TW"
+      "zh-TW",
+      "zh"
     ]
   },
   "isfj": {
@@ -301,7 +324,7 @@
         "zh-TW": "比較服務轉介與資料查詢"
       },
       "brief": {
-        "zh": "虚构请求：一位来访者要在周五前找到一份社区活动指南，但不确定负责机构。",
+        "zh": "假设一位来访者想参加社区康复支持活动，需要在周五前找到活动指南，但还不清楚由哪家机构负责。",
         "en": "Fictional request: a visitor needs a community activity guide by Friday and is unsure which organization manages it.",
         "zh-TW": "假設訪客週五前需要一份社區活動指南，卻不確定是哪個機構發行的。"
       },
@@ -316,10 +339,14 @@
           "en": "List three search steps and mark when to refer the visitor to a librarian.",
           "zh-TW": "列出三個查找步驟，註明何時要轉請館員協助。"
         }
+      ],
+      "snapshotLocales": [
+        "zh"
       ]
     },
     "profileTaskLocales": [
-      "zh-TW"
+      "zh-TW",
+      "zh"
     ]
   },
   "infp": {
@@ -421,7 +448,7 @@
         "slug": "medical-and-clinical-laboratory-technologists",
         "question": {
           "zh": "你愿意追溯样本记录，判断异常结果需不需要复测吗？",
-          "en": "Would you trace the specimen record to decide whether an unusual result needs a repeat test?",
+          "en": "Would you review a specimen’s records against the lab’s procedures to see whether the result calls for a repeat test?",
           "zh-TW": "你會如何核對檢體紀錄，依機構流程確認是否需要複驗？"
         }
       }
@@ -440,7 +467,7 @@
       "prompts": [
         {
           "zh": "把两组读数当作响应时间，写下一个控制变量和判定规则。",
-          "en": "Treat the readings as response times. Name one control variable and a decision rule.",
+          "en": "Treat the readings as query response times in milliseconds. Name one condition to hold constant and explain how you would decide whether the results are comparable.",
           "zh-TW": "把讀值當成查詢時間，寫下一個要控制的變因和判定標準。"
         },
         {
@@ -448,22 +475,26 @@
           "en": "Treat the readings as material test results. Pick a first retest and say how you would document its conditions.",
           "zh-TW": "把讀值當成材料測試結果，選一項先複測，說明要記錄哪些條件。"
         }
+      ],
+      "snapshotLocales": [
+        "en"
       ]
     },
     "profileTaskLocales": [
       "zh",
-      "zh-TW"
+      "zh-TW",
+      "en"
     ]
   },
   "isfp": {
     "title": {
       "zh": "观察形态与节奏怎样改变观感",
-      "en": "See how form and rhythm change a first impression",
+      "en": "Explore display lighting, recording setup, and texture",
       "zh-TW": "燈光、收音與材質如何影響體驗？"
     },
     "intro": {
       "zh": "比较展陈布置、录制设置和材料制作。你更愿意反复修改空间、画面还是实物？",
-      "en": "Compare exhibit layout, recording setup, and making an object. Would you rather refine the space, the recording setup, or the object?",
+      "en": "Imagine displaying a handmade object and recording how it was made. Would you rather adjust the lighting, check the sound and camera angle, or try different finishes on the material?",
       "zh-TW": "同一件手工作品，展場設計師考慮觀看角度，視聽人員處理錄音與畫面，創作者則要試材料。"
     },
     "examples": [
@@ -514,11 +545,15 @@
           "en": "Mark the camera and microphone positions and one check to make before recording.",
           "zh-TW": "標出攝影機位置、收音點及開錄前要確認的一項條件。"
         }
+      ],
+      "snapshotLocales": [
+        "en"
       ]
     },
     "profileTaskLocales": [
       "zh",
-      "zh-TW"
+      "zh-TW",
+      "en"
     ]
   },
   "estp": {
@@ -528,7 +563,7 @@
       "zh-TW": "現場有變化，先確認什麼？"
     },
     "intro": {
-      "zh": "比较现场信息变化后的第一步：核实通报、记录交通现象，或调动人员应对排队。",
+      "zh": "遇到临时变化，你更愿意核对机场地面服务请求、记录车流变化，还是调配人手缩短酒店入住等候时间？",
       "en": "Compare the first move after conditions change: verify a report, document traffic, or adjust staffing for a queue.",
       "zh-TW": "機坪勤務、交通觀察與旅館接待都會遇到臨時變動。分清已確認的狀況和仍待查證的消息。"
     },
@@ -565,13 +600,13 @@
         "zh-TW": "比較勤務通報與交通紀錄"
       },
       "brief": {
-        "zh": "用虚构场地：东入口排队增长，一块指示牌被遮挡，有人报告西侧通道暂不可用。",
+        "zh": "假设机场地勤车辆在东入口排起长队，一块指示牌被遮挡。机组临时要求加派服务车辆，另有人报告西侧通道暂时无法通行。",
         "en": "Fictional site: the east entrance queue is growing, a sign is obscured, and someone reports that the west passage is unavailable.",
         "zh-TW": "假設東側入口的隊伍變長，一面指示牌被擋住，另有人說西側通道暫停使用。"
       },
       "prompts": [
         {
-          "zh": "写一条模拟通报，区分你亲眼看到的情况和待核实的报告。",
+          "zh": "给下一班地勤人员写一条交接信息，列出新增请求、亲眼看到的情况和仍需核实的消息。",
           "en": "Draft a mock alert that separates what you saw from what still needs checking.",
           "zh-TW": "試寫一段通報，把親眼所見和待確認的消息分開。"
         },
@@ -580,10 +615,14 @@
           "en": "Draft a work order for the sign. Include its location, the problem, and an observable completion check.",
           "zh-TW": "為指示牌開一張工單，說明位置、問題及如何確認改善結果。"
         }
+      ],
+      "snapshotLocales": [
+        "zh"
       ]
     },
     "profileTaskLocales": [
-      "zh-TW"
+      "zh-TW",
+      "zh"
     ]
   },
   "entp": {
@@ -610,7 +649,7 @@
         "slug": "sales-representatives-wholesale-and-manufacturing-technical-and-scientific-products",
         "question": {
           "zh": "你愿意用一次产品演示确认客户的技术要求吗？",
-          "en": "Would you use a product demonstration to clarify a buyer’s technical requirements?",
+          "en": "Which technical requirement would you ask the buyer to clarify before planning a product demonstration?",
           "zh-TW": "你會如何把客戶的技術需求轉成能現場展示的功能？"
         }
       },
@@ -645,11 +684,15 @@
           "en": "Plan a two-minute demo and say how you would tell whether the confirmation cue works.",
           "zh-TW": "規劃兩分鐘的操作展示，說明怎麼觀察使用者有沒有看到通知。"
         }
+      ],
+      "snapshotLocales": [
+        "en"
       ]
     },
     "profileTaskLocales": [
       "zh",
-      "zh-TW"
+      "zh-TW",
+      "en"
     ]
   },
   "esfp": {
@@ -668,7 +711,7 @@
         "slug": "audio-and-video-technicians",
         "question": {
           "zh": "观众听不清楚时，你会先核对哪一项设备状态？",
-          "en": "If the audience cannot hear, which equipment status would you check first?",
+          "en": "What would you check first if the audience couldn’t hear the speaker?",
           "zh-TW": "後排聽不清楚時，你會怎麼確認麥克風或喇叭的狀況？"
         }
       },
@@ -702,8 +745,8 @@
       },
       "prompts": [
         {
-          "zh": "写一张设备问题提示卡，写明现象、位置和要告知的人。",
-          "en": "Write an equipment issue card with the symptom, location, and person to notify.",
+          "zh": "写一张设备问题提示卡，注明故障现象、发生位置、要核对的一项设备状态和应通知的人。",
+          "en": "Write a short note describing the sound problem, where it happened, one equipment setting to check, and whom to notify.",
           "zh-TW": "寫下設備異常的現象、位置和應通知的對象。"
         },
         {
@@ -711,10 +754,16 @@
           "en": "Write a short instruction that helps late arrivals join the next round.",
           "zh-TW": "用一句簡短說明，讓晚到者知道下一輪怎麼加入。"
         }
+      ],
+      "snapshotLocales": [
+        "zh",
+        "en"
       ]
     },
     "profileTaskLocales": [
-      "zh-TW"
+      "zh-TW",
+      "zh",
+      "en"
     ]
   },
   "enfp": {
@@ -773,14 +822,18 @@
         },
         {
           "zh": "画一条包含两个停留点的展览动线，写下你想观察的访客反应。",
-          "en": "Sketch an exhibit route with two stops and name one visitor reaction to observe.",
+          "en": "Sketch a route that forks toward two exhibits. Mark the clue visitors should notice at the fork and one response you could observe.",
           "zh-TW": "畫出入口與互動區的位置，調整一個能讓觀眾停下來的地方。"
         }
+      ],
+      "snapshotLocales": [
+        "en"
       ]
     },
     "profileTaskLocales": [
       "zh",
-      "zh-TW"
+      "zh-TW",
+      "en"
     ]
   },
   "estj": {
@@ -833,7 +886,7 @@
       },
       "prompts": [
         {
-          "zh": "按设备和班次安排这三步，标出一个延误后的替代安排。",
+          "zh": "先写明你假设可用的设备和班次，再排出三个步骤的时间表。假如其中一步延误，你会怎样调整？",
           "en": "Schedule all three around equipment and shifts, then mark one contingency for a delay.",
           "zh-TW": "依設備和班次安排三個步驟，並準備一個延誤時的替代方案。"
         },
@@ -842,10 +895,14 @@
           "en": "Map the construction dependencies and identify the owner and acceptance check at each key handoff.",
           "zh-TW": "畫出施工順序，在交接處寫下負責人與驗收項目。"
         }
+      ],
+      "snapshotLocales": [
+        "zh"
       ]
     },
     "profileTaskLocales": [
-      "zh-TW"
+      "zh-TW",
+      "zh"
     ]
   },
   "esfj": {
@@ -879,8 +936,8 @@
       {
         "slug": "dining-room-and-cafeteria-attendants-and-bartender-helpers",
         "question": {
-          "zh": "客流增加时，你愿意先核对餐区补给，再和同事交接待处理的桌位吗？",
-          "en": "As a dining area fills, would you check supplies and hand off tables that still need attention?",
+          "zh": "午餐高峰时，有客人需要加一套餐具。你会怎样核对备品，再告诉接班同事哪桌还在等？",
+          "en": "A guest asks for an extra place setting during the lunch rush. How would you check supplies and tell the next server which table is still waiting?",
           "zh-TW": "用餐人潮增加時，你會如何確認備品數量和待整理的桌位？"
         }
       }
@@ -892,8 +949,8 @@
         "zh-TW": "比較會務聯繫與櫃檯交班"
       },
       "brief": {
-        "zh": "虚构活动：开场提前 20 分钟，一位访客比原计划更早抵达，房间尚未准备好。",
-        "en": "Fictional event: the start moves 20 minutes earlier and a guest arrives before their room is ready.",
+        "zh": "假设一场酒店会议提前 20 分钟开始。一位参会者提前抵达，预订的客房还没准备好。",
+        "en": "Imagine a conference at a hotel. The organizer moves the opening session up by 20 minutes, and an attendee arrives before their hotel room is ready.",
         "zh-TW": "假設活動提早 20 分鐘開場，來賓比預期早到，客房還沒整理好。"
       },
       "prompts": [
@@ -907,16 +964,22 @@
           "en": "Write a front-desk handoff card with immediate help and a follow-up action.",
           "zh-TW": "寫一張交班紀錄，列出現在能提供的協助和後續安排。"
         }
+      ],
+      "snapshotLocales": [
+        "zh",
+        "en"
       ]
     },
     "profileTaskLocales": [
-      "zh-TW"
+      "zh-TW",
+      "zh",
+      "en"
     ]
   },
   "enfj": {
     "title": {
       "zh": "看见谁学会了以及下一步怎么教",
-      "en": "Check who learned what and what to teach next",
+      "en": "Look for signs of learning and feedback on community programs",
       "zh-TW": "怎麼看出學習進度並調整分工？"
     },
     "intro": {
@@ -969,14 +1032,18 @@
         },
         {
           "zh": "设计两种参与方式，例如口头说明或指认卡片，写下相同的理解判据。",
-          "en": "Offer two ways to participate, such as explaining or pointing, and write a common sign of understanding.",
+          "en": "Let learners explain their choice aloud or point to a card showing the rule they used. What would count as evidence of understanding in either case?",
           "zh-TW": "設計兩種參與方式，例如口述或指認，並寫下共用的評量標準。"
         }
+      ],
+      "snapshotLocales": [
+        "en"
       ]
     },
     "profileTaskLocales": [
       "zh",
-      "zh-TW"
+      "zh-TW",
+      "en"
     ]
   },
   "entj": {
@@ -1010,7 +1077,7 @@
       {
         "slug": "supply-chain-managers",
         "question": {
-          "zh": "库存与准时交付冲突时，哪个指标需要和团队先对齐？",
+          "zh": "增加库存能减少交货延误，却会占用更多资金。你会先和团队商定哪项成本或交货指标？",
           "en": "When inventory and on-time delivery conflict, which measure should the team agree on first?",
           "zh-TW": "降低庫存和準時交貨有衝突時，你會先和團隊確認哪項指標？"
         }
@@ -1034,14 +1101,18 @@
           "zh-TW": "列出材料、工時和停工成本，標出最可能改變估算的一項。"
         },
         {
-          "zh": "说明需要记录哪些运行数据，以及如何比较更换前后的耗电。",
+          "zh": "列出需要记录的运行数据，说明怎样在产量相同的条件下比较两台设备的耗电量。",
           "en": "Name the operating data you would record and how you would compare energy use before and after replacement.",
           "zh-TW": "說明要記錄哪些運轉資料，以及如何比較更換前後的耗電量。"
         }
+      ],
+      "snapshotLocales": [
+        "zh"
       ]
     },
     "profileTaskLocales": [
-      "zh-TW"
+      "zh-TW",
+      "zh"
     ]
   }
 }

@@ -9,7 +9,8 @@ import { DESIGN_COMPARE_PILOT } from '@/lib/career/designComparePilot';
 import type { Locale } from '@/lib/i18n/locales';
 
 const [industrial, graphic] = DESIGN_COMPARE_PILOT;
-type CareerPair = [{ slug: string; name?: string }, { slug: string; name?: string }];
+type CareerOption = { slug: string; name?: string; snapshot?: Extract<CompareRead, {state: 'ready'}>['page'] };
+type CareerPair = [CareerOption, CareerOption];
 type Preset = [{ slug: string; name?: string; read: CompareRead }, { slug: string; name?: string; read: CompareRead }];
 export type EmbeddedComparison = { id: string; pair: CareerPair; worksheet: CareerWorksheetScenario };
 const designPair: CareerPair = [{ slug: industrial }, { slug: graphic }];
@@ -26,6 +27,15 @@ export function EmbeddedCareerCompare({ locale, comparison }: { locale: Locale; 
 
   async function openComparison() {
     if (loading || preset) return;
+    if (comparison && first.snapshot && second.snapshot &&
+      first.snapshot.content.subject.canonicalSlug === first.slug &&
+      second.snapshot.content.subject.canonicalSlug === second.slug &&
+      (first.snapshot.content.displayLocale ?? first.snapshot.content.locale) === locale &&
+      (second.snapshot.content.displayLocale ?? second.snapshot.content.locale) === locale) {
+      setPreset([{ ...first, read: { state: 'ready', page: first.snapshot } },
+        { ...second, read: { state: 'ready', page: second.snapshot } }]);
+      return;
+    }
     setLoading(true);
     const read = comparison ? readPublishedCareerTaskPage : readCareerComparePage;
     const [firstRead, secondRead] = await Promise.all([read(locale, first.slug), read(locale, second.slug)]);

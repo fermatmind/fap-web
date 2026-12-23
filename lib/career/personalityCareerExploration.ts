@@ -1,4 +1,5 @@
-import { careerCompareItems, readPublishedCareerTaskPage } from '@/lib/career/compare';
+import { personalityCareerTasks } from './personalityCareerTasks';
+import { type careerCompareItems, readPublishedCareerTaskPage } from '@/lib/career/compare';
 import type { CareerPage } from '@/lib/career/careerPage';
 import type { DisplayLocale, Locale } from '@/lib/i18n/locales';
 import { canonicalUrl } from '@/lib/site';
@@ -11,7 +12,7 @@ export type CareerScene = {
   title: LocalizedCopy;
   intro: LocalizedCopy;
   examples: Array<{ slug: string; question: LocalizedCopy }>;
-  comparison: { title: LocalizedCopy; brief: LocalizedCopy; prompts: LocalizedCopy[] };
+  comparison: { snapshotLocales?: readonly string[]; title: LocalizedCopy; brief: LocalizedCopy; prompts: LocalizedCopy[] };
 };
 
 const scenes: Record<string, CareerScene> = sceneCopy;
@@ -49,7 +50,7 @@ async function readCareerExamples(locale: DisplayLocale, examples: CareerExample
     const read = await readPublishedCareerTaskPage(locale, example.slug, 'server-cache');
     if (read.state !== 'ready' || !read.page.content.subject.summary) return null;
     const { page } = read;
-    const duties = careerCompareItems(page, ['career.item.responsibilities-block']);
+    const duties = personalityCareerTasks(page);
     const taskItems = duties.filter(item => {
       return item.type === 'list' && Array.isArray(item.data.entries) &&
         page.content.sources.some(source => item.sourceRefs.includes(source.id) &&
