@@ -1,5 +1,6 @@
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import guideLocales from "./mbtiGuideLocales.json";
+import guideExamples from "./mbtiGuideExamples.json";
 import gallery from "./mbtiGalleryCopy.json";
 
 // Published routes for the one-letter contrasts used by the directory's pair notes.
@@ -19,6 +20,13 @@ const contrasts = [
 // route order (MBTI-DEMAND520-20261223). Keep other locales on their existing copy.
 const localizedGuides: Record<string, readonly string[]> = guideLocales;
 
+// Editorial examples stay scoped to the locale and the original pair order.
+// Search evidence and inferred questions are recorded separately in the research table.
+const examplesByLocale: Record<
+  DisplayLocale,
+  Record<string, string>
+> = guideExamples;
+
 export function readingGuide(codes: string[], locale: DisplayLocale) {
   const [first, second] = codes;
   const [base, suffix] = first.split("-");
@@ -26,6 +34,32 @@ export function readingGuide(codes: string[], locale: DisplayLocale) {
   const t = (zh: string, tw: string, en: string) =>
     locale === "en" ? en : locale === "zh-TW" ? tw : zh;
   const slugKey = codes.join("-vs-").toLowerCase();
+  const example = examplesByLocale[locale][slugKey];
+  if (example) {
+    const dimensions =
+      second && !suffix
+        ? gallery[locale].axes
+            .filter((_, index) => base[index] !== second[index])
+            .map((axis) => axis.split("").join("/"))
+            .join(" · ")
+        : "";
+    return {
+      scene: example,
+      action: dimensions
+        ? t("对照差异", "比較差異", "Compare preferences") + " " + dimensions
+        : second
+          ? t(
+              "对照 A 与 T 的压力反应",
+              "比較 A 與 T 的壓力反應",
+              "Compare stress responses",
+            )
+          : t(
+              `${first} 如何看待反馈？`,
+              `${first} 如何看待回饋？`,
+              `How does ${first} handle feedback?`,
+            ),
+    };
+  }
   const localized = localizedGuides[slugKey]?.includes(locale);
   const path = (slug: string) =>
     "/" + locale + "/personality/" + slug.toLowerCase();

@@ -1,3 +1,4 @@
+import examples from "@/lib/personality/mbtiGuideExamples.json";
 import localesBySlug from "@/lib/personality/mbtiGuideLocales.json";
 import gallery from "@/lib/personality/mbtiGalleryCopy.json";
 
@@ -58,13 +59,23 @@ describe("localized MBTI reading intents", () => {
         expect(["en", "zh", "zh-TW"]).toContain(locale);
     }
     for (const locale of ["zh", "zh-TW", "en"] as const) {
+      const added = Object.keys(examples[locale]);
+      expect(added).toHaveLength({ zh: 113, "zh-TW": 78, en: 17 }[locale]);
+      for (const slug of added) expect(slugs).toContain(slug);
       const counts = { base: 0, suffix: 0, same: 0, cross: 0 };
       expect(gallery[locale].intro).toContain("MBTI");
       for (const slug of slugs) {
         const codes = slug.toUpperCase().split("-VS-");
         const [first, second] = codes;
         const guide = readingGuide(codes, locale)!;
-        const active = !!scopes[slug]?.includes(locale);
+        const direct = !!scopes[slug]?.includes(locale);
+        const extra: Record<string, string> = examples[locale];
+        const active = direct || !!extra[slug];
+        if (extra[slug]) {
+          expect(direct).toBe(false);
+          expect(guide.scene).toBe(extra[slug]);
+          expect(guide.scene).not.toMatch(/undefined|<|>/);
+        }
         const family = second
           ? first.includes("-")
             ? "same"
@@ -72,7 +83,7 @@ describe("localized MBTI reading intents", () => {
           : first.includes("-")
             ? "suffix"
             : "base";
-        if (active) counts[family]++;
+        if (direct) counts[family]++;
         if (family === "base") {
           expect(guide.action).toMatch(
             active ? /四个字母|四個字母|stand for/ : /什么人格|什麼人格|mean/,
@@ -86,7 +97,7 @@ describe("localized MBTI reading intents", () => {
           expect(guide.action.endsWith(locale === "en" ? "?" : "？")).toBe(
             active,
           );
-          if (active && first.endsWith("-T"))
+          if (direct && first.endsWith("-T"))
             expect(guide.scene).toMatch(/思考|Thinking/);
         } else {
           expect(/[?？]/.test(guide.scene!)).toBe(active);
