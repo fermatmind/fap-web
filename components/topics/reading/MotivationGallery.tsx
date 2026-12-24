@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { GalleryContent } from "@/lib/personality/readingContent";
 import styles from "./gallery.module.css";
 import { GalleryInteractions } from "./GalleryInteractions";
@@ -48,7 +49,11 @@ export function MotivationGallery({
             {copy.intro_4}
           </a>
         </div>
-        <img
+        <Image
+          unoptimized
+          loading="eager"
+          width={1000}
+          height={667}
           src="/images/enneagram-report-reflection.webp"
           alt={copy.intro_5}
         />

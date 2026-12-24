@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { traitDirectory } from "@/lib/personality/gallery";
 import { GallerySelection } from "./GallerySelection";
 import s from "./gallery.module.css";
@@ -35,7 +36,14 @@ export function TraitGallery({ data: d }: { data: Directory }) {
             {d.buttons[1]}
           </a>
         </div>
-        <img src={d.image} alt="" />
+        <Image
+          unoptimized
+          loading="eager"
+          width={560}
+          height={700}
+          src={d.image}
+          alt=""
+        />
       </div>
       <section className={s.wrap} id="traits">
         <h2>{h[0]}</h2>
@@ -50,7 +58,14 @@ export function TraitGallery({ data: d }: { data: Directory }) {
                     {g.id} {g.name} →
                   </h3>
                 </div>
-                <img src={g.image} alt="" />
+                <Image
+                  unoptimized
+                  loading="eager"
+                  width={560}
+                  height={700}
+                  src={g.image}
+                  alt=""
+                />
               </a>
               <p>{g.prompt}</p>
               <div className={s.scale}>
