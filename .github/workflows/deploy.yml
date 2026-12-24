@@ -1,6 +1,8 @@
 name: Deploy
 
 on:
+  schedule:
+    - cron: "17 */6 * * *"
   workflow_run:
     workflows: [CI]
     types: [completed]
@@ -373,9 +375,65 @@ jobs:
             ${{ runner.temp }}/llms-full-artifact-receipt.json
           retention-days: 90
 
+  network-snapshot:
+    needs: policy
+    if: >-
+      always() && !cancelled() && github.repository == 'fermatmind/fap-web' &&
+      github.run_attempt == 1 && github.ref == 'refs/heads/main' &&
+      (github.event_name == 'schedule' || (needs.policy.result == 'success' && needs.policy.outputs.ingress == 'true'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      checks: write
+    outputs:
+      binding: ${{ steps.publish.outputs.binding }}
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Validate official networks and gateway behavior in isolation
+        run: |
+          set -euo pipefail
+          python3 scripts/ops/test-ingress-timer.py
+          python3 scripts/ops/test-ingress-renewal.py
+          bash scripts/ops/renew-ingress-candidate.sh "$RUNNER_TEMP/networks" </dev/null
+      - id: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/ops/ingress-timer.py publish "$RUNNER_TEMP/networks/verified.conf" >> "$GITHUB_OUTPUT"
+
+  network-proof:
+    needs: network-snapshot
+    if: always() && needs.network-snapshot.result == 'success'
+    name: CIDR proof ${{ needs.network-snapshot.outputs.binding }}
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - env:
+          BINDING: ${{ needs.network-snapshot.outputs.binding }}
+        run: '[[ "$BINDING" =~ ^[0-9]+-[0-9a-f]{64}$ ]]'
+
+  network-watch:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    permissions: {}
+    timeout-minutes: 3
+    steps:
+      - name: Alert on unavailable gateway or missed renewal
+        run: |
+          set -euo pipefail
+          until_epoch=$(curl -fsS --retry 2 --max-time 15 -D - -o /dev/null https://fermatmind.com/healthz |
+            awk 'tolower($1)=="x-fm-net-expiry:" {gsub(/\r/,"",$2); print $2}')
+          if ! [[ "$until_epoch" =~ ^[0-9]{10}$ ]] || (( until_epoch < $(date +%s) + 64800 )); then
+            echo "::error::OpenResty verified networks missing or below 18 hours. Inspect fm-ingress-renew.service."
+            exit 1
+          fi
+
   ingress:
     name: Apply changed ingress config after exact production smoke
-    needs: [policy, production]
+    needs: [policy, production, network-proof]
     if: needs.production.result == 'success' && needs.production.outputs.unchanged_ingress != 'true' && needs.policy.outputs.ingress == 'true' && (needs.production.outputs.disposition == 'forward_candidate' || needs.production.outputs.disposition == 'ingress_only')
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -418,6 +476,8 @@ jobs:
             test "$active" = "$DEPLOY_SHA"
           fi
           node scripts/ops/validate-web-public-ingress-config.mjs --config deploy/openresty/fap-web-public.conf
+          ssh -o BatchMode=yes -o StrictHostKeyChecking=yes -p "$DEPLOY_PORT" "$DEPLOY_USER@$DEPLOY_HOST" \
+            "python3 -I - preflight '$GITHUB_RUN_ID'" < scripts/ops/ingress-timer.py
           candidate_sha="$(sha256sum deploy/openresty/fap-web-public.conf | awk '{print $1}')"
           preflight="$(ssh -o BatchMode=yes -o StrictHostKeyChecking=yes -p "$DEPLOY_PORT" "$DEPLOY_USER@$DEPLOY_HOST" \
             "OPENRESTY_CONTAINER='$OPENRESTY_CONTAINER' OPENRESTY_CONFIG_ROOT='$OPENRESTY_CONFIG_ROOT' OPENRESTY_MANAGED_FILES='$OPENRESTY_MANAGED_FILES' OPENRESTY_PRIMARY_FILE='$OPENRESTY_PRIMARY_FILE' OPENRESTY_BACKUP_DIR='$OPENRESTY_BACKUP_DIR' bash -s -- preflight" < scripts/ops/web-public-ingress.sh)"
@@ -429,6 +489,10 @@ jobs:
             "OPENRESTY_CONTAINER='$OPENRESTY_CONTAINER' OPENRESTY_CONFIG_ROOT='$OPENRESTY_CONFIG_ROOT' OPENRESTY_MANAGED_FILES='$OPENRESTY_MANAGED_FILES' OPENRESTY_PRIMARY_FILE='$OPENRESTY_PRIMARY_FILE' OPENRESTY_BACKUP_DIR='$OPENRESTY_BACKUP_DIR' RETAINED_WEB='$RETAINED_WEB' EXPECTED_CONFIG_SET_SHA256='$current_sha' CANDIDATE_CONFIG='$remote_candidate' EXPECTED_CANDIDATE_SHA256='$candidate_sha' RELEASE_ID='${GITHUB_RUN_ID}-${DEPLOY_SHA}' bash -s -- apply" \
             < scripts/ops/web-public-ingress.sh
           node scripts/ops/probe-web-public-ingress.mjs --base-url "$PUBLIC_BASE_URL" --enforce
+          timer_hash="$(sha256sum scripts/ops/ingress-timer.py | cut -d' ' -f1)"
+          timer_source="$(base64 -w0 scripts/ops/ingress-timer.py)"
+          ssh -o BatchMode=yes -o StrictHostKeyChecking=yes -p "$DEPLOY_PORT" "$DEPLOY_USER@$DEPLOY_HOST" \
+            "sudo -n bash -s -- '$GITHUB_RUN_ID' '$timer_hash' '$timer_source'" < scripts/ops/install-ingress-timer.sh
 
   docs-only:
     needs: policy

@@ -198,6 +198,13 @@ live_backup_count() {
     | wc -l | tr -d '[:space:]'
 }
 
+# Serialize normal gateway releases and automatic renewals.
+if [[ "$MODE" != preflight ]]; then
+  sudo -n touch /run/fm-ingress.lock
+  sudo -n chmod 0644 /run/fm-ingress.lock
+  exec 9</run/fm-ingress.lock
+  flock -w 120 9
+fi
 current_set_sha="$(config_set_sha)"
 current_https_vhosts="$(matching_https_vhosts)"
 current_live_backups="$(live_backup_count)"
