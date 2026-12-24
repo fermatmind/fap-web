@@ -2,6 +2,9 @@ import {execFileSync} from 'node:child_process';
 
 const allowed = new Set([
   'scripts/ops/web-public-ingress.sh',
+  'scripts/ops/ingress-timer.py',
+  'scripts/ops/install-ingress-timer.sh',
+  'scripts/ops/test-ingress-timer.py',
   'docs/seo/generated/seo-platform-11a-final-tree-projection.v1.json',
   'deploy/openresty/fap-web-public.conf',
   'scripts/ops/refresh-ingress-bots.py',
