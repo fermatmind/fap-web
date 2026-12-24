@@ -21,6 +21,76 @@ async function loadRedirects(): Promise<RedirectRule[]> {
 }
 
 describe("legacy redirect hygiene contract", () => {
+  it("keeps the reviewed legacy job paths exact, local and single-hop", async () => {
+    const redirects = await loadRedirects();
+    const jobRules = redirects.filter(rule => rule.source.includes("/career/jobs/"));
+    const aliases = [
+      ["/zh/career/jobs/operations-manager", "general-and-operations-managers", true],
+      ["/en/career/jobs/ui-ux-designer", "web-and-digital-interface-designers", true],
+      ["/en/career/jobs/operations-manager", "general-and-operations-managers", true],
+      ["/en/career/jobs/audiovisual-equipment-technicians", "audio-and-video-technicians", true],
+      ["/zh/career/jobs/grinding-lapping-polishing-and-buffing-machine-tool-operators", "grinding-lapping-polishing-and-buffing-machine-tool-setters-operators-and-tenders-metal-and-plastic", true],
+      ["/zh/career/jobs/financial-planner", "personal-financial-advisors", true],
+      ["/zh/career/jobs/claims-adjusters-examiners-and-investigators", "claims-adjusters-appraisers-examiners-and-investigators", true],
+      ["/zh/career/jobs/bindery-workers", "print-binding-and-finishing-workers", true],
+      ["/zh/career/jobs/backend-engineer", "web-developers", false],
+      ["/zh/career/jobs/audiovisual-equipment-technicians", "audio-and-video-technicians", true],
+      ["/en/career/jobs/investment-analyst", "financial-and-investment-analysts", true],
+      ["/en/career/jobs/frontend-engineer", "web-developers", false],
+      ["/en/career/jobs/electro-mechanical-and-mechatronics-technologists-and-technicians", "electro-mechanical-technicians", true],
+    ] as const;
+    for (const [source, slug, permanent] of aliases) {
+      const destination = source.slice(0, source.lastIndexOf("/") + 1) + slug;
+      expect(jobRules.filter(rule => rule.source === source)).toEqual([{ source, destination, permanent }]);
+      expect(jobRules.some(rule => rule.source === destination)).toBe(false);
+    }
+    for (const path of [
+      "/zh/career/jobs/surgeons",
+      "/zh/career/jobs/healthcare-support-workers-all-other",
+      "/zh/career/jobs/community-and-social-service-specialists-all-other",
+      "/en/career/jobs/content-strategist",
+      "/zh/career/jobs/welding-soldering-and-brazing-workers",
+      "/zh/career/jobs/teacher",
+      "/zh/career/jobs/surgeons-all-other",
+      "/zh/career/jobs/psychologists-all-other",
+      "/zh/career/jobs/production-workers-all-other",
+      "/zh/career/jobs/medical-secretaries-and-administrative-assistants",
+      "/zh/career/jobs/machine-tool-cutting-setters-operators-and-tenders-metal-and-plastic",
+      "/zh/career/jobs/contact-lens-technicians",
+      "/en/career/jobs/teacher",
+      "/en/career/jobs/special-education-teachers-all-other",
+      "/en/career/jobs/software-engineer",
+      "/en/career/jobs/data-analyst",
+      "/en/career/jobs/business-analyst",
+    ]) {
+      expect(jobRules.some(rule => rule.source === path)).toBe(false);
+    }
+  });
+
+  it("maps only equivalent job aliases and routes old dataset links straight to available sections", async () => {
+    const redirects = await loadRedirects();
+    const rule = (source: string) => redirects.find(entry => entry.source === source);
+    for (const locale of ["zh", "zh-TW", "en"]) {
+      const jobs = `/${locale}/career/jobs/`;
+      for (const alias of ["lawyer", "industrial-designer", "data-scientist", "sales-manager"]) {
+        expect(rule(jobs + alias)).toMatchObject({ destination: jobs + alias + "s", permanent: true });
+      }
+      for (const slug of ["software-developers", "teacher", "surgeons", "adjacent-career-1"]) {
+        expect(rule(jobs + slug)).toBeUndefined();
+      }
+    }
+    for (const prefix of ["", "/en", "/zh", "/zh-TW"]) {
+      const source = prefix + "/datasets/occupations";
+      const hub = (prefix.startsWith("/zh") ? "/zh" : "/en") + "/datasets/occupations";
+      expect(rule(source + "/download")).toMatchObject({ destination: hub + "#download", permanent: false });
+      expect(rule(source + "/license")?.destination).toBe(hub + "#license");
+      expect(rule(source + "/method")?.destination).toBe(source === hub ? undefined : hub + "/method");
+      expect(rule(hub)).toBeUndefined();
+    }
+    expect(rule("/zh-TW/tests/iq-test-intelligence-quotient-test")?.destination)
+      .toBe("/zh-TW/tests/iq-test-intelligence-quotient-assessment");
+  });
+
   it("redirects only the two verified INTJ career readers to the localized work section", async () => {
     const redirects = await loadRedirects();
     expect(redirects.filter(rule => rule.source.includes("/career/recommendations/mbti/"))).toEqual([
@@ -215,5 +285,14 @@ describe("legacy redirect hygiene contract", () => {
     expect(
       redirects.filter((redirect) => redirect.source === "/zh/tests/enneagram-personality-test")
     ).toHaveLength(1);
+  });
+
+  it("limits the retired SBTI experiment to its two public landing pages", async () => {
+    const rules = (await loadRedirects()).filter(rule => rule.source.includes("/fun/sbti"));
+    expect(rules).toEqual([{
+      source: "/:locale(en|zh)/fun/sbti",
+      destination: "/:locale/tests/explore/sbti-test",
+      permanent: false,
+    }]);
   });
 });

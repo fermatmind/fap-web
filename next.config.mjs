@@ -113,11 +113,56 @@ const gscLegacyRedirects = [
     destination: "/zh/tests/holland-career-interest-test-riasec",
     permanent: true,
   },
+  ...["en", "zh", "zh-TW"].flatMap(locale => [
+    ["lawyer", "lawyers"],
+    ["industrial-designer", "industrial-designers"],
+    ["data-scientist", "data-scientists"],
+    ["sales-manager", "sales-managers"],
+    ["lathe-and-turning-machine-setters-operators-and-tenders-metal-and-plastic",
+      "lathe-and-turning-machine-tool-setters-operators-and-tenders-metal-and-plastic"],
+  ].map(([alias, slug]) => ({
+    source: `/${locale}/career/jobs/${alias}`,
+    destination: `/${locale}/career/jobs/${slug}`,
+    permanent: true,
+  }))),
+  // Only observed legacy URLs. Current occupational scope takes precedence
+  // over a similar slug or a shared SOC code.
+  ...[
+    ["/zh/career/jobs/operations-manager", "/zh/career/jobs/general-and-operations-managers"],
+    ["/en/career/jobs/ui-ux-designer", "/en/career/jobs/web-and-digital-interface-designers"],
+    ["/en/career/jobs/operations-manager", "/en/career/jobs/general-and-operations-managers"],
+    ["/en/career/jobs/audiovisual-equipment-technicians", "/en/career/jobs/audio-and-video-technicians"],
+    ["/zh/career/jobs/grinding-lapping-polishing-and-buffing-machine-tool-operators", "/zh/career/jobs/grinding-lapping-polishing-and-buffing-machine-tool-setters-operators-and-tenders-metal-and-plastic"],
+    ["/zh/career/jobs/financial-planner", "/zh/career/jobs/personal-financial-advisors"],
+    ["/zh/career/jobs/claims-adjusters-examiners-and-investigators", "/zh/career/jobs/claims-adjusters-appraisers-examiners-and-investigators"],
+    ["/zh/career/jobs/bindery-workers", "/zh/career/jobs/print-binding-and-finishing-workers"],
+    ["/zh/career/jobs/audiovisual-equipment-technicians", "/zh/career/jobs/audio-and-video-technicians"],
+    ["/en/career/jobs/investment-analyst", "/en/career/jobs/financial-and-investment-analysts"],
+    ["/en/career/jobs/electro-mechanical-and-mechatronics-technologists-and-technicians", "/en/career/jobs/electro-mechanical-technicians"],
+  ].map(([source, destination]) => ({ source, destination, permanent: true })),
+  // The two tracks share a Web Developers page. Avoid a permanent merge
+  // because front-end and back-end engineering can extend beyond web work.
+  ...[
+    ["/zh/career/jobs/backend-engineer", "/zh/career/jobs/web-developers"],
+    ["/en/career/jobs/frontend-engineer", "/en/career/jobs/web-developers"],
+  ].map(([source, destination]) => ({ source, destination, permanent: false })),
   {
-    source: "/zh/career/jobs/lawyer",
-    destination: "/zh/career/jobs/lawyers",
+    source: "/zh-TW/tests/iq-test-intelligence-quotient-test",
+    destination: "/zh-TW/tests/iq-test-intelligence-quotient-assessment",
     permanent: true,
   },
+  // Public documentation only. Keep language fallbacks and file availability temporary.
+  ...["", "/en", "/zh", "/zh-TW"].flatMap(prefix => {
+    const source = prefix + "/datasets/occupations";
+    const destination = (prefix.startsWith("/zh") ? "/zh" : "/en") + "/datasets/occupations";
+    return [
+      ...(source === destination ? [] : ["", "/method"].map(suffix => ({
+        source: source + suffix, destination: destination + suffix, permanent: prefix === "",
+      }))),
+      { source: source + "/license", destination: destination + "#license", permanent: prefix !== "/zh-TW" },
+      { source: source + "/download", destination: destination + "#download", permanent: false },
+    ];
+  }),
 ];
 
 // These ten routes are redirect-only aliases in both locale authorities. Use an
@@ -354,6 +399,12 @@ const nextConfig = {
         has: [{ type: "host", value: "www.fermatmind.com" }],
         destination: "https://fermatmind.com/:path*",
         permanent: true,
+      },
+      // The retired experiment and today's questionnaire share a topic, not result IDs.
+      {
+        source: "/:locale(en|zh)/fun/sbti",
+        destination: "/:locale/tests/explore/sbti-test",
+        permanent: false,
       },
       ...historicalTestExact301Redirects,
       ...["iq30", "iq40"].flatMap(sample => ["", "/report.pdf"].map(suffix => ({

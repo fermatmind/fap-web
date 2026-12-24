@@ -488,3 +488,17 @@ it("projects only published bilingual core assessment paths and opens supported 
   expect(traditionalSearchMetadata("/zh-TW/tests/explore/sbti-test/results/unknown", source)).toBe(source);
   expect(fun.filter(entry => entry.loc.includes("/zh-TW/tests/")).every(entry => !entry.loc.endsWith("/take"))).toBe(true);
 });
+
+it("retains newer source revisions and uses editorial dates for the localized tools and atlas", () => {
+  const host = "https://fermatmind.com";
+  const photo = host + "/zh-TW/tests/explore/ai-age-guesser";
+  const entries = buildCompletePublicSitemapEntries([{ loc: photo, lastmod: "2026-12-23" }]);
+  const dates = new Map(entries.map(entry => [entry.loc, entry.lastmod]));
+  expect(dates.get(photo)).toBe("2026-12-23");
+  for (const locale of ["zh", "en", "zh-TW"]) {
+    const base = host + "/" + locale;
+    expect(dates.get(base + "/tests/explore/ai-color-analysis")).toBe("2026-12-22");
+    expect(dates.get(base + "/tests/will-ai-replace-my-job")).toBe("2026-12-17");
+    expect(dates.get(base + "/learn/disc")).toBe("2026-12-21");
+  }
+});

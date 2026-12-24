@@ -11,7 +11,7 @@ export function appendFunSitemapEntries(entries: PublicSitemapEntry[]): PublicSi
   for (const locale of ["en", "zh"] as const) {
     for (const slug of ALL_AI_SUITE_SLUGS) {
       const loc = CANONICAL_SITE_URL + buildToolPath(locale, slug);
-      result.set(loc, { loc });
+      if (!result.has(loc)) result.set(loc, { loc });
     }
   }
   for (const { path, lastmod } of entertainmentSearchEntries()) {
@@ -23,7 +23,7 @@ export function appendFunSitemapEntries(entries: PublicSitemapEntry[]): PublicSi
   }
   for (const path of TRADITIONAL_PUBLIC_PATHS) {
     const loc = `${CANONICAL_SITE_URL}/zh-TW${path}`;
-    result.set(loc, { loc });
+    if (!path.startsWith("/tests/") || !result.has(loc)) result.set(loc, { loc });
   }
   return [...result.values()].sort((a, b) => a.loc.localeCompare(b.loc));
 }

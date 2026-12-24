@@ -3,6 +3,9 @@ import manifest from "@/core-encyclopedia-kb/manifest.json";
 import { CANONICAL_SITE_URL } from "@/lib/site";
 import { encyclopediaAlternates, encyclopediaLocales } from "./registry";
 
+// The atlas was published independently of the older KB manifest (a1f2b3a9a).
+const atlasPublished = "2026-12-21";
+
 function absoluteAlternates(entry: (typeof manifest.entries)[number]) {
   return Object.fromEntries(Object.entries(encyclopediaAlternates(entry)).map(([lang, path]) => [
     lang, CANONICAL_SITE_URL + path,
@@ -23,7 +26,7 @@ export function encyclopediaSitemapEntries() {
     return encyclopediaLocales.map(locale => ({
       loc: CANONICAL_SITE_URL + entry.canonicalPaths[locale], lastmod: manifest.modified, alternates,
     }));
-  }).concat(Object.keys(atlas).flatMap(path => encyclopediaLocales.map(locale => ({ loc: CANONICAL_SITE_URL + "/" + locale + path, lastmod: manifest.modified, alternates: addresses(path) }))));
+  }).concat(Object.keys(atlas).flatMap(path => encyclopediaLocales.map(locale => ({ loc: CANONICAL_SITE_URL + "/" + locale + path, lastmod: atlasPublished, alternates: addresses(path) }))));
 }
 
 export function learnSitemapEntries() {

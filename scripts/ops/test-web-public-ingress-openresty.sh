@@ -91,6 +91,18 @@ assert_response() {
   tr -d '\r' < "$probe_dir/headers" | grep -Fxi "Cache-Control: $expected_cache" >/dev/null \
     || { printf 'unexpected asset cache policy for %s\n' "$route" >&2; exit 1; }
 }
+for asset in share/mbti_wide_1200x630.png share/mbti_square_600x600.png social/wechat-qr-official-258.jpg; do
+  for method in GET HEAD; do
+    options=()
+    if [[ "$method" == HEAD ]]; then options+=(--head); fi
+    status="$(probe "/$asset?ignored=1" "${options[@]}")"
+    [[ "$status" == 301 ]]
+    tr -d '\r' < "$probe_dir/headers" | grep -Fxi "Location: https://api.fermatmind.com/static/$asset" >/dev/null
+    tr -d '\r' < "$probe_dir/headers" | grep -Fxi 'X-Robots-Tag: noindex, nofollow, noarchive' >/dev/null
+  done
+done
+[[ "$(probe /share/unrelated.png)" == 404 ]]
+
 resume_canary="checkout-resume-fixture-canary"
 for locale in zh zh-TW en; do
   assert_response "/$locale/pay/resume?order_no=ord_fixture&resume_token=$resume_canary" 200 "no-store, private"
