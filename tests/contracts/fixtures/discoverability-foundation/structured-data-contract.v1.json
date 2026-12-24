@@ -71,7 +71,7 @@
       "source": "app/(localized)/[locale]/datasets/occupations/page.tsx",
       "authority": "backend_dataset_bundle",
       "allowedTypes": ["Dataset", "BreadcrumbList"],
-      "requiredTokens": ["dataset.structuredData.dataset", "dataset.structuredData.breadcrumbList", "DatasetFilterHub"],
+      "requiredTokens": ["dataset.structuredData.dataset", "buildBreadcrumbJsonLd", "dataset-hub-breadcrumb-jsonld", "DatasetFilterHub"],
       "forbiddenTokens": ["fetchCareerJobBundle", "fetchCareerRecommendationBundle"]
     },
     {
