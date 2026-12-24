@@ -1,3 +1,6 @@
+import { getInterestDirectory } from "@/lib/career/interestDirectory";
+import { getReleasedCareerInterest } from "@/lib/career/interestRelease";
+import { hasInterestDirectory } from "@/lib/career/interestDirectoryRoutes";
 import { it, expect, vi } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
 import { Practice } from "@/components/encyclopedia/atlas/Practice";
@@ -187,6 +190,21 @@ it.runIf(
         } else if (format === "occupation") {
           expect(data.sections.length).toBeGreaterThanOrEqual(7);
           expect(markup).toContain('id="faq"');
+          if (hasInterestDirectory(p)) {
+            const slug = p.split("/").at(-1)!;
+            const lang = l === "zh-TW" ? "zh" : l;
+            const topic = getReleasedCareerInterest(slug, lang)!;
+            const view = getInterestDirectory(slug, lang, topic);
+            const expected = [...view.exact, ...view.relatedGroups.flatMap(group => group.jobs)];
+            const page = new DOMParser().parseFromString(markup, "text/html");
+            const jobs = [...page.querySelectorAll("#directory [data-zone]")].map(row => {
+              const href = row.querySelector("a")!.getAttribute("href")!;
+              return [new URL(href, "https://fermatmind.com").pathname, Number(row.getAttribute("data-zone"))];
+            });
+            expect(jobs.sort(), l + p).toEqual(expected.map(job => [
+              "/" + l + "/career/jobs/" + job.slug, job.jobZone,
+            ]).sort());
+          }
         } else if (format === "range") {
           const [lo, hi] = p.split("/").at(-1)!.split("-").map(Number);
           expect(data.stats).toHaveLength(hi - lo + 1);
