@@ -1,5 +1,5 @@
 import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import AriPage, { generateMetadata as ariMetadata } from "@/app/(localized)/[locale]/career/interests/ari/page";
 import ReleasedInterestPage, { generateMetadata as releasedMetadata } from "@/app/(localized)/[locale]/career/interests/[code]/page";
 import AcPage, { generateMetadata as acMetadata } from "@/app/(localized)/[locale]/career/interests/ac/page";
@@ -13,6 +13,9 @@ import { getReleasedCareerInterest } from "@/lib/career/interestRelease";
 import release from "@/lib/career/interestRelease.json";
 import { CANONICAL_SITE_URL, getSiteUrlOrThrow } from "@/lib/site";
 
+import { apiClient } from "@/lib/api-client";
+import { PublicReadError } from "@/lib/public-content/readError";
+
 const waveTwoCodes = [
   ["icr", 6, 56],
   ["ces", 7, 21], ["scr", 6, 7], ["cei", 5, 11], ["cer", 5, 14],
@@ -23,7 +26,11 @@ const waveTwoCodes = [
 
 afterEach(cleanup);
 
-describe("six-page career exploration pilot", () => {
+describe("published career directories during a temporary encyclopedia outage", () => {
+  beforeEach(() => {
+    const read = vi.spyOn(apiClient, "getPublic").mockRejectedValue(new PublicReadError({ kind: "transient", status: 503 }));
+    return () => read.mockRestore();
+  });
   it.each([
     ["zh", "ari", true, ["27-1021.00", "27-1024.00"]],
     ["en", "ari", true, ["27-1021.00", "27-1024.00"]],
@@ -291,5 +298,56 @@ describe("six-page career exploration pilot", () => {
       return [...topic.exact, ...topic.related].map((job) => job.slug);
     }));
     expect(slugs).toEqual(new Set(Object.keys(release.careers)));
+  });
+});
+
+describe("career encyclopedia route precedence", () => {
+  it.each(["zh", "zh-TW", "en"])("uses the published %s edition and its Job Zone controls", async locale => {
+    const props = { params: Promise.resolve({ locale, code: "ric" }) };
+    const path = "/" + locale + "/career/interests/ric";
+    const job = "/" + locale + "/career/jobs/chemical-engineers";
+    const read = vi.spyOn(apiClient, "getPublic").mockResolvedValue({
+      title: "RIC", lead: "RIC guide", schema: { "@type": "WebPage", inLanguage: locale },
+      intro: [["h1", null, "RIC"]], resources: [],
+      interest: { art: "/images/realistic.webp", zones: ["", ""] },
+      sections: [{ id: "directory", title: "RIC", content: [
+        ["select", { id: "zone" }, ...["0", "2", "4"].map(value => ["option", { value }, value])],
+        ["p", { id: "matches" }],
+        ["details", null, ["summary", null, "RIC", ["span", null]],
+          ["p", { "data-zone": "4" }, ["a", { href: job }, "Chemical engineers"]]],
+      ] }],
+    });
+    try {
+      const meta = await releasedMetadata(props);
+      expect(meta.alternates?.canonical).toBe(CANONICAL_SITE_URL + path);
+      expect(meta.alternates?.languages).toEqual({
+        "zh-CN": CANONICAL_SITE_URL + "/zh/career/interests/ric",
+        "zh-TW": CANONICAL_SITE_URL + "/zh-TW/career/interests/ric",
+        en: CANONICAL_SITE_URL + "/en/career/interests/ric",
+        "x-default": CANONICAL_SITE_URL + "/en/career/interests/ric",
+      });
+      const { container } = render(await ReleasedInterestPage(props));
+      expect(read).toHaveBeenCalledWith("/v0.5/riasec-encyclopedia/" + locale + "/riasec-ric", expect.objectContaining({ skipAuth: true, locale }));
+      expect(container.querySelector("#directory a")).toHaveAttribute("href", job);
+      for (const [value, count] of [["2", "0"], ["4", "1"], ["0", "1"]]) {
+        fireEvent.change(container.querySelector("#zone")!, { target: { value } });
+        expect(container.querySelector("#matches")?.textContent).toBe(count);
+        expect(container.querySelector("#directory details")?.hasAttribute("hidden")).toBe(count === "0");
+      }
+    } finally {
+      read.mockRestore();
+    }
+  });
+
+  it.each(["unpublished", "not_found", "forbidden", "contract"] as const)("never substitutes a directory for %s", async kind => {
+    const error = new PublicReadError({ kind });
+    const read = vi.spyOn(apiClient, "getPublic").mockRejectedValue(error);
+    try {
+      const props = { params: Promise.resolve({ locale: "en", code: "ric" }) };
+      await expect(ReleasedInterestPage(props)).rejects.toBe(error);
+      await expect(ariMetadata(props)).rejects.toBe(error);
+    } finally {
+      read.mockRestore();
+    }
   });
 });

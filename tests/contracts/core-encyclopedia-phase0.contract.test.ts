@@ -143,7 +143,12 @@ describe("Core encyclopedia manifest and Phase 0 preservation", () => {
     const learn = learnSitemapEntries();
     const existing = learn.filter(e => encyclopediaEntry(new URL(e.loc).pathname.split("/")[1],new URL(e.loc).pathname));
     expect(existing).toHaveLength(51);
-    expect(learn).toHaveLength(51 + 26 * 3);
+    const iqPages = ["", "/70-79", "/80-89", "/90-99", "/100-109", "/110-119", "/120-129", "/130-139", "/140-149", "/150-160"];
+    const expected = new Set(encyclopediaLocales.flatMap(locale => iqPages.map(end => "/" + locale + "/learn/iq" + end)));
+    const paths = learn.map(entry => new URL(entry.loc).pathname);
+    expect(paths.filter(path => !expected.has(path))).toHaveLength(51 + 26 * 3);
+    expect(paths.filter(path => expected.has(path)).sort()).toEqual([...expected].sort());
+    expect(new Set(paths).size).toBe(paths.length);
   });
   it("closes each three-member Jung motive group and every overview destination", () => {
     const archetypes = publishedJungArchetypes();

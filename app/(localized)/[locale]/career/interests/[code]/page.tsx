@@ -1,3 +1,4 @@
+import { interestReader } from "@/components/encyclopedia/atlas/interestReader";
 import { editionRoute } from "@/components/encyclopedia/atlas/Edition";
 import { interestPaths } from "@/lib/encyclopedia/atlas";
 import traditionalInterest from "@/lib/career/interestRelease.zh-TW.json";
@@ -72,7 +73,19 @@ async function readInterest(params: Props["params"]) {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale: language, code: slug } = await params;
   const suffix = "/career/interests/" + slug;
+  if (interestPaths.has(suffix) && hasReleasedCareerInterestCode(language, slug)) {
+    return interestReader(
+      () => editionRoute(suffix).metadata({ params }),
+      () => directorygenerateMetadata({ params }),
+    );
+  }
   if (interestPaths.has(suffix)) return editionRoute(suffix).metadata({ params });
+  return directorygenerateMetadata({ params });
+}
+
+async function directorygenerateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale: language, code: slug } = await params;
+  const suffix = "/career/interests/" + slug;
   if (encyclopediaEntry(language, "/" + language + suffix)) return encyclopediaMetadata(language, suffix);
   const { locale, displayLocale, code, topic, path, title, description } = await readInterest(params);
   if (displayLocale === "zh-TW") return traditionalSearchMetadata(path, {
@@ -134,7 +147,19 @@ function occupationSections(
 export default async function CareerInterestPage({ params }: Props) {
   const { locale: language, code: slug } = await params;
   const suffix = "/career/interests/" + slug;
+  if (interestPaths.has(suffix) && hasReleasedCareerInterestCode(language, slug)) {
+    return interestReader(
+      () => editionRoute(suffix).page({ params }),
+      () => directoryCareerInterestPage({ params }),
+    );
+  }
   if (interestPaths.has(suffix)) return editionRoute(suffix).page({ params });
+  return directoryCareerInterestPage({ params });
+}
+
+async function directoryCareerInterestPage({ params }: Props) {
+  const { locale: language, code: slug } = await params;
+  const suffix = "/career/interests/" + slug;
   if (encyclopediaEntry(language, "/" + language + suffix) &&
     (language === "zh" || language === "zh-TW" || language === "en")) {
     const locale = language === "en" ? "en" : "zh";
