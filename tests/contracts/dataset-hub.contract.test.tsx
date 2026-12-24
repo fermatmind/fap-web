@@ -41,6 +41,7 @@ describe("dataset hub page contract", () => {
     expect(schema.license).toBe(schema.url + "#license");
     expect(schema).not.toHaveProperty("distribution");
     const crumbs = JSON.parse(root.querySelector("#dataset-hub-breadcrumb-jsonld")!.textContent!);
+    expect(crumbs["@type"]).toBe("BreadcrumbList");
     expect(crumbs.itemListElement.map(({ item }: { item: string }) => new URL(item).pathname))
       .toEqual([`/${locale}/datasets`, hub]);
     const metadata = await generateMetadata({ params });
