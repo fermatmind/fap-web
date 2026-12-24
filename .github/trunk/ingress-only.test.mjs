@@ -11,3 +11,12 @@ test('only an exact ingress diff can retain running Web',()=>{
   }
   assert.throws(()=>gatewayDiff('', 'main'));
 });
+
+test('renewal requires the gateway config and excludes any Web change', () => {
+  const tools = ['scripts/ops/renew-ingress-candidate.sh', 'scripts/ops/test-ingress-renewal.py'];
+  const renewal = ['deploy/openresty/fap-web-public.conf', ...tools];
+  assert.ok(onlyIngress(renewal));
+  assert.ok(!onlyIngress(tools));
+  assert.ok(!onlyIngress([...renewal, 'next.config.mjs']));
+  assert.ok(!onlyIngress([...renewal, 'scripts/ops/renew-other.sh']));
+});

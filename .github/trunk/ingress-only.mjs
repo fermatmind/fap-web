@@ -5,6 +5,8 @@ const allowed = new Set([
   'docs/seo/generated/seo-platform-11a-final-tree-projection.v1.json',
   'deploy/openresty/fap-web-public.conf',
   'scripts/ops/refresh-ingress-bots.py',
+  'scripts/ops/renew-ingress-candidate.sh',
+  'scripts/ops/test-ingress-renewal.py',
   'scripts/ops/test-web-public-ingress-openresty.sh',
   '.github/workflows/deploy.yml',
   '.github/trunk/production-evidence.mjs',
