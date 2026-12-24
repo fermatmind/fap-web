@@ -348,12 +348,26 @@ export function appendTraditionalProductSitemapEntries(entries: PublicSitemapEnt
     if (!hasTraditionalAssessmentSearchPath(suffix) && !hasTraditionalCareerEntrySearchPath(suffix) && !hasTraditionalPublicResourceSearchPath(suffix)) continue;
     if (!byLocation.has(`${CANONICAL_SITE_URL}/en${path.slice(3)}`)) continue;
     const loc = `${CANONICAL_SITE_URL}/zh-TW${path.slice(3)}`;
-    byLocation.set(loc, { ...entry, loc });
+    if (!hasTraditionalAssessmentSearchPath(suffix) || !byLocation.has(loc)) byLocation.set(loc, { ...entry, loc });
   }
   return [...byLocation.values()].sort((a, b) => a.loc.localeCompare(b.loc));
 }
 
+// Editorial releases, independent of build time. Only update existing canonical entries.
+const landingRevisions = new Map<string, string>([
+  [CAREER_ASSESSMENT_LANDING_PATH, "2026-12-17"],
+  ["/tests/disc-behavioral-style-test", "2026-12-17"],
+  ["/tests/jung-cognitive-functions-test", "2026-12-17"],
+  ["/tests/jung-test", "2026-12-17"],
+  ["/tests/will-ai-replace-my-job", "2026-12-17"],
+  ["/tests/explore/ai-attractiveness-test", "2026-12-22"],
+  ["/tests/explore/ai-face-shape-detector", "2026-12-22"],
+  ["/tests/explore/ai-age-guesser", "2026-12-22"],
+  ["/tests/explore/ai-color-analysis", "2026-12-22"],
+]);
+
 export function buildCompletePublicSitemapEntries(entries: PublicSitemapEntry[]): PublicSitemapEntry[] {
+  const upstreamDates = new Map(entries.map(entry => [entry.loc, entry.lastmod]));
   const current = appendCareerInterestPilotSitemapEntries(
     appendTraditionalEntertainmentSitemapEntries(
       appendFriendshipSitemapEntries(appendFunSitemapEntries(appendTraditionalProductSitemapEntries(entries))),
@@ -391,6 +405,17 @@ export function buildCompletePublicSitemapEntries(entries: PublicSitemapEntry[])
     if(!alternates) continue;
     for(const loc of new Set(Object.values(alternates))){
       if(byLocation.has(loc)||sinsMatch(new URL(loc).pathname))byLocation.set(loc,{...byLocation.get(loc),loc,alternates});
+    }
+  }
+  for (const [path, revision] of landingRevisions) {
+    for (const locale of ["zh", "zh-TW", "en"]) {
+      const loc = CANONICAL_SITE_URL + "/" + locale + path;
+      const entry = byLocation.get(loc);
+      if (!entry) continue;
+      const upstream = upstreamDates.get(loc);
+      const lastmod = [entry.lastmod, upstream].reduce<string>((latest, value) =>
+        value && Date.parse(value) > Date.parse(latest) ? value : latest, revision);
+      byLocation.set(loc, { ...entry, lastmod });
     }
   }
   const completed = [...byLocation.values()].sort((left, right) => left.loc.localeCompare(right.loc));

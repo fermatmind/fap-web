@@ -30,7 +30,7 @@ export async function generateMetadata({
     alternatesByLocale: {
       en: "/en/datasets/occupations/method",
       zh: "/zh/datasets/occupations/method",
-      xDefault: "/",
+      xDefault: "/en/datasets/occupations/method",
     },
   });
 }

@@ -1,3 +1,5 @@
+import { canonicalUrl } from "@/lib/site";
+import { buildBreadcrumbJsonLd } from "@/lib/seo/generateSchema";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -26,12 +28,12 @@ export async function generateMetadata({
     title: locale === "zh" ? "职业数据库（公开）" : "Occupations Dataset Hub",
     description:
       locale === "zh"
-        ? "职业公开数据库入口：覆盖范围、下载、使用方式与方法边界。"
-        : "Public occupations database hub: coverage, download, usage, and method boundaries.",
+        ? "职业公开数据库入口：查看职业覆盖范围、使用许可和研究方法。"
+        : "Public occupations database hub: coverage, terms of use, and methodology.",
     alternatesByLocale: {
       en: "/en/datasets/occupations",
       zh: "/zh/datasets/occupations",
-      xDefault: "/",
+      xDefault: "/en/datasets/occupations",
     },
   });
 }
@@ -56,20 +58,33 @@ export default async function DatasetOccupationsHubPage({
   const publicDetailConservativeCount = dataset.collectionSummary.publicDetailConservativeCount;
   const facetDistributions = dataset.facetDistributions;
 
+  const hubPath = localizedPath("/datasets/occupations", locale);
+  const hubUrl = canonicalUrl(hubPath);
+  const title = locale === "zh" ? dataset.datasetNameZh : dataset.datasetName;
+  const summary = locale === "zh"
+    ? `覆盖 ${dataset.collectionSummary.memberCount} 个职业，可在线查阅职业资料、使用许可和研究方法。`
+    : `Covers ${dataset.collectionSummary.memberCount} tracked occupations. Browse the profiles online and review the terms of use and methodology.`;
+  // Older cached API responses advertise files that have never been published.
+  const schema = { ...dataset.structuredData.dataset };
+  delete schema.distribution;
+
   return (
     <main className="min-h-screen bg-slate-50">
       <Container as="div" className="space-y-8 py-12 md:py-20" data-testid="dataset-hub-page">
-        {dataset.structuredData.dataset ? <JsonLd id="dataset-hub-jsonld" data={dataset.structuredData.dataset} /> : null}
-        {dataset.structuredData.breadcrumbList ? <JsonLd id="dataset-hub-breadcrumb-jsonld" data={dataset.structuredData.breadcrumbList} /> : null}
+        {schema["@type"] === "Dataset" ? <JsonLd id="dataset-hub-jsonld" data={{
+          ...schema, "@id": hubUrl + "#dataset", url: hubUrl, name: title, description: summary,
+          license: hubUrl + "#license",
+          publisher: { "@type": "Organization", name: dataset.publication.publisherName, url: canonicalUrl("/") },
+        }} /> : null}
+        <JsonLd id="dataset-hub-breadcrumb-jsonld" data={buildBreadcrumbJsonLd([
+          { path: localizedPath("/datasets", locale), name: locale === "zh" ? "数据集" : "Datasets" },
+          { path: hubPath, name: title },
+        ])} />
 
         <DatasetHubShell
           eyebrow={locale === "zh" ? "职业数据库" : "Career Dataset"}
-          title={locale === "zh" ? dataset.datasetNameZh : dataset.datasetName}
-          summary={
-            locale === "zh"
-              ? `覆盖 ${dataset.collectionSummary.memberCount} 个职业，前置展示可公开使用的数据边界、下载入口和方法说明。`
-              : `Covers ${dataset.collectionSummary.memberCount} tracked occupations with public-use boundaries, download access, and method notes up front.`
-          }
+          title={title}
+          summary={summary}
         >
           <section className="grid gap-4 md:grid-cols-4" data-testid="dataset-collection-summary">
             <Metric label="Tracked occupations" value={String(dataset.collectionSummary.memberCount)} />
@@ -82,7 +97,7 @@ export default async function DatasetOccupationsHubPage({
             <h2 className="m-0 text-2xl font-semibold tracking-tight text-slate-950">{locale === "zh" ? "如何使用" : "How to use it"}</h2>
             <div className="mt-5 grid gap-4 md:grid-cols-3">
               <CopyBlock title={locale === "zh" ? "看覆盖" : "Check coverage"} body={locale === "zh" ? "先确认数据库覆盖的职业范围和可公开展示边界。" : "Start with scope and public display boundaries."} />
-              <CopyBlock title={locale === "zh" ? "下载数据" : "Download"} body={locale === "zh" ? "使用下载入口获取可公开使用的数据格式。" : "Use the download link for available public formats."} />
+              <CopyBlock title={locale === "zh" ? "查职业" : "Browse occupations"} body={locale === "zh" ? "在职业目录中按行业查找职业，了解日常任务和工作条件。" : "Browse by industry to explore daily tasks and working conditions."} />
               <CopyBlock title={locale === "zh" ? "读方法" : "Read method"} body={locale === "zh" ? "查看为什么有些职业只适合保守展示或暂不展示。" : "See why some roles are conservative or not public-detail ready."} />
             </div>
           </section>
@@ -101,12 +116,9 @@ export default async function DatasetOccupationsHubPage({
 
           <DatasetDownloadInfo
             publisherName={dataset.publication.publisherName}
-            publisherUrl={dataset.publication.publisherUrl}
+            locale={locale}
             licenseName={dataset.publication.licenseName}
-            licenseUrl={dataset.publication.licenseUrl}
             usageSummary={dataset.publication.usageSummary}
-            downloadUrl={dataset.publication.downloadUrl}
-            formats={dataset.publication.formats}
           />
 
           <Link href={methodPath} className="inline-flex font-semibold text-orange-600 underline-offset-2 hover:underline" data-testid="dataset-method-entry">
