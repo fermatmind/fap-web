@@ -1,9 +1,10 @@
+import { PublicContentAssetRenderer } from "@/components/personality/PublicContentAssetRenderer";
+import { resolveDirectory } from "@/lib/personality/gallery";
 import { withTraditionalPersonalityLanguageAlternates } from "@/lib/seo/personalityLanguageAlternates";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Breadcrumb } from "@/components/breadcrumb/Breadcrumb";
 import BigFiveHubContentScaffold from "@/components/personality/BigFiveHubContentScaffold";
-import { PublicContentAssetRenderer } from "@/components/personality/PublicContentAssetRenderer";
 import { JsonLd } from "@/components/seo/JsonLd";
 import {
   type PersonalityPublicContentAsset,
@@ -140,7 +141,8 @@ export default async function BigFiveHubPage({
     { name: locale === "zh" ? "人格" : "Personality", path: personalityHref },
     { name: localizedBigFiveLabel(locale), path: hubHref },
   ];
-  const visibleFaq = asset.faq.filter((item) => item.question && item.answer);
+  const directory = isPreviewMode ? null : resolveDirectory(locale,asset.internalLinks);
+  const visibleFaq = directory?.questions ?? asset.faq;
   const pageJsonLd = asset.schemaRuntimeEligible
     ? withBigFiveVisibleAuthorityJsonLd(
         asset.entityType === "hub" || asset.entityType === "facet_hub"
@@ -169,6 +171,7 @@ export default async function BigFiveHubPage({
       {asset.schemaRuntimeEligible && visibleFaq.length > 0 ? (
         <JsonLd id="big-five-hub-faq-jsonld" data={buildFAQPageJsonLd(visibleFaq)} />
       ) : null}
+      {!directory && (
       <div className="border-b border-[var(--fm-border)] bg-[var(--fm-surface)] px-5 py-4 md:px-8">
         <div className="mx-auto max-w-6xl">
           <Breadcrumb
@@ -179,10 +182,11 @@ export default async function BigFiveHubPage({
           />
         </div>
       </div>
+      )}
       {isPreviewMode ? (
         <BigFiveHubContentScaffold locale={locale} asset={asset} preview />
       ) : (
-        <PublicContentAssetRenderer asset={asset} locale={locale} />
+        <PublicContentAssetRenderer asset={asset} locale={locale} directory={directory} />
       )}
     </>
   );

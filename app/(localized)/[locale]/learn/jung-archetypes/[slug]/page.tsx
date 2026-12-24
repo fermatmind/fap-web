@@ -1,4 +1,4 @@
-import { EncyclopediaPage, encyclopediaMetadata } from "@/components/encyclopedia/EncyclopediaPage";
+import { editionRoute } from "@/components/encyclopedia/atlas/Edition";
 import { publishedJungArchetypes } from "@/lib/encyclopedia/registry";
 
 export const dynamicParams = false;
@@ -9,12 +9,12 @@ export function generateStaticParams() {
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
-export async function generateMetadata({ params }: Props) {
-  const { locale, slug } = await params;
-  return encyclopediaMetadata(locale, "/learn/jung-archetypes/" + slug);
+async function route({ params }: Props) {
+  return editionRoute("/learn/jung-archetypes/" + (await params).slug);
 }
-
-export default async function Page({ params }: Props) {
-  const { locale, slug } = await params;
-  return <EncyclopediaPage locale={locale} suffix={"/learn/jung-archetypes/" + slug} />;
+export async function generateMetadata(props: Props) {
+  return (await route(props)).metadata(props);
+}
+export default async function Page(props: Props) {
+  return (await route(props)).page(props);
 }

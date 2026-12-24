@@ -1,11 +1,5 @@
-import { EncyclopediaPage, encyclopediaMetadata } from "@/components/encyclopedia/EncyclopediaPage";
+import { editionRoute } from "@/components/encyclopedia/atlas/Edition";
 
-const path = "/learn/riasec";
-
-export function generateMetadata() {
-  return encyclopediaMetadata("zh-TW", path);
-}
-
-export default function Page() {
-  return <EncyclopediaPage locale="zh-TW" suffix={path} />;
-}
+const route = editionRoute("/learn/riasec", "zh-TW");
+export const generateMetadata = route.metadata;
+export default route.page;

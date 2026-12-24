@@ -11,10 +11,6 @@ export type Copy = Drill & {
   columns?: string[];
 };
 export const loaders: Record<string, () => Promise<Copy>> = {
-  "zh/learn/disc": () => import("./copy/zh/disc.json").then((m) => m.default),
-  "zh-TW/learn/disc": () =>
-    import("./copy/zh-TW/disc.json").then((m) => m.default),
-  "en/learn/disc": () => import("./copy/en/disc.json").then((m) => m.default),
   "zh/learn/riasec/code": () =>
     import("./copy/zh/code.json").then((m) => m.default),
   "zh-TW/learn/riasec/code": () =>
@@ -33,43 +29,6 @@ export const loaders: Record<string, () => Promise<Copy>> = {
     import("./copy/zh-TW/compare.json").then((m) => m.default),
   "en/personality/enneagram/compare": () =>
     import("./copy/en/compare.json").then((m) => m.default),
-  "zh/learn/iq-scale": () =>
-    import("./copy/zh/iq-scale.json").then((m) => m.default),
-  "zh-TW/learn/iq-scale": () =>
-    import("./copy/zh-TW/iq-scale.json").then((m) => m.default),
-  "en/learn/iq-scale": () =>
-    import("./copy/en/iq-scale.json").then((m) => m.default),
-  "zh/learn/eq": () => import("./copy/zh/eq.json").then((m) => m.default),
-  "zh-TW/learn/eq": () => import("./copy/zh-TW/eq.json").then((m) => m.default),
-  "en/learn/eq": () => import("./copy/en/eq.json").then((m) => m.default),
-  "zh/learn/disc/d": () => import("./copy/zh/d.json").then((m) => m.default),
-  "zh-TW/learn/disc/d": () =>
-    import("./copy/zh-TW/d.json").then((m) => m.default),
-  "en/learn/disc/d": () => import("./copy/en/d.json").then((m) => m.default),
-  "zh/learn/disc/i": () => import("./copy/zh/i.json").then((m) => m.default),
-  "zh-TW/learn/disc/i": () =>
-    import("./copy/zh-TW/i.json").then((m) => m.default),
-  "en/learn/disc/i": () => import("./copy/en/i.json").then((m) => m.default),
-  "zh/learn/disc/s": () => import("./copy/zh/s.json").then((m) => m.default),
-  "zh-TW/learn/disc/s": () =>
-    import("./copy/zh-TW/s.json").then((m) => m.default),
-  "en/learn/disc/s": () => import("./copy/en/s.json").then((m) => m.default),
-  "zh/learn/disc/c": () => import("./copy/zh/c.json").then((m) => m.default),
-  "zh-TW/learn/disc/c": () =>
-    import("./copy/zh-TW/c.json").then((m) => m.default),
-  "en/learn/disc/c": () => import("./copy/en/c.json").then((m) => m.default),
-  "zh/learn/disc/legend": () =>
-    import("./copy/zh/legend.json").then((m) => m.default),
-  "zh-TW/learn/disc/legend": () =>
-    import("./copy/zh-TW/legend.json").then((m) => m.default),
-  "en/learn/disc/legend": () =>
-    import("./copy/en/legend.json").then((m) => m.default),
-  "zh/learn/disc/profile": () =>
-    import("./copy/zh/profile.json").then((m) => m.default),
-  "zh-TW/learn/disc/profile": () =>
-    import("./copy/zh-TW/profile.json").then((m) => m.default),
-  "en/learn/disc/profile": () =>
-    import("./copy/en/profile.json").then((m) => m.default),
   "zh/learn/riasec/realistic": () =>
     import("./copy/zh/realistic.json").then((m) => m.default),
   "zh-TW/learn/riasec/realistic": () =>
@@ -130,34 +89,4 @@ export const loaders: Record<string, () => Promise<Copy>> = {
     import("./copy/zh-TW/fi-vs-fe.json").then((m) => m.default),
   "en/learn/jung-cognitive-functions/compare/fi-vs-fe": () =>
     import("./copy/en/fi-vs-fe.json").then((m) => m.default),
-  "zh/learn/iq-tasks": () =>
-    import("./copy/zh/iq-tasks.json").then((m) => m.default),
-  "zh-TW/learn/iq-tasks": () =>
-    import("./copy/zh-TW/iq-tasks.json").then((m) => m.default),
-  "en/learn/iq-tasks": () =>
-    import("./copy/en/iq-tasks.json").then((m) => m.default),
-  "zh/learn/eq/self-awareness": () =>
-    import("./copy/zh/self-awareness.json").then((m) => m.default),
-  "zh-TW/learn/eq/self-awareness": () =>
-    import("./copy/zh-TW/self-awareness.json").then((m) => m.default),
-  "en/learn/eq/self-awareness": () =>
-    import("./copy/en/self-awareness.json").then((m) => m.default),
-  "zh/learn/eq/regulation": () =>
-    import("./copy/zh/regulation.json").then((m) => m.default),
-  "zh-TW/learn/eq/regulation": () =>
-    import("./copy/zh-TW/regulation.json").then((m) => m.default),
-  "en/learn/eq/regulation": () =>
-    import("./copy/en/regulation.json").then((m) => m.default),
-  "zh/learn/eq/empathy": () =>
-    import("./copy/zh/empathy.json").then((m) => m.default),
-  "zh-TW/learn/eq/empathy": () =>
-    import("./copy/zh-TW/empathy.json").then((m) => m.default),
-  "en/learn/eq/empathy": () =>
-    import("./copy/en/empathy.json").then((m) => m.default),
-  "zh/learn/eq/relationship-management": () =>
-    import("./copy/zh/relationship-management.json").then((m) => m.default),
-  "zh-TW/learn/eq/relationship-management": () =>
-    import("./copy/zh-TW/relationship-management.json").then((m) => m.default),
-  "en/learn/eq/relationship-management": () =>
-    import("./copy/en/relationship-management.json").then((m) => m.default),
 };

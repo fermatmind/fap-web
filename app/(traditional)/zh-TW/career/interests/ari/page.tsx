@@ -1,9 +1,5 @@
-import { TraditionalCareerInterestPage, taiwanCareerInterestMetadata } from "@/components/career/TraditionalCareerInterestPage";
+import { editionRoute } from "@/components/encyclopedia/atlas/Edition";
 
-export function generateMetadata() {
-  return taiwanCareerInterestMetadata("ari");
-}
-
-export default function Page() {
-  return <TraditionalCareerInterestPage code="ari" />;
-}
+const route = editionRoute("/career/interests/ari", "zh-TW");
+export const generateMetadata = route.metadata;
+export default route.page;

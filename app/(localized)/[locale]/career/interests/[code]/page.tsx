@@ -1,3 +1,5 @@
+import { editionRoute } from "@/components/encyclopedia/atlas/Edition";
+import { interestPaths } from "@/lib/encyclopedia/atlas";
 import traditionalInterest from "@/lib/career/interestRelease.zh-TW.json";
 import { siaPermutationSlugs } from "@/lib/encyclopedia/content";
 import { traditionalSearchMetadata } from "@/lib/seo/traditionalSearchMetadata";
@@ -70,6 +72,7 @@ async function readInterest(params: Props["params"]) {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale: language, code: slug } = await params;
   const suffix = "/career/interests/" + slug;
+  if (interestPaths.has(suffix)) return editionRoute(suffix).metadata({ params });
   if (encyclopediaEntry(language, "/" + language + suffix)) return encyclopediaMetadata(language, suffix);
   const { locale, displayLocale, code, topic, path, title, description } = await readInterest(params);
   if (displayLocale === "zh-TW") return traditionalSearchMetadata(path, {
@@ -131,6 +134,7 @@ function occupationSections(
 export default async function CareerInterestPage({ params }: Props) {
   const { locale: language, code: slug } = await params;
   const suffix = "/career/interests/" + slug;
+  if (interestPaths.has(suffix)) return editionRoute(suffix).page({ params });
   if (encyclopediaEntry(language, "/" + language + suffix) &&
     (language === "zh" || language === "zh-TW" || language === "en")) {
     const locale = language === "en" ? "en" : "zh";

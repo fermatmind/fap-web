@@ -1,3 +1,4 @@
+import { isBigFiveDetail } from "@/lib/personality/bigFiveReading";
 import { withTraditionalPersonalityLanguageAlternates } from "@/lib/seo/personalityLanguageAlternates";
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
@@ -148,7 +149,7 @@ export default async function BigFiveDimensionPage({
       {asset.schemaRuntimeEligible && visibleFaq.length > 0 ? (
         <JsonLd id="big-five-dimension-faq-jsonld" data={buildFAQPageJsonLd(visibleFaq)} />
       ) : null}
-      <div className="border-b border-[var(--fm-border)] bg-[var(--fm-surface)] px-5 py-4 md:px-8">
+      {!isBigFiveDetail(asset) && <div className="border-b border-[var(--fm-border)] bg-[var(--fm-surface)] px-5 py-4 md:px-8">
         <div className="mx-auto max-w-6xl">
           <Breadcrumb
             items={[
@@ -158,7 +159,7 @@ export default async function BigFiveDimensionPage({
             ]}
           />
         </div>
-      </div>
+      </div>}
       <PublicContentAssetRenderer asset={asset} locale={locale} />
     </>
   );

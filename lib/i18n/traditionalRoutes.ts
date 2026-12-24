@@ -1,3 +1,5 @@
+import { publishedJungArchetypes } from "@/lib/encyclopedia/registry";
+import atlasEntries from "@/lib/encyclopedia/atlas.json";
 import { ALL_AI_SUITE_SLUGS, buildToolPath } from "@/lib/ai-suite/registry/tools";
 import { roundGuide } from "@/lib/entertainment/roundGuides";
 import quickTools from "@/lib/entertainment/quickTools.json";
@@ -7,7 +9,7 @@ import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import { cognitiveDetail } from "@/lib/tests/cognitiveRoutes";
 import { JUNG_TEST_PATH, jungAssessmentForSlug } from "@/lib/tests/freeAssessmentLanding";
-import { CAREER_INTEREST_PILOTS, isTraditionalCombinationInterestPath } from "@/lib/career/interestDirectoryRoutes";
+import { CAREER_INTEREST_PILOTS, interestPaths } from "@/lib/career/interestDirectoryRoutes";
 import { resolveCanonicalSlug } from "@/lib/assessmentSlugMap";
 import { HISTORY_DISPLAY_PATHS } from "./historyDisplayRoutes";
 import { isCoreSharePath } from "./coreShareDisplay";
@@ -45,6 +47,11 @@ export const TRADITIONAL_CMS_READER_PATHS = ["/about", "/brand", "/charter", "/c
 export const TRADITIONAL_CMS_PUBLISHED_PATHS = ["/about", "/brand", "/charter", "/careers", "/privacy", "/terms", "/method-boundaries", "/science", "/support/contact", "/foundation", "/policies", "/support/faq", "/support/about", "/support/team", "/support/used-and-mentioned", "/support/for-business-and-research", "/common-misconceptions", "/data-privacy", "/support/data-deletion", "/support/payment-refund", "/support/privacy-data", "/support/result-recovery", "/support/unlock-failure", "/item-design-notes", "/reliability-validity"] as const;
 export const TRADITIONAL_PUBLIC_PATHS = ["", "/tests", ...ALL_AI_SUITE_SLUGS.map(slug => buildToolPath("zh-TW", slug).slice("/zh-TW".length)), TRADITIONAL_QUIZ_PATH, ...TRADITIONAL_PROFILE_IDS.map(id => `${TRADITIONAL_QUIZ_PATH}/results/${id}`), TRADITIONAL_SEVEN_SINS_PATH, ...TRADITIONAL_SEVEN_SINS_PROFILE_IDS.map(id => `${TRADITIONAL_SEVEN_SINS_PATH}/results/${id}`)];
 
+const archetypePaths = new Set(publishedJungArchetypes().map(({slug}) => "/learn/jung-archetypes/" + slug));
+const atlasEditions = new Set(Object.entries(atlasEntries)
+  .filter(([, entry]) => "format" in entry && entry.format)
+  .map(([path]) => path));
+
 export function traditionalPath(pathname: string): string | null {
   if (pathname === "/") return "/zh-TW";
   const prefix = pathname.split("/")[1];
@@ -78,9 +85,9 @@ export function traditionalPath(pathname: string): string | null {
   if (path === "/career/match" || path === "/tests/explore/career-match") return `/zh-TW${path}`;
   if (path === "/career") return "/zh-TW/career";
   if (path === "/career/tests") return "/zh-TW/career/tests";
-  if (/^\/(?:personality\/enneagram\/compare|learn\/(?:disc(?:\/(?:[disc]|legend|profile))?|eq(?:\/(?:self-awareness|regulation|empathy|relationship-management))?|iq-(?:tasks|scale)|jung-cognitive-functions(?:\/compare\/(?:ni-vs-ne|si-vs-se|ti-vs-te|fi-vs-fe))?|riasec\/(?:code|realistic|investigative|artistic|social|enterprising|conventional)))$/u.test(path)) return `/zh-TW${path}`;
-  if (path === "/learn/riasec" || /^\/career\/interests\/[riaec]$/u.test(path) ||
-    isTraditionalCombinationInterestPath(path)) return `/zh-TW${path}`;
+  if (archetypePaths.has(path) || atlasEditions.has(path)) return `/zh-TW${path}`;
+  if (/^\/(?:personality\/enneagram\/compare|learn\/(?:disc(?:\/(?:[disc]|legend|profile))?|eq(?:\/(?:self-awareness|regulation|empathy|relationship-management))?|jung-cognitive-functions(?:\/compare\/(?:ni-vs-ne|si-vs-se|ti-vs-te|fi-vs-fe))?|riasec\/(?:code|realistic|investigative|artistic|social|enterprising|conventional)))$/u.test(path)) return `/zh-TW${path}`;
+  if (interestPaths.has(path)) return `/zh-TW${path}`;
   if (prefix === "zh-TW" && /^\/career\/interests\/[a-z]{1,3}$/u.test(path)) return `/zh-TW${path}`;
   if (CAREER_INTEREST_PILOTS.some(code => path === `/career/interests/${code}`)) return `/zh-TW${path}`;
   if (path === "/career/recommendations") return `/zh-TW${path}`;

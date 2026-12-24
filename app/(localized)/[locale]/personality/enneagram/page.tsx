@@ -110,7 +110,7 @@ export default async function EnneagramHubPage({
 
   const pathname = buildEnneagramPublicContentPath(locale, entry);
   const metadataAuthority = hasBackendEnneagramMetadataAuthority(locale, entry, asset.canonicalPath, asset.hreflang);
-  if (metadataAuthority && asset.schemaRuntimeEligible && asset.indexEligible && asset.robots === "index,follow" &&
+  if (!asset.reading && metadataAuthority && asset.schemaRuntimeEligible && asset.indexEligible && asset.robots === "index,follow" &&
     encyclopediaEntry(locale, pathname)) {
     return <EncyclopediaPage locale={locale} suffix="/personality/enneagram" asset={asset} />;
   }
@@ -147,7 +147,7 @@ export default async function EnneagramHubPage({
           <JsonLd id="enneagram-hub-faq-jsonld" data={buildFAQPageJsonLd(visibleFaq)} />
         ) : null
       ) : null}
-      <div className="border-b border-[var(--fm-border)] bg-[var(--fm-surface)] px-5 py-4 md:px-8">
+      {!asset.reading && <div className="border-b border-[var(--fm-border)] bg-[var(--fm-surface)] px-5 py-4 md:px-8">
         <div className="mx-auto max-w-6xl">
           <Breadcrumb
             items={[
@@ -156,7 +156,7 @@ export default async function EnneagramHubPage({
             ]}
           />
         </div>
-      </div>
+      </div>}
       <PublicContentAssetRenderer asset={asset} locale={locale} />
     </>
   );

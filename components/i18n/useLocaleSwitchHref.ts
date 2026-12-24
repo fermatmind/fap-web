@@ -45,17 +45,32 @@ export function resolveLocaleSwitchHref(pathname: string, targetLocale: Locale, 
   }
 }
 
+function readerState(target: string) {
+  if (target.replace(/^\/(zh|zh-TW|en)\//, "/") !== window.location.pathname.replace(/^\/(zh|zh-TW|en)\//, "/")) return target;
+  const gallery = document.querySelector<HTMLElement>(".atlas-gallery");
+  if (!gallery) return target;
+  const hash = window.location.hash;
+  if (!gallery.dataset.readerState && /^#[a-z][a-z0-9-]*$/.test(hash) && gallery.querySelector(hash)) return target + hash;
+  const state = gallery.dataset.readerState;
+  if (!state || !/^#(?:score-\d{2,3}|calculator\?mode=[012]&sd=(?:15|16|24)&value=\d+(?:\.\d+)?)$/.test(state)) return target;
+  return target.split(/[?#]/)[0] + state;
+}
+
 function subscribeMetadata(onChange: () => void): () => void {
   const observer = new MutationObserver(onChange);
   // Next.js can stream page metadata and reader navigation into the body after hydration.
-  observer.observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ["href", "hreflang", "rel", "data-personality-traditional-href"] });
-  return () => observer.disconnect();
+  observer.observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ["data-reader-state", "href", "hreflang", "rel", "data-personality-traditional-href"] });
+  window.addEventListener("hashchange", onChange);
+  return () => {
+    observer.disconnect();
+    window.removeEventListener("hashchange", onChange);
+  };
 }
 
 export function useLocaleSwitchHref(pathname: string, targetLocale: Locale): string {
   return useSyncExternalStore(
     subscribeMetadata,
-    () => resolveLocaleSwitchHref(pathname, targetLocale, document, window.location.search),
+    () => readerState(resolveLocaleSwitchHref(pathname, targetLocale, document, window.location.search)),
     () => resolveLocaleSwitchHref(pathname, targetLocale),
   );
 }
@@ -101,7 +116,7 @@ export function resolveTraditionalSwitchHref(pathname: string, head?: ParentNode
 export function useTraditionalSwitchHref(pathname: string): string {
   return useSyncExternalStore(
     subscribeMetadata,
-    () => resolveTraditionalSwitchHref(pathname, document, window.location.search),
+    () => readerState(resolveTraditionalSwitchHref(pathname, document, window.location.search)),
     () => resolveTraditionalSwitchHref(pathname),
   );
 }

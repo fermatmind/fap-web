@@ -58,10 +58,34 @@ function subjectArt(family: string, subject: string) {
 export function Illustration({
   family,
   subject = "",
+  illustration,
 }: {
   family: string;
   subject?: string;
+  illustration?: string;
 }) {
+  if (
+    family === "riasec" &&
+    illustration &&
+    [
+      "realistic",
+      "ias-researcher",
+      "artistic",
+      "social",
+      "enterprising",
+      "conventional",
+    ].includes(illustration)
+  )
+    return (
+      <Image
+        className={styles.art}
+        src={"/images/riasec/" + illustration + ".webp"}
+        alt=""
+        width={440}
+        height={320}
+        unoptimized
+      />
+    );
   const art = subjectArt(family, subject);
   const asset = subjectImages[family]?.[subject] ?? images[family];
   if (!asset)
@@ -132,31 +156,49 @@ export function Illustration({
 export function ReadingHero({
   family,
   subject,
+  illustration,
+  theme = family,
+  visual,
   children,
 }: {
   family: string;
   subject?: string;
+  illustration?: string;
+  theme?: string;
+  visual?: ReactNode;
   children: ReactNode;
 }) {
   return (
-    <div className={styles.surface + " " + styles.hero} data-family={family}>
+    <div className={styles.surface + " " + styles.hero} data-family={theme}>
       <div>{children}</div>
-      <Illustration family={family} subject={subject} />
+      {visual ?? (
+        <Illustration
+          family={family}
+          subject={subject}
+          illustration={illustration}
+        />
+      )}
     </div>
   );
 }
 export function Chapters({
+  relatedLinks,
+  resources,
   initialLinks,
   children,
   locale,
 }: {
   children: ReactNode;
+  relatedLinks?: { label: string; href: string; sameTab?: boolean }[];
+  resources?: ReactNode;
   initialLinks?: { id: string; title: string }[];
   locale: DisplayLocale;
 }) {
   return (
     <div className={styles.columns}>
       <Contents
+        relatedLinks={relatedLinks}
+        resources={resources}
         initialLinks={initialLinks}
         label={
           locale === "zh"
