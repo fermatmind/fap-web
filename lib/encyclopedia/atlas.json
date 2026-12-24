@@ -6,7 +6,8 @@
       "DISC 四種合作風格",
       "DISC styles at work"
     ],
-    "entry": true
+    "entry": true,
+    "format": "fieldbook"
   },
   "/learn/riasec/code": {
     "group": "riasec",
@@ -24,7 +25,8 @@
       "榮格八維認知功能",
       "Eight Jungian cognitive functions"
     ],
-    "entry": true
+    "entry": true,
+    "format": "functions"
   },
   "/personality/enneagram/compare": {
     "group": "enneagram",
@@ -42,10 +44,12 @@
       "IQ 標準分與 PR 值換算",
       "IQ standard score and percentile calculator"
     ],
-    "entry": true
+    "entry": true,
+    "format": "calculator"
   },
   "/learn/eq": {
     "group": "eq",
+    "format": "gallery",
     "titles": [
       "EQ 情绪与沟通练习",
       "EQ 情緒與溝通練習",
@@ -60,7 +64,8 @@
       "DISC D 型 · 推進決策",
       "DISC D · Moving a decision forward"
     ],
-    "entry": false
+    "entry": false,
+    "format": "fieldbook"
   },
   "/learn/disc/i": {
     "group": "disc",
@@ -69,7 +74,8 @@
       "DISC I 型 · 帶動參與",
       "DISC I · Turning interest into participation"
     ],
-    "entry": false
+    "entry": false,
+    "format": "fieldbook"
   },
   "/learn/disc/s": {
     "group": "disc",
@@ -78,7 +84,8 @@
       "DISC S 型 · 穩定交接",
       "DISC S · Sustainable handovers"
     ],
-    "entry": false
+    "entry": false,
+    "format": "fieldbook"
   },
   "/learn/disc/c": {
     "group": "disc",
@@ -87,7 +94,8 @@
       "DISC C 型 · 核對標準",
       "DISC C · Auditing a requirement"
     ],
-    "entry": false
+    "entry": false,
+    "format": "fieldbook"
   },
   "/learn/disc/legend": {
     "group": "disc",
@@ -96,7 +104,8 @@
       "DISC 顏色與動物圖例",
       "Reading DISC colors and animals"
     ],
-    "entry": false
+    "entry": false,
+    "format": "fieldbook"
   },
   "/learn/disc/profile": {
     "group": "disc",
@@ -105,7 +114,8 @@
       "DISC 同分與近分試算",
       "DISC ties and close scores"
     ],
-    "entry": false
+    "entry": false,
+    "format": "fieldbook"
   },
   "/learn/riasec/realistic": {
     "group": "riasec",
@@ -168,7 +178,8 @@
       "Ni / Ne 情境比較",
       "Ni / Ne in the same situation"
     ],
-    "entry": false
+    "entry": false,
+    "format": "cognitive"
   },
   "/learn/jung-cognitive-functions/compare/si-vs-se": {
     "group": "jung",
@@ -177,7 +188,8 @@
       "Si / Se 情境比較",
       "Si / Se in the same situation"
     ],
-    "entry": false
+    "entry": false,
+    "format": "cognitive"
   },
   "/learn/jung-cognitive-functions/compare/ti-vs-te": {
     "group": "jung",
@@ -186,7 +198,8 @@
       "Ti / Te 情境比較",
       "Ti / Te in the same situation"
     ],
-    "entry": false
+    "entry": false,
+    "format": "cognitive"
   },
   "/learn/jung-cognitive-functions/compare/fi-vs-fe": {
     "group": "jung",
@@ -195,7 +208,8 @@
       "Fi / Fe 情境比較",
       "Fi / Fe in the same situation"
     ],
-    "entry": false
+    "entry": false,
+    "format": "cognitive"
   },
   "/learn/iq-tasks": {
     "group": "iq",
@@ -204,10 +218,12 @@
       "IQ 八類認知任務練習與解法",
       "Eight IQ task examples"
     ],
-    "entry": true
+    "entry": true,
+    "format": "practice"
   },
   "/learn/eq/self-awareness": {
     "group": "eq",
+    "format": "dialogue",
     "titles": [
       "EQ 自我觉察 · 拆开感受与猜测",
       "EQ 自我覺察 · 分開感受與猜測",
@@ -217,6 +233,7 @@
   },
   "/learn/eq/regulation": {
     "group": "eq",
+    "format": "dialogue",
     "titles": [
       "EQ 调节 · 暂停与返回",
       "EQ 調節 · 暫停與回應",
@@ -226,6 +243,7 @@
   },
   "/learn/eq/empathy": {
     "group": "eq",
+    "format": "dialogue",
     "titles": [
       "EQ 共情 · 验证理解",
       "EQ 同理 · 確認理解",
@@ -235,11 +253,112 @@
   },
   "/learn/eq/relationship-management": {
     "group": "eq",
+    "format": "dialogue",
     "titles": [
       "EQ 关系管理 · 协商下一步",
       "EQ 關係管理 · 協調下一步",
       "EQ relationship management · Agree on a repair"
     ],
     "entry": false
+  },
+  "/learn/iq": {
+    "group": "iq",
+    "titles": [
+      "智商与认知能力",
+      "智商與認知能力",
+      "IQ and cognitive abilities"
+    ],
+    "entry": false,
+    "format": "overview"
+  },
+  "/learn/iq/100-109": {
+    "group": "iq",
+    "titles": [
+      "智商 100–109",
+      "智商 100–109",
+      "IQ 100–109"
+    ],
+    "entry": false,
+    "format": "range"
+  },
+  "/learn/iq/110-119": {
+    "group": "iq",
+    "titles": [
+      "智商 110–119",
+      "智商 110–119",
+      "IQ 110–119"
+    ],
+    "entry": false,
+    "format": "range"
+  },
+  "/learn/iq/120-129": {
+    "group": "iq",
+    "titles": [
+      "智商 120–129",
+      "智商 120–129",
+      "IQ 120–129"
+    ],
+    "entry": false,
+    "format": "range"
+  },
+  "/learn/iq/130-139": {
+    "group": "iq",
+    "titles": [
+      "智商 130–139",
+      "智商 130–139",
+      "IQ 130–139"
+    ],
+    "entry": false,
+    "format": "range"
+  },
+  "/learn/iq/140-149": {
+    "group": "iq",
+    "titles": [
+      "智商 140–149",
+      "智商 140–149",
+      "IQ 140–149"
+    ],
+    "entry": false,
+    "format": "range"
+  },
+  "/learn/iq/150-160": {
+    "group": "iq",
+    "titles": [
+      "智商 150–160",
+      "智商 150–160",
+      "IQ 150–160"
+    ],
+    "entry": false,
+    "format": "range"
+  },
+  "/learn/iq/70-79": {
+    "group": "iq",
+    "titles": [
+      "智商 70–79",
+      "智商 70–79",
+      "IQ 70–79"
+    ],
+    "entry": false,
+    "format": "range"
+  },
+  "/learn/iq/80-89": {
+    "group": "iq",
+    "titles": [
+      "智商 80–89",
+      "智商 80–89",
+      "IQ 80–89"
+    ],
+    "entry": false,
+    "format": "range"
+  },
+  "/learn/iq/90-99": {
+    "group": "iq",
+    "titles": [
+      "智商 90–99",
+      "智商 90–99",
+      "IQ 90–99"
+    ],
+    "entry": false,
+    "format": "range"
   }
 }

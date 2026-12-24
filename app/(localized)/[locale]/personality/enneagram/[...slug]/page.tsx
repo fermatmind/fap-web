@@ -114,7 +114,7 @@ export default async function EnneagramSubPage({
   const candidate = encyclopediaEntry(locale, pathname);
   const publishedEnhancement = metadataAuthority && asset.schemaRuntimeEligible && asset.indexEligible &&
     asset.robots === "index,follow";
-  if (candidate && (publishedEnhancement || candidate.id === "type4" || candidate.id === "wing")) {
+  if (!asset.reading && candidate && (publishedEnhancement || candidate.id === "type4" || candidate.id === "wing")) {
     return <EncyclopediaPage locale={locale} suffix={pathname.slice(locale.length + 1)} asset={asset} />;
   }
   const personalityHref = `/${locale}/personality`;
@@ -148,7 +148,7 @@ export default async function EnneagramSubPage({
       {schemaEligible && visibleFaq.length > 0 ? (
         <JsonLd id="enneagram-sub-faq-jsonld" data={buildFAQPageJsonLd(visibleFaq)} />
       ) : null}
-      <div className="border-b border-[var(--fm-border)] bg-[var(--fm-surface)] px-5 py-4 md:px-8">
+      {!asset.reading && <div className="border-b border-[var(--fm-border)] bg-[var(--fm-surface)] px-5 py-4 md:px-8">
         <div className="mx-auto max-w-6xl">
           <Breadcrumb
             items={[
@@ -158,7 +158,7 @@ export default async function EnneagramSubPage({
             ]}
           />
         </div>
-      </div>
+      </div>}
       <PublicContentAssetRenderer asset={asset} locale={locale} />
     </>
   );

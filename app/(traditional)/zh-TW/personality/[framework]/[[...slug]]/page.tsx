@@ -1,3 +1,4 @@
+import { resolveDirectory } from "@/lib/personality/gallery";
 import { EncyclopediaPage } from "@/components/encyclopedia/EncyclopediaPage";
 import { encyclopediaEntry } from "@/lib/encyclopedia/registry";
 import { Container } from "@/components/layout/Container";
@@ -70,7 +71,7 @@ export default async function TraditionalPersonalityAssetPage(props: Props) {
     const candidate = encyclopediaEntry("zh-TW", canonical);
     const publishedEnhancement = content.asset.indexEligible && content.asset.schemaRuntimeEligible &&
       content.asset.robots === "index,follow";
-    if (candidate && (publishedEnhancement || candidate.id === "type4" || candidate.id === "wing")) {
+    if (!content.asset.reading && candidate && (publishedEnhancement || candidate.id === "type4" || candidate.id === "wing")) {
       return <EncyclopediaPage locale="zh-TW" suffix={suffix} asset={content.asset} />;
     }
   }
@@ -80,16 +81,17 @@ export default async function TraditionalPersonalityAssetPage(props: Props) {
         return value?.locale === "zh-TW" && value.slug === slug ? value : null;
       }))).flatMap(result => result.status === "fulfilled" && result.value ? [result.value] : [])
     : [];
+  const directory = content.kind==="asset" && canonical === "/zh-TW/personality/big-five" ? resolveDirectory("zh-TW",content.asset.internalLinks) : null;
   return <>
-    <Container>
+    {!directory && !(content.kind==="asset" && content.asset.reading) && <Container>
       <nav aria-label="頁面語言" className="mb-6 flex flex-wrap gap-5 text-sm">
         <Link href={"/zh" + suffix} lang="zh-CN" className="min-h-11 py-2 underline">简体中文</Link>
         <Link href={"/en" + suffix} lang="en" className="min-h-11 py-2 underline">English</Link>
       </nav>
       {content.kind === "asset" && content.asset.entityType === "hub" ? <TraditionalPersonalityCategoryBackLink /> : null}
-    </Container>
+    </Container>}
     {content.kind === "mbti" ? <TraditionalMbtiCurrentReader reader={content.reader} />
-      : <PublicContentAssetRenderer asset={content.asset} locale="zh-TW" />}
+      : <PublicContentAssetRenderer asset={content.asset} locale="zh-TW" directory={directory} />}
     {policies.length > 0 && <Container as="nav" aria-label="大五人格方法與來源" className="mt-6 flex flex-wrap gap-5 text-sm">
       {policies.map(policy => <Link key={policy.slug} href={buildContentPagePath(policy.slug, "zh-TW")} className="min-h-11 py-2 underline">{policy.title}</Link>)}
     </Container>}

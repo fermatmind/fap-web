@@ -1,13 +1,5 @@
-import { EncyclopediaPage, encyclopediaMetadata } from "@/components/encyclopedia/EncyclopediaPage";
+import { editionRoute } from "@/components/encyclopedia/atlas/Edition";
 
-const path = "/learn/riasec";
-
-type Props = { params: Promise<{ locale: string }> };
-
-export async function generateMetadata({ params }: Props) {
-  return encyclopediaMetadata((await params).locale, path);
-}
-
-export default async function Page({ params }: Props) {
-  return <EncyclopediaPage locale={(await params).locale} suffix={path} />;
-}
+const route = editionRoute("/learn/riasec");
+export const generateMetadata = route.metadata;
+export default route.page;

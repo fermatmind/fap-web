@@ -1,3 +1,10 @@
+import {MotivationGallery} from "@/components/topics/reading/MotivationGallery";
+import {sanitizeCmsHtml} from "@/lib/cms/sanitizeCmsRichText";
+import type { resolveDirectory } from "@/lib/personality/gallery";
+import { TraitGallery } from "@/components/topics/reading/TraitGallery";
+import reading from "@/components/topics/reading/reading.module.css";
+import { Breadcrumb } from "@/components/breadcrumb/Breadcrumb";
+import { bigFiveReading, isBigFiveDetail } from "@/lib/personality/bigFiveReading";
 import {ReadingHero, Chapters} from "@/components/topics/reading/Reading";
 import Link from "next/link";
 import { ArrowRight, BookOpen, ShieldCheck } from "lucide-react";
@@ -81,17 +88,24 @@ function Embedded({children}:{children:React.ReactNode; family?:string; locale?:
 export function PublicContentAssetRenderer({
   asset,
   locale,
+  directory,
   embedded = false,
   localizeTypeLinks = false,
   sectionSupplement,
 }: {
   asset: PersonalityPublicContentAsset;
   locale: AssetDisplayLocale;
+  directory?: ReturnType<typeof resolveDirectory>;
   embedded?: boolean;
   localizeTypeLinks?: boolean;
   sectionSupplement?: { sectionId: string; content: React.ReactNode };
 }) {
-  const observation = asset.framework === "big_five" ? observationFor(asset.code,locale) : null;
+  if(directory && !embedded && asset.framework==="big_five" && asset.entityType==="hub")return <TraitGallery data={directory} />;
+  const content=embedded?undefined:asset.reading;
+  if(content && "copy" in content)return <MotivationGallery data={content} locale={locale} alternate={asset.traditionalLanguageAlternates?.["zh-TW"]}/>
+  const profile=content
+  const detail = !embedded && isBigFiveDetail(asset) ? bigFiveReading(asset.code, locale) : null;
+  const observation = !detail && asset.framework === "big_five" ? observationFor(asset.code,locale) : null;
   const Body = embedded ? Embedded : Chapters;
   const Hero = ReadingHero;
   const Root = embedded ? "div" : "main";
@@ -126,17 +140,24 @@ export function PublicContentAssetRenderer({
   );
 
   return (
-    <Root className="bg-[var(--fm-bg)] text-[var(--fm-text)]" data-testid={`${asset.framework}-public-content-page`}>
+    <Root data-personality-traditional-href={(profile || asset.framework==="big_five")&&!embedded ? asset.traditionalLanguageAlternates?.["zh-TW"] : undefined} className={`bg-[var(--fm-bg)] text-[var(--fm-text)] ${detail ? reading.detail : profile ? reading.illustrated : ""}`} data-testid={`${asset.framework}-public-content-page`}>
       {!embedded && <section className="border-b border-[var(--fm-border)] bg-[var(--fm-surface)]">
-        <div className="mx-auto max-w-[1272px] px-5"><Hero family={asset.framework} subject={asset.code}>
+        <div className="mx-auto max-w-[1272px] px-5"><Hero family={asset.framework} subject={asset.code} visual={profile && <svg className={reading.art} aria-hidden="true" viewBox={`0 0 ${418*profile.figures.length} 418`}>{profile.figures.map((value,i)=><svg key={value} x={i*418} width="418" height="418" viewBox={`${(value-1)%3*418} ${Math.floor((value-1)/3)*418} 418 418`} overflow="hidden"><image href="/images/enneagram-portraits.png" width="1254" height="1254"/></svg>)}</svg>}>
+          {profile && <Breadcrumb items={profile.trail}/>}
           <div className="space-y-7">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[var(--fm-border)] bg-white px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-[var(--fm-text-muted)]">
+            {profile ? null : detail ? <Breadcrumb items={[
+              ...(locale === "zh-TW" ? [] : [{label: locale === "zh" ? "人格" : "Personality", href: "/" + locale + "/personality"}]),
+              {label: locale === "en" ? "Big Five" : "大五人格", href: "/" + locale + "/personality/big-five"},
+              {label: detail.label || asset.title},
+            ]} /> : <div className="inline-flex items-center gap-2 rounded-full border border-[var(--fm-border)] bg-white px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-[var(--fm-text-muted)]">
               <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
               {entityLabel(asset, locale)}
-            </div>
+            </div>}
             <div className="space-y-4">
               <Title className="m-0 max-w-4xl break-words text-4xl font-semibold leading-tight tracking-normal text-[var(--fm-text)] md:text-6xl">
-                {asset.title}
+                {detail ? asset.title.split(/(?<=[，、。！？])/u).map((phrase, index) => (
+                  <span key={index} data-reading-phrase="">{phrase}</span>
+                )) : profile && asset.title.includes("：") ? <>{asset.title.slice(0,asset.title.indexOf("：")+1)}<br/>{asset.title.slice(asset.title.indexOf("：")+1)}</> : asset.title}
               </Title>
               {asset.summary ? (
                 <p className="m-0 max-w-3xl text-lg leading-8 text-[var(--fm-text-muted)] md:text-xl">
@@ -146,10 +167,10 @@ export function PublicContentAssetRenderer({
             </div>
             <div className="flex flex-wrap gap-3">
               <Link href={testCta.href} className={buttonVariants({ variant: "default", size: "lg" })}>
-                {testCta.label}
+                {profile?.cta ?? testCta.label}
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
-              {visibleSections[0] ? (
+              {!profile && !detail && visibleSections[0] ? (
                 <a href={`#${visibleSections[0].key}`} className={buttonVariants({ variant: "outline", size: "lg" })}>
                   {locale === "zh-TW" ? "閱讀全文" : locale === "zh" ? "阅读全文" : "Read the guide"}
                 </a>
@@ -160,10 +181,10 @@ export function PublicContentAssetRenderer({
         </Hero></div>
       </section>}
 
-      <EnneagramEditorialSupplement asset={asset} locale={locale} />
+      {!profile && <EnneagramEditorialSupplement asset={asset} locale={locale} />}
 
       <div className={embedded?"grid min-w-0 gap-6":"mx-auto max-w-[1272px] px-5 pb-12"}>
-        <Body locale={locale}>
+        <Body locale={locale} relatedLinks={profile?.related.map(link => ({ ...link, sameTab: true })) ?? detail?.relatedLinks}>
         <div className="space-y-8">
           {observation && <details className="my-4 rounded-2xl border bg-white p-5 leading-8">
             <summary className="cursor-pointer font-semibold">{observation.label}</summary>
@@ -189,12 +210,15 @@ export function PublicContentAssetRenderer({
                 {asset.entityType === "facet_hub" && section === visibleSections[0] &&
                   <h3 id="facet-example">{locale==="en"?"Same mean, different patterns":locale==="zh"?"平均分相同，表现有何不同？":"平均分相同，表現有何不同？"}</h3>}
                 <SectionBody section={section} locale={locale} />
+                {detail && boundary && section === visibleSections[0] && (
+                  <small data-testid="method-boundary">{[boundary.summary, ...boundary.notFor].filter(Boolean).join(" ")}</small>
+                )}
                 {sectionSupplement?.sectionId === section.key ? sectionSupplement.content : null}
               </div>
             </section>
           ))}
 
-          {visibleEvidence || authorityLimitations.length > 0 ? (
+          {!profile && (visibleEvidence || authorityLimitations.length > 0) ? (
             <section
               id="sources"
               className="scroll-mt-24 rounded-2xl border border-[var(--fm-border)] bg-white p-6 shadow-[var(--fm-shadow-sm)] md:p-8"
@@ -274,15 +298,15 @@ export function PublicContentAssetRenderer({
           {!embedded && visibleFaq.length > 0 ? (
             <section id="faq" className="scroll-mt-24 rounded-2xl border border-[var(--fm-border)] bg-white p-6 shadow-[var(--fm-shadow-sm)] md:p-8">
               <h2 className="m-0 text-2xl font-semibold tracking-normal text-[var(--fm-text)]">
-                {locale === "zh-TW" ? "常見問題" : locale === "zh" ? "常见问题" : "FAQ"}
+                {profile?.faq ?? (locale === "zh-TW" ? "常見問題" : locale === "zh" ? "常见问题" : "FAQ")}
               </h2>
               <div className="mt-6 divide-y divide-[var(--fm-border)]">
-                {visibleFaq.map((item) => (
-                  <details key={item.question} className="group py-5">
+                {visibleFaq.map((item,index) => (
+                  <details open={profile ? index<3 : undefined} key={item.question} className="group py-5">
                     <summary className="cursor-pointer list-none text-base font-semibold text-[var(--fm-text)]">
                       {item.question}
                     </summary>
-                    <p className="m-0 mt-3 text-sm leading-7 text-[var(--fm-text-muted)]">{item.answer}</p>
+                    {profile ? <p className="mt-3" dangerouslySetInnerHTML={{__html:sanitizeCmsHtml(profile.answers[index]||item.answer)}}/> : <p className="m-0 mt-3 text-sm leading-7 text-[var(--fm-text-muted)]">{item.answer}</p>}
                   </details>
                 ))}
               </div>
@@ -290,7 +314,7 @@ export function PublicContentAssetRenderer({
           ) : null}
         </div>
 
-        <aside className="mt-6 space-y-6">
+        {!profile && (!detail || hasEditorialAuthority || asset.evidenceNotes.length > 0) && <aside className="mt-6 space-y-6">
           {hasEditorialAuthority ? (
             <section
               className="rounded-2xl border border-[var(--fm-border)] bg-white p-5 shadow-[var(--fm-shadow-sm)]"
@@ -335,7 +359,7 @@ export function PublicContentAssetRenderer({
             </section>
           ) : null}
 
-          {boundary ? (
+          {!detail && boundary ? (
             <section className="rounded-2xl border border-[var(--fm-border)] bg-white p-5 shadow-[var(--fm-shadow-sm)]" data-testid="method-boundary">
               <div className="flex items-center gap-2 text-sm font-semibold text-[var(--fm-text)]">
                 <ShieldCheck className="h-4 w-4 text-[var(--fm-trust-blue)]" aria-hidden="true" />
@@ -352,7 +376,7 @@ export function PublicContentAssetRenderer({
             </section>
           ) : null}
 
-          {visibleLinks.length > 0 ? (
+          {!detail && visibleLinks.length > 0 ? (
             <section className="rounded-2xl border border-[var(--fm-border)] bg-white p-5 shadow-[var(--fm-shadow-sm)]" data-testid="internal-links">
               <h2 className="m-0 text-base font-semibold tracking-normal text-[var(--fm-text)]">
                 {locale === "zh-TW" ? "繼續瀏覽" : locale === "zh" ? "继续浏览" : "Explore next"}
@@ -385,7 +409,7 @@ export function PublicContentAssetRenderer({
               </ul>
             </section>
           ) : null}
-        </aside>
+        </aside>}
         </Body>
       </div>
     </Root>

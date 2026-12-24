@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import styles from "./reading.module.css";
-export function Contents({ label, initialLinks }: { label: string; initialLinks?: { id: string; title: string }[] }) {
+export function Contents({ label, initialLinks, relatedLinks, resources }: { relatedLinks?: {label:string;href:string;sameTab?:boolean}[]; resources?: React.ReactNode; label: string; initialLinks?: { id: string; title: string }[] }) {
   const ref = useRef<HTMLDetailsElement>(null);
   const [links, setLinks] = useState<{ id: string; title: string }[]>(initialLinks ?? []);
   const [active, setActive] = useState("");
@@ -71,6 +71,12 @@ export function Contents({ label, initialLinks }: { label: string; initialLinks?
           </a>
         ))}
       </nav>
+      {relatedLinks?.map(({href,label,sameTab}) => (
+        <a key={href} href={href} className={styles.rail} target={sameTab ? undefined : "_blank"} rel="noopener">
+          {label}<span aria-hidden="true">↗</span>
+        </a>
+      ))}
+      {resources}
     </details>
   );
 }

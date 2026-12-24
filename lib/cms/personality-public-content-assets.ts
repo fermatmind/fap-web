@@ -1,3 +1,4 @@
+import {readingContent} from "@/lib/personality/readingContent";
 import { normalizeTraditionalPersonalityLanguageAlternates, type TraditionalPersonalityLanguageAlternates } from "@/lib/personality/traditionalLanguageAlternates";
 import { ApiError, apiClient } from "@/lib/api-client";
 import { PUBLIC_API_CACHE_OPTIONS } from "@/lib/publicApiCache";
@@ -96,6 +97,7 @@ export type PersonalityPublicContentAuthorityV2 = {
 };
 
 export type PersonalityPublicContentAsset = {
+  reading?: ReturnType<typeof readingContent>;
   traditionalLanguageAlternates?: TraditionalPersonalityLanguageAlternates;
   framework: PersonalityPublicFramework;
   entityType: PersonalityPublicEntityType;
@@ -632,6 +634,7 @@ function normalizeAsset(
 
   return {
     framework: expectedFramework,
+    ...(expectedFramework==="enneagram" && record.reading ? {reading:readingContent(record.reading,entityType==="hub")} : {}),
     entityType,
     code,
     slug: asString(record.slug),

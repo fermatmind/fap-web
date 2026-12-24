@@ -1,8 +1,16 @@
-import { it, expect } from "vitest";
+import { it, expect, vi } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
 import { Practice } from "@/components/encyclopedia/atlas/Practice";
 import { profile, code, scale } from "@/components/encyclopedia/atlas/math";
-import { atlas } from "@/lib/encyclopedia/atlas";
+import { apiClient } from "@/lib/api-client";
+import {
+  atlas,
+  jungDetails,
+  interestPaths,
+  editionFormat,
+} from "@/lib/encyclopedia/atlas";
+import { editions } from "@/components/encyclopedia/atlas/editions";
+import { Edition } from "@/components/encyclopedia/atlas/Edition";
 import { loaders } from "@/components/encyclopedia/atlas/load";
 import { encyclopediaSitemapEntries } from "@/lib/encyclopedia/sitemap";
 it("uses the unrounded maximum only", () => {
@@ -15,6 +23,12 @@ it("uses the unrounded maximum only", () => {
     profile(["80", "80", "70", "60"])?.filter((x) => x.gap === 0),
   ).toHaveLength(2);
   expect(profile(["", "80", "70", "60"])).toBeNull();
+});
+it("keeps the same Holland page when switching to Traditional Chinese", () => {
+  expect(interestPaths.size).toBe(31);
+  for (const path of interestPaths)
+    for (const locale of ["zh", "en"])
+      expect(traditionalPath("/" + locale + path)).toBe("/zh-TW" + path);
 });
 it("validates the ordered interest triplet", () => {
   expect(code("iar")).toBe("IAR");
@@ -45,16 +59,23 @@ it("inverts the normal model on explicit scales", () => {
 it("keeps complete localized examples and alternates", async () => {
   const entries = encyclopediaSitemapEntries();
   for (const p of Object.keys(atlas))
-    for (const l of ["zh", "zh-TW", "en"]) {
-      const data = await loaders[l + p]();
-      expect(data.rows.length).toBeGreaterThanOrEqual(2);
-      expect(data.rows.every((r) => r.length === 3 && r.every(Boolean))).toBe(
-        true,
-      );
+    for (const l of ["zh", "zh-TW", "en"] as const) {
+      const format = atlas[p].format;
+      if (format) {
+        expect(editions[l + p]).toBeTypeOf("function");
+      } else {
+        const data = await loaders[l + p]();
+        expect(data.rows.length).toBeGreaterThanOrEqual(2);
+        expect(data.rows.every((r) => r.length === 3 && r.every(Boolean))).toBe(
+          true,
+        );
+        expect(renderToStaticMarkup(<Practice {...data} />)).toContain(
+          "output",
+        );
+      }
       const match = entries.filter((e) => e.loc.endsWith("/" + l + p));
       expect(match.length).toBe(1);
       expect(Object.keys(match[0].alternates)).toContain("x-default");
-      expect(renderToStaticMarkup(<Practice {...data} />)).toContain("output");
     }
 });
 import { Example } from "@/components/encyclopedia/atlas/Example";
@@ -109,4 +130,95 @@ it("compares exact decimal gaps, including the full input precision", () => {
     "D",
     "I",
   ]);
+});
+
+it("requests only registered IQ, EQ, DISC, RIASEC and Jung editions and rejects incomplete data", async () => {
+  expect(Object.keys(editions)).toHaveLength(288);
+  const read = vi.spyOn(apiClient, "getPublic").mockResolvedValue(null);
+  try {
+    for (const [route, load] of Object.entries(editions)) {
+      const [locale, , ...parts] = route.split("/");
+      await expect(load()).rejects.toThrow("Incomplete encyclopedia edition");
+      expect(read).toHaveBeenLastCalledWith(
+        editionFormat(route.slice(locale.length)) === "functions"
+          ? "/v0.5/jung-encyclopedia/" + locale + "/jung"
+          : editionFormat(route.slice(locale.length)) === "cognitive"
+            ? "/v0.5/jung-encyclopedia/" +
+              locale +
+              "/jung-" +
+              parts.at(-1)!.replace("-vs-", "-")
+            : parts[0] === "interests"
+              ? "/v0.5/riasec-encyclopedia/" + locale + "/riasec-" + parts[1]
+              : `/v0.5/${parts[0].split("-")[0]}-encyclopedia/${locale}/${parts.join("-")}`,
+        expect.objectContaining({ skipAuth: true, locale }),
+      );
+    }
+  } finally {
+    read.mockRestore();
+  }
+});
+
+it.runIf(
+  /^http:\/\/127\.0\.0\.1:\d+$/.test(process.env.NEXT_PUBLIC_API_URL ?? ""),
+)(
+  "renders all 288 IQ, EQ, DISC, RIASEC and Jung editions from the local Laravel server",
+  async () => {
+    for (const p of [...Object.keys(atlas), ...interestPaths, ...jungDetails]) {
+      const format = editionFormat(p);
+      if (!format) continue;
+      for (const l of ["zh", "zh-TW", "en"] as const) {
+        const data = await editions[l + p]();
+        const markup = renderToStaticMarkup(
+          <Edition data={data} locale={l} format={format} />,
+        );
+        expect(markup).toContain("<h1");
+        expect(markup).not.toMatch(/href="(?:iq-|guide)[^"]*?\.html[#?"]/);
+        if (format === "functions") {
+          expect(data.psyche?.panel?.roles).toHaveLength(12);
+          expect(data.psyche?.panel?.names).toHaveLength(12);
+          expect(data.psyche?.panel?.examples).toHaveLength(3);
+          expect(markup).toContain("role-total");
+        } else if (format === "cognitive") {
+          expect(data.psyche?.art).toBeDefined();
+          expect(markup).not.toContain(".html");
+        } else if (format === "interests") {
+          expect(data.interest?.panels).toHaveLength(2);
+          expect(markup).toContain('id="code"');
+        } else if (format === "occupation") {
+          expect(data.sections.length).toBeGreaterThanOrEqual(7);
+          expect(markup).toContain('id="faq"');
+        } else if (format === "range") {
+          const [lo, hi] = p.split("/").at(-1)!.split("-").map(Number);
+          expect(data.stats).toHaveLength(hi - lo + 1);
+          for (let n = lo; n <= hi; n++)
+            expect(markup).toContain('id="score-' + n + '"');
+        } else if (format === "practice")
+          expect(markup.match(/data-quiz=/g)).toHaveLength(8);
+        else if (format === "gallery") {
+          expect(data.quiz?.timeline?.scenes).toHaveLength(5);
+          expect(markup).toContain("data-cards");
+        } else if (format === "dialogue") {
+          expect(data.quiz?.comments).toHaveLength(9);
+          expect(markup).toContain("data-feedback");
+        } else if (format === "fieldbook") {
+          expect(data.activity).toBeDefined();
+          expect(markup).not.toContain(".html");
+        } else expect(markup).toContain("data-distribution");
+      }
+    }
+  },
+  90000,
+);
+
+it("retains all 41 Jung routes and their Traditional Chinese equivalents", () => {
+  const pages = [
+    ...Object.keys(atlas).filter((p) => atlas[p].group === "jung"),
+    ...jungDetails,
+  ];
+  expect(new Set(pages).size).toBe(41);
+  for (const p of pages)
+    for (const l of ["zh", "zh-TW", "en"]) {
+      expect(traditionalPath("/" + l + p)).toBe("/zh-TW" + p);
+      expect(editions[l + p]).toBeTypeOf("function");
+    }
 });

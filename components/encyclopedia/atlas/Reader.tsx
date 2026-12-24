@@ -5,11 +5,13 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { CANONICAL_SITE_URL as host } from "@/lib/site";
 import { getSelfUnderstandingResources } from "@/lib/navigation/selfUnderstandingResources";
 import { atlas, addresses } from "@/lib/encyclopedia/atlas";
+import { editionRoute } from "./Edition";
 import { loaders } from "./load";
 import { Example } from "./Example";
 import { Practice } from "./Practice";
 type Params = { params: Promise<{ locale?: string }> };
 export function atlasRoute(path: string, fixed?: "zh-TW") {
+  if (atlas[path]?.format) return editionRoute(path, fixed);
   async function read({ params }: Params) {
     const lang = fixed || (await params).locale;
     if (lang !== "en" && lang !== "zh" && lang !== "zh-TW") notFound();

@@ -1,0 +1,255 @@
+{
+  "crumbs": ["Home", "Self-discovery", "Big Five"],
+  "title": ["Big Five personality traits", "The OCEAN model"],
+  "intro": "The Big Five describe how you tend to think, feel and act. Each trait has its own scale. You can love exploring new ideas and still prefer a carefully planned day.",
+  "buttons": ["Explore the five traits ↓", "Find a facet →"],
+  "headings": [
+    "What does OCEAN stand for?",
+    "What do low, middle and high scores look like?",
+    "How do the five traits break down into 30 facets?",
+    "Using the Big Five in everyday life",
+    "Big Five questions",
+    "Research and references"
+  ],
+  "descriptions": [
+    "Each letter stands for a trait. The two ends describe different preferences, with plenty of room in between.",
+    "Read across a row to see three ways someone might handle the same situation. A higher score indicates a stronger tendency. Select an example for a closer look.",
+    "A domain gives the broad picture. A facet describes one part of it. This guide uses a model with six facets per domain.",
+    "Researchers have found links between personality and life outcomes across groups. Individual circumstances matter. Here are five ways to use traits to ask more precise questions."
+  ],
+  "levels": ["Trait", "Lower", "Middle", "Higher"],
+  "choose": "Choose a trait to explore its facets",
+  "example": "Illustrative profile",
+  "domains": [
+    {
+      "name": "Openness",
+      "prompt": "How curious are you about unfamiliar ideas, feelings and experiences?",
+      "ends": ["Familiar", "New"],
+      "examples": [
+        "You stick to a recipe you know well.",
+        "You keep the recipe and try a new spice.",
+        "You experiment with flavors from different cuisines."
+      ],
+      "heading": "Six facets of openness",
+      "description": "Some people find satisfaction in mastering something familiar. Others are drawn to fields they have never explored.",
+      "items": [
+        ["Imagination", "Does a story bring new scenes to mind?"],
+        [
+          "Aesthetics",
+          "How readily do music, color and composition draw you in?"
+        ],
+        [
+          "Feelings",
+          "How often do you notice subtle changes in your emotions?"
+        ],
+        [
+          "Actions",
+          "Given a familiar option, how tempted are you to try something different?"
+        ],
+        [
+          "Ideas",
+          "Do you enjoy comparing explanations for an abstract problem?"
+        ],
+        ["Values", "Do you revisit the reasons behind rules you grew up with?"]
+      ],
+      "story": [
+        "New ideas, familiar routines",
+        "Lin loves debating the worlds imagined in science fiction and eats at the same café every day. Curiosity about ideas can coexist with a preference for familiar activities."
+      ],
+      "note": ""
+    },
+    {
+      "name": "Conscientiousness",
+      "prompt": "How do you organize tasks, follow through and keep commitments?",
+      "ends": ["Flexible", "Planned"],
+      "examples": [
+        "You start with whatever comes to mind.",
+        "You set a deadline and work out the details later.",
+        "You plan the steps and check your progress along the way."
+      ],
+      "heading": "Six facets of conscientiousness",
+      "description": "Planning, sticking with a task and honoring commitments are related habits. They can look quite different in the same person.",
+      "items": [
+        ["Competence", "How confident do you feel tackling a difficult task?"],
+        [
+          "Order",
+          "How much structure do you prefer in your workspace and schedule?"
+        ],
+        [
+          "Dutifulness",
+          "Do you remember commitments even when nobody reminds you?"
+        ],
+        [
+          "Achievement striving",
+          "How often do you set challenging goals for yourself?"
+        ],
+        [
+          "Self-discipline",
+          "Can you get started even when the work feels dull?"
+        ],
+        ["Deliberation", "Do you weigh possible consequences before acting?"]
+      ],
+      "story": [
+        "Few lists, dependable deadlines",
+        "Alex rarely sorts files into folders. When a draft is due on Friday, Alex always sets aside time to finish it. Order and dutifulness capture different parts of that pattern."
+      ],
+      "note": ""
+    },
+    {
+      "name": "Extraversion",
+      "prompt": "How often do you seek company, take the lead or look for excitement?",
+      "ends": ["Quiet", "Outgoing"],
+      "examples": [
+        "You talk with one or two close friends at a party.",
+        "You join a group for a while, then take a break.",
+        "You introduce yourself to people and bring them into the conversation."
+      ],
+      "heading": "Six facets of extraversion",
+      "description": "Enjoying company, speaking up and keeping a busy schedule can vary independently in everyday situations.",
+      "items": [
+        ["Warmth", "How readily do you show affection toward someone new?"],
+        [
+          "Gregariousness",
+          "How much of your free time would you spend in a group?"
+        ],
+        ["Assertiveness", "Do you step forward when a discussion stalls?"],
+        ["Activity", "How much do you enjoy a fast-paced day?"],
+        ["Excitement seeking", "Are you drawn to stimulating experiences?"],
+        ["Positive emotions", "How often do you feel excited or delighted?"]
+      ],
+      "story": [
+        "Easy conversation, small groups",
+        "Sam makes new colleagues feel welcome over lunch but prefers a quiet corner at a team dinner. Warmth describes how Sam connects. Gregariousness describes the appeal of a crowd."
+      ],
+      "note": ""
+    },
+    {
+      "name": "Agreeableness",
+      "prompt": "How do you balance your own priorities with other people’s needs in a disagreement?",
+      "ends": ["Firm", "Accommodating"],
+      "examples": [
+        "You point out the disagreement and defend your proposal.",
+        "You adjust some details and hold on to a priority.",
+        "You ask about everyone’s concerns and look for a compromise."
+      ],
+      "heading": "Six facets of agreeableness",
+      "description": "Trust, concern for other people and the way you handle conflict each contribute to a broad score.",
+      "items": [
+        [
+          "Trust",
+          "If someone cancels at short notice, do you give them the benefit of the doubt?"
+        ],
+        ["Straightforwardness", "How freely do you explain what you want?"],
+        ["Altruism", "How often do you offer practical help?"],
+        ["Compliance", "When a conflict escalates, how readily do you yield?"],
+        [
+          "Modesty",
+          "How comfortable are you drawing attention to your successes?"
+        ],
+        [
+          "Tender-mindedness",
+          "How much does another person’s hardship influence your decisions?"
+        ]
+      ],
+      "story": [
+        "Helpful and willing to disagree",
+        "Jo helps a colleague organize a proposal, then speaks up about a deadline that looks unrealistic. A strong impulse to help can go along with a willingness to hold firm."
+      ],
+      "note": ""
+    },
+    {
+      "name": "Neuroticism",
+      "prompt": "How strongly do you tend to react to stress or uncertainty?",
+      "ends": ["Steady", "Reactive"],
+      "examples": [
+        "You carry on while waiting for important news.",
+        "You think about it occasionally, then get back to work.",
+        "You keep imagining what could go wrong and find it hard to relax."
+      ],
+      "heading": "Six facets of neuroticism",
+      "description": "Anticipating problems, reacting to frustration and feeling overwhelmed under pressure are different aspects of emotional reactivity.",
+      "items": [
+        ["Anxiety", "How often do you worry about things that might happen?"],
+        ["Anger", "How quickly do you feel angry when something seems unfair?"],
+        ["Depression", "After a setback, how readily do you feel discouraged?"],
+        [
+          "Self-consciousness",
+          "How much do you worry about being judged in a group?"
+        ],
+        ["Impulsiveness", "How hard is it to resist an immediate urge?"],
+        [
+          "Vulnerability",
+          "When pressure builds, how often do you feel unable to cope?"
+        ]
+      ],
+      "story": [
+        "Worried beforehand, calm on stage",
+        "Maya worries about forgetting her lines for days. When her microphone cuts out, she calmly signals for a replacement. Anxiety and vulnerability capture different moments in the experience."
+      ],
+      "note": "Anxiety and depression here describe everyday emotional tendencies. These facets cannot establish a clinical diagnosis."
+    }
+  ],
+  "uses": [
+    [
+      "Relationships",
+      "Why does my friend turn down invitations?",
+      "Try inviting them for a walk together. A preference for smaller groups may explain why dinner for two appeals more than a party."
+    ],
+    [
+      "Teamwork",
+      "Does silence in a meeting mean everyone agrees?",
+      "Invite concerns in writing. Someone who hesitates to challenge the group may still see a problem with the plan."
+    ],
+    [
+      "Learning",
+      "Why do I love new subjects but struggle to practice?",
+      "Curiosity can get you started. Try scheduling a short practice session and notice what helps you return to it."
+    ],
+    [
+      "Stress",
+      "Why does “Can we talk?” make me anxious?",
+      "Separate the message from the outcome you imagine. Asking what the conversation is about can reduce uncertainty."
+    ],
+    [
+      "Context",
+      "Why am I organized at work but spontaneous at home?",
+      "Deadlines and shared routines provide structure. Compare situations with similar demands before drawing conclusions about your usual habits."
+    ]
+  ],
+  "faq": [
+    [
+      "Which Big Five trait best describes me?",
+      "Look at all five together. Someone high in openness and conscientiousness might try an unfamiliar recipe and plan the shopping list in detail.",
+      ""
+    ],
+    [
+      "Why do people with similar scores act differently?",
+      "One person loves art galleries and orders a familiar lunch. Another rarely visits galleries but tries every new dish. Their overall openness scores could be similar. ",
+      "Explore the six facets of openness →"
+    ],
+    [
+      "Can I be conscientious and still have a messy desk?",
+      "Yes. Your desk reflects your preference for order. You can work among piles of paper and still write every day and meet deadlines. ",
+      "Explore conscientiousness →"
+    ],
+    [
+      "Can an introvert lead a meeting?",
+      "Yes. Assertiveness and gregariousness are distinct facets. You might lead a lively discussion and prefer time alone afterward.",
+      ""
+    ],
+    [
+      "Can agreeable people say no?",
+      "Yes. You can listen carefully to a colleague and decline a last-minute shift because you already have plans.",
+      ""
+    ],
+    [
+      "How does neuroticism relate to emotional stability?",
+      "These labels often describe opposite directions of the same broad trait. Check which end receives the higher score before comparing reports.",
+      ""
+    ]
+  ],
+  "sources": [
+    "The 30 facets of the five-factor model and development of the IPIP-NEO-120",
+    "How replicable are links between personality traits and life outcomes?"
+  ]
+}
