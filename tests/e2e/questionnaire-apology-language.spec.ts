@@ -1,3 +1,4 @@
+import { clickRatingOption } from "./helpers/rating-option";
 import { startLocalizedActivity } from "./helpers/foundation-entry";
 import { expectReadingLanguages } from "./helpers/result-alternates";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
@@ -21,7 +22,7 @@ async function finish(page: Page, locale: "en" | "zh", mode: "maximum" | "minimu
     if (i === 1) await expectFocusedQuestion(page);
     await expect(radio).toBeVisible();
     if (i === 0) await radio.press("Space");
-    else await radio.click();
+    else await clickRatingOption(radio);
     await expect(radio).toHaveCount(0);
   }
   await expect(page.locator("[data-apology-preference-result]")).toBeVisible();

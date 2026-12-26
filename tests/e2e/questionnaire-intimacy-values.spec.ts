@@ -1,3 +1,4 @@
+import { clickRatingOption } from "./helpers/rating-option";
 import { expectReadingLanguages } from "./helpers/result-alternates";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
 import { isArchivedEntertainmentPath } from "../../lib/seo/discoverabilityExposurePolicy";
@@ -15,7 +16,7 @@ async function finish(page: Page, zh: boolean, missing: boolean) {
     const radio = page.locator(`input[name="${q.id}"][value="${value}"]`);
     await expect(page.locator("[data-intimacy-values-part]")).toHaveCount(0);
     if (i === 0) await radio.press("Space");
-    else await radio.click();
+    else await clickRatingOption(radio);
     await expect(radio).toHaveCount(0);
   }
   await expect(page.locator("[data-intimacy-values-part]")).toHaveCount(5);

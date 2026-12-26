@@ -16,13 +16,15 @@ const both = ["CookieBanner", "SiteHeader"];
 // Discover the current locale's actual loader chunks in a separate context.
 // Proxying every development chunk serializes unrelated framework downloads.
 async function rendererChunks(browser: Browser, urls: string[]) {
-  const probe = await browser.newPage({ viewport: { width: 390, height: 844 } });
   const chunks = new Set<string>();
-  try {
-    for (const url of urls) {
+  for (const url of urls) {
+    const probe = await browser.newPage({ viewport: { width: 390, height: 844 } });
+    try {
       const responses = new Map<string, Response>();
       const collect = (response: Response) => {
         if (response.request().resourceType() === "script" && new URL(response.url()).pathname.startsWith("/_next/static/chunks/")) {
+          // A redirect has no readable script body. Playwright emits the destination separately.
+          if (response.status() >= 300 && response.status() < 400) return;
           responses.set(response.url(), response);
         }
       };
@@ -32,6 +34,7 @@ async function rendererChunks(browser: Browser, urls: string[]) {
       probe.off("response", collect);
       const found: string[] = [];
       for (const [src, response] of responses) {
+        expect(response.ok(), new URL(src).pathname).toBe(true);
         const text = await response.text();
         if (!text.includes("SiteHeader") && !text.includes("CookieBanner")) continue;
         for (const match of text.matchAll(loader)) {
@@ -40,11 +43,11 @@ async function rendererChunks(browser: Browser, urls: string[]) {
         }
       }
       expect(found.sort()).toEqual(both);
+    } finally {
+      await probe.close();
     }
-    return chunks;
-  } finally {
-    await probe.close();
   }
+  return chunks;
 }
 
 for (const locale of ["en", "zh", "zh-TW"] as const) {
