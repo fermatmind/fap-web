@@ -8,7 +8,7 @@ export const landing = {
     "breadcrumb": {
       "home": {
         "label": landing1["landing.hero.breadcrumb.home.label"],
-        "href": "/zh"
+        "href": "/"
       },
       "tests": {
         "label": landing1["landing.hero.breadcrumb.tests.label"],

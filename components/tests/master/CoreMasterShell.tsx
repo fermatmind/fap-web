@@ -81,7 +81,7 @@ export function CoreMasterOpening({localized=false,readingOnly,hero,headline,pro
   const facts=headline?.trustBadges??(isIq?layout.iqTrust:copy.trust??[itemCount(product,locale)+" "+ui.items,ui.free,ui.anonymous]);
   return <header {...headerAttrs} data-iq-opening={shared||isIq||undefined} id={headerId} className={iq.hero+" "+s.hero} data-testid="entry-hero">
     <div className={iq.wrap}>
-     <nav aria-label={ui.crumb}><a href={home||'/'+locale}>{ui.home}</a><span>/</span><a href={'/'+locale+'/tests'}>{ui.tests}</a><span>/</span><span aria-current="page">{headline?.title??(isIq?layout.iqCrumb:copy.title)}</span></nav>
+     <nav aria-label={ui.crumb}><a href={home || (locale === 'zh' ? '/' : '/' + locale)}>{ui.home}</a><span>/</span><a href={'/'+locale+'/tests'}>{ui.tests}</a><span>/</span><span aria-current="page">{headline?.title??(isIq?layout.iqCrumb:copy.title)}</span></nav>
      <div className={iq.heroGrid} data-heading-layout={headline?"subtitle":undefined}>
       <div>
        {headline ? <h1 className={s.title} data-testid="entry-h1">

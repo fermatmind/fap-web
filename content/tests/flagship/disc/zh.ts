@@ -9,7 +9,7 @@ export const discZh: DiscFlagshipContent = {
   hero: {
     breadcrumb: {
       home: {
-        href: "/zh",
+        href: "/",
         label: "费马测试"
       },
       tests: {

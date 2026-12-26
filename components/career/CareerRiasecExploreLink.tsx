@@ -1,3 +1,4 @@
+import { discCommunication } from "@/lib/career/discCommunication";
 import { CareerJobAssessmentLink } from "@/components/career/CareerJobAssessmentLink";
 import Link from "next/link";
 import { DESIGN_COMPARE_HREF, DESIGN_COMPARE_LABEL, DESIGN_COMPARE_TASKS, DESIGN_MBTI_EXPLORATION_NOTE } from "@/lib/career/designComparePilot";
@@ -17,6 +18,7 @@ export function CareerRiasecExploreLink({ interestAlreadyShown, locale, careerNa
 }) {
   const zh = locale === "zh";
   const prefix = traditionalCopy ? "zh-TW" : locale;
+  const prompt = discCommunication[subjectSlug]?.[prefix];
   const text = traditionalCopy ?? ((value: string) => value);
   const design = zh && !traditionalCopy ? DESIGN_COMPARE_TASKS.find(career => career.slug === subjectSlug) : undefined;
   const comparisonCareer = design
@@ -96,6 +98,14 @@ export function CareerRiasecExploreLink({ interestAlreadyShown, locale, careerNa
                 </CareerJobAssessmentLink>
               ) : null}
             </div>
+            {step.action === "plan_career_action" && prompt ? (
+              <p className="mb-0 mt-2 text-sm leading-7 text-slate-600">
+                {prompt}{" "}
+                <Link href={`/${prefix}/tests/disc-behavioral-style-test`} prefetch={false} className={linkClass}>
+                  {traditionalCopy ? "用 DISC 測驗了解自己的溝通風格" : zh ? "用 DISC 测试了解自己的沟通风格" : "Explore your communication style with the DISC test"}
+                </Link>
+              </p>
+            ) : null}
             {index === 1 && comparisonCareer ? (
               <div className="mt-2 grid gap-3 rounded-xl border border-teal-200 bg-teal-50 p-4 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-center">
                 <div>

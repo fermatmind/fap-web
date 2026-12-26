@@ -7,7 +7,7 @@ import { getRelationshipReadingLinks, getSelfUnderstandingMenu, getSelfUnderstan
 vi.mock("next/link", () => ({ default: ({ href, children, className }: React.AnchorHTMLAttributes<HTMLAnchorElement> & { prefetch?: boolean }) => <a href={href} className={className}>{children}</a> }));
 
 describe("self-understanding reading directory", () => {
-  it.each(["zh", "en"] as const)("connects all eight %s menu destinations to three reading paths and a separate assessment", async (locale) => {
+  it.each(["zh", "en"] as const)("connects all eight %s menu destinations to three reading paths and the corresponding assessments", async (locale) => {
     const { container } = render(<SelfUnderstandingResources locale={locale} />);
     const resources = getSelfUnderstandingResources(locale);
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
@@ -22,12 +22,12 @@ describe("self-understanding reading directory", () => {
       expect(section).not.toBeNull();
       const links = within(section as HTMLElement).getAllByRole("link");
       const next: Record<string,string[]> = {
-        disc:["learn/disc"], riasec:["learn/riasec/code"], jung:["learn/jung-cognitive-functions"],
+        disc:["learn/disc"], riasec:["learn/riasec/code"], jung:["learn/jung-cognitive-functions","tests/jung-test"],
         enneagram:["personality/enneagram/compare"], iq:["learn/iq-scale","learn/iq-tasks"], eq:["learn/eq"]
       };
-      const atlas = next[resource.id] ?? [];
-      expect(links).toHaveLength(4 + atlas.length);
-      expect(links.slice(3,-1).map(link=>link.getAttribute("href")).sort()).toEqual(atlas.map(p=>"/"+locale+"/"+p).sort());
+      const additionalLinks = next[resource.id] ?? [];
+      expect(links).toHaveLength(4 + additionalLinks.length);
+      expect(links.slice(3,-1).map(link=>link.getAttribute("href")).sort()).toEqual(additionalLinks.map(p=>"/"+locale+"/"+p).sort());
       expect(links.slice(0, 3).map((link) => link.getAttribute("href"))).toEqual(resource.paths.map((path) => `/${locale}${path.href}`));
       expect(links.at(-1)).toHaveAttribute("href", `/${locale}${resource.testHref}`);
       expect(links.slice(0, 3).every((link) => !link.getAttribute("href")?.match(/\/topics\/(iq|eq|riasec)/))).toBe(true);

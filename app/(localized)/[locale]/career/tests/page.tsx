@@ -39,8 +39,8 @@ type Copy = {
 
 const COPY = {
   zh: {
-    title: "职业探索工具怎么选：霍兰德、Career94、AI 与 MBTI 对照",
-    description: "比较霍兰德、Career94、AI 职业替代、MBTI 与大五五种工具的用途与边界。已有兴趣代码，可直接查对应职业的日常任务和相近组合。",
+    title: "职业探索工具怎么选：霍兰德、职业规划测试、AI 与 MBTI 对照",
+    description: "比较霍兰德、职业规划测试、AI 职业替代、MBTI 与大五五种工具的用途与边界。已有兴趣代码，可直接查对应职业的日常任务和相近组合。",
     h1: "比较职业探索工具，按兴趣代码查工作任务",
     intro: "从你要做的决定出发，比较五种工具各自能提供什么。已有兴趣代码，可以直接查相关职业的日常工作任务。",
     mapTitle: "按问题选择测评",
@@ -76,7 +76,7 @@ const COPY = {
       { title: "了解职业与真实工作任务", body: "从职业中心继续查找工作内容和探索路径，结合入行条件形成候选方向。", href: "/career" },
       { title: "制定职业探索行动", body: "阅读职业路径指南，用小项目、访谈或课程体验补充判断依据。", href: "/career/guides" },
       { title: "下载结果解读与职业探索 PDF 工作表", body: "免费预览和打印兴趣记录与行动计划；这不是量表题本或个人报告。", href: "/career/interest-worksheet" },
-      { title: "核对工作方式、工作条件与选专业／转行", body: "用 11 道面试问题与选专业、转行、求职清单核对岗位条件；按霍兰德、Career94、AI 与 MBTI 的分工选用。", href: "/learn/career-planning/work-style-conditions-field-guide" },
+      { title: "核对工作方式、工作条件与选专业／转行", body: "用 11 道面试问题与选专业、转行、求职清单核对岗位条件；按霍兰德、职业规划测试、AI 与 MBTI 的分工选用。", href: "/learn/career-planning/work-style-conditions-field-guide" },
     ],
     faqTitle: "选择工具与查代码常见问题",
     faq: [
@@ -86,7 +86,7 @@ const COPY = {
     ],
   },
   en: {
-    title: "Career Exploration Tools Compared: Holland, Career94, AI & MBTI",
+    title: "Career Exploration Tools Compared: Holland, Career Planning, AI & MBTI",
     description: "Compare what five tools measure and how to use each result. If you have an interest code, browse related occupations and their daily tasks.",
     h1: "Compare career exploration tools and browse interest codes",
     intro: "Compare what each of the five tools can tell you about your next career decision. If you already have an interest code, go straight to related occupations and their daily tasks.",
@@ -123,7 +123,7 @@ const COPY = {
       { title: "Explore careers and real work activities", body: "Use the career center to continue exploring work and entry requirements, then build a shortlist.", href: "/career" },
       { title: "Plan your next exploration step", body: "Use career guides to plan a small project, conversation or course experience that adds practical evidence.", href: "/career/guides" },
       { title: "Download the results and career exploration PDF worksheet", body: "Preview and print interest notes and an action plan for free. Not a questionnaire or personal report.", href: "/career/interest-worksheet" },
-      { title: "Check work style, work conditions, majors and career change", body: "Use 11 final-round interview questions plus checklists for choosing a major, changing careers and comparing offers; choose by the role of Holland, Career94, AI and MBTI.", href: "/learn/career-planning/work-style-conditions-field-guide" },
+      { title: "Check work style, work conditions, majors and career change", body: "Use 11 final-round interview questions plus checklists for choosing a major, changing careers and comparing offers; compare the Holland Code test, career planning test, AI job assessment and MBTI.", href: "/learn/career-planning/work-style-conditions-field-guide" },
     ],
     faqTitle: "Questions about choosing tools and browsing codes",
     faq: [
@@ -146,8 +146,8 @@ function translateCareerTestsCopy<T>(value: T, translate: (text: string) => stri
 }
 
 const TAIWAN_SELECTION = {
-  title: "職涯探索工具怎麼選：霍蘭德、Career94、AI 與 MBTI 對照",
-  description: "比較霍蘭德、Career94、AI 職業取代、MBTI 與大五五種工具的用途與限制。手上已有興趣代碼，可直接查相關職業與日常工作任務。",
+  title: "職涯探索工具怎麼選：霍蘭德、職涯規劃測驗、AI 與 MBTI 對照",
+  description: "比較霍蘭德、職涯規劃測驗、AI 職業取代、MBTI 與大五五種工具的用途與限制。手上已有興趣代碼，可直接查相關職業與日常工作任務。",
   h1: "比較職涯探索工具，依興趣代碼查工作任務",
   intro: "先想想眼前要做的職涯決定，再比較五種工具各自能提供什麼。已有興趣代碼，可以直接查相關職業的日常工作任務。",
   mapTitle: "依你的問題選測驗",
@@ -174,7 +174,7 @@ const TAIWAN_SELECTION = {
     { title: "了解職業與真實工作任務", body: "從職涯中心繼續查找工作內容和探索路徑，結合入行條件形成候選方向。", href: "/career" },
     { title: "制定職涯探索行動", body: "閱讀職涯路徑指南，用小專案、訪談或課程體驗補充判斷依據。", href: "/career/guides" },
     { title: "下載結果解讀與職涯探索 PDF 工作表", body: "免費預覽與列印興趣紀錄與行動計畫；這不是量表題本或個人報告。", href: "/career/interest-worksheet" },
-    { title: "核對工作方式、工作條件與選科系／轉職", body: "用 11 道面試問題與選科系、轉職、求職清單核對職缺條件；依霍蘭德、Career94、AI 與 MBTI 的分工選用。", href: "/learn/career-planning/work-style-conditions-field-guide" },
+    { title: "核對工作方式、工作條件與選科系／轉職", body: "用 11 道面試問題與選科系、轉職、求職清單核對職缺條件；依霍蘭德、職涯規劃測驗、AI 與 MBTI 的分工選用。", href: "/learn/career-planning/work-style-conditions-field-guide" },
   ],
   faqTitle: "選工具與查興趣代碼的常見問題",
   faq: [

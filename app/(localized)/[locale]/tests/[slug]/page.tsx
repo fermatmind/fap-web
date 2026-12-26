@@ -1451,7 +1451,7 @@ export default async function TestLandingPage({
     test.is_active !== false && lookup?.is_indexable !== false &&
     !testDetailAuthority.shouldNoindexMissingMetadataAuthority;
   const breadcrumbJsonLd = buildBreadcrumbJsonLd(traditional ? illustratedBreadcrumb : [
-    { name: locale === "zh" ? "首页" : "Home", path: trioDetailCopy ? "/" : locale === "zh" ? "/zh" : "/en" },
+    { name: locale === "zh" ? "首页" : "Home", path: trioDetailCopy || (locale === "zh" && test.slug === SCALE_CANONICAL_SLUG_MAP.RIASEC) ? "/" : locale === "zh" ? "/zh" : "/en" },
     { name: locale === "zh" ? "测评" : "Tests", path: locale === "zh" ? "/zh/tests" : "/en/tests" },
     { name: localizedTestTitle, path: canonicalPath },
   ]);

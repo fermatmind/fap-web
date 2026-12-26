@@ -60,7 +60,7 @@ export function JobHero({ locale, opening, question, onExample }: {
     <header className={iq.hero + " " + s.banner} data-testid="entry-hero">
       <div className={iq.wrap}>
         <nav aria-label={t.crumb}>
-          <a href={`/${locale}`}>{t.home}</a><span>/</span>
+          <a href={locale === "zh" ? "/" : `/${locale}`}>{t.home}</a><span>/</span>
           <a href={`/${locale}/tests`}>{t.tests}</a><span>/</span>
           <span aria-current="page">{t.title}</span>
         </nav>

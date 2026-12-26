@@ -75,7 +75,7 @@ export const CognitiveLanding = defineFlagshipLanding<{
   const samplePath = `/${l}/reports/samples/cognitive`;
 
   const isEnglish = l==="en";
-  const home = { href: "/" + l, label: t("Home", "首页", "首頁") },
+  const home = { href: l === "zh" ? "/" : "/" + l, label: t("Home", "首页", "首頁") },
     tests = { href: `/${l}/tests`, label: t("Tests", "测评", "測驗") };
   const primaryCta = {
     href: entry + "/take",
