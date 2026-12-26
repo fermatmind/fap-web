@@ -145,7 +145,7 @@ export function IqStandardResult({ locale, presentation, sample = false, notice,
       </details>
       <IqResultShare locale={locale} total={total} summary={summary} samplePdfHref={samplePdfHref} onDownload={onDownload} pending={pending} />
       <IqResultEditorial locale={locale} accuracy={percentCorrect} referenceScore={irt ? null : standardScore}
-        benchmark={total === 40 && beta} form={form} rows={rows} sample={sample} />
+        benchmark={total === 40 && beta} form={form} rows={rows} sample={sample} total={total} />
     </div>
   </div>;
 }

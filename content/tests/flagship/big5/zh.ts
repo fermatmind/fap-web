@@ -159,7 +159,7 @@ export const slots = {
   ], headers: { tool:"测评工具",question:"它直接回答什么",difference:"和大五的关键差异",use:"最适合当下哪种需求" },
   tools: [
     { tool:"大五人格 · 90 题",question:"哪些行为在不同场合反复出现？",difference:"用连续刻度看五维和同维度内的差异。",use:"解释看似矛盾的日常习惯" },
-    { tool:"MBTI · 93 / 144 题",question:"我偏好怎样接收信息和做决定？",difference:"经典四组偏好不单独测神经质，类型不能换算成五维分数。",use:"讨论偏好与沟通方式" },
+    { tool:"大五和 MBTI 有何不同？",question:"我偏好怎样接收信息和做决定？",difference:"经典四组偏好不单独测神经质，类型不能换算成五维分数。",use:"讨论偏好与沟通方式" },
     { tool:"DISC · 60 题",question:"协作时我常用哪些行为方式？",difference:"聚焦四类行为频率，观察范围比广义人格更集中。",use:"调整团队沟通和反馈方式" },
     { tool:"九型人格 · 105 题",question:"哪些动机描述值得对照？",difference:"从候选动机理解反应，不能由行为频率直接推知动机。",use:"梳理反复出现的顾虑" },
     { tool:"霍兰德 · 60 题",question:"我更愿意投入哪些工作活动？",difference:"测六类兴趣，喜欢一项活动和习惯怎样做事是两回事。",use:"筛选想体验的工作任务" },

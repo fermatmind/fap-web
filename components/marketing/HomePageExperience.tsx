@@ -672,7 +672,9 @@ function TestFeatureCard({ locale, item, priority, index }: { locale: ContentLoc
   const key = getCoreTestKey(item);
   const entry = added ? null : isBig5Slug(key) ? getBig5PublicCardLabels(locale)
     : key === IQ_PUBLIC_SLUG ? getPublicIqEntry(locale) : null;
-  const metaItems = entry ? [entry.questionsLabel, entry.durationLabel] : getCoreMetaItems(item);
+  const metaItems = locale === "en" && key === "mbti-personality-test-16-personality-types"
+    ? ["36 or 144 questions", "Choose a version"]
+    : entry ? [entry.questionsLabel, entry.durationLabel] : getCoreMetaItems(item);
   const stars = key === "eq-test-emotional-intelligence-assessment" ? 3
     : key === "big-five-personality-test-ocean-model" || key === "enneagram-personality-test-nine-types" ? 4 : 5;
   void priority;

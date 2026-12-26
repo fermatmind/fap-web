@@ -713,3 +713,15 @@ describe("career-scoped Current FAQ and source register", () => {
     expect(JSON.stringify(buildCareerDisplayFAQPageJsonLd(surface))).toContain("Reviewed answer for outlook-transition");
   });
 });
+
+it("localizes only the missing Traditional Chinese rail label", () => {
+  const surface = adaptCareerDisplaySurface(surfaceFixture("zh"), "zh");
+  if (!surface?.contentV3) throw new Error("Missing V3 fixture");
+  surface.contentV3.displayLocale = "zh-TW";
+  surface.interfaceLabels = undefined;
+  const { rerender } = render(<CareerDisplaySurface surface={surface} />);
+  const rail = () => within(screen.getByTestId("career-production-assessment-rail"));
+  expect(rail().getByRole("link", { name: "探索我的職業興趣" })).toHaveAttribute("href", expect.stringContaining("/tests/holland-career-interest-test-riasec"));
+  rerender(<CareerDisplaySurface surface={{ ...surface, interfaceLabels: {}, cta: { ...surface.cta, label: "我的興趣測驗" } }} />);
+  expect(rail().getByRole("link", { name: "我的興趣測驗" })).toBeInTheDocument();
+});

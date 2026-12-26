@@ -901,7 +901,7 @@ export const chapters = [
             "Understanding lasting differences",
           ],
           [
-            link("MBTI · 93 / 144 questions", "/en/tests/" + slugs.MBTI),
+            link("MBTI · 36 or 144 questions", "/en/tests/" + slugs.MBTI),
             "How do I prefer to make decisions?",
             "Information and judgment preferences",
             "Discussing communication preferences",

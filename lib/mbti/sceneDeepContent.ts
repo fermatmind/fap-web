@@ -158,6 +158,11 @@ export function buildMbtiTopicScenarioDeepModules(locale: Locale): MbtiSceneDeep
           href: infjBundle.personalityPath,
         },
         {
+          key: "disc_communication",
+          label: isZh ? "用 DISC 练习团队沟通" : "Practice team communication with DISC",
+          href: withLocale(locale, "/tests/disc-behavioral-style-test"),
+        },
+        {
           key: "go_estp_profile",
           label: isZh ? "查看 ESTP 协作画像" : "Review ESTP collaboration profile",
           href: estpBundle.personalityPath,
