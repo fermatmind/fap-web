@@ -398,7 +398,7 @@ export function buildCompletePublicSitemapEntries(entries: PublicSitemapEntry[])
     if (!locations.every(loc => byLocation.has(loc))) continue;
     for (const loc of locations) byLocation.set(loc, { ...byLocation.get(loc), loc, alternates });
   }
-  for (const entry of encyclopediaSitemapEntries()) byLocation.set(entry.loc, { ...byLocation.get(entry.loc), ...entry });
+  for (const entry of encyclopediaSitemapEntries(upstreamDates)) byLocation.set(entry.loc, { ...byLocation.get(entry.loc), ...entry });
   for (const suffix of sinsObjects) {
     const languages = active().filter(l=>byLocation.has(sinsOrigin+"/"+l+sinsArticle));
     const alternates=peers(suffix,languages);

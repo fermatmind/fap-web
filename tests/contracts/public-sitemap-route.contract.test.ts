@@ -499,6 +499,15 @@ it("retains newer source revisions and uses editorial dates for the localized to
     const base = host + "/" + locale;
     expect(dates.get(base + "/tests/explore/ai-color-analysis")).toBe("2026-12-22");
     expect(dates.get(base + "/tests/will-ai-replace-my-job")).toBe("2026-12-17");
-    expect(dates.get(base + "/learn/disc")).toBe("2026-12-21");
+    expect(dates.get(base + "/learn/disc")).toBe("2026-12-25");
+    expect(dates.get(base + "/learn/iq/100-109")).toBe("2026-12-25");
+    expect(dates.get(base + "/learn/riasec/code")).toBe("2026-12-21");
   }
+});
+
+it("keeps a later upstream revision local to its edition", () => {
+  const loc = "https://fermatmind.com/en/learn/disc";
+  const entries = buildCompletePublicSitemapEntries([{ loc, lastmod: "2026-12-26" }]);
+  expect(entries.find(entry => entry.loc === loc)?.lastmod).toBe("2026-12-26");
+  expect(entries.find(entry => entry.loc === loc.replace("/en/", "/zh/"))?.lastmod).toBe("2026-12-25");
 });
