@@ -859,7 +859,7 @@ export const jung = {
               "不同場合的穩定程度",
             ],
             [
-              { label: "MBTI · 93 / 144 題", href: "/zh-TW/tests/mbti-personality-test-16-personality-types" },
+              { label: "MBTI · 36 題或 144 題", href: "/zh-TW/tests/mbti-personality-test-16-personality-types" },
               "認知偏好 · 與榮格八維有共同的理論基礎，解讀方式不同",
               "我習慣如何獲取資訊和做決定？",
               "偏好和實際技能的差別",

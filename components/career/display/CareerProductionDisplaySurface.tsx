@@ -1216,7 +1216,7 @@ export function CareerProductionDisplaySurface({
               </nav>
             </div>
             {surface.componentOrder.includes("primary_cta") ? <section id="career-interest-test" className={visual.assessmentRail} data-testid="career-production-assessment-rail">
-              <CareerJobAssessmentLink href={primaryCtaHref} className={visual.assessmentRailCta}>{surface.interfaceLabels ? surface.cta.label : copy.startTest}<span aria-hidden="true">→</span></CareerJobAssessmentLink>
+              <CareerJobAssessmentLink href={primaryCtaHref} className={visual.assessmentRailCta}>{surface.interfaceLabels ? surface.cta.label : language === "zh-TW" ? "探索我的職業興趣" : copy.startTest}<span aria-hidden="true">→</span></CareerJobAssessmentLink>
             </section> : null}
           </aside>
           <main className={`min-w-0 ${visual.componentStack}`}>

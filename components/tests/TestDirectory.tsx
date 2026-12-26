@@ -427,12 +427,14 @@ export function TestDirectory({
                     const coreAriaLabel = taiwan
                       ? taiwanLanguage?.state === "unknown"
                         ? `查看測驗 · ${item.title}`
-                        : `${item.primaryLabel}${taiwanSuffix}`
+                        : item.primaryLabel === "查看測驗" && !isStandaloneLanding
+                          ? `${coreVisibleLabel} · ${item.title}`
+                          : `${item.primaryLabel}${taiwanSuffix}`
                       : isStandaloneLanding
                         ? item.primaryLabel
                         : zh
                           ? item.primaryLabel
-                          : "Start the free test";
+                          : `${coreVisibleLabel} · ${item.title}`;
                     return (
                       <article
                         key={item.key}

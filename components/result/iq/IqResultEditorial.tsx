@@ -91,12 +91,13 @@ export function IqResultShare({ locale, total, summary, samplePdfHref, onDownloa
   </section>;
 }
 
-export function IqResultEditorial({ locale, accuracy, referenceScore, benchmark, sample, form, rows }: {
+export function IqResultEditorial({ locale, accuracy, referenceScore, benchmark, sample, total, form, rows }: {
   locale: DisplayLocale; accuracy: number | null; referenceScore: number | null; benchmark: boolean;
-  sample: boolean; form: string; rows: ReasoningRow[];
+  sample: boolean; total: number | null; form: string; rows: ReasoningRow[];
 }) {
   const index = localeIndex(locale);
   const t = iqText(locale);
+  const publicSample52 = sample && total === 52;
   const title = t("进一步解读结果", "進一步解讀結果", "Explore your result");
   const links = [
     ["nearby-scores", t("历史人物", "歷史人物", "Historical figures")],
@@ -187,7 +188,11 @@ export function IqResultEditorial({ locale, accuracy, referenceScore, benchmark,
         </article>
         <article className="result-panel" id="career-exploration">
           <h3>{t("探索分析型职业", "探索分析型職業", "Explore analytical careers")}</h3>
-          <p className="sub">{t("探索三个岗位，来自", "探索三個職業，收錄於", "Explore three occupations featured in the ")}<a href={displayNavigationPath("/tests/career-planning-and-work-style-test", locale)}>{t("Career94 职业测试样张", "Career94 職涯測驗範例", "Career94 assessment preview")}</a>{t("。", "。", ".")}</p>
+          <p className="sub">{publicSample52
+            ? t("比较这三个岗位的日常任务，再", "比較這三種職業的日常工作，再", "Compare the daily tasks in these three roles. ")
+            : t("探索三个岗位，来自", "探索三個職業，收錄於", "Explore three occupations featured in the ")}<a href={displayNavigationPath("/tests/career-planning-and-work-style-test", locale)}>{publicSample52
+              ? t("做职业规划测试", "做職涯規劃測驗", "Take the career planning test")
+              : t("Career94 职业测试样张", "Career94 職涯測驗範例", "Career94 assessment preview")}</a>{t("。", "。", ".")}</p>
           <ul className="career-list">{careers.map(([slug, name, task]) => <li key={slug}><a href={displayNavigationPath(`/career/jobs/${slug}`, locale)}>{name[index]}<span>{task[index]}</span></a></li>)}</ul>
         </article>
       </section>

@@ -845,7 +845,7 @@ export const jung = {
               "不同场合的稳定程度",
             ],
             [
-              { label: "MBTI · 93 / 144 题", href: "/zh/tests/mbti-personality-test-16-personality-types" },
+              { label: "MBTI · 36 题或 144 题", href: "/zh/tests/mbti-personality-test-16-personality-types" },
               "认知偏好 · 与荣格八维同源，读法不同",
               "我习惯如何获取信息和做决定？",
               "偏好和实际技能的差别",

@@ -18,6 +18,7 @@ export const TRADITIONAL_MBTI_TOPIC_HREF_MAP: Readonly<Record<string, string>> =
   "/zh/articles/mbti-narrative-portrait": "/zh-TW/articles/mbti-narrative-portrait",
   "/zh/personality/enfp#enfp-career-exploration": "/zh-TW/personality/enfp#growth_edges",
   "/zh/personality/infj#infj-career-exploration": "/zh-TW/personality/infj#growth_edges",
+  "/zh/tests/disc-behavioral-style-test": "/zh-TW/tests/disc-behavioral-style-test",
   "/zh/topics/mbti": "/zh-TW/topics/mbti",
 };
 

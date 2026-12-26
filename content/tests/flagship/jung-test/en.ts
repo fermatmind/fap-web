@@ -956,7 +956,7 @@ export const jung = {
               "Consistency across situations",
             ],
             [
-              { label: "MBTI · 93 / 144 items", href: "/en/tests/mbti-personality-test-16-personality-types" },
+              { label: "MBTI · 36 or 144 questions", href: "/en/tests/mbti-personality-test-16-personality-types" },
               "Cognitive preferences · Shared roots with the eight orientations of Jung’s cognitive functions, different interpretation",
               "How do I take in information and decide?",
               "Preferences versus actual skills",

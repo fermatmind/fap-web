@@ -901,7 +901,7 @@ export const chapters = [
             "理解长期差异",
           ],
           [
-            link("MBTI · 93 / 144 题", "/zh/tests/" + slugs.MBTI),
+            link("MBTI · 36 题或 144 题", "/zh/tests/" + slugs.MBTI),
             "我偏好怎样做决定？",
             "信息和判断偏好",
             "讨论沟通偏好",

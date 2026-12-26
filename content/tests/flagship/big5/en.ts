@@ -189,7 +189,7 @@ export const slots = {
   ], headers: { tool:"Assessment",question:"Question it answers",difference:"How it compares",use:"When to use it" },
   tools: [
     { tool:"Big Five · 90 items",question:"Which behaviors recur across situations?",difference:"Continuous scores capture five broad traits and differences within each.",use:"Understand seemingly conflicting habits" },
-    { tool:"MBTI · 93 / 144 items",question:"How do I prefer to take in information and decide?",difference:"The four classic preference pairs omit a separate Neuroticism scale. Type letters cannot be converted to Big Five scores.",use:"Discuss preferences and communication" },
+    { tool:"How do the Big Five and MBTI differ?",question:"How do I prefer to take in information and decide?",difference:"The four classic preference pairs omit a separate Neuroticism scale. Type letters cannot be converted to Big Five scores.",use:"Discuss preferences and communication" },
     { tool:"DISC · 60 items",question:"How do I usually work with others?",difference:"Focuses more narrowly on how often you use four styles of behavior.",use:"Adjust team communication and feedback" },
     { tool:"Enneagram · 105 items",question:"Which motives sound familiar?",difference:"Offers possible motives to consider. Behavior frequency alone cannot establish intent.",use:"Explore recurring concerns" },
     { tool:"Holland · 60 items",question:"Which activities attract me at work?",difference:"Measures six interests. Enjoying a task and how you approach it are separate questions.",use:"Choose tasks to try" },

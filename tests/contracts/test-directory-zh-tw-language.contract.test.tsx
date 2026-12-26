@@ -299,7 +299,7 @@ describe("TestDirectory /zh-TW/tests card language presentation contract", () =>
     const enLinks = [...enDoc.querySelectorAll("a.catalog-core-start")];
     expect(enLinks[0].getAttribute("hreflang")).toBeNull();
     expect(enLinks[0].textContent?.trim()).toBe("Start test");
-    expect(enLinks[0].getAttribute("aria-label")).toBe("Start the free test");
+    expect(enLinks[0].getAttribute("aria-label")).toBe("Start test · MBTI Personality Test");
     expect(enLinks[1].getAttribute("hreflang")).toBeNull();
     expect(enLinks[1].textContent?.trim()).toBe("View DISC assessment");
     expect(enLinks[1].getAttribute("aria-label")).toBe("View DISC assessment");
