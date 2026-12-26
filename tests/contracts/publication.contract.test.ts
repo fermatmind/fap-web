@@ -8,7 +8,9 @@ const es: PageEdition = { ...en, locale: "es", path: "/es/tests/iq", recommend: 
 const zh: PageEdition = { ...en, locale: "zh", path: "/zh/tests/iq" };
 
 it("keeps locale recognition separate from route activation", () => {
-  expect(Object.keys(contentLocales)).toHaveLength(14);
+  expect(Object.keys(contentLocales)).toHaveLength(25);
+  for (const alias of ["tl", "fil", "fil-PH", "tl_PH"]) expect(contentLocale(alias)).toBe("tl");
+  expect(contentLocales).not.toHaveProperty("fil");
   for (const [key, value] of Object.entries(contentLocales)) expect(contentLocale(value.tag)).toBe(key);
   expect(contentLocale("zh-Hant-HK")).toBe("zh-TW");
   expect(contentLocale("zh-Hans-CN")).toBe("zh");
@@ -55,7 +57,7 @@ it("binds routes and reciprocal alternates to exactly the same object across the
   for (const row of batch) {
     const page = resolvePublishedPage(row.object, row.locale, batch, [english]);
     expect(page?.canonical).toBe("https://fermatmind.com" + row.path);
-    expect(Object.keys(page!.languages)).toHaveLength(row.object === "iq" ? 13 : 11);
+    expect(Object.keys(page!.languages)).toHaveLength(row.object === "iq" ? 24 : 22);
     for (const peer of batch.filter(item => item.object === row.object)) {
       expect(page?.languages[contentLocales[peer.locale].tag]).toBe("https://fermatmind.com" + peer.path);
     }

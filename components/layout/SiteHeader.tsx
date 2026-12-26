@@ -51,7 +51,7 @@ function HomeLanguages({ label, current }: { label: string; current: string }) {
     <summary className="fm-site-header-link">{label}</summary>
     <div className="absolute end-0 z-50 max-h-[70vh] overflow-y-auto rounded-lg bg-white p-2 shadow-lg">
       {homeChoices().map(({ locale, href, name, tag }) =>
-        <a key={locale} lang={tag} href={href} aria-current={locale === current ? "page" : undefined}
+        <a key={locale} lang={tag} dir="auto" href={href} aria-current={locale === current ? "page" : undefined}
           className="flex min-h-11 items-center whitespace-nowrap rounded-lg px-3 py-2 text-sm font-semibold">{name}</a>)}
     </div>
   </details>;
@@ -72,7 +72,7 @@ export function SiteHeader(props: { locale?: DisplayLocale; productPriority?: Pr
           <summary className="fm-site-header-link">{nav.navigationLabel}</summary>
           <nav aria-label={nav.navigationLabel} className="absolute end-0 z-50 max-h-[70vh] overflow-y-auto rounded-lg bg-white p-2 shadow-lg">
             {nav.tests.map(item=><a key={item.href} href={item.href}
-              className="flex min-h-11 items-center whitespace-nowrap rounded-lg px-3 py-2 text-sm font-semibold">{item.label}</a>)}
+              className="flex min-h-11 items-center max-w-[75vw] whitespace-normal rounded-lg px-3 py-2 text-sm font-semibold">{item.label}</a>)}
           </nav>
         </details>}
         {nav.home && pathname === nav.home && <HomeLanguages label={nav.language} current={nav.locale} />}
@@ -513,7 +513,7 @@ function StandardHeader({
                 })}
 
                 {!hasSinsMenu && !disableLocaleSwitchLinks && expandedHome && homeChoices().map(choice=>
-                  <a key={choice.locale} href={choice.href} lang={choice.tag} aria-current={choice.locale===locale?"page":undefined}
+                  <a key={choice.locale} href={choice.href} lang={choice.tag} dir="auto" aria-current={choice.locale===locale?"page":undefined}
                     className="flex min-h-11 items-center rounded-lg border border-[var(--fm-border-soft)] px-3 py-2 text-sm font-semibold">
                     {choice.name}
                   </a>)}

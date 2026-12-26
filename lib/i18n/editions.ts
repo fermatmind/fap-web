@@ -3,12 +3,12 @@ import type { HomePageContent } from "@/lib/marketing/homepageContent";
 import { CANONICAL_SITE_URL,isConfiguredStagingSiteUrl } from "@/lib/site";
 import { assessmentPaths, assessmentRoute, isAddedLocale, type AddedLocale } from "./assessmentPaths";
 import { resultAxes, validRelease, resolveAssessmentRelease, type AssessmentRelease } from "./assessmentRelease";
-import { contentLocales, type ContentLocale } from "./locales";
+import { contentLocale, contentLocales, type ContentLocale } from "./locales";
 import { publishedAssessmentLinks, resolvePublishedPage, type PageEdition } from "./publication";
 
 type Link = { href: string; label: string };
 export type ShellCopy = {
-  _meta: { locale: AddedLocale };
+  _meta: { locale: AddedLocale | "fil" | "fil-PH" | "tl-PH" };
   dict: { cookie: { message: string; accept: string; decline: string }; header: { brand: string; home: string } };
   CookieBanner: { change: string };
   SiteHeader: { language: string; tests: Link[] };
@@ -43,8 +43,12 @@ export type EditionSnapshot = {
 export const editions: EditionSnapshot = { pages: [], releases: [], shells: {}, homes: {} };
 
 export function shellCopy(locale: AddedLocale, snapshot = editions) {
-  const shell = snapshot.shells[locale];
-  if (shell?._meta.locale !== locale) return null;
+  const source = snapshot.shells[locale];
+  if (!source || typeof source._meta?.locale !== "string") return null;
+  // Import aliases only at the shell boundary. Routes and all release keys remain tl.
+  const shell = locale === "tl" && contentLocale(source._meta.locale) === "tl"
+    ? { ...source, _meta: { ...source._meta, locale } } : source;
+  if (shell._meta.locale !== locale) return null;
   const cookie = shell.dict.cookie;
   return [cookie?.message,cookie?.accept,cookie?.decline,shell.CookieBanner?.change,
     shell.dict.header?.brand,shell.dict.header?.home,shell.SiteHeader?.language,shell.SiteFooter?.navigationLabel]

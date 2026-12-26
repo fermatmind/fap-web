@@ -1,0 +1,30 @@
+/* Only the published assessment shell carries this attribute. */
+html[data-edition-script] body {
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+html[data-edition-script="Arab"] { --edition-font: "Noto Sans Arabic", "Geeza Pro", Tahoma; }
+html[data-edition-script="Arab"]:lang(ur) { --edition-font: "Noto Naskh Arabic", "Noto Sans Arabic", Tahoma; }
+html[data-edition-script="Deva"] { --edition-font: "Noto Sans Devanagari", "Kohinoor Devanagari", Mangal; }
+html[data-edition-script="Beng"] { --edition-font: "Noto Sans Bengali", "Kohinoor Bangla", "Nirmala UI"; }
+html[data-edition-script="Taml"] { --edition-font: "Noto Sans Tamil", "Tamil Sangam MN", "Nirmala UI"; }
+html[data-edition-script="Thai"] { --edition-font: "Noto Sans Thai", Thonburi, Tahoma; }
+html:is([data-edition-script="Arab"], [data-edition-script="Deva"], [data-edition-script="Beng"], [data-edition-script="Taml"], [data-edition-script="Thai"]) body {
+  --font-fm-sans: var(--edition-font), sans-serif;
+  --font-fm-serif: var(--edition-font), serif;
+  font-family: var(--font-fm-sans);
+  line-height: 1.65;
+}
+html[data-edition-script="Arab"] :is(p, h1, h2, h3, button, a, label) {
+  letter-spacing: normal;
+  line-height: 1.65;
+}
+html[data-edition-script="Arab"] :is(code, kbd, time, input[type="number"], output) {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+html[data-edition-script="Arab"] :is(input[type="text"], input[type="search"], textarea) {
+  unicode-bidi: plaintext;
+}
+html[data-edition-script="Arab"] .text-left { text-align: start; }
+html[data-edition-script="Arab"] .text-right { text-align: end; }

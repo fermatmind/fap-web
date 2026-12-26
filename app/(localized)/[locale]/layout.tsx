@@ -21,6 +21,7 @@ import { createProductPriorityEnvSnapshot } from "@/lib/rollout/scaleRollout";
 import { SITE_URL, isConfiguredStagingSiteUrl } from "@/lib/site";
 import { PRIVATE_ANALYTICS_SUPPRESSION_HEADER } from "@/lib/tracking/browserAnalyticsSuppression";
 import "../../globals.css";
+import "./edition.css";
 
 const RESULT_PAGE_SNAPSHOT_SHELL_HEADER = "x-fermat-result-print-snapshot-shell";
 const WECHAT_IOS_RESULT_ROOT_HEADER = "x-fm-wechat-ios-result-root";
@@ -78,7 +79,8 @@ export default async function LocalizedRootLayout({
     const nav = editionNavigation(locale);
     const dict = shell && getEditionDict(locale, shell);
     if (!shell || !dict || !nav) notFound();
-    return <html lang={contentLocales[locale].tag}>
+    const { tag, script } = contentLocales[locale];
+    return <html lang={tag} dir={script === "Arab" ? "rtl" : "ltr"} data-edition-script={script}>
       <body className={siteFontClassName}>
         <SiteHeader edition={nav} />
         {children}
