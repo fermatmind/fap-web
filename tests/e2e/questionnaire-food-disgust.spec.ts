@@ -1,3 +1,4 @@
+import { archiveSessionCopy } from "../../components/entertainment/landing/foundation/archiveSessionCopy";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
 import { isArchivedEntertainmentPath } from "../../lib/seo/discoverabilityExposurePolicy";
 import { test, expect, type Page } from "@playwright/test";
@@ -49,7 +50,7 @@ for (const l of ["en", "zh"] as const) {
   test(`@release food-disgust ${l}: native hub, keyboard, eight separate means, partial data and allNA full guides`, async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 }); const leaked: string[] = []; page.on("request", r => { if (r.method() === "POST" && /FDS_|"facets"|"answers"|"mean"/.test(r.postData() ?? "")) leaked.push(r.url()); });
     await page.goto(`/${l}/tests`); await page.locator("#more-tests").getByRole("link", { name: quiz.title[l], exact: true }).click(); await expect(page.locator("h1")).toHaveText(quiz.title[l]); await expect(page).toHaveTitle(`${quiz.seoTitle[l]} | FermatMind`); await button(page, l, "Start test", "开始测试");
-    await button(page, l, "Next", "下一题"); await expect(page.getByRole("status")).toContainText(label(l, "Choose an option", "请选择"));
+    await button(page, l, "Next", "下一题"); await expect(page.locator("#take-test").getByRole("status")).toContainText(label(l, "Choose an option", "请选择"));
     const patterns = [Array(32).fill("6"), quiz.questions.map((_, i) => i === 4 || i === 30 ? "na" : String(i % 6 + 1)), Array(32).fill("na")];
     for (const [i, values] of patterns.entries()) { if (i) await button(page, l, "Retake test", "重新测试"); await finish(page, l, values); }
     expect(leaked).toEqual([]); expect(await page.evaluate(() => sessionStorage.getItem("fm_questionnaire_draft:food-disgust"))).toBeNull(); await page.screenshot({ path: test.info().outputPath(`${l}-result.png`) }); await button(page, l, "Retake test", "重新测试"); await expect(page.locator("[data-fds-report]")).toHaveCount(0); await expect(page.locator('input[type="radio"]:checked')).toHaveCount(0);
@@ -76,7 +77,7 @@ test("@release food-disgust all18 public pages, canonical/hreflang/schema and18l
     } else {
       for (const [lang, other] of [["en", "en"], ["zh-CN", "zh"], ["x-default", "en"]] as const) await expect(page.locator(`link[rel="alternate"][hreflang="${lang}"]`)).toHaveAttribute("href", `https://fermatmind.com${p ? `${path(other)}/results/${p.id}` : path(other)}`);
     }
-    for (const s of p ? p.sections : quiz.guide) for (const t of s.paragraphs) await expect(page.locator("main").last()).toContainText(t[l]); const schema = await page.locator('script[type="application/ld+json"]').allTextContents(); expect(schema.length).toBeGreaterThan(0); expect(schema.join(" ")).not.toMatch(/FDS_MEAT1|"answers"|"mean"|AggregateRating/);
+    for (const s of p ? p.sections : quiz.guide) for (const t of s.paragraphs) await expect(page.locator("main").last()).toContainText(p ? t[l] : archiveSessionCopy(t[l], l)); const schema = await page.locator('script[type="application/ld+json"]').allTextContents(); expect(schema.length).toBeGreaterThan(0); expect(schema.join(" ")).not.toMatch(/FDS_MEAT1|"answers"|"mean"|AggregateRating/);
     const image = `/og/fun/food-disgust?locale=${l}${p ? `&portrait=${p.id}` : ""}`, r = await request.get(image); expect(r.status()).toBe(200); const bytes = await r.body(); expect(bytes.readUInt32BE(16)).toBe(1200); expect(bytes.readUInt32BE(20)).toBe(630); const sentinel = await request.get(image + "&mean=4.3&answers=SYNTHETIC_PRIVATE"); expect(sentinel.status()).toBe(200); expect(await sentinel.body()).toEqual(bytes);
   }
   expect((await request.get("/en/tests/explore/food-disgust/results/night-owl")).status()).toBe(404); expect((await request.get("/og/fun/food-disgust?portrait=night-owl")).status()).toBe(404); expect((await request.get("/og/fun/food-disgust?locale=fr")).status()).toBe(404);

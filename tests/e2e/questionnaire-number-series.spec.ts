@@ -1,3 +1,4 @@
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { expectQuestionContext } from "./helpers/question-context";
 import { seedAnalyticsConsent } from "./helpers/consent";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
@@ -42,7 +43,7 @@ for (const locale of ["en", "zh"] as const) {
     await page.locator("[data-explore-start]:visible").first().click();
     await expect(page.locator("#take-test").getByRole("radio").first()).toBeVisible({ timeout: 30000 });
     await expectQuestionContext(page);
-    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     await finish(page, locale, true);
     await expect(page.locator("#take-test a[href*='mbti']")).toHaveCount(0); await expect(page.locator("#take-test a[href*='holland-career-interest-test-riasec']")).toHaveCount(1);
     expect(new URL(page.url()).search).toBe(""); expect(posts).toEqual([]);
@@ -80,7 +81,7 @@ test("@release Bounded number-series practice all10native full guides,12bilingua
         await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /^noindex, follow(?:,|$)/u);
         await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(0);
       } else {
-        await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com/en/tests/explore/number-series/results/${p.id}`);
+        await expectReadingLanguages(page, `/tests/explore/number-series/results/${p.id}`);
       }
       const image = await request.get(`/og/fun/number-series?locale=${locale}&portrait=${p.id}`); expect(image.status()).toBe(200); expect(image.headers()["content-type"]).toContain("image/png");
     }

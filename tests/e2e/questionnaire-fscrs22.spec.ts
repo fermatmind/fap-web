@@ -47,7 +47,11 @@ for (const locale of ["en", "zh"] as const) {
     if (await decline.isVisible()) await decline.click();
     await expect(page.locator('[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
     await expect(page.locator("[data-fscrs22-attribution]")).toContainText("CC BY 4.0");
-    for (const profile of quiz.profiles) await expect(page.getByRole("link", { name: profile.title[locale], exact: true })).toBeVisible();
+    for (const profile of quiz.profiles) {
+      const guide = page.locator(`#bands a[href="${entry}/results/${profile.id}"]`);
+      await expect(guide).toBeVisible();
+      await expect(guide).toHaveAccessibleName(/\S/);
+    }
     await start(page); await client(page).getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click();
     await expect(client(page).getByRole("status")).toContainText(zh ? "明确选择跳过" : "explicitly skip");
     await client(page).getByRole("radio", { name: "2", exact: true }).focus(); await page.keyboard.press("Space");

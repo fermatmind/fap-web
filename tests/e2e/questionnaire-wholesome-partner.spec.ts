@@ -1,3 +1,4 @@
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { expectQuestionContext } from "./helpers/question-context";
 import { seedAnalyticsConsent } from "./helpers/consent";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
@@ -68,7 +69,7 @@ for (const locale of ["en", "zh"] as const) {
 test("@release Wholesome all18native fulltexts, specificENZHmetadata/OG andclosedIDs", async ({ page, request }) => {
   for (const locale of ["en", "zh"] as const) for (const profile of [null, ...quiz.profiles]) {
     const path = `/${locale}/tests/explore/wholesome-partner${profile ? "/results/" + profile.id : ""}`; expect((await page.goto(path))?.status()).toBe(200); await expect(page.getByRole("heading", { level: 1 })).toHaveText((profile?.title ?? quiz.title)[locale]); await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", "https://fermatmind.com" + path);
-    await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", (profile?.seo?.description ?? quiz.description)[locale]); expect(await page.title()).toContain((profile?.seo?.title ?? quiz.seoTitle)[locale]); await expect(page.locator('link[rel="alternate"][hreflang="zh-CN"]')).toHaveAttribute("href", `https://fermatmind.com/zh${path.slice(3)}`);
+    await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", (profile?.seo?.description ?? quiz.description)[locale]); expect(await page.title()).toContain((profile?.seo?.title ?? quiz.seoTitle)[locale]); if (profile) await expectReadingLanguages(page, path.slice(locale.length + 1)); else await expect(page.locator('link[rel="alternate"][hreflang="zh-CN"]')).toHaveAttribute("href", `https://fermatmind.com/zh${path.slice(3)}`);
     if (profile) for (const section of profile.sections) for (const text of section.paragraphs) await expect(page.locator(`#report-${section.id}`)).toContainText(text[locale]);
     const image = await request.get(`/og/fun/wholesome-partner?locale=${locale}&v=${quiz.version}${profile ? "&portrait=" + profile.id : ""}`); expect(image.status()).toBe(200); expect(image.headers()["content-type"]).toContain("image/png"); const data = await image.body(); expect(data.readUInt32BE(16)).toBe(1200); expect(data.readUInt32BE(20)).toBe(630);
   }

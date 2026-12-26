@@ -1,3 +1,6 @@
+import { checkInlineAndOpenTake } from "./helpers/foundation-entry";
+import { checkProgressDisclosure } from "./helpers/foundation-entry";
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import type { Questionnaire } from "../../lib/questionnaires/types";
@@ -37,13 +40,13 @@ for (const locale of ["en", "zh"] as const) {
     page.on("request", request => { if (request.method() === "POST" && /NARUTO_[0-9]{2}/.test(request.postData() ?? "")) posts.push(request.url()); });
     await page.goto(`/${locale}/tests`); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
-    await expect(page.getByText(zh ? "原创象征测验 · 完整结果免费" : "Original symbolic quiz · Full results free", { exact: true })).toBeVisible();
+    await expect(page.locator("[data-ent-foundation] [data-hero-facts]")).toContainText(zh ? "免注册" : "No sign-up");
     await expect(page.locator('link[rel="canonical"]')).toHaveCount(1);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
     await expect(page.getByRole("link", { name: zh ? "了解MBTI与题本选择" : "Explore MBTI and its versions" })).toHaveCount(0);
     await page.getByRole("button", { name: zh ? "开始测试" : "Start test", exact: true }).click();
     await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click();
-    await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     await finish(page, locale, "naruto");
     const guide = page.locator(`[data-archetype-match="naruto"] a[href="${entry}/results/naruto"]`);
     await expect(guide).toHaveAttribute("target", "_blank");
@@ -59,8 +62,8 @@ for (const locale of ["en", "zh"] as const) {
   });
   test(`@release Naruto ordinary fan choices ${locale}: refresh and language change start with blank answers`, async ({ page }) => {
     await page.goto(entry);
-    await expect(page.getByText(zh ? "这份测试不保存答题进度" : "This quiz does not save your progress", { exact: false }).first()).toBeVisible();
-    await page.getByRole("button", { name: zh ? "开始测试" : "Start test", exact: true }).click();
+    await checkProgressDisclosure(page, zh);
+    await checkInlineAndOpenTake(page, entry);
     const first = await page.locator("legend").first().textContent();
     await page.locator('input[value="B"]').click();
     await expect(page.locator("legend").first()).not.toHaveText(first!);
@@ -98,7 +101,7 @@ test("@release Naruto ordinary fan choices all14public full guides, bilingual im
     expect((await page.goto(path))?.status()).toBe(200); await expect(page.getByRole("heading", { level: 1 })).toHaveText(profile.title[locale]);
     await expect(page.locator("[data-archetype-count]")).toHaveCount(0);
     for (const section of profile.sections) await expect(page.locator(`#report-${section.id} h2`)).toHaveText(section.title[locale]);
-    await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com/en/tests/explore/naruto-character/results/${profile.id}`);
+    await expectReadingLanguages(page, `/tests/explore/naruto-character/results/${profile.id}`);
     await expect(page.getByRole("link", { name: locale === "zh" ? "免费开始完整测试" : "Start the full test for free", exact: true })).toHaveAttribute("href", `/${locale}/tests/explore/naruto-character#take-test`);
     const image = await request.get(`/og/fun/naruto-character?locale=${locale}&portrait=${profile.id}&v=1.0.0`); expect(image.status()).toBe(200);
     const bytes = await image.body(); expect(bytes.readUInt32BE(16)).toBe(1200); expect(bytes.readUInt32BE(20)).toBe(630);

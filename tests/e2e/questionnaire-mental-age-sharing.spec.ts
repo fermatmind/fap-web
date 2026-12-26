@@ -1,88 +1,46 @@
 import { readFile } from "node:fs/promises";
 import { expect, test } from "@playwright/test";
-import { words } from "./helpers/mental-age";
-import quiz from "../../lib/questionnaires/data/mental-age.json";
+import { enterMentalAge, finishMentalAge } from "./helpers/mental-age";
 
 for (const locale of ["en", "zh"] as const) {
-  test(`@release mental-age classic ${locale}: poster failure, private real age, PNG and clipboard fallback`, async ({ page }) => {
-    const copy = (en: string, zh: string) => words(locale, en, zh);
+  test(`@release mental-age ${locale}: private real age, three PNG formats, hidden score and clipboard fallback`, async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 900 });
     await page.addInitScript(() => {
-      Object.defineProperty(navigator, "share", { configurable: true, value: undefined });
       Object.defineProperty(navigator, "clipboard", {
         configurable: true,
         value: { writeText: async () => { throw new Error("Synthetic clipboard denial"); } },
       });
     });
-    await page.goto(`/${locale}/tests/explore/mental-age`);
-    await page.locator("[data-questionnaire-take-entry] button[data-explore-start]").click();
-    await page.getByLabel(copy("Actual age (optional)", "实际年龄（选填）"), { exact: true }).fill("35");
-    await page.getByRole("button", { name: copy("Begin questions", "开始答题"), exact: true }).click();
-    const runner = page.locator("[data-mental-age-classic]");
-    for (const question of quiz.questions) {
-      const choice = question.options.find(option => option.score === 1)!;
-      await runner.locator(`input[name="${question.id}"][value="${choice.id}"]`).check();
-      await runner.locator("[data-questionnaire-next]").click();
+    await enterMentalAge(page, locale);
+    await finishMentalAge(page, locale);
+    const save = page.locator("#save");
+    await expect(save).toBeEnabled();
+    const pixels = () => page.locator(".frame canvas").evaluate(el => (el as HTMLCanvasElement).toDataURL());
+    const initial = await pixels();
+    await page.locator("#age").fill("35");
+    await expect(page.locator("#gap")).toContainText("5");
+    expect(await pixels()).toBe(initial);
+    for (const [index, dimensions] of [[1080, 1080], [1200, 630], [1080, 1920]].entries()) {
+      await page.locator(".formats button").nth(index).click();
+      const [w, h] = dimensions;
+      await expect(page.locator(".frame canvas")).toHaveAttribute("width", String(w));
+      await expect(page.locator(".frame canvas")).toHaveAttribute("height", String(h));
+      const [download] = await Promise.all([page.waitForEvent("download"), save.click()]);
+      const png = await readFile(await download.path());
+      expect(png.subarray(0, 8).toString("hex")).toBe("89504e470d0a1a0a");
+      expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual(dimensions);
+      expect(download.suggestedFilename()).toBe(`FermatMind-${locale}-40-${w}x${h}.png`);
     }
-    if (locale === "zh") {
-      for (let extra = 0; extra < 3; extra++) {
-        await runner.getByRole("radio").first().check();
-        await runner.locator("[data-questionnaire-next]").click();
-      }
+    const status = page.locator(".social output");
+    for (const masked of [false, true]) {
+      if (masked) await page.locator("#mask").click();
+      await page.locator("#copy").click();
+      await expect(status).toContainText(`https://fermatmind.com/${locale}/tests/explore/mental-age`);
+      const caption = await status.innerText();
+      expect(caption).not.toMatch(/\b35\b|actualAge|MAC_\d|[?&](?:score|answers)/);
+      expect(caption.includes("40")).toBe(!masked);
     }
-
-    await expect(page.locator("[data-mental-age-comparison]")).toContainText("35");
-    const card = page.locator("[data-archetype-honor-group]");
-    const open = card.getByRole("button", { name: copy("Open image to save", "打开图片 / 长按保存"), exact: true });
-    if (locale === "en") {
-      const encoder = await page.evaluateHandle(() => HTMLCanvasElement.prototype.toBlob);
-      try {
-        await page.evaluate(() => { HTMLCanvasElement.prototype.toBlob = callback => callback(null); });
-        await open.click();
-        await expect(card.getByText("The card couldn’t be generated. Please try again.", { exact: true })).toBeVisible();
-      } finally {
-        await page.evaluate(value => { HTMLCanvasElement.prototype.toBlob = value; }, encoder);
-        await encoder.dispose();
-      }
-    }
-
-    await open.click();
-    const preview = card.locator("dialog[open]");
-    await expect(preview.getByRole("img")).toHaveAttribute("alt", /40/u);
-    await expect(preview.getByRole("img")).not.toHaveAttribute("alt", /35/u);
-    const downloaded = page.waitForEvent("download");
-    await preview.getByRole("link", { name: copy("Download PNG", "下载图卡"), exact: true }).click();
-    const bytes = await readFile((await (await downloaded).path())!);
-    expect([...bytes.subarray(0, 8)]).toEqual([137, 80, 78, 71, 13, 10, 26, 10]);
-    expect([bytes.readUInt32BE(16), bytes.readUInt32BE(20)]).toEqual([1080, 1440]);
-    await preview.getByRole("button", { name: copy("Close image preview", "关闭图片预览"), exact: true }).click();
-
-    await card.getByRole("button", { name: copy("Share Result", "一键分享给朋友"), exact: true }).click();
-    const text = await card.locator("textarea").inputValue();
-    expect(text).toContain(copy("My quiz age came out as 40.", "我的趣味心理年龄是40岁"));
-    expect(text).not.toMatch(/\b35\b|\b5\s*(?:years older|岁)\b|MAC_\d|actualAge|[?&](?:score|answers)/u);
-    expect(text.split("\n").at(-1)).toBe(`https://fermatmind.com/${locale}/tests/explore/mental-age`);
-
-    if (locale === "en") {
-      await page.evaluate(() => {
-        const matchMedia = window.matchMedia.bind(window);
-        window.matchMedia = query => query === "(pointer: coarse)"
-          ? new Proxy(matchMedia(query), { get: (target, key) => key === "matches" ? true : Reflect.get(target, key, target) })
-          : matchMedia(query);
-      });
-      for (const outcome of ["cancel", "deny", "sent"] as const) {
-        await page.evaluate(value => {
-          Object.defineProperty(navigator, "share", { configurable: true, value: async (data: ShareData) => {
-            if (!data.url?.endsWith("/en/tests/explore/mental-age")) throw new Error("Unexpected share URL");
-            if (value === "cancel") throw new DOMException("Canceled", "AbortError");
-            if (value === "deny") throw new DOMException("Denied", "NotAllowedError");
-          } });
-        }, outcome);
-        await card.getByRole("button", { name: "Share Result", exact: true }).click();
-        if (outcome === "deny") await expect(card.locator("textarea")).toHaveValue(text);
-        else await expect(card.locator("textarea")).toHaveCount(0);
-        if (outcome === "sent") await expect(card.getByText("Opened system sharing.", { exact: true })).toBeVisible();
-      }
-    }
+    await page.locator("#mask").click();
+    await expect(page.locator("#mental-card-heading")).toHaveText(/^40 /);
   });
 }

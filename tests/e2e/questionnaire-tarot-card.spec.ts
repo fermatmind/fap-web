@@ -1,3 +1,4 @@
+import { restartAfterRefresh } from "./helpers/foundation-entry";
 import { test, expect, type Page } from "@playwright/test";
 import { archetypeResultName } from "../../lib/questionnaires/archetypeResultCard";
 import { expectArchetypeGuideAlternates } from "./helpers/archetype-standalone-cases";
@@ -69,6 +70,7 @@ for (const locale of ["en", "zh"] as const) {
     await expect(page.locator(`#take-test input[name="${quiz.questions[1].id}"]`).first()).toBeVisible();
     await expect(page.locator("legend").first()).not.toHaveText(first!);
     await page.reload();
+    await restartAfterRefresh(page);
     await expect(page.locator("legend").first()).toHaveText(first!);
     await expect(page.getByRole("radio").first()).not.toBeChecked();
     await expect(page.getByRole("checkbox")).toHaveCount(0);

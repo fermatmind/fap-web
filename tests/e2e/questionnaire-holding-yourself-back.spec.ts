@@ -1,3 +1,4 @@
+import { expectArchiveGuide } from "./helpers/foundation-entry";
 import { expectQuestionContext } from "./helpers/question-context";
 import { expectQuestionnaireSessionPrivacy } from "./helpers/questionnaire-session-privacy";
 import { expect, test, type Page } from "@playwright/test";
@@ -44,11 +45,11 @@ for (const locale of ["en", "zh"] as const) {
     await page.goto(`/${locale}/tests`); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]); await expect(page).toHaveTitle(`${quiz.seoTitle[locale]} | FermatMind`);
     await expect(page.getByText(quiz.instructions![locale], { exact: true })).toBeVisible();
-    const method = page.locator("#questionnaire-method").locator("..");
-    await expect(page.locator("#questionnaire-results").locator("..")).not.toContainText(/tied combination|并列组合/);
-    for (const s of quiz.guide) for (const p of s.paragraphs) await expect(method).toContainText(p[locale]);
+    await expect(page.locator("#bands")).toBeVisible();
+    await expect(page.locator("#bands")).not.toContainText(/tied combination|并列组合/);
+    await expectArchiveGuide(page, quiz.guide, locale);
     await page.locator("[data-explore-start]:visible").first().click(); await expectQuestionContext(page);
-    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     for (const mode of ["minimum", "maximum", "mixed"] as const) {
       if (mode !== "minimum") { await page.getByRole("button", { name: zh ? "重新测试" : "Retake test", exact: true }).click(); await expect(page.locator("[data-holding-back35-result]")).toHaveCount(0); await expect(page.getByRole("radio").first()).not.toBeChecked(); }
       await finish(page, locale, mode);

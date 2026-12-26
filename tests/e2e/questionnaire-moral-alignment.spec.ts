@@ -45,7 +45,7 @@ for (const locale of ["en", "zh"] as const) {
     await expect(page.getByRole("link", { name: zh ? "了解MBTI与题本选择" : "Explore MBTI and its versions" })).toHaveCount(0);
     await page.locator("[data-explore-start]:visible").first().click();
     await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click();
-    await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     await finish(page, locale, "lawful-good");
     await page.getByRole("button", { name: zh ? "一键分享给朋友" : "Share Result", exact: true }).click();
     const shared = await page.locator("[data-archetype-honor-group] textarea").inputValue();

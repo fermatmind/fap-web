@@ -1,3 +1,4 @@
+import { expectArchiveGuide } from "./helpers/foundation-entry";
 import { seedAnalyticsConsent } from "./helpers/consent";
 import { test, expect, type Page } from "@playwright/test";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
@@ -34,8 +35,7 @@ for (const locale of ["en", "zh"] as const) {
     await page.locator("#more-tests").getByRole("link", { name: data.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(data.title[locale]);
     await expect(page).toHaveTitle(`${data.seoTitle[locale]} | FermatMind`);
-    const method = page.locator('section[aria-labelledby="questionnaire-method"]');
-    for (const s of data.guide) for (const p of s.paragraphs) await expect(method.getByText(p[locale], { exact: true })).toBeVisible();
+    await expectArchiveGuide(page, data.guide, locale);
     await page.locator("[data-explore-start]:visible").first().click();
     await expect(page.locator("#take-test").getByRole("radio").first()).toBeVisible({ timeout: 30000 });
     const header = await page.getByRole("banner").boundingBox(), progress = await page.locator("[data-coping-progress]").boundingBox();

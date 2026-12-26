@@ -39,14 +39,15 @@ for (const locale of ["en", "zh"] as const) {
     page.on("request", r => { if (r.method() === "POST" && /PCARE_[0-9]{2}/.test(r.postData() ?? "")) leaks.push(r.url()); });
     await page.goto(`/${locale}/tests`); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]); await expect(page).toHaveTitle(`${quiz.seoTitle[locale]} | FermatMind`);
-    const method = page.locator('section[aria-labelledby="questionnaire-method"]'); await expect(method).toBeVisible();
-    await method.locator("summary").click();
-    for (const section of quiz.guide.filter(section => section.id !== "privacy")) {
-      for (const paragraph of section.paragraphs) await expect(method).toContainText(paragraph[locale]);
-    }
+    const scoring = page.locator("#scoring");
+    await expect(scoring).toBeVisible();
+    await expect(scoring).toContainText(zh ? "合计都是 18，均分都是 3" : "Six 3s give the same mean of 3 as three 2s and three 4s");
+    await expect(scoring).toContainText(zh ? "每组六道都有效才显示均分" : "Warmth and boundaries each need six valid ratings for a mean");
+    await expect(scoring).toContainText(zh ? "过去四周" : "last four weeks");
+    await expect(page.locator("#bands a")).toHaveCount(4);
     await page.locator("[data-explore-start]:visible").first().click(); await expect(page.locator("#take-test").getByRole("radio").first()).toBeVisible({ timeout: 30000 });
     const first = await page.getByRole("heading", { level: 2, name: quiz.questions[0].prompt[locale], exact: true }).boundingBox(); expect(first).not.toBeNull(); expect(first!.y).toBeGreaterThanOrEqual(0); expect(first!.y).toBeLessThan(420);
-    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     await finish(page, locale, "worked"); expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     await expect(page.getByRole("link", { name: zh ? "了解MBTI与题本选择" : "Explore MBTI and its versions" })).toHaveCount(0);
     await page.getByRole("button", { name: zh ? "再测一次" : "Retake", exact: true }).click(); await expect(page.locator("[data-parenting-practices-result]")).toHaveCount(0); await expect(page.getByRole("radio").first()).not.toBeChecked(); expect(leaks).toEqual([]);

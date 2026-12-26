@@ -1,3 +1,4 @@
+import { checkInlineAndOpenTake } from "./helpers/foundation-entry";
 import { test, expect } from "@playwright/test";
 import dog from "../../lib/questionnaires/data/what-dog-breed-am-i.json";
 
@@ -8,12 +9,12 @@ for (const locale of ["en", "zh"] as const) for (const viewport of [{name: "desk
     await page.addInitScript(() => localStorage.setItem("fm_consent_v1", JSON.stringify({ analytics: "denied", updatedAt: new Date().toISOString() })));
     await page.goto(landing);
     await expect(page.locator("h1")).toHaveText(dog.title[locale]);
-    await expect(page.locator("#questionnaire-results")).toBeAttached();
-    await expect(page.locator("[data-stage]")).toHaveCount(0);
-    await page.getByRole("button", { name: zh ? "开始测试" : "Start test", exact: true }).click();
+    await expect(page.locator("#bands")).toBeAttached();
+    await expect(page.locator('[data-stage="answer"]')).toHaveCount(0);
+    await checkInlineAndOpenTake(page, landing);
     await expect(page).toHaveURL(new RegExp(`${landing}/take(?:\\?|$)`));
     await expect(page.locator("[data-questionnaire-take]")).toBeVisible();
-    await expect(page.locator("#questionnaire-results")).toHaveCount(0);
+    await expect(page.locator("#bands")).toHaveCount(0);
     await expect(page.locator(".explore-intro")).toHaveCount(0);
     await expect(page.getByRole("link", { name: zh ? "返回测评介绍" : "Back to assessment" })).toHaveAttribute("href", landing);
     for (let i = 0; i < dog.questions.length; i++) {
@@ -59,7 +60,7 @@ for (const locale of ["en", "zh"] as const) for (const width of [390, 1440]) {
     await page.addInitScript(() => localStorage.setItem("fm_consent_v1", JSON.stringify({ analytics: "denied", updatedAt: new Date().toISOString() })));
     for (const entry of [
       { slug: "empathy", template: "scale", options: 5 },
-      { slug: "disc", template: "pair", options: 2 },
+      { slug: "adult-age-preferences", template: "pair", options: 2 },
       { slug: dog.slug, template: "scenario", options: 4 },
     ]) {
       await page.goto(`/${locale}/tests/explore/${entry.slug}/take?start=1`);
@@ -92,7 +93,13 @@ for (const locale of ["en", "zh"] as const) {
       await page.getByRole("radio").last().check();
     }
     await expect(page.locator('#take-test[data-stage="result"]')).toBeVisible();
-    await expect(page.getByRole("button", { name: locale === "zh" ? "再测一次" : "Retake test", exact: true })).toBeVisible();
+    const back = page.getByRole("link", { name: locale === "zh" ? "返回测评介绍" : "Back to assessment", exact: true });
+    await expect(back).toHaveAttribute("href", `/${locale}/tests/explore/seven-sins-virtues-test`);
+    await back.click();
+    await page.locator("#take-test [data-explore-start]").click();
+    await expect(page.locator('#take-test[data-stage="answer"]')).toBeVisible();
+    await expect(page.locator("#take-test")).toContainText(locale === "zh" ? "第 1 题 / 共 28 题" : "Question 1 of 28");
+    await expect(page.getByRole("radio", { checked: true })).toHaveCount(0);
     expect(await page.evaluate(() => Object.keys(sessionStorage).filter(key => key.startsWith("fm_questionnaire_draft:")))).toEqual([]);
   });
 }

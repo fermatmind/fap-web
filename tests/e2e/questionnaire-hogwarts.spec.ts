@@ -1,3 +1,4 @@
+import { checkProgressDisclosure } from "./helpers/foundation-entry";
 import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import type { Questionnaire } from "../../lib/questionnaires/types";
@@ -42,7 +43,7 @@ for (const locale of ["en", "zh"] as const) {
     page.on("request", request => { if (request.method() === "POST" && /HOUSE_[0-9]{2}/.test(request.postData() ?? "")) posts.push(request.url()); });
     await page.goto(`/${locale}/tests`); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
-    await expect(page.getByText(zh ? "原创象征测验 · 非官方同人版" : "Original symbolic quiz · Independent fan edition", { exact: true })).toBeVisible();
+    await expect(page.locator("[data-ent-foundation] [data-hero-facts]")).toContainText(zh ? "免注册" : "No sign-up");
     await expect(page.locator('link[rel="canonical"]')).toHaveCount(1);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
     await expect(page.getByRole("link", { name: zh ? "了解MBTI与题本选择" : "Explore MBTI and its versions" })).toHaveCount(0);
@@ -57,9 +58,13 @@ for (const locale of ["en", "zh"] as const) {
   });
   test(`@release Hogwarts fan house themes ${locale}: refresh and language change start with blank answers`, async ({ page }) => {
     await page.goto(entry);
-    const disclosure = page.locator("details[data-ent-boundary]");
-    await disclosure.locator("summary").click();
-    await expect(disclosure.getByText(zh ? "这份测试不保存答题进度" : "This quiz does not save your progress")).toBeVisible();
+    if (zh) {
+      const disclosure = page.locator("details[data-ent-boundary]");
+      await disclosure.locator("summary").click();
+      await expect(disclosure.getByText(zh ? "这份测试不保存答题进度" : "This quiz does not save your progress")).toBeVisible();
+    } else {
+      await checkProgressDisclosure(page, false);
+    }
     await expectQuestionnaireSessionPrivacy(page, locale, quiz);
   });
   test(`@release Hogwarts fan house themes ${locale}: denied storage, four-way tie shows48 sections and private-safe clipboard fallback`, async ({ page }) => {

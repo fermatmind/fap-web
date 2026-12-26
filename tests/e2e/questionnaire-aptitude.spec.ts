@@ -1,3 +1,4 @@
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { seedAnalyticsConsent } from "./helpers/consent";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
 import { test, expect, type Page } from "@playwright/test";
@@ -81,7 +82,7 @@ test("@release Aptitude and psychometric-format practice all10native full guides
       const path = `/${locale}/tests/explore/aptitude-test/results/${p.id}`;
       expect((await page.goto(path))?.status()).toBe(200); await expect(page.getByRole("heading", { level: 1 })).toHaveText(p.title[locale]); await expect(page.locator("[data-practice-correct]")).toHaveCount(0);
       for (const section of p.sections) { const own = page.locator(`#report-${section.id}`); await expect(own.getByRole("heading", { level: 2 })).toHaveText(section.title[locale]); for (const text of section.paragraphs) await expect(own).toContainText(text[locale]); }
-      await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com/en/tests/explore/aptitude-test/results/${p.id}`);
+      await expectReadingLanguages(page, `/tests/explore/aptitude-test/results/${p.id}`);
       const image = await request.get(`/og/fun/aptitude-test?locale=${locale}&portrait=${p.id}`); expect(image.status()).toBe(200); expect(image.headers()["content-type"]).toContain("image/png");
     }
   }

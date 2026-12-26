@@ -201,12 +201,32 @@ test("BIG5 /take returns to the public landing without starting a test when roll
   await mockTrack(page);
   await mockLookup(page, { enabledInProd: false, paywallMode: "off" });
   await mockQuestions(page, 5);
+  const assessmentRequests: string[] = [];
+  await page.route("**/api/v0.3/attempts/**", async route => {
+    const request = route.request();
+    if (request.method() === "POST") assessmentRequests.push(new URL(request.url()).pathname);
+    await route.abort();
+  });
 
   await page.goto("/en/tests/big-five-personality-test-ocean-model/take");
 
   await page.waitForURL(/\/en\/tests\/big-five-personality-test-ocean-model\?maintenance=1/);
-  await expect(page.getByRole("main").getByRole("heading", { level: 1 })).toBeVisible();
-  await expect(page.getByRole("main").getByRole("radio")).toHaveCount(0);
+  const main = page.getByRole("main");
+  await expect(main.getByRole("heading", { level: 1 })).toBeVisible();
+  // The new public landing has an inline first-question start. A disabled
+  // rollout must still prevent creation of an attempt, even on that path.
+  const entry = main.locator("[data-big5-first]");
+  const firstQuestion = entry.getByRole("radiogroup", { name: "I tend to worry a lot." });
+  await expect(firstQuestion.getByRole("radio")).toHaveCount(5);
+  const lookup = page.waitForResponse(response =>
+    new URL(response.url()).pathname === "/api/v0.3/scales/lookup");
+  await firstQuestion.getByRole("radio").first().click();
+  const unavailable = await lookup;
+  expect((await unavailable.json()).capabilities).toEqual({ enabled_in_prod: false, paywall_mode: "off" });
+  await expect(page).toHaveURL(/\/en\/tests\/big-five-personality-test-ocean-model\?maintenance=1/);
+  await expect(firstQuestion).toBeVisible();
+  await expect(entry.locator("[aria-busy]")).toHaveAttribute("aria-busy", "false");
+  expect(assessmentRequests).toEqual([]);
 });
 
 test("BIG5 free_only hides unlock CTA in locked result", async ({ page }) => {

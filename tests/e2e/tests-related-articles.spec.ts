@@ -18,18 +18,17 @@ for (const locale of ["en", "zh"] as const) {
     test(`${locale} ${slug} keeps editorial, references and FAQ in its illustrated landing`, async ({ page }) => {
       const response = await page.goto(`/${locale}/tests/${slug}`);
       expect(response?.status()).toBe(200);
-      const chineseMbti = locale === "zh" && slug === illustratedSlugs[0];
-      await expect(page.getByRole("main").getByRole("heading", { level: 1 })).toBeVisible();
-      const editorial = page.locator(chineseMbti ? '[aria-labelledby="assessment-deliverables"]' : "#how-it-works");
-      await expect(editorial.locator("article").first()).toBeVisible();
-      const faq = page.locator(chineseMbti ? "#assessment-faq" : "#faq");
-      await expect(faq.locator("details summary").first()).toBeVisible();
-      await expect(faq.locator("details[open] p").first()).not.toBeEmpty();
-      const method = page.locator(chineseMbti ? "#method-and-evidence" : "#trio-method");
-      await expect(method.locator("article a").first()).toBeVisible();
-      if (chineseMbti) await page.locator("summary").getByText("开始免费测试", { exact: true }).click();
-      const start = page.locator(chineseMbti ? 'main details[open] a[href*="/take"]' : '#what-it-is a[href*="/take"]').first();
-      await expect(start).toBeVisible();
+      const main = page.getByRole("main");
+      await expect(main.getByRole("heading", { level: 1 })).toBeVisible();
+      await expect(main.locator("article").first()).toBeVisible();
+      await expect(main.locator("details summary").first()).toBeVisible();
+      await expect(main.locator("details[open] p").first()).not.toBeEmpty();
+      await expect(main.locator('a[href^="https://"]:not([href^="https://fermatmind.com"])').first()).toBeVisible();
+      if (slug === "iq-test-intelligence-quotient-assessment") {
+        await expect(main.locator("#take-the-test")).toBeVisible();
+      } else {
+        await expect(main.locator(`a[href*="/tests/${slug}/take"]:visible`).first()).toBeVisible();
+      }
       await expect(page.getByTestId("tests-related-articles-section")).toHaveCount(0);
     });
   }

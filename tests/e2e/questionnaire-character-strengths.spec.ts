@@ -1,3 +1,5 @@
+import { checkProgressDisclosure, restartAfterRefresh } from "./helpers/foundation-entry";
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import type { Questionnaire } from "../../lib/questionnaires/types";
@@ -37,11 +39,16 @@ for (const locale of ["en", "zh"] as const) {
     page.on("request", r => { if (r.method() === "POST" && /IPIPVIA_/.test(r.postData() ?? "")) leaks.push(r.url()); });
     await page.goto(`/${locale}/tests`); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
-    await expect(page.getByText(zh ? "IPIP-VIA-R公有领域条目 · 完整结果免费" : "Public-domain IPIP-VIA-R items · Full results free", { exact: true })).toBeVisible();
+    // The foundation's FAQ preserves the source and public-domain permission; verify the actual disclosure, not the retired badge.
+    const source = page.locator("#faq details").filter({ hasText: zh ? "英文题本、中文与许可来自哪里？" : "Where do the English items, Chinese translation and permission come from?" });
+    await expect(source.locator("summary")).toBeVisible();
+    if (!(await source.evaluate(node => (node as HTMLDetailsElement).open))) await source.locator("summary").click();
+    await expect(source.getByText(zh ? /IPIP 许可允许公有领域条目、量表与题本商用/ : /IPIP permits commercial use of its public-domain items, scales and inventories/)).toBeVisible();
+    await checkProgressDisclosure(page, zh);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
     await expect(page.getByRole("link", { name: zh ? "了解MBTI与题本选择" : "Explore MBTI and its versions" })).toHaveCount(0);
     await page.getByRole("button", { name: zh ? "开始测试" : "Start test", exact: true }).click();
-    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     await finish(page, locale, "patterns");
     await expect(page.locator(`[data-character-profile] a[href^="${entry}/results/"]`)).toHaveCount(24);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
@@ -50,13 +57,14 @@ for (const locale of ["en", "zh"] as const) {
   });
   test(`@release Character strengths ${locale}: refresh and language change start with blank answers`, async ({ page }) => {
     await page.goto(entry);
-    await expect(page.getByText(zh ? "这份测试不保存答题进度" : "This quiz does not save your progress", { exact: false }).first()).toBeVisible();
+    await checkProgressDisclosure(page, zh);
     await page.getByRole("button", { name: zh ? "开始测试" : "Start test", exact: true }).click();
     const first = await page.locator("legend").first().textContent();
     await page.locator('input[value="2"]').check();
     await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click();
     await expect(page.locator("legend").first()).not.toHaveText(first!);
     await page.reload();
+    await restartAfterRefresh(page);
     await expect(page.locator("legend").first()).toHaveText(first!);
     await expect(page.getByRole("radio").first()).not.toBeChecked();
     await expect(page.getByRole("checkbox")).toHaveCount(0);
@@ -89,7 +97,7 @@ for (const locale of ["en", "zh"] as const) test(`@release Character strengths $
     expect((await page.goto(path))?.status()).toBe(200); await expect(page.getByRole("heading", { level: 1 })).toHaveText(profile.title[locale]);
     await expect(page.locator("[data-character-facet]")).toHaveCount(0);
     for (const section of profile.sections) await expect(page.locator(`#report-${section.id} h2`)).toHaveText(section.title[locale]);
-    await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com/en/tests/explore/character-strengths/results/${profile.id}`);
+    await expectReadingLanguages(page, `/tests/explore/character-strengths/results/${profile.id}`);
     await expect(page.getByRole("link", { name: locale === "zh" ? "免费开始完整测试" : "Start the full test for free", exact: true })).toHaveAttribute("href", `/${locale}/tests/explore/character-strengths#take-test`);
     const sourceLink = page.locator("[data-character-source] a").first(); await expect(sourceLink).toHaveAttribute("href", "https://ipip.ori.org/IPIP-VIA-R_Key.html");
     const image = await request.get(`/og/fun/character-strengths?locale=${locale}&portrait=${profile.id}&v=1.0.0`); expect(image.status()).toBe(200); const b = await image.body(); expect(b.readUInt32BE(16)).toBe(1200); expect(b.readUInt32BE(20)).toBe(630);

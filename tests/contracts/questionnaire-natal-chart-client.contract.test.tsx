@@ -77,7 +77,9 @@ describe("T199 memory-only native chart client and complete public prose", () =>
       for (const expected of reference.expectedOwn8DegreePairs) {
         const pair = dom.querySelector(`[data-natal-aspect-pair="${expected.id}"]`)!;
         expect(pair).not.toBeNull();
-        expect(pair.querySelector(`a[href="#natal-aspect-${expected.type}"]`)).not.toBeNull();
+        const reading = quiz.natalChart.aspects.readings.find(item => item.id === expected.type)!;
+        expect(pair.querySelector("h4")?.textContent).toContain(reading.name[locale]);
+        expect(pair.querySelector('a[href^="#natal-aspect-"]')).toBeNull();
         for (const body of expected.id.split(":")) {
           expect(pair.querySelector(`a[href="#natal-body-role-${body}"]`)).not.toBeNull();
           const placement = result.chart.placements.find(p => p.body === body)!;

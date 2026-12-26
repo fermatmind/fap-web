@@ -1,3 +1,5 @@
+import { checkInlineAndOpenTake } from "./helpers/foundation-entry";
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { entertainmentGuideProfile } from "../../lib/questionnaires/entertainmentGuideSeo";
 import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
@@ -56,8 +58,8 @@ for (const locale of ["en", "zh"] as const) {
       await page.goto(entry);
       await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
       await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
-      await expect(page.getByText(zh ? "这个测试怎样回答“我属于哪个星际战士战团”？" : "What Space Marine Chapter am I in this quiz?", { exact: true })).toBeVisible();
-      await page.getByRole("button", { name: zh ? "开始测试" : "Start test", exact: true }).click();
+      await expect(page.locator("[data-ent-foundation] [data-hero-facts]")).toContainText(zh ? "免注册" : "No sign-up");
+    await checkInlineAndOpenTake(page, entry);
       await expect(page).toHaveURL(new RegExp(`${entry}/take(?:[?]start=1)?$`));
       await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
       await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click();
@@ -129,8 +131,8 @@ test("@release Space Marine: all twelve public guides, bilingual cards and close
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(entertainmentGuideProfile(quiz.slug, locale, profile).title[locale]);
     await expect(page.locator("[data-archetype-count]")).toHaveCount(0);
     await expect(page.locator('[data-space-marine-chapter-result-reading] h2')).toHaveCount(9);
-    await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com/en/tests/explore/space-marine-chapter/results/${profile.id}`);
-    await expect(page.locator('link[rel="alternate"][hreflang="zh-CN"]')).toHaveAttribute("href", `https://fermatmind.com/zh/tests/explore/space-marine-chapter/results/${profile.id}`);
+    await expectReadingLanguages(page, `/tests/explore/space-marine-chapter/results/${profile.id}`);
+    await expectReadingLanguages(page, `/tests/explore/space-marine-chapter/results/${profile.id}`);
     if (locale === "zh") await expect(page.locator("body")).not.toContainText("别站九");
     const image = await request.get(`/og/fun/space-marine-chapter?locale=${locale}&portrait=${profile.id}&v=${quiz.version}-studio`);
     expect(image.status()).toBe(200); const bytes = await image.body(); expect(bytes.readUInt32BE(16)).toBe(1200); expect(bytes.readUInt32BE(20)).toBe(630);

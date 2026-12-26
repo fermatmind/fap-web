@@ -30,7 +30,7 @@ for (const l of ["en", "zh"] as const) {
   const zh = l === "zh";
   test(`@release mix-ups ${l}: hub, keyboard, unique eight-count full guide and retake`, async ({ page }) => {
     const posts = watch(page); await page.goto(`/${l}/tests`); await page.locator("#more-tests").getByRole("link", { name: quiz.title[l], exact: true }).click(); await expect(page.locator("h1")).toHaveText(quiz.title[l]); await start(page, l);
-    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     const answers = Object.fromEntries(quiz.questions.map(q => [q.id, (q.options.find(o => o.directionId === "wrong-target") ?? q.options[0]).id]));
     const counts = Object.fromEntries(quiz.directions.map(d => [d.id, 0])); for (const q of quiz.questions) counts[q.options.find(o => o.id === answers[q.id])!.directionId]++; expect(counts["wrong-target"]).toBe(8);
     await answer(page, l, answers); await expect(page.locator('[data-archetype-match="wrong-target"]')).toBeVisible(); await expect(page.locator("[data-archetype-match]")).toHaveCount(1); await expect(page.locator("#take-test h4")).toHaveCount(8);

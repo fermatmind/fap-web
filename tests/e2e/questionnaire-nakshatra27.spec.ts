@@ -2,10 +2,20 @@ import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import type { Questionnaire } from "../../lib/questionnaires/types";
 const quiz = JSON.parse(readFileSync("lib/questionnaires/data/nakshatra-spica-reference.json", "utf8")) as Questionnaire;
+const landingTitle = { en: quiz.title.en, zh: "Nakshatra 出生宿计算器" };
 const fixtures = JSON.parse(readFileSync("tests/fixtures/questionnaires/nakshatra-ui-reference.json", "utf8")) as { single: { date: string; time: string; zone: string; profileIds: string[] }; boundary: { date: string; time: string; zone: string; profileIds: string[] } };
 const path = (locale: string) => `/${locale}/tests/explore/${quiz.slug}`;
 const calculatorStatus = (page: Page) => page.locator("[data-nakshatra-client]").getByRole("status");
 const label = (locale: string) => locale === "zh" ? "计算Spica参考出生宿" : "Calculate Spica-reference birth star";
+async function expectCatalogue(page: Page, locale: "en" | "zh") {
+  const rows = page.locator("#bands tbody tr");
+  await expect(rows).toHaveCount(27);
+  await expect(rows).toContainText(quiz.profiles.map(profile => profile.title[locale]));
+  await expect(page.locator("#scoring")).toContainText("195.47");
+  await expect(page.locator("[data-nakshatra-client] button").filter({
+    hasText: locale === "zh" ? "复制公开入口和全部指南网址" : "Copy public calculator and all guide URLs",
+  })).toBeEnabled();
+}
 async function cookies(page: Page, locale: string) { const b = page.getByRole("button", { name: locale === "zh" ? "接受" : "Accept", exact: true }); if (await b.count()) await b.click(); }
 async function fill(page: Page, value = fixtures.single) {
   await expect(page.locator("#nakshatra-date")).toBeEnabled();
@@ -26,13 +36,13 @@ for (const locale of ["en", "zh"] as const) {
   test(`@release Nakshatra ${locale}: real hub inputs,one full reading,boundary two full readings,edit,unknown and clear`, async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 }); const seen = privatePosts(page);
     await page.goto(`/${locale}/tests`); await cookies(page, locale); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]); await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${path(locale)}`);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(landingTitle[locale]); await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${path(locale)}`);
     await page.getByRole("button", { name: label(locale), exact: true }).click(); await expect(calculatorStatus(page)).toContainText(locale === "zh" ? "公历日期" : "Gregorian date");
     await fill(page); await complete(page, locale, fixtures.single.profileIds);
     await page.locator("#nakshatra-time").fill(fixtures.boundary.time); await expect(page.locator("[data-nakshatra-report]")).toHaveCount(0); await complete(page, locale, fixtures.boundary.profileIds);
     await expect(page.locator("[data-nakshatra-boundary]")).toContainText(locale === "zh" ? "相邻两篇" : "Both adjacent");
     await page.locator("#nakshatra-unknown").check(); await expect(page.locator("#nakshatra-time")).toHaveValue(""); await expect(page.locator("#nakshatra-time")).toBeDisabled(); await expect(page.getByRole("button", { name: label(locale), exact: true })).toBeDisabled(); await expect(page.locator("[data-nakshatra-report]")).toHaveCount(0);
-    await expect(page.locator("#nakshatra-all-guides + p + ul a")).toHaveCount(27);
+    await expectCatalogue(page, locale);
     await page.getByRole("button", { name: locale === "zh" ? "清除输入与结果" : "Clear input and result", exact: true }).click();
     for (const id of ["date", "time", "zone"]) await expect(page.locator(`#nakshatra-${id}`)).toHaveValue(""); await expect(page.locator("#nakshatra-confirm")).not.toBeChecked();
     expect(new URL(page.url()).search).toBe(""); expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true); expect(seen).toEqual([]);
@@ -62,7 +72,16 @@ for (const locale of ["en", "zh"] as const) {
     await fill(page); await complete(page, locale, fixtures.single.profileIds);
     await page.getByRole("button", { name: locale === "zh" ? "复制公开入口和全部指南网址" : "Copy public calculator and all guide URLs", exact: true }).click();
     const copied = await page.evaluate(() => (window as unknown as { __nakCopied: string }).__nakCopied); expect(copied.split("\n")).toHaveLength(28); expect(copied).not.toMatch(/2000-01-01|12:00|zone=|\?/);
-    await page.locator("#nakshatra-all-guides + p + ul a").first().click(); await expect(page).toHaveURL(new RegExp(`/results/${quiz.profiles[0].id}$`)); await page.goBack();
+    const entry = "https://fermatmind.com" + path(locale);
+    expect(copied.split("\n")).toEqual([entry, ...quiz.profiles.map(profile => entry + "/results/" + profile.id)]);
+    const profile = quiz.profiles.find(p => p.id === fixtures.single.profileIds[0])!;
+    const guidePath = `${path(locale)}/results/${profile.id}`;
+    const guide = page.locator(`[data-nakshatra-report] a[href="${guidePath}"]`);
+    await expect(guide).toBeVisible();
+    await guide.click();
+    await expect(page).toHaveURL(guidePath, { timeout: 15000 });
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(profile.title[locale]);
+    await page.goBack();
     for (const id of ["date", "time", "zone"]) await expect(page.locator(`#nakshatra-${id}`)).toHaveValue(""); await expect(page.locator("[data-nakshatra-report]")).toHaveCount(0);
     await fill(page); await page.reload(); await expect(page.locator("#nakshatra-date")).toHaveValue("");
     await fill(page); const other = locale === "en" ? "zh" : "en"; await page.goto(path(other)); await expect(page.locator("#nakshatra-date")).toHaveValue(""); await expect(page.locator("#nakshatra-zone")).toHaveValue("");
@@ -83,5 +102,5 @@ test("@release Nakshatra calculation-module failure stays unavailable without gu
   let blocked = 0;
   await page.route(/\/_next\/static\/.*\.js(?:\?|$)/, route => { blocked++; return route.abort(); });
   await page.getByRole("button", { name: label("en"), exact: true }).click();
-  await expect(calculatorStatus(page)).toContainText("unavailable"); await expect(page.locator("[data-nakshatra-report]")).toHaveCount(0); await expect(page.locator("#nakshatra-all-guides + p + ul a")).toHaveCount(27); expect(blocked).toBeGreaterThan(0);
+  await expect(calculatorStatus(page)).toContainText("unavailable"); await expect(page.locator("[data-nakshatra-report]")).toHaveCount(0); await expectCatalogue(page, "en"); expect(blocked).toBeGreaterThan(0);
 });

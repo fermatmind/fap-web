@@ -34,7 +34,7 @@ for (const l of ["en", "zh"] as const) {
     await page.locator("#more-tests").getByRole("link", { name: quiz.title[l], exact: true }).click();
     await expect(page.locator("h1")).toHaveText(quiz.title[l]); await expect(page).toHaveTitle(`${quiz.seoTitle[l]} | FermatMind`);
     await click(page, l, "Start test", "开始测试"); await expect(page.locator("#synes15-question")).toBeFocused();
-    await click(page, l, "Next", "下一题"); await expect(page.getByRole("status")).toContainText(label(l, "Choose a response", "请选择一种回答"));
+    await click(page, l, "Next", "下一题"); await expect(page.locator("#take-test").getByRole("status")).toContainText(label(l, "Choose a response", "请选择一种回答"));
     for (const [i, q] of quiz.questions.entries()) {
       const input = page.locator(`input[name="${q.id}"][value="${["yes", "no", "unsure", "na"][i % 4]}"]`);
       if (i === 1) {
@@ -79,6 +79,10 @@ for (const l of ["en", "zh"] as const) {
     expect(new URL(page.url()).search).toBe(""); expect(leaks).toEqual([]); expect(errors).toEqual([]);
     await click(page, l, "Clear and retake", "清空并重新测试"); await click(page, l, "Start test", "开始测试");
     await expect(page.locator('input[type="radio"]:checked')).toHaveCount(0); await expect(page.locator("[data-synes15-result]")).toHaveCount(0);
+    await expect(page).toHaveURL(url => url.pathname === path(l));
+    await page.goto(path(l) + "/take?start=1");
+    await expect(page.locator('#take-test input[name="SYX_01"]').first()).toBeVisible();
+    await expect(page.locator("#take-test input:checked")).toHaveCount(0);
     await page.getByRole("link", { name: /^(Back to assessment|返回测评介绍)$/u }).first().click();
     await page.waitForURL(url => url.pathname === path(l));
     await expect(page.locator("[data-explore-start]:visible").first()).toBeVisible();

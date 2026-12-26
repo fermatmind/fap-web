@@ -39,7 +39,7 @@ for (const locale of ["en", "zh"] as const) {
     const sensitivePosts: string[] = []; page.on("request", request => { if (request.method() === "POST" && /SEXP_[0-9]{2}|answers|facets.*mean/.test(request.postData() ?? "")) sensitivePosts.push(request.url()); });
     await page.goto(`/${locale}/tests`); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click(); await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
     await expect(page.locator('section[aria-labelledby="questionnaire-method"] h2')).toBeVisible(); await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
-    await page.locator("[data-explore-start]:visible").first().click(); await expectQuestionFocus(page); await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await page.locator("[data-explore-start]:visible").first().click(); await expectQuestionFocus(page); await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     await finish(page, locale, "maximum"); await page.getByRole("button", { name: zh ? "重新测试" : "Retake test", exact: true }).click(); await expect(page.getByRole("radio").first()).not.toBeChecked(); await finish(page, locale, "minimum"); expect(sensitivePosts).toEqual([]); expect(new URL(page.url()).search).toBe("");
   });
   test(`@release Sensitivity experiences ${locale}: edit locally, then reset after refresh, language change or exit`, async ({ page }) => {

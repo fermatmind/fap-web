@@ -94,8 +94,8 @@ test.describe("MBTI history account-center entry", () => {
       await expect(page.locator('meta[name="robots"]')).toHaveCount(1);
       await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
       await page.getByRole("link", { name: "Recover results by email", exact: true }).click();
-      await expect(page).toHaveURL("/en/results/lookup");
       await expect(page.getByRole("heading", { level: 1, name: "Find saved results" })).toBeVisible();
+      await expect(page).toHaveURL("/en/results/lookup");
 
       await page.goto("/zh");
       if (mobile) await page.getByRole("button", { name: "菜单", exact: true }).click();
@@ -108,8 +108,8 @@ test.describe("MBTI history account-center entry", () => {
       await expect(page.locator('meta[name="robots"]')).toHaveCount(1);
       await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
       await page.getByRole("link", { name: "用邮箱找回结果", exact: true }).click();
-      await expect(page).toHaveURL("/zh/results/lookup");
       await expect(page.getByRole("heading", { level: 1, name: "找回结果" })).toBeVisible();
+      await expect(page).toHaveURL("/zh/results/lookup");
     });
   }
 
@@ -413,8 +413,8 @@ test.describe("MBTI history account-center entry", () => {
 
     await page.getByTestId(`mbti-history-open-${attemptId}`).click();
 
-    await expect(page).toHaveURL(new RegExp(`/en/result/${attemptId}\\?.*journey_state=refine_after_feedback.*pulse_state=recalibrate`));
     await expect(page.getByTestId("mbti-result-shell")).toBeVisible({ timeout: 20000 });
+    await expect(page).toHaveURL(new RegExp(`/en/result/${attemptId}\\?.*journey_state=refine_after_feedback.*pulse_state=recalibrate`));
     await expect(page.getByTestId("mbti-hero")).toContainText("ENFP-T");
   });
 });

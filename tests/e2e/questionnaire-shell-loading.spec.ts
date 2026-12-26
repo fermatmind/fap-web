@@ -1,53 +1,110 @@
-import { test, expect } from "@playwright/test";
+import { test, expect, type Browser, type Response } from "@playwright/test";
+import { key } from "../../components/disc60/draft";
 
-const scripts = "**/_next/static/chunks/*.js";
-const background = new Set<string>();
+type ShellWindow = Window & {
+  holdRenderer: (name: string, load: () => Promise<unknown>) => Promise<unknown>;
+  held: string[];
+  loaded: string[];
+  releaseRenderers: () => void;
+};
 
-test.beforeAll(async ({ browser, baseURL }) => {
-  const context = await browser.newContext({ baseURL });
+// Match only the two deferred import factories in dev and production.
+// Blocking a whole chunk also blocks LocaleProvider and the draft bootstrap.
+const loader = /[\w$]+\.A\((?:"[^"]+"|\d+)\)\.then\(\(?([\w$]+)\)?\s*=>\s*\(\{\s*default:\s*\1\.(SiteHeader|CookieBanner)\s*\}\)\)/g;
+const both = ["CookieBanner", "SiteHeader"];
+
+// Discover the current locale's actual loader chunks in a separate context.
+// Proxying every development chunk serializes unrelated framework downloads.
+async function rendererChunks(browser: Browser, urls: string[]) {
+  const probe = await browser.newPage({ viewport: { width: 390, height: 844 } });
+  const chunks = new Set<string>();
   try {
-    const page = await context.newPage();
-    const reads: Promise<void>[] = [];
-    page.on("response", response => {
-      if (response.request().resourceType() !== "script") return;
-      reads.push(response.text().then(body => {
-        if (/data-site-header|data-cookie-banner|switchToEnglish/.test(body)) background.add(new URL(response.url()).pathname);
-      }).catch(() => {}));
-    });
-    await page.goto("/en/tests/disc-behavioral-style-test");
-    await page.waitForLoadState("networkidle");
-    await Promise.all(reads);
-    expect(background.size).toBeGreaterThan(0);
-  } finally { await context.close(); }
-});
-
-for (const locale of ["en", "zh"] as const) {
-  const zh = locale === "zh";
-  for (const method of ["disc"] as const) {
-    test(`@release ${locale} ${method}: delayed navigation and consent scripts do not block answering`, async ({ page }) => {
-      await page.setViewportSize({ width: 390, height: 844 });
-      let release!: () => void;
-      const gate = new Promise<void>(resolve => { release = resolve; });
-      let held = 0;
-      await page.route(scripts, async route => {
-        if (background.has(new URL(route.request().url()).pathname)) { held++; await gate; }
-        await route.continue();
-      });
-      try {
-        await page.goto(`/${locale}/tests/disc-behavioral-style-test`, { waitUntil: "domcontentloaded" });
-        const start = page.locator("#take-test [data-explore-start]");
-        await expect(start).toBeEnabled();
-        await start.click();
-        const first = page.locator('#take-test input[type="radio"]').first();
-        await first.check();
-        expect(held).toBeGreaterThan(0);
-        release();
-        await expect(page.getByRole("link", { name: zh ? "返回测评介绍" : "Back to assessment", exact: true })).toBeVisible();
-        await expect(page).toHaveURL(new RegExp(`/${locale}/tests/explore/disc/take(?:\\?|$)`));
-        await expect(page.locator("[data-questionnaire-take]")).toBeVisible();
-        await expect(page.getByRole("radio", { checked: true })).toHaveCount(0);
-        await expect(page.locator("#take-test")).toContainText(zh ? "第 2 题" : "Question 2");
-      } finally { release(); }
-    });
+    for (const url of urls) {
+      const responses = new Map<string, Response>();
+      const collect = (response: Response) => {
+        if (response.request().resourceType() === "script" && new URL(response.url()).pathname.startsWith("/_next/static/chunks/")) {
+          responses.set(response.url(), response);
+        }
+      };
+      probe.on("response", collect);
+      await probe.goto(url);
+      await expect(probe.locator('[data-site-header-ready="true"]')).toBeVisible({ timeout: 15000 });
+      probe.off("response", collect);
+      const found: string[] = [];
+      for (const [src, response] of responses) {
+        const text = await response.text();
+        if (!text.includes("SiteHeader") && !text.includes("CookieBanner")) continue;
+        for (const match of text.matchAll(loader)) {
+          chunks.add(new URL(src).pathname);
+          found.push(match[2]);
+        }
+      }
+      expect(found.sort()).toEqual(both);
+    }
+    return chunks;
+  } finally {
+    await probe.close();
   }
+}
+
+for (const locale of ["en", "zh", "zh-TW"] as const) {
+  test(`@release ${locale} disc: delayed navigation and consent scripts do not block answering`, async ({ page, browser, baseURL }) => {
+    const landing = `/${locale}/tests/disc-behavioral-style-test`;
+    const take = `/${locale}/tests/explore/disc/take`;
+    const chunks = await rendererChunks(browser, [landing, take].map(path => new URL(path, baseURL).href));
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.addInitScript(() => {
+      const shell = window as unknown as ShellWindow;
+      shell.held = [];
+      shell.loaded = [];
+      const gate = new Promise<void>(resolve => { shell.releaseRenderers = resolve; });
+      shell.holdRenderer = (name, load) => {
+        shell.held.push(name);
+        return gate.then(load).then(module => {
+          shell.loaded.push(name);
+          return module;
+        });
+      };
+    });
+    await page.route(url => chunks.has(url.pathname), async route => {
+      const response = await route.fetch();
+      const body = (await response.text()).replace(loader, (call, _module, name) =>
+        `window.holdRenderer("${name}",()=>${call})`
+      );
+      await route.fulfill({ response, body });
+    });
+    const held = () => page.evaluate(() => (window as unknown as ShellWindow).held.slice().sort());
+    const documents: string[] = [];
+    page.on("request", request => {
+      if (request.isNavigationRequest() && new URL(request.url()).pathname === take) documents.push(take);
+    });
+    try {
+      await page.goto(landing, { waitUntil: "domcontentloaded" });
+      const first = page.locator('[data-testid=disc60-first] [role="radio"]').first();
+      await expect(first).toBeEnabled();
+      await expect.poll(held).toEqual(both);
+      await first.click();
+      await expect(page).toHaveURL(new RegExp(`${take}(?:\\?|$)`));
+      const takePage = page.getByTestId("disc60-take");
+      await expect(takePage.locator("#DISC_L60_002")).toBeVisible();
+      const options = takePage.getByRole("radio");
+      await expect(options).toHaveCount(5);
+      for (const option of await options.all()) await expect(option).toBeEnabled();
+      await expect(takePage.getByRole("radio", { checked: true })).toHaveCount(0);
+      await expect.poll(held).toEqual(both);
+      expect(documents).toEqual([take]);
+      const answers = await page.evaluate(k => JSON.parse(sessionStorage.getItem(k)!).answers, key(locale));
+      expect(answers).toEqual({ DISC_L60_001: "1" });
+    } finally {
+      await page.evaluate(() => (window as unknown as ShellWindow).releaseRenderers?.());
+    }
+    await expect.poll(() => page.evaluate(() => (window as unknown as ShellWindow).loaded.slice().sort())).toEqual(both);
+    await expect(page.locator('[data-site-header-ready="true"]')).toBeVisible();
+    await expect(page.locator('[data-cookie-banner="true"]')).toHaveCount(0);
+    await page.unrouteAll({ behavior: "wait" });
+    await page.goBack({ waitUntil: "domcontentloaded" });
+    await page.evaluate(() => (window as unknown as ShellWindow).releaseRenderers?.());
+    await expect(page.getByTestId("disc60-resume")).toBeVisible();
+    await expect(page.locator('[data-cookie-banner="true"]')).toBeVisible();
+  });
 }

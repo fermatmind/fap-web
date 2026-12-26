@@ -1,4 +1,8 @@
 import { expect, test } from "@playwright/test";
+import { createServer } from "node:http";
+import { once } from "node:events";
+import { gunzipSync } from "node:zlib";
+import { readFileSync } from "node:fs";
 
 for (const locale of ["zh", "en"] as const) {
   test(`@release ${locale} forwards the retired Jung assessment and take paths`, async ({ request }) => {
@@ -22,7 +26,22 @@ for (const locale of ["zh", "en", "zh-TW"] as const) {
     const response = await request.get(`${legacyResults}/hero?legacy=1`, { maxRedirects: 0 });
     expect(response.status()).toBe(301);
     expect(new URL(response.headers().location, response.url()).href).toBe(new URL(target, response.url()).href);
-    expect((await request.get(target)).status()).toBe(200);
+    const edition = JSON.parse(gunzipSync(readFileSync("tests/fixtures/public-content/atlas.json.gz")).toString())[`/api/v0.5/jung-encyclopedia/${locale}/jung-hero`];
+    const server = createServer((req, res) => {
+      const match = req.method === "GET" && req.url === `/api/v0.5/jung-encyclopedia/${locale}/jung-hero`;
+      res.writeHead(match ? 200 : 404, { "Content-Type": "application/json" });
+      res.end(match ? JSON.stringify(edition) : '{"ok":false}');
+    });
+    await once(server.listen(8000, "127.0.0.1"), "listening");
+    try {
+      const destination = await request.get(target);
+      expect(destination.status()).toBe(200);
+      const html = await destination.text();
+      expect(html).toContain('data-atlas="jung"');
+      expect(html).toContain(edition.title);
+    } finally {
+      await new Promise<void>(resolve => server.close(() => resolve()));
+    }
     expect((await request.get(`${legacyResults}/unknown`, { maxRedirects: 0 })).status()).toBe(404);
   });
 

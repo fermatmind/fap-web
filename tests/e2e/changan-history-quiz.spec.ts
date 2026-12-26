@@ -7,10 +7,11 @@ for (const locale of ["en", "zh", "zh-TW"] as const) {
     const zh = locale !== "en";
     if (zh) await page.setViewportSize({ width: 390, height: 844 });
     await page.goto(`/${locale}/tests/explore/changan-history-quiz`);
-    if (traditional) await page.getByRole("link", { name: "開始長安卷" }).click();
-    else await page.getByRole("button", { name: zh ? /开始测试/ : /Start quiz/ }).click();
+    // The foundation landing mounts the original city-gate scene directly.
+    // Exercise the actual start control, not the retired intermediary intro.
     const gate = traditional ? /推開長安城門/ : zh ? /推开长安城门/ : /Enter Chang’an/;
-    await page.getByRole("button", { name: gate }).click();
+    await expect(page.locator('[data-stage="intro"]').getByRole("button", { name: gate })).toBeVisible();
+    await page.locator('[data-stage="intro"]').getByRole("button", { name: gate }).click();
     for (let index = 0; index < 6; index += 1) {
       if (index === 4) await page.getByRole("button", { name: zh ? /去西市/ : /Visit the market/ }).click();
       const answerStage = page.locator('[data-stage="answer"]');

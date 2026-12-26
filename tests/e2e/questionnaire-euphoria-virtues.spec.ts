@@ -70,7 +70,7 @@ for(const locale of ["en","zh"] as const){
   await start(page);
   await expect(page.locator("[data-seven-sins-board]")).toHaveCount(0);
   await page.getByRole("button",{name:zh?"下一题":"Next",exact:true}).click();
-  await expect(page.getByRole("status")).toContainText(zh?"请选择":"Choose an option");
+  await expect(page.locator("#take-test").getByRole("status")).toContainText(zh?"请选择":"Choose an option");
   await page.locator(`input[name="${virtues.questions[0].id}"][value="4"]`).check();
   await expect(page.locator("#take-test h2")).toHaveText(virtues.questions[1].prompt[locale]);
   await page.reload();

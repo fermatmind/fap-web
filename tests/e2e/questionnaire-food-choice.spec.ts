@@ -1,3 +1,4 @@
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
 import { test, expect, type Page } from "@playwright/test";
 import quiz from "../../lib/questionnaires/data/food-choice.json";
@@ -49,7 +50,7 @@ for (const l of ["en", "zh"] as const) {
     page.on("request", r => { if (r.method() === "POST" && /FC_\d\d|"answers"|"counts"/.test(r.postData() ?? "")) leaked.push(r.url()); });
     await page.goto(`/${l}/tests`); await page.locator("#more-tests").getByRole("link", { name: quiz.title[l], exact: true }).click();
     await expect(page.locator("h1")).toHaveText(quiz.title[l]); await expect(page).toHaveTitle(`${quiz.seoTitle[l]} | FermatMind`);
-    await button(page, l, "Start test", "开始测试"); await button(page, l, "Next", "下一题"); await expect(page.getByRole("status")).toContainText(label(l, "Choose an option", "请选择"));
+    await button(page, l, "Start test", "开始测试"); await button(page, l, "Next", "下一题"); await expect(page.locator("#take-test").getByRole("status")).toContainText(label(l, "Choose an option", "请选择"));
     for (const [i, profile] of quiz.profiles.entries()) {
       if (i) await button(page, l, "Retake test", "重新测试"); await finish(page, l, profile.id);
       if (!i) { await page.locator("#take-test h2").scrollIntoViewIfNeeded(); await page.screenshot({ path: test.info().outputPath(`${l}-result.png`) }); }
@@ -77,7 +78,7 @@ for (const l of ["en", "zh"] as const) {
 test("@release food-choice all16publicpages, canonical/hreflang/schema,16fontOGs and unknown class identities", async ({ page, request }) => {
   for (const l of ["en", "zh"] as const) for (const p of [null, ...quiz.profiles]) {
     const url = p ? `${path(l)}/results/${p.id}` : path(l); await page.goto(url); await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${url}`);
-    for (const [lang, other] of [["en", "en"], ["zh-CN", "zh"], ["x-default", "en"]] as const) await expect(page.locator(`link[rel="alternate"][hreflang="${lang}"]`)).toHaveAttribute("href", `https://fermatmind.com${p ? `${path(other)}/results/${p.id}` : path(other)}`);
+    if (p) await expectReadingLanguages(page, `${path("en").slice(3)}/results/${p.id}`); else for (const [lang, other] of [["en", "en"], ["zh-CN", "zh"], ["x-default", "en"]] as const) await expect(page.locator(`link[rel="alternate"][hreflang="${lang}"]`)).toHaveAttribute("href", `https://fermatmind.com${path(other)}`);
     const schema = await page.locator('script[type="application/ld+json"]').allTextContents(); expect(schema.length).toBeGreaterThan(0); expect(schema.join(" ")).not.toMatch(/FC_01|"answers"|"counts"|AggregateRating/);
     const image = `/og/fun/food-choice?locale=${l}${p ? `&portrait=${p.id}` : ""}`, r = await request.get(image); expect(r.status()).toBe(200); const bytes = await r.body(); expect(bytes.readUInt32BE(16)).toBe(1200); expect(bytes.readUInt32BE(20)).toBe(630);
     const sentinel = await request.get(image + "&class=PRIVATE_CLASS&answers=SYNTHETIC_PRIVATE&counts=8,2,2"); expect(sentinel.status()).toBe(200); expect(await sentinel.body()).toEqual(bytes);

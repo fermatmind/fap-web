@@ -90,7 +90,7 @@ for (const l of ["en", "zh"] as const) {
     await expect(page).toHaveTitle(`${quiz.seoTitle[l]} | FermatMind`);
     const exampleLink = page.getByRole("link", { name: label(l, "See sample results", "先看结果示例") });
     await expect(exampleLink).toBeInViewport();
-    const guidesLink = page.getByRole("link", { name: label(l, "See the seven possible character results", "先看七种角色结果") });
+    const guidesLink = page.getByRole("link", { name: label(l, "See the seven possible character results", "先看七种角色结果") }).first();
     await expect(guidesLink).toHaveAttribute("href", "#questionnaire-results");
     await expect(async () => {
       await guidesLink.click();
@@ -107,7 +107,16 @@ for (const l of ["en", "zh"] as const) {
     await samples.getByRole("link").last().click();
     await expect(page.locator("h1")).toHaveText(entertainmentGuideProfile(quiz.slug, l, quiz.profiles[1]).title[l]);
     await expect(page.locator('img[src$="/cyberpunk-edgerunners/lucy.webp"]')).toBeVisible();
-    await page.getByRole("navigation", { name: label(l, "Breadcrumb", "面包屑") }).getByRole("link", { name: quiz.title[l], exact: true }).click();
+    const parent = page.locator(".fm-article-page-header .fm-article-inline-meta a").filter({ hasText: quiz.title[l] });
+    await expect(parent).toHaveText(quiz.title[l]);
+    await expect(parent).toHaveAttribute("href", path(l));
+    if (device === "phone") {
+      await parent.click();
+    } else {
+      const bodyLink = page.locator("main").getByRole("link", { name: quiz.title[l], exact: true }).last();
+      await expect(bodyLink).toHaveAttribute("href", path(l));
+      await bodyLink.click();
+    }
     await expect(page).toHaveURL(new RegExp(`${path(l)}$`));
     await button(page, l, "Start test", "开始测试");
     await button(page, l, "Next", "下一题");

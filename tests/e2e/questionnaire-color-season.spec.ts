@@ -1,3 +1,5 @@
+import { startLocalizedActivity } from "./helpers/foundation-entry";
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
 import { seedAnalyticsConsent } from "./helpers/consent";
 import { test, expect, type Page } from "@playwright/test";
@@ -63,9 +65,9 @@ for (const locale of ["en", "zh"] as const) {
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
     await expect(page.getByRole("link", { name: /Explore MBTI|了解MBTI/ })).toHaveCount(0);
-    await page.locator("[data-explore-start]:visible").first().click();
+    await startLocalizedActivity(page, entry);
     await expectQuestionFocus(page);
-    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     await finish(page, locale, "planner");
     await expect(page.getByRole("link", { name: zh ? "比较全部四份配色指南" : "Compare all four palette guides" })).toBeVisible();
     await expect(page.getByRole("link", { name: /Explore MBTI|了解MBTI/ })).toHaveCount(0);
@@ -89,7 +91,7 @@ for (const locale of ["en", "zh"] as const) {
       Object.defineProperty(navigator, "clipboard", { configurable: true, value: { writeText: () => Promise.reject(new Error("synthetic clipboard denial")) } });
     });
     await page.setViewportSize({ width: 390, height: 844 }); await page.goto(entry);
-    await page.locator("[data-explore-start]:visible").first().click(); await expect(page.locator("#take-test").getByRole("checkbox")).toHaveCount(0); await finish(page, locale, "tie");
+    await startLocalizedActivity(page, entry); await expect(page.locator("#take-test").getByRole("checkbox")).toHaveCount(0); await finish(page, locale, "tie");
     await page.getByRole("button", { name: zh ? "复制结果与链接" : "Copy result and link", exact: true }).click();
     const copy = page.getByRole("textbox", { name: zh ? "手动复制结果" : "Result text for manual copying" }); await expect(copy).toBeVisible(); const text = await copy.inputValue();
     for (const profile of quiz.profiles) expect(text).toContain(profile.title[locale]); expect(text).toContain(`https://fermatmind.com${entry}`);
@@ -103,7 +105,7 @@ test("@release Color palette all8public full guides, bilingual images and closed
     await expect(page.locator("[data-archetype-count]")).toHaveCount(0);
     await expect(page.locator("[data-palette-colour]")).toHaveCount(6);
     for (const section of profile.sections) await expect(page.locator(`#report-${section.id} h2`)).toHaveText(section.title[locale]);
-    await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com/en/tests/explore/color-season/results/${profile.id}`);
+    await expectReadingLanguages(page, `/tests/explore/color-season/results/${profile.id}`);
     await expect(page.getByRole("link", { name: locale === "zh" ? "免费开始完整测试" : "Start the full test for free", exact: true })).toHaveAttribute("href", `/${locale}/tests/explore/color-season#take-test`);
     const image = await request.get(`/og/fun/color-season?locale=${locale}&portrait=${profile.id}&v=${quiz.version}`); expect(image.status()).toBe(200); const bytes = await image.body(); expect(bytes.readUInt32BE(16)).toBe(1200); expect(bytes.readUInt32BE(20)).toBe(630);
   }

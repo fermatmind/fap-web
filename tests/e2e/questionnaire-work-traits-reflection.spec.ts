@@ -1,3 +1,4 @@
+import { expectArchiveGuide } from "./helpers/foundation-entry";
 import { expectQuestionnaireSessionPrivacy } from "./helpers/questionnaire-session-privacy";
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
@@ -38,7 +39,7 @@ for (const locale of ["en", "zh"] as const) {
     await page.goto(`/${locale}/tests`);
     await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
-    await expect(page.locator("[data-work-traits-context]")).toBeVisible();
+    await expectArchiveGuide(page, quiz.guide, locale);
     await page.locator("[data-explore-start]:visible").first().click();
     await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click();
     await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
@@ -67,7 +68,8 @@ test("@release work-traits-reflection: all16 native pages, full bodies, canonica
     await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(0);
     if (profile) for (const s of profile.sections) for (const paragraph of s.paragraphs) await expect(page.locator(`#report-${s.id}`)).toContainText(paragraph[locale]);
     await expect(page.locator("[data-work-traits-mean]")).toHaveCount(0);
-    await expect(page.locator("[data-work-traits-context]")).toBeVisible();
+    if (profile) await expect(page.locator("[data-work-traits-context]")).toBeVisible();
+    else await expectArchiveGuide(page, quiz.guide, locale);
     const og = `/og/fun/${quiz.slug}?locale=${locale}${profile ? `&portrait=${profile.id}` : ""}`;
     const response = await request.get(og); expect(response.status()).toBe(200);
     const bytes = await response.body(); expect(response.headers()["content-type"]).toContain("image/png"); expect(bytes.readUInt32BE(16)).toBe(1200); expect(bytes.readUInt32BE(20)).toBe(630);
