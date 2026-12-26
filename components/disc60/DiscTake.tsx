@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
+import { assignWindowLocation } from "@/lib/browser/locationNavigation";
 import { getOrCreateAnonId } from "@/lib/anon";
 import { isAccountSession } from "@/lib/account/storage";
 import { careerGuestHeaders } from "@/lib/commerce/guestOwnership";
@@ -247,7 +248,7 @@ function Session({ locale, copy, first = false }: Props & { first?: boolean }) {
     if (!count && !isAddedLocale(locale)) record(locale, "start");
     if (landing) {
       // The saved draft can be resumed without waiting for pending shell hydration.
-      if (saved) window.location.assign(path);
+      if (saved) assignWindowLocation(path);
       else {
         setInline(true);
         setIndex(1);
