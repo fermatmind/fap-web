@@ -44,7 +44,7 @@ export function projectFreeResult(raw:unknown,id:string,locale:AddedLocale,bindi
   const type=low?"low_confidence":career?record(result.interest_shape).state:object==="disc"?disc.profile_id:result.type_code;
   const code=typeof type==="string"?type:"";
   const key=object==="mbti"?code.toUpperCase().replace(/-[AT]$/,""):code;
-  const profile=Object.hasOwn(copy.profiles,key)?copy.profiles[key]:
+  const profile=Object.prototype.hasOwnProperty.call(copy.profiles,key)?copy.profiles[key]:
     object==="mbti"||low||incomplete?null:copy.profiles.default;
   if(!profile?.title?.trim() || !profile.intro?.trim() || !Array.isArray(profile.chapters) ||
     profile.chapters.some(row=>!row.title?.trim()||!row.paragraphs.length||row.paragraphs.some(p=>!p.trim())) ||

@@ -32,7 +32,8 @@ const hoisted = vi.hoisted(() => ({
   ensureFmTokenReady: vi.fn(async () => "existing" as const),
 }));
 
-vi.mock("@/components/quiz/iq/IqImageCache", () => ({
+vi.mock("@/components/quiz/iq/IqImageCache", async (importOriginal) => ({
+  ...await importOriginal<typeof import("@/components/quiz/iq/IqImageCache")>(),
   IqImageCacheProvider: ({ children }: { children: ReactNode }) => <>{children}</>,
   useIqImageCache: () => ({ load: hoisted.imageLoad, getUrl: () => "blob:synthetic-iq" }),
 }));
