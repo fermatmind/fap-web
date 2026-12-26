@@ -7,9 +7,9 @@ const codes = "ari ac r i a s e c rc rci ric irc ecs ce si icr ces scr cei cer c
 
 describe("Career94 selector copy and route contract", () => {
   it.each([
-    ["en", "Career Exploration Tools Compared: Holland, Career94, AI & MBTI", "Compare career exploration tools and browse interest codes"],
-    ["zh", "职业探索工具怎么选：霍兰德、Career94、AI 与 MBTI 对照", "比较职业探索工具，按兴趣代码查工作任务"],
-    ["zh-TW", "職涯探索工具怎麼選：霍蘭德、Career94、AI 與 MBTI 對照", "比較職涯探索工具，依興趣代碼查工作任務"],
+    ["en", "Career Exploration Tools Compared: Holland, Career Planning, AI & MBTI", "Compare career exploration tools and browse interest codes"],
+    ["zh", "职业探索工具怎么选：霍兰德、职业规划测试、AI 与 MBTI 对照", "比较职业探索工具，按兴趣代码查工作任务"],
+    ["zh-TW", "職涯探索工具怎麼選：霍蘭德、職涯規劃測驗、AI 與 MBTI 對照", "比較職涯探索工具，依興趣代碼查工作任務"],
   ])("keeps the %s route and its ordered code links", async (locale, title, heading) => {
     const props = { params: Promise.resolve({ locale }) };
     const metadata = await generateMetadata(props);

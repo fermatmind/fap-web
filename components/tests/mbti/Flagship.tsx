@@ -934,7 +934,7 @@ export function Flagship({
                       prefetch={false}
                       href={`/${lang}/tests/career-planning-and-work-style-test`}
                     >
-                      Career94
+                      {t.careerTestLabel}
                     </Link>
                   </th>
                   <td data-label={t.items}>{t.careerItems}</td>

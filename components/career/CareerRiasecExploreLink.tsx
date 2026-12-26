@@ -1,3 +1,4 @@
+import { discCommunication } from "@/lib/career/discCommunication";
 import { CareerJobAssessmentLink } from "@/components/career/CareerJobAssessmentLink";
 import Link from "next/link";
 import { DESIGN_COMPARE_HREF, DESIGN_COMPARE_LABEL, DESIGN_COMPARE_TASKS, DESIGN_MBTI_EXPLORATION_NOTE } from "@/lib/career/designComparePilot";
@@ -17,6 +18,7 @@ export function CareerRiasecExploreLink({ interestAlreadyShown, locale, careerNa
 }) {
   const zh = locale === "zh";
   const prefix = traditionalCopy ? "zh-TW" : locale;
+  const prompt = discCommunication[subjectSlug]?.[prefix];
   const text = traditionalCopy ?? ((value: string) => value);
   const design = zh && !traditionalCopy ? DESIGN_COMPARE_TASKS.find(career => career.slug === subjectSlug) : undefined;
   const comparisonCareer = design
@@ -84,7 +86,16 @@ export function CareerRiasecExploreLink({ interestAlreadyShown, locale, careerNa
         {steps.map((step, index) => (
           <li key={step.action} className="min-w-0 py-4">
             <h3 className="m-0 text-base font-semibold text-slate-950">{text(step.title)}</h3>
-            <p className="mb-0 mt-2 text-sm leading-7 text-slate-600">{text(step.body)}</p>
+            <p className="mb-0 mt-2 text-sm leading-7 text-slate-600">
+              {text(step.body)}
+              {step.action === "plan_career_action" && prompt ? (
+                <>{" "}{prompt}{" "}
+                  <Link href={`/${prefix}/tests/disc-behavioral-style-test`} prefetch={false}>
+                    {traditionalCopy ? "用 DISC 測驗了解自己的溝通風格" : zh ? "用 DISC 测试了解自己的沟通风格" : "Explore your communication style with the DISC test"}
+                  </Link>
+                </>
+              ) : null}
+            </p>
             <div className="flex flex-wrap items-center gap-x-6">
               <TrackedCareerLink href={step.path} className={linkClass} eventName={CAREER_TRACKING_EVENTS.jobDetailCtaClick} eventPayload={payload(step.action)} data-target-action={step.action}>
                 {text(step.label)}

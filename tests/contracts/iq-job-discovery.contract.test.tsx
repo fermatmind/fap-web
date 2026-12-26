@@ -32,10 +32,7 @@ describe.each(["zh", "zh-TW", "en"] as const)("landing discovery in %s", (locale
       expect(items).toHaveLength(3);
       const home = locale === "zh" ? "/" : `/${locale}`;
       expect([home, `/${locale}/tests`, null]).toEqual(
-        items.map((el) => {
-          const href = el.getAttribute("href");
-          return href === "/zh" ? "/" : href;
-        }),
+        items.map((el) => el.getAttribute("href")),
       );
       expect(nodes.find((node) => node["@type"] === "BreadcrumbList").itemListElement).toEqual(
         items.map((el, i) => ({

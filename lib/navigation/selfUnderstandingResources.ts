@@ -6,6 +6,7 @@ export type SelfUnderstandingResource = {
   title: string;
   paths: [ReadingLink, ReadingLink, ReadingLink];
   testHref: string;
+  relatedTest?: ReadingLink;
 };
 
 // Reading routes reference existing public pages; this directory does not own their content or indexing policy.
@@ -67,6 +68,10 @@ export function getSelfUnderstandingResources(locale: Locale | "zh-TW"): SelfUnd
         {label:zh?"八个认知功能":"Introverted intuition and the eight functions",href:zh?"/learn/reading/jung-functions":"/tests/jung-cognitive-functions-test/results/ni"},
         {label:zh?"十二原型图鉴":"Explore the Explorer archetype",href:zh?"/learn/jung-archetypes":"/learn/jung-archetypes/explorer"},
       ],testHref:"/tests/jung-cognitive-functions-test",
+      relatedTest: {
+        href: "/tests/jung-test",
+        label: locale === "zh-TW" ? "榮格十二原型測驗" : zh ? "荣格十二原型测试" : "Jungian archetype test",
+      },
     },
     {
       id:"disc",title:zh?"DISC 行为风格":"DISC behavior styles",
