@@ -33,7 +33,7 @@ export default defineConfig({
   },
   webServer: {
     command: productionServerMode
-      ? "pnpm build && HOSTNAME=127.0.0.1 PORT=3000 node .next/standalone/server.js"
+      ? "node scripts/testing/playwright-build.mjs && HOSTNAME=127.0.0.1 PORT=3000 node .next/standalone/server.js"
       : "pnpm exec next dev -p 3000 -H 127.0.0.1",
     url: "http://127.0.0.1:3000",
     reuseExistingServer: productionServerMode ? false : reuseExistingServer,
