@@ -652,7 +652,7 @@ export const discEn: DiscFlagshipContent = {
               "Compare planning habits at home and at work"
             ],
             [
-              "MBTI · 93 / 144",
+              "MBTI · 36 / 144",
               "How do I take in information and decide?",
               "Four preference pairs and type descriptions",
               "Discuss whether to start with details or the big picture"

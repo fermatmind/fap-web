@@ -292,7 +292,7 @@ export const chapterText = {
       "label94Items1215Min": "94 items · 12–15 min",
       "weighTradeOffsBetweenOptions": "Weigh trade-offs between options",
       "howDoIPreferToTake": "How do I prefer to take in information and decide?",
-      "label93Or144Items": "93 or 144 items",
+      "label93Or144Items": "36 or 144 items",
       "understandPreferencesAndCollaboration": "Understand preferences and collaboration",
       "assessment": "Assessment",
       "whatItHelpsYouAnswer": "What it helps you answer",

@@ -293,7 +293,7 @@ export const chapterText = {
       "label94Items1215Min": "94 題 · 12–15 分鐘",
       "weighTradeOffsBetweenOptions": "比較選系、求職或轉職選項",
       "howDoIPreferToTake": "我習慣怎麼接收資訊和做決定？",
-      "label93Or144Items": "93 或 144 題",
+      "label93Or144Items": "36 或 144 題",
       "understandPreferencesAndCollaboration": "了解性格偏好與協作方式",
       "assessment": "測驗",
       "whatItHelpsYouAnswer": "回答什麼問題",
