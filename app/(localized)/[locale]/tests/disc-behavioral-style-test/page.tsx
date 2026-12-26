@@ -1,3 +1,7 @@
+import { assessmentPaths,isAddedLocale } from "@/lib/i18n/assessmentPaths";
+import { publishedLanding,landingMetadata } from "@/lib/i18n/editions";
+import { EditionLanding } from "@/components/tests/flagship/FlagshipLandingShell";
+import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { DiscFlagshipLanding } from "@/components/tests/flagship/DiscFlagshipLanding";
 import { discEn } from "@/content/tests/flagship/disc/en";
@@ -16,6 +20,12 @@ async function entry(params: Props["params"]) {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const language=(await params).locale;
+  if(isAddedLocale(language)){
+    const edition=publishedLanding("/"+language+assessmentPaths.disc);
+    if(!edition)notFound();
+    return landingMetadata(edition);
+  }
   const { locale, title, description } = await entry(params);
   const path = `/${locale}${DISC_LANDING_PATH}`;
   const metadata = buildPageMetadata({
@@ -31,5 +41,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function Page({ params }: Props) {
+  const language=(await params).locale;
+  if(isAddedLocale(language)){
+    const edition=publishedLanding("/"+language+assessmentPaths.disc);
+    if(!edition)notFound();
+    return <EditionLanding edition={edition}/>;
+  }
   return <DiscFlagshipLanding copy={await entry(params)}/>;
 }

@@ -1,3 +1,4 @@
+import { addedAlternates, editionSitemap } from "@/lib/i18n/editions";
 import { cognitiveIds, cognitivePath } from "@/lib/tests/cognitiveRoutes";
 import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { active,article as sinsArticle,test as sinsTest,match as sinsMatch,objects as sinsObjects,origin as sinsOrigin } from "@/lib/sevenSinsLocal/registry";
@@ -441,7 +442,12 @@ export async function buildPublicSitemapResponse(family?: PublicSitemapFamily, r
       throw new Error("empty_backend_sitemap_source");
     }
 
-    const allEntries = buildCompletePublicSitemapEntries(rootEntries);
+    const extensions=editionSitemap();
+    const original=buildCompletePublicSitemapEntries(rootEntries);
+    const allEntries=extensions.length ? [...original.map(row=>{
+      const extra=addedAlternates(row.loc);
+      return Object.keys(extra).length?{...row,alternates:{...row.alternates,...extra}}:row;
+    }),...extensions] : original;
     const entries = family ? buildPublicSitemapFamilyMap(allEntries)[family] : allEntries;
 
     return buildPublicSitemapXmlResponse(buildPublicSitemapXml(entries), {

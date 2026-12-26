@@ -1,3 +1,4 @@
+import { isAddedLocale } from "@/lib/i18n/assessmentPaths";
 import { resolveLocale } from "@/lib/i18n/getDict";
 import { mbtiMetadata } from "@/components/tests/mbti/copy";
 import TestLandingPage, { generateMetadata as landingMetadata } from "../[slug]/page";
@@ -14,6 +15,7 @@ export async function generateMetadata({ params, searchParams }: Props) {
     params: Promise.resolve({ locale: (await params).locale, slug: mbtiSlug }),
     searchParams,
   });
+  if(isAddedLocale((await params).locale))return metadata;
   return mbtiMetadata(metadata, resolveLocale((await params).locale));
 }
 

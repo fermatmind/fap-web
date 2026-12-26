@@ -1,3 +1,5 @@
+import { isAddedLocale } from "@/lib/i18n/assessmentPaths";
+import type { ContentLocale } from "@/lib/i18n/locales";
 import { discPublicEntry } from "@/lib/questionnaires/discPublicEntry";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import { getBig5PublicCardLabels, isBig5Slug } from "@/lib/big5/forms";
@@ -214,11 +216,12 @@ function getCoreMetaItems(item: HomeCoreTestItem): string[] {
   return result;
 }
 
-function HomepageHeroV1({ locale, copy }: { locale: DisplayLocale; copy: HomePageContent }) {
-  const heroCopy = HOMEPAGE_HERO_COPY[locale];
+function HomepageHeroV1({ locale, copy }: { locale: ContentLocale; copy: HomePageContent }) {
+  const added = isAddedLocale(locale);
+  const heroCopy = added ? {title:copy.hero.title,primaryCta:copy.hero.primaryCta,socialProof:"",socialProofCount:""} : HOMEPAGE_HERO_COPY[locale];
   const ctas = [
     { label: heroCopy.primaryCta || copy.hero.primaryCta, href: copy.hero.primaryHref, variant: "primary" },
-    { label: brandVisionCopy[locale].careerLabel, href: "/career", variant: "secondary" },
+    ...(added ? [] : [{ label: brandVisionCopy[locale].careerLabel, href: "/career", variant: "secondary" }]),
   ].filter((item) => hasText(item.label) && hasText(item.href));
 
   return (
@@ -233,12 +236,12 @@ function HomepageHeroV1({ locale, copy }: { locale: DisplayLocale; copy: HomePag
         <div className="mx-auto w-full max-w-[43rem] text-center lg:mx-0 lg:text-left">
           <h1
             aria-label={heroCopy.title}
-            className={cn("m-0 font-black leading-tight tracking-normal text-[#333]", locale === "en" ? "text-balance break-words text-[2.55rem] sm:text-[2.8rem] lg:text-[2.5rem]" : "whitespace-nowrap text-[clamp(1.45rem,4vw,2.5rem)]")}
+            className={cn("m-0 font-black leading-tight tracking-normal text-[#333]", added || locale === "en" ? "text-balance break-words text-[2.55rem] sm:text-[2.8rem] lg:text-[2.5rem]" : "whitespace-nowrap text-[clamp(1.45rem,4vw,2.5rem)]")}
           >
             {heroCopy.title}
           </h1>
           <p className="m-0 mt-6 max-w-2xl text-[1.1rem] font-medium leading-9 text-[#5f6066] lg:text-base lg:leading-[1.6]">
-            {brandVisionCopy[locale].homeSubtitle}
+            {added ? copy.hero.subhead : brandVisionCopy[locale].homeSubtitle}
           </p>
 
           {heroCopy.socialProofCount && heroCopy.socialProof && (
@@ -271,7 +274,7 @@ function HomepageHeroV1({ locale, copy }: { locale: DisplayLocale; copy: HomePag
               {ctas.map((item) => (
                 <Link
                   key={`${item.variant}-${item.href}`}
-                  href={withLocale(locale, item.href)}
+                  href={added ? item.href : withLocale(locale, item.href)}
                   prefetch={false}
                   className={cn(
                     "inline-flex min-h-[3.125rem] min-w-[12.125rem] items-center justify-center whitespace-nowrap rounded-full px-6 text-base font-bold tracking-normal transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8c77e4]",
@@ -288,7 +291,7 @@ function HomepageHeroV1({ locale, copy }: { locale: DisplayLocale; copy: HomePag
         </div>
 
         <div className="relative mx-auto hidden w-full max-w-[46.625rem] lg:block">
-          <HomeHeroAnimation locale={locale} />
+          {!added && <HomeHeroAnimation locale={locale} />}
         </div>
       </Container>
     </section>
@@ -451,11 +454,11 @@ function getDefaultHomepageTrustItems(locale: DisplayLocale, copy: HomePageConte
   ];
 }
 
-function HomepageTrustStripV1({ locale, copy }: { locale: DisplayLocale; copy: HomePageContent }) {
+function HomepageTrustStripV1({ locale, copy }: { locale: ContentLocale; copy: HomePageContent }) {
   const trustItems = (copy.trust.items ?? []).filter(
     (item) => !containsUnverifiedSocialProofText(item.title, item.summary) && !isRemovedHomepageTrustItem(item)
   );
-  const baseTrustItems = (trustItems.length >= 2 ? trustItems.slice(0, 2) : getDefaultHomepageTrustItems(locale, copy))
+  const baseTrustItems = isAddedLocale(locale) ? trustItems : (trustItems.length >= 2 ? trustItems.slice(0, 2) : getDefaultHomepageTrustItems(locale, copy))
     .map((item, index) => index === 0 ? {
       ...item,
       title: HOMEPAGE_FREE_TRUST_TITLE[locale],
@@ -465,7 +468,7 @@ function HomepageTrustStripV1({ locale, copy }: { locale: DisplayLocale; copy: H
   // database statistics on 2026-10-11; no repeat verification is required.
   // Keep this card outside the generic CMS social-proof filter. Current-system
   // successful attempts are a different metric, not evidence against these figures.
-  const displayTrustItems: TrustItem[] = [
+  const displayTrustItems: TrustItem[] = isAddedLocale(locale) ? baseTrustItems : [
     ...baseTrustItems,
     {
       title: locale === "zh-TW" ? "百萬人測驗" : locale === "zh" ? "百万人测试" : "Million-plus testers",
@@ -660,13 +663,14 @@ function getCoreTestIntroCopy(locale: DisplayLocale, item: HomeCoreTestItem, tit
 const assessmentCardClass = "group block rounded-md bg-white px-5 py-5 text-slate-950 shadow-[0_6px_22px_rgba(15,23,42,0.09)] transition motion-safe:hover:-translate-y-0.5 hover:shadow-[0_12px_28px_rgba(15,23,42,0.13)] motion-reduce:transition-none";
 const assessmentTitleClass = "m-0 text-lg font-semibold leading-6 tracking-normal text-[#007c9b] underline underline-offset-4 transition group-hover:text-slate-950";
 
-function TestFeatureCard({ locale, item, priority, index }: { locale: DisplayLocale; item: HomeCoreTestItem; priority: boolean; index: number }) {
-  const href = withLocale(locale, item.href);
-  const title = getCoreTestDisplayTitle(locale, item);
-  const accessibleTitle = getCoreTestAccessibleTitle(locale, item);
-  const intro = getCoreTestIntroCopy(locale, item, title);
+function TestFeatureCard({ locale, item, priority, index }: { locale: ContentLocale; item: HomeCoreTestItem; priority: boolean; index: number }) {
+  const added = isAddedLocale(locale);
+  const href = added ? item.href : withLocale(locale, item.href);
+  const title = added ? item.title : getCoreTestDisplayTitle(locale, item);
+  const accessibleTitle = added ? item.title : getCoreTestAccessibleTitle(locale, item);
+  const intro = added ? {card:item.description,action:item.label} : getCoreTestIntroCopy(locale, item, title);
   const key = getCoreTestKey(item);
-  const entry = isBig5Slug(key) ? getBig5PublicCardLabels(locale)
+  const entry = added ? null : isBig5Slug(key) ? getBig5PublicCardLabels(locale)
     : key === IQ_PUBLIC_SLUG ? getPublicIqEntry(locale) : null;
   const metaItems = entry ? [entry.questionsLabel, entry.durationLabel] : getCoreMetaItems(item);
   const stars = key === "eq-test-emotional-intelligence-assessment" ? 3
@@ -681,7 +685,7 @@ function TestFeatureCard({ locale, item, priority, index }: { locale: DisplayLoc
           <h3 aria-label={accessibleTitle} className={assessmentTitleClass}>
             {title}
           </h3>
-          <RecommendationStars locale={locale} count={stars} />
+          {!added && <RecommendationStars locale={locale} count={stars} />}
         </div>
         <p className="m-0 mt-5 text-base font-normal leading-7 tracking-normal text-slate-700">
           {intro.card}{" "}
@@ -693,14 +697,14 @@ function TestFeatureCard({ locale, item, priority, index }: { locale: DisplayLoc
           ))}
         </div>
       </Link>
-      <div className="sr-only">
+      {!added && <div className="sr-only">
         <CmsMediaAuthorityShell
           media={item.media ?? null}
           locale={locale === "zh-TW" ? "zh" : locale}
           surface="home_quick_start"
           visible={item.href.includes(IQ_PUBLIC_SLUG) || item.key === IQ_PUBLIC_SLUG}
         />
-      </div>
+      </div>}
     </article>
   );
 }
@@ -783,11 +787,12 @@ function HomepageHighlightedTestsBanner({
   copy,
   supplementalTests,
 }: {
-  locale: DisplayLocale;
+  locale: ContentLocale;
   copy: HomePageContent;
   supplementalTests: HubTestCardItem[];
 }) {
-  const items = listCoreHomepageTests(copy, supplementalTests);
+  const added = isAddedLocale(locale);
+  const items = added ? copy.quickStart.items : listCoreHomepageTests(copy, supplementalTests);
 
   if (items.length === 0) return null;
 
@@ -803,13 +808,13 @@ function HomepageHighlightedTestsBanner({
     "jung",
   ];
   const cards = [
-    ...items.slice(0, 6).map((item, index) => ({
+    ...(added ? items : items.slice(0, 6)).map((item, index) => ({
       key: getCoreTestKey(item),
       element: <TestFeatureCard key={getCoreTestKey(item)} locale={locale} item={item} index={index} priority={getPriorityIndex(item) !== Number.POSITIVE_INFINITY} />,
     })),
-    ...getAdditionalAssessmentCards(locale),
+    ...(added ? [] : getAdditionalAssessmentCards(locale)),
   ];
-  const orderedCards = [
+  const orderedCards = added ? cards : [
     ...cardOrder.flatMap(key => cards.filter(card => card.key === key)),
     ...cards.filter(card => !cardOrder.includes(card.key)),
   ];
@@ -823,7 +828,7 @@ function HomepageHighlightedTestsBanner({
               id="homepage-core-tests-title"
               className="m-0 text-3xl font-semibold tracking-normal text-slate-950 md:text-4xl"
             >
-              {getCoreTestsSectionTitle(locale)}
+              {added ? copy.quickStart.title : getCoreTestsSectionTitle(locale)}
             </h2>
           </div>
           <div className="relative mt-8 grid gap-x-8 gap-y-7 md:grid-cols-2 xl:grid-cols-3">
@@ -1029,7 +1034,7 @@ export function HomePageExperience({
   archiveTitle,
   supplementalTests = [],
 }: {
-  locale: DisplayLocale;
+  locale: ContentLocale;
   copy: HomePageContent;
   articles?: HomeArticle[];
   archiveTitle?: string | null;
@@ -1040,11 +1045,11 @@ export function HomePageExperience({
       <HomepageResponsiveGridStyles />
       <HomepageHeroV1 locale={locale} copy={copy} />
       <HomepageHighlightedTestsBanner locale={locale} copy={copy} supplementalTests={supplementalTests} />
-      <HomepageFunTests locale={locale} />
+      {!isAddedLocale(locale) && <HomepageFunTests locale={locale} />}
       <HomepageTrustStripV1 locale={locale} copy={copy} />
-      <HomepageFamilyMatrix locale={locale} copy={copy} />
-      <HomepageArticlesBanner locale={locale} articles={articles} archiveTitle={archiveTitle} />
-      <HomePublicLinks locale={locale} />
+      {!isAddedLocale(locale) && <HomepageFamilyMatrix locale={locale} copy={copy} />}
+      {!isAddedLocale(locale) && <HomepageArticlesBanner locale={locale} articles={articles} archiveTitle={archiveTitle} />}
+      {!isAddedLocale(locale) && <HomePublicLinks locale={locale} />}
     </div>
   );
 }

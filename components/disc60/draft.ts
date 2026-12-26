@@ -1,5 +1,5 @@
 import { randomUuid } from "@/lib/browser/compat";
-import type { DisplayLocale } from "@/lib/i18n/locales";
+import type { ContentLocale } from "@/lib/i18n/locales";
 import items from "./questions.json";
 
 const form = "disc_likert_60";
@@ -8,9 +8,9 @@ const revision = "disc60-2.0.0-1";
 const ttl = 24 * 60 * 60 * 1000;
 const ids = new Set(items.map(item => item.id));
 
-export const key = (locale: DisplayLocale) => `fm:assessment:disc:${form}:${version}:${locale}`;
+export const key = (locale: ContentLocale) => `fm:assessment:disc:${form}:${version}:${locale}`;
 
-export function createDraft(locale: DisplayLocale, owner: string) {
+export function createDraft(locale: ContentLocale, owner: string) {
   return {
     form_code: form, form_version: version, bank_revision: revision, locale, owner,
     answers: {} as Record<string, string>, current_group: 0, client_ref: randomUuid(),
@@ -21,7 +21,7 @@ export function createDraft(locale: DisplayLocale, owner: string) {
 }
 export type Draft = ReturnType<typeof createDraft>;
 
-export function readDraft(raw: string, locale: DisplayLocale, owner: string): Draft | null {
+export function readDraft(raw: string, locale: ContentLocale, owner: string): Draft | null {
   try {
     const value: Draft = JSON.parse(raw);
     if (!owner || value.owner !== owner || value.locale !== locale || value.form_code !== form ||

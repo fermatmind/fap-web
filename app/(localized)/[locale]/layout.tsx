@@ -1,3 +1,10 @@
+import { isAddedLocale } from "@/lib/i18n/assessmentPaths";
+import { editionNavigation, shellCopy } from "@/lib/i18n/editions";
+import { getEditionDict } from "@/lib/i18n/getDict";
+import { contentLocales } from "@/lib/i18n/locales";
+import { SiteHeader } from "@/components/layout/SiteHeader";
+import { SiteFooter } from "@/components/layout/SiteFooter";
+import { CookieBanner } from "@/components/legal/CookieBanner";
 import type { Metadata } from "next";
 import { siteFontClassName } from "@/components/layout/siteFonts";
 import { headers } from "next/headers";
@@ -64,6 +71,22 @@ export default async function LocalizedRootLayout({
   params: Promise<{ locale: string }>;
 }>) {
   const { locale } = await params;
+  if (isAddedLocale(locale)) {
+    const routePath=(await headers()).get("x-fm-assessment-path");
+    if (!routePath || routePath.split("/")[1]!==locale) notFound();
+    const shell = shellCopy(locale);
+    const nav = editionNavigation(locale);
+    const dict = shell && getEditionDict(locale, shell);
+    if (!shell || !dict || !nav) notFound();
+    return <html lang={contentLocales[locale].tag}>
+      <body className={siteFontClassName}>
+        <SiteHeader edition={nav} />
+        {children}
+        <SiteFooter edition={nav} />
+        <CookieBanner native={{ locale, ...dict.cookie, change: shell.CookieBanner.change }} />
+      </body>
+    </html>;
+  }
   if (!isSupportedLocale(locale)) {
     notFound();
   }

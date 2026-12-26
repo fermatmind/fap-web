@@ -3,7 +3,8 @@ import type { Guide } from "@/content/iq-master/entries/schema";
 import {ArrowRight} from "lucide-react";
 import heroLabels from "@/content/tests/iq-master/hero.zh.json";
 import {counts} from "../master/catalog";
-import {ChineseChapters,readingPlan,order} from "../master/ChineseChapters";
+import { editionOrder } from "@/content/iq-master/entries/order";
+import {ChineseChapters,readingPlan} from "../master/ChineseChapters";
 import master from "../master/master.module.css";
 import {closingGuide,relatedLink} from "../master/ClosingGuide";
 import finish from "../master/closing.module.css";
@@ -23,7 +24,8 @@ import type { DisplayLocale } from "@/lib/i18n/locales";
 import { FlagshipHero } from "./FlagshipHero";
 import { FlagshipStickyBar } from "./FlagshipStickyBar";
 import { FlagshipToc } from "./FlagshipToc";
-import { FlagshipFaqSection } from "./FlagshipFaqSection";
+import type { publishedLanding } from "@/lib/i18n/editions";
+import { FlagshipFaqSchema, FlagshipFaqSection } from "./FlagshipFaqSection";
 import { FlagshipClosingCta } from "./FlagshipClosingCta";
 
 export type FlagshipLandingConfiguration = {
@@ -122,7 +124,7 @@ export function FlagshipLandingShell({ configuration }: { configuration: Flagshi
     const guide=ending && closingGuide(product);
     const body=c.renderChapters(closing);
     const adapted=sections(body);
-    const plan=[...order[product],c.chapters[12].id].map((id,index)=>{
+    const plan=[...editionOrder(product, ending),c.chapters[12].id].map((id,index)=>{
       if(index===14 && ending && guide){
         if(ending.links.length!==c.faq.length)throw new Error("Missing FAQ links for "+product);
         return {id,slot:"15",title:c.chapters[12].title,question:ending.intro,className:finish.closing+" "+guide.theme,
@@ -165,6 +167,15 @@ export function FlagshipLandingShell({ configuration }: { configuration: Flagshi
       </div>
     </Root>;
   }
+  return <FlagshipBody configuration={c} closing={closing} />;
+}
+
+type BodyConfiguration = Omit<FlagshipLandingConfiguration,"locale"|"chapters"> & {
+  locale:string; chapters:readonly ChapterHeading[];
+};
+
+function FlagshipBody({configuration:c,closing}:{configuration:BodyConfiguration;closing:ReactNode}) {
+  const Root=c.root??"main";
   return <Root className={`${iq.page} ${styles.page}${c.className ? ` ${c.className}` : ""}`}
     {...c.attributes} data-landing-locale={c.locale}>
     {c.headContent}
@@ -177,4 +188,25 @@ export function FlagshipLandingShell({ configuration }: { configuration: Flagshi
     {c.primaryCta.href && <FlagshipStickyBar href={c.primaryCta.href} name={c.brand} label={c.primaryCta.label}
       eventProperties={c.primaryCta.eventProperties} />}
   </Root>;
+}
+
+export function EditionLanding({edition}:{edition:NonNullable<ReturnType<typeof publishedLanding>>}) {
+  const {copy,locale,actions,header}=edition;
+  const home={label:header.home,href:"/"+locale};
+  const primaryCta:FlagshipPrimaryCta={href:actions[0]?.href??null,label:actions[0]?.label??copy.unavailable,
+    switchLink:actions[1],unavailableLabel:copy.unavailable,prefetch:false,eventProperties:{}};
+  const chapters=[...copy.sections,{id:"faq",title:copy.faqLabel}].map(({id,title},i)=>({
+    id,title,question:"",number:String(i+1).padStart(2,"0")
+  }));
+  const closing={title:copy.h1,subtitle:copy.subtitle,trustBadges:copy.trust};
+  return <FlagshipBody configuration={{
+    locale,brand:header.brand,primaryCta,chapters,closing,faq:copy.faq,
+    toc:copy.toc,sections:copy.sectionLabel,heroPreview:null,
+    headContent:<FlagshipFaqSchema faq={copy.faq} id="assessment-faq"/>,
+    hero:{breadcrumb:{home,tests:{href:"#"+chapters[0].id,label:copy.toc},label:header.home},
+      eyebrow:null,title:copy.h1,subtitle:copy.subtitle,subtitlePlacement:"outside",intro:copy.intro,
+      secondaryCta:{href:"#faq",label:copy.faqLabel},trustBadges:copy.trust},
+    renderChapters:faq=>({...Object.fromEntries(copy.sections.map(row=>[row.id,<p key={row.id}>{row.body}</p>])),faq})
+  }} closing={<><FlagshipFaqSection faq={copy.faq} initiallyOpen={3}/>
+    <FlagshipClosingCta {...closing} primaryCta={primaryCta}/></>}/>;
 }

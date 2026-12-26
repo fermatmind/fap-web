@@ -2,10 +2,10 @@ import type { ReactNode } from "react";
 import iq from "../trio/iq-an-landing.module.css";
 import styles from "../assessment-editorial-slots.module.css";
 
-import type { ChapterHeading, Thirteen } from "@/content/tests/flagship/schema";
+import type { ChapterHeading } from "@/content/tests/flagship/schema";
 
 export function FlagshipToc({ slots, content, labels }: {
-  slots: Thirteen<ChapterHeading>;
+  slots: readonly ChapterHeading[];
   content: Readonly<Partial<Record<string, ReactNode>>>;
   labels: { navigation: string; sectionCount: (count: number) => string };
 }) {

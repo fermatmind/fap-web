@@ -1,5 +1,7 @@
+import { isAddedLocale } from "@/lib/i18n/assessmentPaths";
+import { editionSitemap } from "@/lib/i18n/editions";
 import {
-  buildPublicSitemapResponse,
+  buildPublicSitemapResponse, buildPublicSitemapXml, buildPublicSitemapXmlResponse,
   resolvePublicSitemapFamilySegment,
 } from "@/lib/seo/publicSitemap";
 
@@ -12,6 +14,12 @@ type SitemapFamilyRouteContext = {
 
 export async function GET(request: Request, context: SitemapFamilyRouteContext): Promise<Response> {
   const { family: segment } = await context.params;
+  const locale = segment.endsWith(".xml") ? segment.slice(0,-4) : "";
+  if (isAddedLocale(locale)) {
+    const entries = editionSitemap(locale);
+    if (entries.length) return buildPublicSitemapXmlResponse(buildPublicSitemapXml(entries),
+      { "Cache-Control": "public, max-age=300, s-maxage=600" }, request);
+  }
   const family = resolvePublicSitemapFamilySegment(segment);
 
   if (!family) {

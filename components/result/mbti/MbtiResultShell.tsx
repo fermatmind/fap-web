@@ -140,3 +140,23 @@ export function MbtiResultShell({ locale, displayLocale = locale, reportData, ac
   </div>;
   return displayLocale === "zh-TW" ? <TraditionalQuestionnaireCopy loadingText="正在準備繁體中文結果…" failureText="繁體中文結果暫時無法載入，請重新整理。">{result}</TraditionalQuestionnaireCopy> : result;
 }
+
+import { MbtiCloneSectionHeading } from "./clone/MbtiCloneSectionHeading";
+import cloneStyles from "./clone/mbtiDesktopClone.module.css";
+import { ResultRadar } from "@/components/commerce/MainstreamPaidResult";
+import type { FreeProjection } from "@/lib/i18n/freeProjection";
+
+export function EditionMbtiResult({view}:{view:FreeProjection}){
+  return <div data-testid="mbti-result-shell" className={styles.report}>
+    <h1>{view.code} · {view.profile.title}</h1>
+    <p>{view.profile.intro}</p>
+    <ResultRadar axes={view.axes}/>
+    {view.profile.chapters.map((chapter,index)=>
+      <section key={index} className={cloneStyles.section}>
+        <MbtiCloneSectionHeading number={index+1} title={chapter.title}/>
+        <div className={cloneStyles.sectionParagraphs}>
+          {chapter.paragraphs.map((p,i)=><p key={i}>{p}</p>)}
+        </div>
+      </section>)}
+  </div>;
+}

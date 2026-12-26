@@ -1,11 +1,11 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useContext, useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
 import focusedStyles from "./IqFocusedTake.module.css";
 import { fetchIqImageBlob, isAttemptBoundIqAsset } from "@/lib/iq/imageAsset";
 import { getLocaleFromPathname } from "@/lib/i18n/locales";
-import { useIqImageCache } from "@/components/quiz/iq/IqImageCache";
+import { IqAssetCopy, useIqImageCache } from "@/components/quiz/iq/IqImageCache";
 import type { IqStemPayload } from "@/lib/iq/contracts";
 import {
   normalizeIqImageAsset,
@@ -66,6 +66,7 @@ export function IqImageGraphic({
   const source = normalizedImage?.src;
   const protectedAsset = Boolean(source && isAttemptBoundIqAsset(source));
   const cache = useIqImageCache();
+  const native=useContext(IqAssetCopy);
   const [retryVersion, setRetryVersion] = useState(0);
   const [loaded, setLoaded] = useState<{ source: string; url?: string; failed?: boolean } | null>(null);
 
@@ -105,7 +106,7 @@ export function IqImageGraphic({
     return null;
   }
 
-  const alt = normalizedImage.alt ?? ariaLabel;
+  const alt = native ? ariaLabel : normalizedImage.alt ?? ariaLabel;
   const cachedUrl = source ? cache?.getUrl(source) : undefined;
   const current: { url?: string; failed?: boolean } | null = loaded?.source === source && loaded?.failed
     ? loaded
@@ -114,10 +115,10 @@ export function IqImageGraphic({
     const zh = typeof window !== "undefined" && getLocaleFromPathname(window.location.pathname) === "zh";
     return current?.failed ? (
       <span className="relative z-10 flex flex-col items-center gap-2 p-3 text-sm text-rose-700">
-        <span role="status">{zh ? "图片加载失败" : "Image failed to load"}</span>
+        <span role="status">{native?.error ?? (zh ? "图片加载失败" : "Image failed to load")}</span>
         <button
           type="button"
-          aria-label={zh ? `重试图片：${alt}` : `Retry image: ${alt}`}
+          aria-label={native ? native.retry+" "+alt : zh ? `重试图片：${alt}` : `Retry image: ${alt}`}
           className="pointer-events-auto min-h-11 rounded-lg border border-current px-3 focus-visible:outline-2 focus-visible:outline-offset-2"
           onClick={(event) => {
             event.stopPropagation();
@@ -125,12 +126,12 @@ export function IqImageGraphic({
             setRetryVersion((value) => value + 1);
           }}
         >
-          {zh ? "重试图片" : "Retry image"}
+          {native?.retry ?? (zh ? "重试图片" : "Retry image")}
         </button>
       </span>
     ) : (
       <span role="status" aria-label={alt} className="p-3 text-sm text-[var(--fm-text-muted)]">
-        {zh ? "图片加载中…" : "Loading image…"}
+        {native?.loading ?? (zh ? "图片加载中…" : "Loading image…")}
       </span>
     );
   }

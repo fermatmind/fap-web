@@ -1,3 +1,4 @@
+import { assessmentResultRoute, assessmentRoute } from "@/lib/i18n/assessmentPaths";
 import { isSavedCareerAssessmentPath } from "@/lib/career/privateAssessmentResultPath";
 import { isAnalyticsDisabledQuestionnaireUrl } from "@/lib/tracking/privacy";
 
@@ -87,6 +88,7 @@ export function firstContentRouteSegment(pathname?: string | null): string {
 }
 
 export function isPrivateAnalyticsSuppressedPath(pathname?: string | null): boolean {
+  if (pathname && assessmentResultRoute(pathname)) return true;
   const path = normalizeToken(pathname).split("?")[0];
   if (isSavedCareerAssessmentPath(path) || /^\/zh-tw\/results\/lookup\/?$/.test(path)) return true;
   const segment = firstContentRouteSegment(pathname);
@@ -98,6 +100,7 @@ export function isNoindexAnalyticsSuppressedPath(pathname?: string | null): bool
 }
 
 export function isBlockedAnalyticsRoutePath(pathname?: string | null): boolean {
+  if (pathname && assessmentRoute(pathname)) return true;
   const segment = firstContentRouteSegment(pathname);
   return Boolean(segment && BLOCKED_ANALYTICS_ROUTE_SEGMENTS.has(segment));
 }
@@ -131,7 +134,7 @@ export function getBrowserAnalyticsSuppressionDecision({
   pathname?: string | null;
   search?: string | null;
 }): BrowserAnalyticsSuppressionDecision {
-  if (isNoindexAnalyticsSuppressedPath(pathname) || isAnalyticsDisabledQuestionnaireUrl(pathname)) {
+  if ((pathname && assessmentRoute(pathname)) || isNoindexAnalyticsSuppressedPath(pathname) || isAnalyticsDisabledQuestionnaireUrl(pathname)) {
     return { suppressed: true, reason: "private_route" };
   }
   if (hasSensitiveAnalyticsQuery(search)) {

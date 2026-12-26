@@ -250,7 +250,16 @@ export const questions: [string, string[]][] = [
 export function branch(a: Answers) {
   return a[13] === 4 ? "独立" : a[13] === 0 || a[13] === 5 ? "外部" : "团队";
 }
-export function getQuestion(id: number, a: Answers): [string, string[]] {
+export function getQuestion(id: number, a: Answers, native?:import("./i18n").JobCopy): [string, string[]] {
+  if (native) {
+    const variant = branch(a);
+    const specific = (id === 10 || id === 11) && variant !== "团队";
+    const item = native.overrides[variant]?.[id] ?? (specific ? undefined : native.questions[id]);
+    if (!item?.[0]?.trim() || item[1].length !== getQuestion(id,a)[1].length || item[1].some(label=>!label.trim())) {
+      throw new Error("MISSING_JOB_QUESTION");
+    }
+    return item;
+  }
   if (branch(a) === "独立") {
     if (id === 10)
       return [

@@ -11,7 +11,9 @@ import { recordEntertainmentActivity } from "@/lib/entertainment/activity";
 import { questionnaireTrackingPayload } from "@/lib/questionnaires/tracking";
 import { FlagshipFirstQuestionCard } from "@/components/tests/flagship/FlagshipFirstQuestionCard";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
-import type { DisplayLocale } from "@/lib/i18n/locales";
+import { formDraftKey, formText, progressText, type FormCopy } from "@/lib/i18n/formCopy";
+import { isAddedLocale } from "@/lib/i18n/assessmentPaths";
+import type { ContentLocale, DisplayLocale } from "@/lib/i18n/locales";
 import { createDraft, key, readDraft, type Draft } from "./draft";
 import items from "./questions.json";
 import { QuizTakeProgress } from "@/components/quiz/QuizTakeHeaderV2";
@@ -23,7 +25,19 @@ import quiz from "@/components/quiz/AssessmentTake.module.css";
 import base from "@/components/tests/holland-flagship.module.css";
 import styles from "./DiscTake.module.css";
 
-type Props = { locale: DisplayLocale };
+export type DiscCopy = FormCopy & {
+  title:string; durationLabel:string; items:Record<string,string>; labels_by_code:Record<string,string>;
+  instruction:string; review:string;
+};
+type Props = { locale: ContentLocale; copy?: DiscCopy };
+function optionLabels(locale:ContentLocale,copy?:DiscCopy) {
+  if (!isAddedLocale(locale)) return labels[locale];
+  return ["1","2","3","4","5"].map(code => {
+    const label = copy?.labels_by_code[code];
+    if (!label?.trim()) throw new Error("MISSING_DISC_OPTION");
+    return label;
+  });
+}
 const labels = {
   zh: ["几乎从不", "很少", "有时", "经常", "几乎总是"],
   en: ["Almost never", "Rarely", "Sometimes", "Often", "Almost always"],
@@ -49,20 +63,26 @@ async function fingerprint(value: string | null) {
   return Array.from(new Uint8Array(hash), x => x.toString(16).padStart(2, "0")).join("");
 }
 
-function Choices({ locale, index, value, onPick, disabled }: Props & {
+function Choices({ locale, copy, index, value, onPick, disabled }: Props & {
   index: number; value?: string; onPick: (value: string) => void; disabled?: boolean;
 }) {
   const item = items[index];
   return <V2LikertScale appearance="cards" positiveEnd="last" labelledBy={item.id}
     questionId={item.id} value={value} disabled={disabled} onChange={onPick}
-    options={labels[locale].map((text, i) => ({ code: String(i+1), text }))}/>;
+    options={optionLabels(locale,copy).map((text, i) => ({ code: String(i+1), text }))}/>;
 }
 
-function Session({ locale, first = false }: Props & { first?: boolean }) {
+function Session({ locale, copy, first = false }: Props & { first?: boolean }) {
   const router = useRouter();
-  const t = (zh: string, en: string, tw: string) => locale === "en" ? en : locale === "zh-TW" ? tw : zh;
+  const t = (zh: string, en: string, tw: string) => copy ? formText(copy,zh) : locale === "en" ? en : locale === "zh-TW" ? tw : zh;
   const path = `/${locale}/tests/explore/disc/take`;
-  const storageKey = key(locale);
+  const storageKey = copy ? formDraftKey(key(locale),copy.release) : key(locale);
+  const question = (item: typeof items[number]) => {
+    if (!isAddedLocale(locale)) return item.text[locale];
+    const text = copy?.items[item.id];
+    if (!text?.trim()) throw new Error("MISSING_DISC_QUESTION");
+    return text;
+  };
   const [draft, setDraft] = useState<Draft>();
   const [inline, setInline] = useState(false);
   const [blocked, setBlocked] = useState(false);
@@ -90,8 +110,16 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
     }
   }, [storageKey]);
   const clear = useCallback(() => {
-    try { sessionStorage.removeItem(storageKey); } catch { setUnavailable(true); }
-  }, [storageKey]);
+    try {
+      sessionStorage.removeItem(storageKey);
+      if(copy){
+        // A subsequent pagehide must not write the discarded draft back.
+        current.current=undefined;
+        start.current=0;
+      }
+      return true;
+    } catch { setUnavailable(true); return false; }
+  }, [storageKey,copy]);
   useEffect(() => {
     let generation = 0;
     const restore = async () => {
@@ -115,10 +143,26 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
       try { stored = sessionStorage.getItem(storageKey); } catch { setUnavailable(true); }
       const previous = stored ? readDraft(stored, locale, binding) : null;
       if (stored && !previous) {
-        clear();
+        const removed=clear();
+        if(copy){
+          if(!removed){setBlocked(true);return;}
+          window.location.reload();
+          return;
+        }
         setLost(true);
       }
       const next = previous ?? createDraft(locale, binding);
+      if(copy){
+        try{
+          const {bindDiscDraft}=await import("@/lib/api/v0_3");
+          await bindDiscDraft(locale,next.client_ref,copy.release.revision);
+          if(id!==generation || identity()!==raw)return;
+          save(next);
+        }catch{
+          if(id===generation)setBlocked(true);
+          return;
+        }
+      }
       // Older drafts can contain gaps within a six-item group.
       const unanswered = items.findIndex(item => !next.answers[item.id]);
       setIndex(Math.max(0, unanswered));
@@ -155,7 +199,7 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
       window.removeEventListener("storage", changed);
       window.removeEventListener("pageshow", onShow);
     };
-  }, [clear, first, locale, save, storageKey]);
+  }, [clear, first, locale, save, storageKey, copy]);
 
   useEffect(() => {
     function pause() {
@@ -182,11 +226,11 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
   const pending = state === "submitting";
   const review = state === "review" || state === "retryable_error" || pending;
   const item = items[index];
-  const entry = discPublicEntry[locale];
-  const position = t(`第 ${index+1} 题，共 60 题`, `Question ${index+1} of 60`, `第 ${index+1} 題，共 60 題`);
+  const entry = isAddedLocale(locale) ? copy! : discPublicEntry[locale];
+  const position = copy ? progressText(copy,index+1) : t(`第 ${index+1} 题，共 60 题`, `Question ${index+1} of 60`, `第 ${index+1} 題，共 60 題`);
   const reviewTitle = t("检查回答", "Review answers", "檢查答案");
   const percent = Math.round(count / items.length * 100);
-  const instruction = t("回想过去三个月的工作、学习或合作经历，选择你这样做的频率。", "Think about work, study or group activities over the past three months. How often did you act this way?", "請回想過去三個月工作、學習或與人合作的經驗，選出你這麼做的頻率。");
+  const instruction = copy?.instruction ?? t("回想过去三个月的工作、学习或合作经历，选择你这样做的频率。", "Think about work, study or group activities over the past three months. How often did you act this way?", "請回想過去三個月工作、學習或與人合作的經驗，選出你這麼做的頻率。");
 
   function update(changes: Partial<Draft>) {
     const now = performance.now();
@@ -200,7 +244,7 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
     if (!draft || lock.current || (landing && count)) return;
     if (owner.current !== identity()) { setBlocked(true); return; }
     const saved = update({ answers: { ...draft.answers, [id]: value }, handoff: landing });
-    if (!count) record(locale, "start");
+    if (!count && !isAddedLocale(locale)) record(locale, "start");
     if (landing) {
       if (saved) router.push(path);
       else {
@@ -250,19 +294,24 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
     const sameOwner = () => current.current?.client_ref === draft.client_ref && identity() === owner.current;
     try {
       const { saveDiscAssessment } = await import("@/lib/api/v0_3");
-      const saved = await saveDiscAssessment(draft.answers, locale, draft.client_ref, { activeMs: draft.active_ms, sameOwner });
+      const saved = await saveDiscAssessment(draft.answers, locale, draft.client_ref, { activeMs: draft.active_ms, sameOwner, ...(copy ? {release:copy.release.revision} : {}) });
       if (!saved.attempt_id || !sameOwner()) throw new Error();
       current.current = undefined;
       clear();
       setCompleted(true);
-      record(locale, "complete");
+      if (!isAddedLocale(locale)) record(locale, "complete");
       router.push(`/${locale}/result/${encodeURIComponent(saved.attempt_id)}`);
     } catch {
       lock.current = false;
       if (sameOwner()) update({ submission_state: "retryable_error" });
       else if (current.current?.client_ref === draft.client_ref) {
-        clear();
+        const removed=clear();
         setLost(true);
+        if(copy){
+          if(!removed){setBlocked(true);return;}
+          window.location.reload();
+          return;
+        }
         const raw = identity();
         const signature = await fingerprint(raw).catch(() => "");
         if (identity() !== raw) return;
@@ -277,7 +326,13 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
     <button className={styles.secondary} onClick={() => setConfirm(false)}>{t("取消", "Cancel", "取消")}</button>
     <button className={styles.primary} data-testid="disc60-confirm" onClick={() => {
       if (!draft) return;
-      clear();
+      const removed=clear();
+      if(copy){
+        if(!removed)return;
+        flow.cancelPending();
+        window.location.reload();
+        return;
+      }
       const next = createDraft(locale, draft.owner);
       current.current = next;
       setDraft(next);
@@ -301,7 +356,7 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
     </div>
     <QuizTakeProgress progressText={review ? reviewTitle : position} percent={percent}/>
   </header>;
-  const scale = <Choices index={landing ? 0 : index} locale={locale} value={draft?.answers[item.id]}
+  const scale = <Choices copy={copy} index={landing ? 0 : index} locale={locale} value={draft?.answers[item.id]}
     disabled={!draft || flow.isTransitioning || confirm} onPick={answer}/>;
   return <div ref={panel} className={landing ? base.practice : styles.session} data-simplified-inline={landing || undefined}
     data-testid={landing ? "disc60-first" : "disc60-take"} data-stage={landing ? "welcome" : "answer"}
@@ -319,7 +374,7 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
           {restart}
         </div> : <>
           <header data-holland-inline-progress><QuizTakeProgress progressText={position} percent={0}/></header>
-          <h3 className="my-3 text-xl" id={items[0].id}>{items[0].text[locale]}</h3>
+          <h3 className="my-3 text-xl" id={items[0].id}>{question(items[0])}</h3>
           {scale}
           <p data-holland-inline-instruction>{instruction}</p>
         </>}
@@ -327,11 +382,11 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
       <div className={quiz.layout}>
         {header}
         <h2 data-current-question tabIndex={-1} className={styles.reviewTitle}>{reviewTitle}</h2>
-        <p>{t("已完成全部 60 题。提交后可免费查看四维分数和基础解读，深度报告可另购。", "All 60 questions are complete. Scores and a basic reading are free. The full report is optional and sold separately.", "已完成全部 60 題。送出後可免費查看四項分數與基本解讀，深度報告可另購。")}</p>
+        <p>{copy?.review ?? t("已完成全部 60 题。提交后可免费查看四维分数和基础解读，深度报告可另购。", "All 60 questions are complete. Scores and a basic reading are free. The full report is optional and sold separately.", "已完成全部 60 題。送出後可免費查看四項分數與基本解讀，深度報告可另購。")}</p>
         {state === "retryable_error" ? <p role="alert">{t("未确认保存成功。请联网后重试，回答已保留。", "We couldn't confirm your submission. Reconnect and retry with the same answers.", "尚未確認儲存成功，請連線後重試。已保留作答內容。")}</p> :
           <div className={styles.review}>{items.map((q,i) => <button type="button" key={q.id}
-            disabled={pending} onClick={() => move(i)} aria-label={`${i+1}. ${q.text[locale]} · ${labels[locale][Number(draft.answers[q.id])-1]}`}>
-            <strong>{i+1}</strong><span>{labels[locale][Number(draft.answers[q.id])-1]}</span>
+            disabled={pending} onClick={() => move(i)} aria-label={`${i+1}. ${question(q)} · ${optionLabels(locale,copy)[Number(draft.answers[q.id])-1]}`}>
+            <strong>{i+1}</strong><span>{optionLabels(locale,copy)[Number(draft.answers[q.id])-1]}</span>
           </button>)}</div>}
         <div className={styles.row}>
           {state === "review" && <button className={styles.secondary} data-testid="disc60-back" onClick={() => move(59)}>{t("返回", "Back", "返回")}</button>}
@@ -351,7 +406,7 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
           {restart}
         </div>}>
         <article className={quiz.question} data-item={item.id}>
-          <h2 id={item.id} data-current-question tabIndex={-1} className={quiz.questionTitle}>{item.text[locale]}</h2>
+          <h2 id={item.id} data-current-question tabIndex={-1} className={quiz.questionTitle}>{question(item)}</h2>
           {scale}
           <div className={quiz.feedback}>
             <p>{instruction}</p>
@@ -362,13 +417,15 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
   </div>;
 }
 
-export function DiscFirstQuestion({ locale }: Props) {
+export function DiscFirstQuestion({ locale }: {locale:DisplayLocale}) {
   return <section id="disc60-first" className={styles.first}>
     <FlagshipFirstQuestionCard interaction={Session} handoff={{locale, first: true}} />
   </section>;
 }
-export function DiscTake({ locale }: Props) {
+export function DiscTake({ locale,copy }: Props) {
+  if (isAddedLocale(locale) && (!copy || copy.release.locale !== locale || copy.release.object !== "disc" ||
+    copy.release.form !== definition.source.formCode || items.some(item => !copy.items[item.id]?.trim()))) return null;
   return <main className={styles.take} data-questionnaire-take>
-    <Session key={locale} locale={locale} />
+    <Session key={copy ? formDraftKey(key(locale),copy.release) : locale} locale={locale} copy={copy} />
   </main>;
 }

@@ -1,3 +1,4 @@
+import { assessmentResultRoute, assessmentRoute, isAddedLocale } from "@/lib/i18n/assessmentPaths";
 import { careerGuestHeaders } from "@/lib/commerce/guestOwnership";
 import { getLocaleFromPathname, toApiLocale } from "@/lib/i18n/locales";
 import { getFmToken } from "@/lib/auth/fmToken";
@@ -96,7 +97,8 @@ function parseRetryAfterSeconds(value: string | null): number | undefined {
   return Math.max(1, Math.ceil(deltaMs / 1000));
 }
 
-function resolveRequestLocale(headers: Headers, localeHint?: string): "en" | "zh-CN" {
+function resolveRequestLocale(headers: Headers, localeHint?: string): string {
+  if (localeHint && isAddedLocale(localeHint)) return localeHint;
   if (localeHint) {
     return toApiLocale(localeHint);
   }
@@ -107,7 +109,7 @@ function resolveRequestLocale(headers: Headers, localeHint?: string): "en" | "zh
   }
 
   if (typeof window !== "undefined") {
-    return toApiLocale(getLocaleFromPathname(window.location.pathname));
+    return assessmentResultRoute(window.location.pathname)?.locale ?? assessmentRoute(window.location.pathname)?.locale ?? toApiLocale(getLocaleFromPathname(window.location.pathname));
   }
 
   return "en";

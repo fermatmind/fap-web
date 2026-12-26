@@ -1,3 +1,6 @@
+import { isAddedLocale } from "@/lib/i18n/assessmentPaths";
+import { publishedLanding, landingMetadata } from "@/lib/i18n/editions";
+import { EditionLanding } from "@/components/tests/flagship/FlagshipLandingShell";
 // Resolve the editorial base before any page-specific flagship overrides.
 import { withoutSeoContext, protectedTest } from "@/lib/tracking/seoEntry";
 import "@/components/tests/career94-rebuild.module.css";
@@ -671,6 +674,11 @@ export async function generateMetadata({
   searchParams?: Promise<Record<string, string | string[] | undefined>>;
 }): Promise<Metadata> {
   const { locale: localeParam, slug: requestedSlug } = await params;
+  if (isAddedLocale(localeParam)) {
+    const view = publishedLanding("/" + localeParam + "/tests/" + requestedSlug);
+    if (!view) notFound();
+    return landingMetadata(view);
+  }
   const slug = resolveCanonicalSlug(requestedSlug);
   if (isRetiredJungAssessment(slug)) notFound();
   const locale = resolveLocale(localeParam);
@@ -810,6 +818,11 @@ export default async function TestLandingPage({
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const { locale: localeParam, slug: requestedSlug, mbtiRenderer: MbtiLanding } = await params;
+  if (isAddedLocale(localeParam)) {
+    const view = publishedLanding("/" + localeParam + "/tests/" + requestedSlug);
+    if (!view) notFound();
+    return <EditionLanding edition={view} />;
+  }
   const query = await searchParams;
 
   const locale = resolveLocale(localeParam);

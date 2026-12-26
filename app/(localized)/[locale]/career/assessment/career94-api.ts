@@ -1,4 +1,4 @@
-import type { DisplayLocale } from "@/lib/i18n/locales";
+import type { ContentLocale } from "@/lib/i18n/locales";
 import { abortAfter } from "@/lib/browser/compat";
 import { readResultAccessTokenForAttempt } from "@/lib/result/resultAccessTokenHandoff";
 import { careerGuestHeaders } from "@/lib/commerce/guestOwnership";
@@ -52,7 +52,7 @@ export function hasTaiwanCareerReading(result: Career94Result["result"]) {
   return !!projection && typeof projection === "object" && "content_locale" in projection && projection.content_locale === "zh-TW";
 }
 
-export async function requestCareer94Result(path: string, body?: object, signal?: AbortSignal, locale?: DisplayLocale): Promise<Career94Result> {
+export async function requestCareer94Result(path: string, body?: object, signal?: AbortSignal, locale?: ContentLocale): Promise<Career94Result> {
   const language = !body && locale ? `?locale=${encodeURIComponent(locale)}` : "";
   const resultToken = !body ? readResultAccessTokenForAttempt(path.slice(1)) : null;
   await ensureFmTokenReady({ locale: typeof document !== "undefined" ? document.documentElement.lang : "en" });

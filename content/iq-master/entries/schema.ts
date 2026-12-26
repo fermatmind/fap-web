@@ -1,6 +1,8 @@
 export type Guide = {
   intro: string;
   links: readonly [string, string][];
+  /** Stable module IDs, excluding the fixed final FAQ and action. */
+  chapterOrder?: readonly string[];
   anchorOrder?: readonly number[];
 };
 

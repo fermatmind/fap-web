@@ -1,3 +1,5 @@
+import { assessmentResultRoute, assessmentRoute } from "@/lib/i18n/assessmentPaths";
+import { publicEdition, editions, resultBindings } from "@/lib/i18n/editions";
 import { match as sinsMatch } from "@/lib/sevenSinsLocal/registry";
 import { encyclopediaEntry, jungLegacyRedirect } from "@/lib/encyclopedia/registry";
 import { hasReleasedCareerInterestCode } from "@/lib/career/interestReleaseCodes";
@@ -419,6 +421,12 @@ function isResultPageSnapshotPrintRequest(pathname: string, surface: string | nu
 function runProxy(request: NextRequest, checkPrestreamAuthority: boolean, careerRequestId?: string): NextResponse | Promise<NextResponse> {
   const pathname = request.nextUrl.pathname;
   const localSins = sinsMatch(pathname);
+  const added = localSins ? null : assessmentRoute(pathname);
+  const privateEdition = localSins ? null : assessmentResultRoute(pathname);
+  if (privateEdition && !resultBindings(privateEdition.locale,privateEdition.career).length) return createPublicAbsenceResponse(404);
+  if (added && !publicEdition(pathname, editions, request.nextUrl.searchParams.get("form"))) {
+    return createPublicAbsenceResponse(404);
+  }
   if (/^\/sins-local(?:\/|$)/i.test(pathname) || (localSins && !isPublicReadMethod(request.method))) return createPublicAbsenceResponse(404);
   if (isPublicReadMethod(request.method)) {
     const legacy = jungLegacyRedirect(pathname);
@@ -655,14 +663,14 @@ function runProxy(request: NextRequest, checkPrestreamAuthority: boolean, career
   });
   const suppressAnalyticsBootstrap = analyticsSuppression.suppressed;
   const isCheckoutResume = /^\/(?:zh|zh-TW|en)\/pay\/resume\/?$/.test(pathname);
-  const hardenPrivateResponse = isCheckoutResume || Boolean(isTraditionalOrderRoute) || (pathname.startsWith("/zh-TW/") && pathname.endsWith("/take")) || Boolean(parseQuestionnaireTakePath(pathname)) || isPrivateAnalyticsSuppressedPath(pathname) || shouldNoindex(strippedPath, null);
+  const hardenPrivateResponse = added?.stage === "take" || isCheckoutResume || Boolean(isTraditionalOrderRoute) || (pathname.startsWith("/zh-TW/") && pathname.endsWith("/take")) || Boolean(parseQuestionnaireTakePath(pathname)) || isPrivateAnalyticsSuppressedPath(pathname) || shouldNoindex(strippedPath, null);
 
   if (suppressAnalyticsBootstrap) {
     requestHeaders.set(PRIVATE_ANALYTICS_SUPPRESSION_HEADER, "true");
   }
 
   const cookieAnonId = normalizeCookieAnonId(request.cookies.get(ANON_COOKIE_NAME)?.value);
-  const shouldAttachAnon = shouldAttachAnonIdentity(strippedPath);
+  const shouldAttachAnon = shouldAttachAnonIdentity(added ? pathname.slice(added.locale.length + 1) : strippedPath);
   const resolvedAnonId = shouldAttachAnon ? (cookieAnonId || generateAnonId()) : "";
 
   if (shouldAttachAnon && resolvedAnonId) {
@@ -677,6 +685,8 @@ function runProxy(request: NextRequest, checkPrestreamAuthority: boolean, career
   requestHeaders.delete(AD_PLACEMENT_HEADER);
   if (placement) requestHeaders.set(AD_PLACEMENT_HEADER, placement.consentPreview ? "preview" : "enabled");
   // Only the proxy can opt a request into the relative A8 rewrite.
+  requestHeaders.delete("x-fm-assessment-path");
+  if (added || privateEdition) requestHeaders.set("x-fm-assessment-path",pathname);
   requestHeaders.delete("x-sins-local-path");
   requestHeaders.delete("x-sins-local-params");
   if (localSins) {

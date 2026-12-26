@@ -1,16 +1,22 @@
 "use client";
 
+import { DISPLAY_LOCALES, type ContentLocale } from "@/lib/i18n/locales";
 import { useRef, useState, type KeyboardEvent } from "react";
 import styles from "./career94-landing.module.css";
 import zh from "./career94-zh-landing.module.css";
 
 import type { Career94HeroSample } from "@/content/tests/flagship/schema";
 
+type HeroData = Omit<Career94HeroSample, "labels" | "locale"> & {
+  locale: ContentLocale;
+  labels: Omit<Career94HeroSample["labels"], "deep"> & { deep?: string };
+};
+
 function topCode(sample: Career94HeroSample["samples"][number]) {
   return sample.scores.slice(0, 3).map(([axis]) => axis).join("");
 }
 
-export function Career94Sample({ data, headingLevel = 2 }: { data: Career94HeroSample; headingLevel?: 2 | 3 }) {
+export function Career94Sample({ data, headingLevel = 2 }: { data: HeroData; headingLevel?: 2 | 3 }) {
   const { labels, samples, axisLabels } = data;
   const Heading = headingLevel === 3 ? "h3" : "h2";
   const [active, setActive] = useState(0);
@@ -67,7 +73,7 @@ export function Career94Sample({ data, headingLevel = 2 }: { data: Career94HeroS
                   {sample.candidates.map(([name, task]) => <li key={name}><b>{name}</b><span>{task}</span></li>)}
                 </ul>
                 <p className={zh.sampleLabel}>{labels.top}</p>
-                <ul className={zh.scoreList} aria-label={`${labels.top}${data.locale === "en" ? "," : "，"} 0–100`}>
+                <ul className={zh.scoreList} aria-label={`${labels.top}${data.locale.startsWith("zh") ? "，" : ","} 0–100`}>
                   {sample.scores.slice(0, 3).map(([axis, score]) => <li data-code={axis} key={axis}>
                     <span className={styles.badge}>{axis}</span><span>{axisLabels[axis][0]}</span>
                     <span className={styles.track} aria-hidden><span style={{ width: `${score}%` }} /></span><b>{score}</b>
@@ -77,7 +83,7 @@ export function Career94Sample({ data, headingLevel = 2 }: { data: Career94HeroS
                   {labels.remaining}{sample.scores.slice(3).map(([axis, score]) => `${axisLabels[axis][1]} ${axis} ${score}`).join(" · ")}
                 </p>
               </section>
-              <section className={zh.sampleDeep} aria-labelledby={`career94-deep-${code}`}>
+              {DISPLAY_LOCALES.some(locale => locale === data.locale) && labels.deep && <section className={zh.sampleDeep} aria-labelledby={`career94-deep-${code}`}>
                 <div className={zh.sampleDeepHead}>
                   <h3 id={`career94-deep-${code}`}>{labels.deep}</h3>
                   <p>{labels.filter}</p>
@@ -86,7 +92,7 @@ export function Career94Sample({ data, headingLevel = 2 }: { data: Career94HeroS
                   <div><dt>{labels.style}</dt><dd>{sample.style.map(label => <span key={label}>{label}</span>)}</dd></div>
                   <div><dt>{labels.conditions}</dt><dd>{sample.conditions.map(label => <span key={label}>{label}</span>)}</dd></div>
                 </dl>
-              </section>
+              </section>}
             </>}
           </div>
         );

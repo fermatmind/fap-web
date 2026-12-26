@@ -42,22 +42,22 @@ function getServerConsentSnapshot(): BannerSnapshot {
   return "pending";
 }
 
-export function CookieBanner({ traditional = false }: { traditional?: boolean } = {}) {
-  return <Suspense fallback={null}><ConsentPrompt traditional={traditional} /></Suspense>;
+type NativeCookieCopy = { locale: string; message: string; accept: string; decline: string; change: string };
+export function CookieBanner({ traditional = false, native }: { traditional?: boolean; native?: NativeCookieCopy } = {}) {
+  return <Suspense fallback={null}><ConsentPrompt traditional={traditional} native={native} /></Suspense>;
 }
 
-function ConsentPrompt({ traditional }: { traditional: boolean }) {
+function ConsentPrompt({ traditional, native }: { traditional: boolean; native?: NativeCookieCopy }) {
   const pathname = usePathname() ?? "";
   const locale = useLocale();
   const search = useSearchParams();
   const [editingPath, setEditingPath] = useState("");
   const hash = useSyncExternalStore(subscribeToHash, () => window.location.hash, () => "");
-  const dict = getDictSync(locale);
-  const copy = traditional ? {
+  const copy = native ?? (traditional ? {
     message: "我們會使用必要的 Cookie 維持網站運作。你可以選擇是否同意使用分析 Cookie，幫助我們改善網站。",
     accept: "同意分析 Cookie",
     decline: "僅使用必要 Cookie",
-  } : dict.cookie;
+  } : getDictSync(locale).cookie);
   const consent = useSyncExternalStore(subscribeConsentStore, getConsentSnapshot, getServerConsentSnapshot);
 
   useEffect(() => {
@@ -85,15 +85,16 @@ function ConsentPrompt({ traditional }: { traditional: boolean }) {
     }
   };
 
+  if (native && !("/" + native.locale === pathname || pathname.startsWith("/" + native.locale + "/"))) return null;
   if (!COOKIE_BANNER_ENABLED || consent === "pending" || !isCookieBannerPath(pathname, hash)
     || hasSensitiveAnalyticsQuery(search.toString())) return null;
 
   if (consent !== "unknown" && editingPath !== pathname) {
-    if (!pathname.endsWith("/privacy")) return null;
+    if (native ? pathname !== "/" + native.locale : !pathname.endsWith("/privacy")) return null;
     return (
       <button type="button" className="mx-auto block min-h-11 p-3 underline print:hidden"
         onClick={() => setEditingPath(pathname)}>
-        {traditional ? "更改分析 Cookie 設定" : locale === "zh" ? "更改分析 Cookie 设置" : "Change analytics cookie settings"}
+        {native ? native.change : traditional ? "更改分析 Cookie 設定" : locale === "zh" ? "更改分析 Cookie 设置" : "Change analytics cookie settings"}
       </button>
     );
   }
