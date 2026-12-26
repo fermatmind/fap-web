@@ -24,7 +24,7 @@ const en = {
   columns: ["Assessment", "Focus", "Format", "Result"],
   compare: [
     ["GTA 6 Character Quiz", "Crew decisions in Vice City", "12 scenarios · about 2 min", "A character match and optional co-op roles"],
-    ["MBTI test", "Everyday personality preferences", "93 or 144 items", "Four preference pairs"],
+    ["MBTI test", "Everyday personality preferences", "36 or 144 items", "Four preference pairs"],
     ["Holland Career Interest Test", "Work activities", "60 items", "Six interest areas and a three-letter code"],
     ["FermatMind Career Assessment", "Interests, work style and setting", "94 items", "A career exploration report"],
   ],
@@ -55,7 +55,7 @@ const zh = {
   columns: ["测评", "关注什么", "作答方式", "你会看到"],
   compare: [
     ["GTA 6 角色测试", "罪恶都市里的临场分工", "12 道情境题 · 约 2 分钟", "角色匹配，可邀请好友组队"],
-    ["MBTI 测试", "日常人格偏好", "93 / 144 题", "四组人格偏好"],
+    ["MBTI 测试", "日常人格偏好", "36 / 144 题", "四组人格偏好"],
     ["霍兰德职业兴趣测试", "喜欢做哪些工作活动", "60 题", "六类兴趣及三字代码"],
     ["费马职业测试", "兴趣、工作方式与环境偏好", "94 题", "职业探索报告"],
   ],
@@ -86,7 +86,7 @@ const tw = {
   columns: ["測驗", "想了解的事", "作答方式", "你會看到"],
   compare: [
     ["GTA 6 角色測驗", "罪惡城市的臨場分工", "12 道情境題 · 約 2 分鐘", "角色配對，可以揪朋友組隊"],
-    ["MBTI 測驗", "平常的人格偏好", "93 / 144 題", "四組人格偏好"],
+    ["MBTI 測驗", "平常的人格偏好", "36 / 144 題", "四組人格偏好"],
     ["霍蘭德職涯興趣測驗", "喜歡哪些工作活動", "60 題", "六類興趣與三碼代號"],
     ["費馬職涯測驗", "興趣、工作方式與環境偏好", "94 題", "職涯探索報告"],
   ],

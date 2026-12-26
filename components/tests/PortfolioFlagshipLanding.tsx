@@ -248,10 +248,17 @@ type FacetExamples = {
   cases: readonly { id: string; labels: Record<DisplayLocale, string> }[];
   answers: (quiz: Questionnaire, id: string) => QuestionnaireAnswers;
 };
+const currentMbtiCount = {
+  en: "36 or 144 questions",
+  zh: "36 或 144 题",
+  "zh-TW": "36 或 144 題",
+};
+
 type FlagshipConfig = {
   copy: Record<DisplayLocale, LandingCopy>;
   workedExampleId?: string;
   related?: typeof wordSkillsRelated;
+  mbtiComparisonCount?: Record<DisplayLocale, string>;
   relatedPaths?: readonly string[];
   questionStimulus?: (questionId: string, locale: DisplayLocale) => { src: string; alt: string } | undefined;
   omitGuideIds?: readonly string[];
@@ -293,7 +300,7 @@ const catalog: Record<string, FlagshipConfig> = {
     imagePath: id => `/images/quiz-portraits/pony-role-symbols/${id}.webp`, presentation: ponyRolePresentation },
   "moral-dilemma-test": { slot: "C", copy: moralDilemma, sampleIds: ["consequences", "principles", "care"],
     imagePath: id => `/images/quiz-portraits/dilemma-question-symbols/${id}.webp`, presentation: moralDilemmaPresentation },
-  "moral-alignment": { slot: "B", copy: moralAlignment, presentation: alignmentPresentation, charts: alignmentSamples,
+  "moral-alignment": { mbtiComparisonCount: currentMbtiCount, slot: "B", copy: moralAlignment, presentation: alignmentPresentation, charts: alignmentSamples,
     note: (quiz, _question, option, locale, key) => ui[locale].chosen(quiz.directions.find(direction => direction.id === option.directionId)!.title[key]),
     notice: noDraftNotice },
   "logical-reasoning": { slot: "B", copy: logicalPractice, practice: true, presentation: logicalPracticePresentation },
@@ -416,7 +423,7 @@ const catalog: Record<string, FlagshipConfig> = {
     imagePath: id => `/images/quiz-portraits/thrones-role-symbols/${id}.webp`, presentation: gameOfThronesPresentation },
   "amazing-digital-circus": { slot: "C", copy: digitalCircus, sampleIds: ["pomni", "jax", "zooble"],
     imagePath: id => `/images/quiz-portraits/digital-circus-symbols/${id}.webp`, presentation: digitalCircusPresentation },
-  "aura-color": { slot: "C", copy: auraColor, sampleIds: ["red", "green", "indigo"], imageExtension: "png",
+  "aura-color": { mbtiComparisonCount: currentMbtiCount, slot: "C", copy: auraColor, sampleIds: ["red", "green", "indigo"], imageExtension: "png",
     workedExampleId: "aura-examples", WorkedExamples: AuraColorResultExamples },
   "adult-age-preferences": { slot: "B", copy: adultAge, examples: adultAgeExamples, presentation: adultAgePresentation,
     workedExampleId: "age-result-examples", WorkedExamples: AdultAgePreferencesExamples },
@@ -424,7 +431,7 @@ const catalog: Record<string, FlagshipConfig> = {
     imageExtension: "svg", presentation: philosopherPresentation, workedExampleId: "philosopher-examples", WorkedExamples: PhilosopherResultExamples },
   "moon-phase": { slot: "C", copy: moonPhase, sampleIds: ["new-moon", "full-moon", "waning-crescent"],
     imagePath: moonPhaseImage, presentation: moonPresentation, workedExampleId: "moon-phase-examples", WorkedExamples: MoonPhaseExamples },
-  "tsundere-dere-type": { slot: "C", copy: dereType, sampleIds: ["tsundere", "kuudere", "deredere"],
+  "tsundere-dere-type": { mbtiComparisonCount: currentMbtiCount, slot: "C", copy: dereType, sampleIds: ["tsundere", "kuudere", "deredere"],
     imagePath: id => `/images/quiz-portraits/dere-original-symbols/${id}.png`, presentation: derePresentation, omitGuideIds: ["privacy"],
     notice: { zh: "这份测试不保存答题进度。刷新、切换语言或离开测试后，需要重新开始。",
       "zh-TW": "這份測驗不會儲存作答進度。重新整理、切換語言或離開後，會從第一題開始。",
@@ -457,7 +464,7 @@ const catalog: Record<string, FlagshipConfig> = {
     }, url: "https://www.amnh.org/explore/ology/ology-cards/279-unicorn?view=modal" }] },
   "hogwarts-house-quiz": { slot: "C", copy: hogwarts, sampleIds: ["gryffindor", "ravenclaw", "slytherin"],
     imagePath: id => `/images/quiz-portraits/four-house-symbols/${id}.webp`, presentation: hogwartsPresentation },
-  "spirit-animal": { slot: "C", copy: spiritAnimal, sampleIds: ["wolf", "dolphin", "otter"],
+  "spirit-animal": { mbtiComparisonCount: currentMbtiCount, slot: "C", copy: spiritAnimal, sampleIds: ["wolf", "dolphin", "otter"],
     imagePath: id => `/images/quiz-portraits/spirit-animal-symbols/${id}.webp`, presentation: spiritAnimalPresentation,
     additionalGuide: locale => locale === "zh-TW" ? archetypeEditorial("spirit-animal", "sections", spiritAnimalSections) : spiritAnimalSections,
     extraReferences: locale => [{ title: { en: "National Museum of the American Indian · Honoring Animal Relatives",
@@ -748,7 +755,11 @@ export function PortfolioFlagshipLanding({ quiz, locale, template: Template = Te
           : edit.intro, facts: edit.facts, formula: edit.formula, faq,
         benefits: edit.deliverables.map(([heading, body]) => [heading, body]),
         explore: related.map(([heading, body, label]) => [heading, body, label]),
-        compare: [[title, ...text.current], ...related.map(([heading, brief, , count, result]) => [heading, brief, count, result])],
+        compare: [[title, ...text.current], ...related.map(([heading, brief, , count, result]) => [
+          heading, brief,
+          heading.startsWith("MBTI ") ? config.mbtiComparisonCount?.[locale] ?? count : count,
+          result,
+        ])],
       }}
       start={`${entry}/take${locale === "zh-TW" ? "" : "?start=1"}`}
       endStartLabel={text.endStart} guideHref={profiles[0].link.href} profilesId="questionnaire-results" profiles={profiles}
