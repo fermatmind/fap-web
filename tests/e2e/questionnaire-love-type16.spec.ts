@@ -1,3 +1,4 @@
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
 import { test, expect, type Page } from "@playwright/test";
 import quiz from "../../lib/questionnaires/data/love-type-16.json";
@@ -70,7 +71,7 @@ for (const l of ["en", "zh"] as const) {
 test("@release love-type-16 public canonicals/hreflang/schema, private-query ignored OG and unknown identities", async ({ page, request }) => {
   for (const l of ["en", "zh"] as const) for (const p of [null, quiz.profiles[0], quiz.profiles[15]]) {
     const url = p ? `${path(l)}/results/${p.id}` : path(l); await page.goto(url); await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${url}`);
-    for (const [lang, other] of [["en", "en"], ["zh-CN", "zh"], ["x-default", "en"]] as const) await expect(page.locator(`link[rel="alternate"][hreflang="${lang}"]`)).toHaveAttribute("href", `https://fermatmind.com${p ? `${path(other)}/results/${p.id}` : path(other)}`);
+    if (p) await expectReadingLanguages(page, `/tests/explore/love-type-16/results/${p.id}`); else for (const [lang, other] of [["en", "en"], ["zh-CN", "zh"], ["x-default", "en"]] as const) await expect(page.locator(`link[rel="alternate"][hreflang="${lang}"]`)).toHaveAttribute("href", `https://fermatmind.com${path(other)}`);
     const schema = await page.locator('script[type="application/ld+json"]').allTextContents(); expect(schema.length).toBeGreaterThan(0); expect(schema.join(" ")).not.toMatch(/LT_PACE_01|"answers"|"counts"|AggregateRating/);
     const image = `/og/fun/love-type-16?locale=${l}${p ? `&portrait=${p.id}` : ""}`, r = await request.get(image); expect(r.status()).toBe(200); const bytes = await r.body(); expect(bytes.readUInt32BE(16)).toBe(1200); expect(bytes.readUInt32BE(20)).toBe(630); const sentinel = await request.get(image + "&counts=PRIVATE&answers=SYNTHETIC_PRIVATE&compatible=LCRO"); expect(sentinel.status()).toBe(200); expect(await sentinel.body()).toEqual(bytes);
   }

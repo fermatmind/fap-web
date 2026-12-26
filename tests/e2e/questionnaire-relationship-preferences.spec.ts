@@ -1,3 +1,5 @@
+import { checkInlineAndOpenTake } from "./helpers/foundation-entry";
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { seedAnalyticsConsent } from "./helpers/consent";
 import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
@@ -12,9 +14,7 @@ function witness(a:number,b:number){const row=source.source_count_vectors.find(v
 function profile(leaders:string[]){const key=leaders.slice().sort().join("|");const p=quiz.profiles.find(p=>p.directionIds.slice().sort().join("|")===key);if(!p)throw Error("Profile missing");return p;}
 test.beforeEach(async({page})=>{const cdp=await page.context().newCDPSession(page);await cdp.send("Network.enable");await cdp.send("Network.setBlockedURLs",{urls:["*/api/v0.5/seo/attribution/events*","*/api/track*","*googletagmanager.com/*","*google-analytics.com/*","*hm.baidu.com/*"]});});
 async function start(page: Page, locale: "en" | "zh") {
-  const take = `/${locale}/tests/explore/relationship-preferences/take`;
-  await page.locator("#take-test [data-explore-start]").click();
-  await page.waitForURL(url => url.pathname === take);
+  await checkInlineAndOpenTake(page, `/${locale}/tests/explore/relationship-preferences`);
   await expect(page.locator("#take-test").getByRole("radio").first()).toBeVisible({ timeout: 30000 });
 }
 async function finish(page: Page, locale: "en" | "zh", row: Witness, full = true) {
@@ -34,7 +34,7 @@ async function finish(page: Page, locale: "en" | "zh", row: Witness, full = true
 }
 for(const locale of["en","zh"]as const){const zh=locale==="zh",entry=`/${locale}/tests/explore/relationship-preferences`;
  test(`@release Relationship arrangements ${locale}: hub,keyboard,24sourcechoices,bothdimensions,all6fullreadings,publicguide and retake`,async({page})=>{
-  await page.setViewportSize({width:390,height:844});const posts:string[]=[];page.on("request",r=>{if(r.method()==="POST"&&/LOVE_TYPE_PC_|answers|pairedDimensions/.test(r.postData()??""))posts.push(r.url());});await page.goto(`/${locale}/tests`);await page.locator("#more-tests").getByRole("link",{name:quiz.title[locale],exact:true}).click();await expect(page.getByRole("heading",{level:1})).toHaveText(quiz.title[locale]);await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href","https://fermatmind.com"+entry);await start(page,locale);await page.getByRole("button",{name:zh?"下一题":"Next",exact:true}).click();await expect(page.getByRole("status")).toContainText(zh?"请选择":"Choose an option");await finish(page,locale,witness(12,12));
+  await page.setViewportSize({width:390,height:844});const posts:string[]=[];page.on("request",r=>{if(r.method()==="POST"&&/LOVE_TYPE_PC_|answers|pairedDimensions/.test(r.postData()??""))posts.push(r.url());});await page.goto(`/${locale}/tests`);await page.locator("#more-tests").getByRole("link",{name:quiz.title[locale],exact:true}).click();await expect(page.getByRole("heading",{level:1})).toHaveText(quiz.title[locale]);await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href","https://fermatmind.com"+entry);await start(page,locale);await page.getByRole("button",{name:zh?"下一题":"Next",exact:true}).click();await expect(page.locator("#take-test").getByRole("status")).toContainText(zh?"请选择":"Choose an option");await finish(page,locale,witness(12,12));
   const first=profile(witness(12,12).axes[0].leaders);await page.locator('[data-paired-dimension="CONNECTION_AUTONOMY"]').getByRole("link",{name:zh?"阅读本维度的公开说明":"Read this dimension’s public explanation",exact:true}).click();await expect(page.getByRole("heading",{level:1})).toHaveText(first.title[locale]);await expect(page.locator("[data-paired-dimension]")).toHaveCount(0);for(const s of first.sections)for(const p of s.paragraphs)await expect(page.locator(`#report-${s.id}`)).toContainText(p[locale]);await page.getByRole("link",{name:zh?"免费开始完整测试":"Start the full test for free",exact:true}).click();await start(page,locale);await finish(page,locale,witness(0,0));await page.getByRole("button",{name:zh?"再测一次":"Retake",exact:true}).click();await finish(page,locale,witness(6,6));await page.getByRole("button",{name:zh?"再测一次":"Retake",exact:true}).click();await expect(page.getByRole("radio").first()).not.toBeChecked();expect(posts).toEqual([]);expect(new URL(page.url()).search).toBe("");
  });
  test(`@release Relationship arrangements ${locale}: profile answers stay local while editing and navigation clears them`, async ({ page }) => {
@@ -51,7 +51,7 @@ for(const locale of["en","zh"]as const){const zh=locale==="zh",entry=`/${locale}
  });
 }
 test("@release Relationship arrangements all14native completebodies,dedicatedSEO,bilingual images and closed sourceidentities",async({page,request})=>{
- for(const locale of["en","zh"]as const){for(const p of quiz.profiles){const path=`/${locale}/tests/explore/relationship-preferences/results/${p.id}`;expect((await page.goto(path))?.status()).toBe(200);await expect(page.getByRole("heading",{level:1})).toHaveText(p.title[locale]);await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href","https://fermatmind.com"+path);await expect(page.locator('link[rel="alternate"][hreflang="zh-CN"]')).toHaveAttribute("href",`https://fermatmind.com/zh/tests/explore/relationship-preferences/results/${p.id}`);for(const s of p.sections)for(const t of s.paragraphs)await expect(page.locator(`#report-${s.id}`)).toContainText(t[locale]);await expect(page.locator("[data-paired-dimension]")).toHaveCount(0);}
+ for(const locale of["en","zh"]as const){for(const p of quiz.profiles){const path=`/${locale}/tests/explore/relationship-preferences/results/${p.id}`;expect((await page.goto(path))?.status()).toBe(200);await expect(page.getByRole("heading",{level:1})).toHaveText(p.title[locale]);await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href","https://fermatmind.com"+path);await expectReadingLanguages(page, `/tests/explore/relationship-preferences/results/${p.id}`);for(const s of p.sections)for(const t of s.paragraphs)await expect(page.locator(`#report-${s.id}`)).toContainText(t[locale]);await expect(page.locator("[data-paired-dimension]")).toHaveCount(0);}
   for(const index of[-1,0,4,5]){const p=index<0?null:quiz.profiles[index],res=await request.get(`/og/fun/relationship-preferences?locale=${locale}&v=${quiz.version}${p?"&portrait="+p.id:""}`);expect(res.status()).toBe(200);const bytes=await res.body();expect(bytes.readUInt32BE(16)).toBe(1200);expect(bytes.readUInt32BE(20)).toBe(630);}
  }for(const path of["/en/tests/explore/relationship-preferences/results/CONNECTION_PRIORITY","/zh/tests/explore/relationship-preferences/results/unknown","/og/fun/relationship-preferences?portrait=LOVE_TYPE"])expect((await request.get(path)).status()).toBe(404);
 });

@@ -1,3 +1,4 @@
+import { archiveSessionCopy } from "../../components/entertainment/landing/foundation/archiveSessionCopy";
 import { test, expect, type Page } from "@playwright/test";
 import quiz from "../../lib/questionnaires/data/energy-flow.json";
 import { seedAnalyticsConsent } from "./helpers/consent";
@@ -54,7 +55,7 @@ test("@release energy-flow all10 public pages, canonical/noindex/schema and10loc
     const url = p ? `${path(l)}/results/${p.id}` : path(l); await page.goto(url); await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${url}`);
     await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
     await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(0);
-    for (const s of p ? p.sections : quiz.guide) for (const t of s.paragraphs) await expect(page.locator("main").last()).toContainText(t[l]); const schema = await page.locator('script[type="application/ld+json"]').allTextContents(); expect(schema.length).toBeGreaterThan(0); expect(schema.join(" ")).not.toMatch(/EFR_1_01|"answers"|"mean"|AggregateRating/);
+    for (const s of p ? p.sections : quiz.guide) for (const t of s.paragraphs) await expect(page.locator("main").last()).toContainText(p ? t[l] : archiveSessionCopy(t[l], l)); const schema = await page.locator('script[type="application/ld+json"]').allTextContents(); expect(schema.length).toBeGreaterThan(0); expect(schema.join(" ")).not.toMatch(/EFR_1_01|"answers"|"mean"|AggregateRating/);
     const image = `/og/fun/energy-flow?locale=${l}${p ? `&portrait=${p.id}` : ""}`, r = await request.get(image); expect(r.status()).toBe(200); const bytes = await r.body(); expect(bytes.readUInt32BE(16)).toBe(1200); expect(bytes.readUInt32BE(20)).toBe(630); const sentinel = await request.get(image + "&mean=4.3&answers=SYNTHETIC_PRIVATE"); expect(sentinel.status()).toBe(200); expect(await sentinel.body()).toEqual(bytes);
   }
   expect((await request.get("/en/tests/explore/energy-flow/results/night-owl")).status()).toBe(404); expect((await request.get("/og/fun/energy-flow?portrait=night-owl")).status()).toBe(404); expect((await request.get("/og/fun/energy-flow?locale=fr")).status()).toBe(404);

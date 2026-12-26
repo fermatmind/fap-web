@@ -1,3 +1,5 @@
+import { expectReadingLanguages } from "./helpers/result-alternates";
+import { checkProgressDisclosure, restartAfterRefresh } from "./helpers/foundation-entry";
 import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import type { Questionnaire } from "../../lib/questionnaires/types";
@@ -34,11 +36,11 @@ for (const locale of ["en", "zh"] as const) {
     page.on("request", r => { if (r.method() === "POST" && /MATURITY_/.test(r.postData() ?? "")) leaks.push(r.url()); });
     await page.goto(`/${locale}/tests`); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
-    await expect(page.getByText(zh ? "原创成熟度自我观察 · 完整结果免费" : "Original maturity self-reflection · Full results free", { exact: true })).toBeVisible();
+    await expect(page.locator("[data-ent-foundation] [data-hero-facts]")).toContainText(zh ? "免注册" : "No sign-up");
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
     await expect(page.getByRole("link", { name: zh ? "了解MBTI与题本选择" : "Explore MBTI and its versions" })).toHaveCount(0);
     await page.getByRole("button", { name: zh ? "开始测试" : "Start test", exact: true }).click();
-    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     await finish(page, locale, "patterns");
     const guide = page.locator(`[data-maturity-profile="emotion-pause"] a[href="${entry}/results/emotion-pause"]`);
     await expect(guide).toHaveAttribute("target", "_blank");
@@ -53,12 +55,13 @@ for (const locale of ["en", "zh"] as const) {
   });
   test(`@release Maturity four-topic reflection ${locale}: refresh and language change start with blank answers`, async ({ page }) => {
     await page.goto(entry);
-    await expect(page.getByText(zh ? "这份测试不保存答题进度" : "This quiz does not save your progress", { exact: false }).first()).toBeVisible();
+    await checkProgressDisclosure(page, zh);
     await page.getByRole("button", { name: zh ? "开始测试" : "Start test", exact: true }).click();
     const first = await page.locator("legend").first().textContent();
     await page.locator('input[value="2"]').check();
     await expect(page.locator("legend").first()).not.toHaveText(first!);
     await page.reload();
+    await restartAfterRefresh(page);
     await expect(page.locator("legend").first()).toHaveText(first!);
     await expect(page.getByRole("radio").first()).not.toBeChecked();
     await expect(page.getByRole("checkbox")).toHaveCount(0);
@@ -91,7 +94,7 @@ test("@release Maturity four-topic reflection all8public full guides, bilingual 
     expect((await page.goto(path))?.status()).toBe(200); await expect(page.getByRole("heading", { level: 1 })).toHaveText(profile.title[locale]);
     await expect(page.locator("[data-maturity-facet]")).toHaveCount(0);
     for (const section of profile.sections) await expect(page.locator(`#report-${section.id} h2`)).toHaveText(section.title[locale]);
-    await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com/en/tests/explore/maturity-test/results/${profile.id}`);
+    await expectReadingLanguages(page, `/tests/explore/maturity-test/results/${profile.id}`);
     await expect(page.getByRole("link", { name: locale === "zh" ? "免费开始完整测试" : "Start the full test for free", exact: true })).toHaveAttribute("href", `/${locale}/tests/explore/maturity-test#take-test`);
     const image = await request.get(`/og/fun/maturity-test?locale=${locale}&portrait=${profile.id}&v=1.0.0`); expect(image.status()).toBe(200); const b = await image.body(); expect(b.readUInt32BE(16)).toBe(1200); expect(b.readUInt32BE(20)).toBe(630);
   }

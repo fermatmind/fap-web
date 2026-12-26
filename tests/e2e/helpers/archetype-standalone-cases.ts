@@ -1,10 +1,12 @@
+import { admitted } from "../../../components/entertainment/landing/foundation/admission";
+import { archiveLandingEnabled } from "../../../components/entertainment/landing/foundation/archiveScope";
 import { seedAnalyticsConsent } from "./consent";
 import { test, expect, type Page } from "@playwright/test";
 import { archetypeResultName } from "../../../lib/questionnaires/archetypeResultCard";
-import { isArchivedEntertainmentPath } from "../../../lib/seo/discoverabilityExposurePolicy";
+import { expectReadingLanguages } from "./result-alternates";
 import type { Questionnaire } from "../../../lib/questionnaires/types";
 
-export function archetypeStandaloneCases(quiz: Questionnaire, label: string, winner: string, questionIdPrefix: string) {
+export function archetypeStandaloneCases(quiz: Questionnaire, label: string, winner: string, questionIdPrefix: string, landingTitle = quiz.title) {
   const questionId = new RegExp(`${questionIdPrefix}_[0-9]{2}`, "u");
 
   async function finish(page: Page, locale: "en" | "zh", mode: "unique" | "tie") {
@@ -52,9 +54,16 @@ export function archetypeStandaloneCases(quiz: Questionnaire, label: string, win
       });
       await page.goto(`/${locale}/tests`);
       await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
-      await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
+      await expect(page.getByRole("heading", { level: 1 })).toHaveText(landingTitle[locale]);
       await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
       await page.getByRole("button", { name: zh ? "开始测试" : "Start test", exact: true }).first().click();
+      if (admitted(quiz.slug, locale) && !archiveLandingEnabled(quiz.slug, locale)) {
+        await expect(page).toHaveURL(entry);
+        await expect(page.locator('#ent-activity [data-stage="answer"]')).toBeVisible();
+        await expect(firstRadio(page).first()).toBeVisible();
+        // Exercise the direct take route and its search policy separately.
+        expect((await page.goto(entry + "/take"))?.status()).toBe(200);
+      }
       await expect(page).toHaveURL(new RegExp(`${entry}/take(?:[?]start=1)?$`));
       await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
       await page.locator("#take-test [data-questionnaire-next]").click();
@@ -123,10 +132,5 @@ export function archetypeStandaloneCases(quiz: Questionnaire, label: string, win
 }
 
 export async function expectArchetypeGuideAlternates(page: Page, slug: string, profileId: string) {
-  if (isArchivedEntertainmentPath(`/en/tests/explore/${slug}/results/${profileId}`)) {
-    await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /^noindex, follow(?:,|$)/);
-    await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(0);
-  } else {
-    await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com/en/tests/explore/${slug}/results/${profileId}`);
-  }
+  await expectReadingLanguages(page, `/tests/explore/${slug}/results/${profileId}`);
 }

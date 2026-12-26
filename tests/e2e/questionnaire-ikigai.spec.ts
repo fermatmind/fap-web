@@ -1,3 +1,4 @@
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { seedAnalyticsConsent } from "./helpers/consent";
 import { isArchivedEntertainmentPath } from "../../lib/seo/discoverabilityExposurePolicy";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
@@ -41,14 +42,14 @@ for (const locale of ["en", "zh"] as const) {
     page.on("request", request => { if (request.method() === "POST" && /IKIGAI_[0-9]{2}/.test(request.postData() ?? "")) posts.push(request.url()); });
     await page.goto(`/${locale}/tests`); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
-    await expect(page.getByText(zh ? "原创四组交叠探索 · 完整结果免费" : "Original four-overlap exploration · Full results free", { exact: true })).toBeVisible();
+    await expect(page.locator("[data-ent-foundation] [data-hero-facts]")).toContainText(zh ? "免注册" : "No sign-up");
     await expect(page.locator('link[rel="canonical"]')).toHaveCount(1);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
     await expect(page.getByRole("link", { name: zh ? "了解MBTI与题本选择" : "Explore MBTI and its versions" })).toHaveCount(0);
     await page.locator("[data-explore-start]:visible").first().click();
     await expect(page.locator("#take-test").getByRole("radio").first()).toBeVisible({ timeout: 30000 });
     await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click();
-    await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     await finish(page, locale, "passion");
     await expect(page.getByRole("link", { name: zh ? "了解MBTI与题本选择" : "Explore MBTI and its versions" })).toHaveAttribute("href", /target_action=questionnaire_result_mbti/);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
@@ -93,7 +94,7 @@ test("@release Four overlap exploration all8public full guides, bilingual images
       await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /^noindex, follow(?:,|$)/u);
       await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(0);
     } else {
-      await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com/en/tests/explore/ikigai/results/${profile.id}`);
+      await expectReadingLanguages(page, `/tests/explore/ikigai/results/${profile.id}`);
     }
     await expect(page.getByRole("link", { name: locale === "zh" ? "免费开始完整测试" : "Start the full test for free", exact: true })).toHaveAttribute("href", `/${locale}/tests/explore/ikigai#take-test`);
     const image = await request.get(`/og/fun/ikigai?locale=${locale}&portrait=${profile.id}&v=1.0.0`); expect(image.status()).toBe(200);

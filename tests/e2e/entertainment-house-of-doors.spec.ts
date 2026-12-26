@@ -10,7 +10,7 @@ const routes = [
 for(const locale of ["en","zh"] as const)test(`@release house-of-doors ${locale}: ten real branches, complete endings, back-edit pruning and responsive entry`,async({page,request})=>{
  test.setTimeout(120000);const zh=locale==="zh",path=`/${locale}/tests/explore/house-of-doors`;
  await page.addInitScript(()=>localStorage.setItem("fm_consent_v1",JSON.stringify({analytics:"denied",updatedAt:new Date().toISOString()})));
- await page.goto(path);await expect(page.locator('h1')).toHaveText(quiz.title[locale]);await expect(page.locator('.explore-intro-meta')).toContainText('3–4');
+ await page.goto(path);await expect(page.locator('h1')).toHaveText(quiz.title[locale]);await expect(page.locator('.heroLinks + .trust')).toContainText('3–4');
  for(const width of [390,1440]){await page.setViewportSize({width,height:900});await expect(page.locator('[data-explore-start]')).toBeEnabled();await page.evaluate(()=>document.fonts.ready);await page.waitForTimeout(500);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);await page.screenshot({path:test.info().outputPath(`house-${locale}-${width}.png`),fullPage:true});}
  await page.locator('[data-explore-start]').click();
  await expect(page).toHaveURL(new RegExp(`${path}/take(?:[?]start=1)?$`));

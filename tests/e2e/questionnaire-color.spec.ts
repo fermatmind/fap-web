@@ -1,3 +1,4 @@
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { seedAnalyticsConsent } from "./helpers/consent";
 import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
@@ -47,7 +48,7 @@ for (const locale of ["en", "zh"] as const) {
     await expect(page.getByRole("link", { name: zh ? "了解MBTI与题本选择" : "Explore MBTI and its versions" })).toHaveCount(0);
     await page.locator("#take-test [data-explore-start]").click();
     await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click();
-    await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     const profile = await complete(page, locale, "RED");
     expect(profile.directionIds).toEqual(["RED"]);
     await expect(page.locator('[data-archetype-core-assessment="BIG5_OCEAN"] a')).toHaveAttribute("href", `/${locale}/tests/big-five-personality-test-ocean-model`);
@@ -56,7 +57,7 @@ for (const locale of ["en", "zh"] as const) {
     await page.locator(`#take-test a[href="${entry}/results/${profile.id}"]`).click();
     const guide = await guidePromise;
     await expect(guide.getByRole("heading", { level: 1 })).toHaveText(profile.title[locale]);
-    await expect(guide.locator('link[rel="alternate"][hreflang="zh-CN"]')).toHaveAttribute("href", `https://fermatmind.com/zh/tests/explore/response-color/results/${profile.id}`);
+    await expectReadingLanguages(guide, `/tests/explore/response-color/results/${profile.id}`);
     await guide.close();
     await page.getByRole("button", { name: zh ? "再测一次" : "Retake", exact: true }).click();
     const tied = await complete(page, locale, "all-A"); expect(tied.directionIds).toHaveLength(4);
@@ -133,19 +134,25 @@ for (const locale of ["en", "zh"] as const) {
 }
 
 for (const locale of ["en", "zh"] as const) {
-  test(`@release Color ${locale}: the server-rendered start form works before scripts load`, async ({ page }) => {
+  test(`@release Color ${locale}: server-rendered anchor locates the activity before scripts load and hydration enables answering`, async ({ page }) => {
     let releaseScripts!: () => void;
     const scriptsReady = new Promise<void>(resolve => { releaseScripts = resolve; });
     await page.route("**/_next/static/chunks/*.js", async route => { await scriptsReady; await route.continue(); });
     try {
       await page.goto(`/${locale}/tests/explore/response-color`, { waitUntil: "commit" });
       await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
-      const start = page.locator("#take-test [data-explore-start]");
-      await expect(start).toBeEnabled();
-      await start.click();
-      await expect(page).toHaveURL(new RegExp(`/${locale}/tests/explore/response-color/take(?:[?]start=1)?$`));
+      const start = page.locator(".heroLinks [data-ent-start]").first();
+      await expect(start).toHaveAttribute("href", "#ent-activity");
+      await start.click({ noWaitAfter: true });
+      // Scripts are deliberately held, so the load event is still pending.
+      await expect.poll(() => new URL(page.url()).hash).toBe("#ent-activity");
+      const button = page.locator("#ent-activity #take-test [data-explore-start]");
+      await expect(button).toBeVisible();
+      await expect(button).toBeDisabled();
       await expect(page.getByRole("radio")).toHaveCount(0);
       releaseScripts();
+      await expect(button).toBeEnabled();
+      await button.click();
       await page.locator(`input[name="${quiz.questions[0].id}"]`).first().click();
       await expect(page.locator(`input[name="${quiz.questions[1].id}"]`).first()).toBeAttached();
     } finally { releaseScripts(); }

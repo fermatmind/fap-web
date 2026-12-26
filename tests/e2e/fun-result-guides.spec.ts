@@ -29,7 +29,7 @@ for (const locale of ["en", "zh"] as const) for (const slug of ["date-plan-detou
       await expect(page.getByRole("heading", { level: 1 })).toHaveText(peer.title[locale]);
       await page.locator(`a[href="${entry}#take-test"]`).last().click();
       await page.locator("#take-test [data-explore-start]").click();
-      await expect(page.locator('[data-questionnaire-take] #take-test')).toHaveAttribute("data-stage", "answer", { timeout: 15000 });
+      await expect(page.locator("#take-test")).toHaveAttribute("data-stage", "answer", { timeout: 15000 });
       for (const q of native.questions) {
         const option = q.options.find(o => o.directionId === profile.directionIds[0]) ?? q.options[0];
         await page.locator(`#take-test input[name="${q.id}"][value="${option.id}"]`).click();

@@ -1,3 +1,4 @@
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
 import { seedAnalyticsConsent } from "./helpers/consent";
 import { test, expect, type Page } from "@playwright/test";
@@ -46,7 +47,7 @@ for (const locale of ["en", "zh"] as const) {
     await expect(page.locator("#take-test a[href*='mbti']")).toHaveCount(0);
     await page.locator("[data-explore-start]:visible").first().click();
     await expectQuestionFocus(page);
-    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     await finish(page, locale, true);
     await expect(page.locator("#take-test a[href*='mbti']")).toHaveCount(0); await expect(page.locator(`[data-b3-next-step="interaction"] a[href="/${locale}/tests/eq-test-emotional-intelligence-assessment"]`)).toBeVisible();
     expect(new URL(page.url()).search).toBe(""); expect(posts).toEqual([]);
@@ -77,7 +78,7 @@ test("@release Communication adaptability practice all10native full guides,12bil
       const path = `/${locale}/tests/explore/communication-adaptability/results/${p.id}`;
       expect((await page.goto(path))?.status()).toBe(200); await expect(page.getByRole("heading", { level: 1 })).toHaveText(p.title[locale]); await expect(page).toHaveTitle(`${p.seo!.title[locale]} | FermatMind`); await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", p.seo!.description[locale]); await expect(page.locator("[data-practice-correct]")).toHaveCount(0);
       for (const section of p.sections) { const own = page.locator(`#report-${section.id}`); await expect(own.getByRole("heading", { level: 2 })).toHaveText(section.title[locale]); for (const text of section.paragraphs) await expect(own).toContainText(text[locale]); }
-      await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com/en/tests/explore/communication-adaptability/results/${p.id}`);
+      await expectReadingLanguages(page, `/tests/explore/communication-adaptability/results/${p.id}`);
       const image = await request.get(`/og/fun/communication-adaptability?locale=${locale}&portrait=${p.id}`); expect(image.status()).toBe(200); expect(image.headers()["content-type"]).toContain("image/png");
     }
   }

@@ -56,7 +56,7 @@ for (const locale of ["en", "zh"] as const) {
     await page.goto(`/${locale}/tests`); await acceptCookies(page, locale);
     await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
-    await expect(page.getByText(zh ? "原创自我观察问卷 · 完整结果免费" : "Original self-reflection questionnaire · Full results free", { exact: true })).toBeVisible();
+    await expect(page.locator("[data-ent-foundation] [data-hero-facts]")).toContainText(zh ? "免注册" : "No sign-up");
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
     await expect(page.getByRole("link", { name: zh ? "了解Mini 20题独立观察" : "Read about the separate Mini 20-item reflection" })).toHaveCount(0);
     await page.locator("[data-explore-start]").click();

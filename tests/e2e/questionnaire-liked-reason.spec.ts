@@ -1,3 +1,4 @@
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { seedAnalyticsConsent } from "./helpers/consent";
 import { expectQuestionnaireSessionPrivacy } from "./helpers/questionnaire-session-privacy";
 import { test, expect, type Page } from "@playwright/test";
@@ -45,7 +46,7 @@ for (const locale of ["en", "zh"] as const) {
     await expect(page.getByRole("link", { name: zh ? "了解MBTI与题本选择" : "Explore MBTI and its versions" })).toHaveCount(0);
     await page.locator("[data-explore-start]:visible").first().click();
     await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click();
-    await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     const profile = await complete(page, locale, "WARMTH_ATTUNEMENT");
     expect(profile.directionIds).toEqual(["WARMTH_ATTUNEMENT"]);
     const nextStep = page.locator('[data-archetype-core-assessment="BIG5_OCEAN"]');
@@ -56,7 +57,7 @@ for (const locale of ["en", "zh"] as const) {
       page.locator(`#take-test a[href="${entry}/results/${profile.id}"]`).click(),
     ]);
     await expect(guide.getByRole("heading", { level: 1 })).toHaveText(profile.title[locale]);
-    await expect(guide.locator('link[rel="alternate"][hreflang="zh-CN"]')).toHaveAttribute("href", `https://fermatmind.com/zh/tests/explore/likable-person-test/results/${profile.id}`);
+    await expectReadingLanguages(guide, `/tests/explore/likable-person-test/results/${profile.id}`);
     await guide.getByRole("link", { name: zh ? "免费开始完整测试" : "Start the full test for free", exact: true }).click();
     await expect(guide).toHaveURL(url => url.pathname === entry);
     await guide.close();

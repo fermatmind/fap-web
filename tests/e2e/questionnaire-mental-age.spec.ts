@@ -1,35 +1,46 @@
-import {test,expect} from "@playwright/test";
-import {enterMentalAge,finishMentalAge,words} from "./helpers/mental-age";
-for(const locale of ["en","zh"]as const)for(const width of [390,1280])test(`@release mental-age classic ${locale} ${width}: 30 scored / Chinese33 screens, ages, back, language, copy and retake`,async({page,context})=>{
- const w=(en:string,zh:string)=>words(locale,en,zh),other=locale==='en'?'zh':'en';
- await page.setViewportSize({width,height:900});await context.grantPermissions(['clipboard-read','clipboard-write']);
- await page.addInitScript(()=>{sessionStorage.setItem('fm_questionnaire_draft:mental-age',JSON.stringify({version:'fm_mental_age12_v1',savedAt:Date.now(),answers:{MAGE_01:'a'}}));});
- const leak:string[]=[];page.on('request',r=>{if(r.method()==='POST'&&/MAC_\d|MAGE_\d|actualAge|"answers"|"gender"/.test(r.postData()??''))leak.push(r.url());});
- await enterMentalAge(page,locale);
- const age=page.getByLabel(w('Actual age (optional)','实际年龄（选填）'),{exact:true});
- for(const invalid of ['0','126','1.5']){await age.fill(invalid);await page.getByRole('button',{name:w('Begin questions','开始答题'),exact:true}).click();await expect(page.getByRole('status')).toContainText(w('1 to 125','1至125'));}
- if(width===1280){await age.fill('35');await page.getByRole('button',{name:w('Begin questions','开始答题'),exact:true}).click();}else await page.getByRole('button',{name:w('Keep private and begin','保密并开始'),exact:true}).click();
- expect(await page.evaluate(()=>sessionStorage.getItem('fm_questionnaire_draft:mental-age'))).toBeNull();
- await page.locator('[data-questionnaire-next]').click();await expect(page.getByRole('status')).toContainText(w('Choose an option','请选择'));
- await finishMentalAge(page,locale,1,true);
- await expect(page.locator('[data-mental-age-comparison]')).toContainText(width===1280?'+5':w('private','保密'));
- await page.getByRole('button',{name:w('Change actual age','修改实际年龄'),exact:true}).click();
- await page.getByLabel(w('New actual age (empty means private)','新的实际年龄（留空即保密）'),{exact:true}).fill('125');await page.getByRole('button',{name:w('Update comparison','更新对照'),exact:true}).click();
- await expect(page.locator('[data-mental-age-comparison]')).toContainText('-85');await expect(page.locator('[data-mental-age-value]')).toContainText('40');
- await page.getByRole('button',{name:w('Change actual age','修改实际年龄'),exact:true}).click();await page.getByLabel(w('New actual age (empty means private)','新的实际年龄（留空即保密）'),{exact:true}).fill('');await page.getByRole('button',{name:w('Update comparison','更新对照'),exact:true}).click();await expect(page.locator('[data-mental-age-comparison]')).toContainText(w('private','保密'));
- await page.getByRole('button',{name:w('简体中文','English'),exact:true}).click();
- await expect(page.locator('[data-mental-age-value]')).toHaveText(`40${other==='zh'?'岁':' years'}`);
- await page.getByRole('button',{name:'繁體中文',exact:true}).click();
- await expect(page.locator('[data-mental-age-classic]')).toHaveAttribute('lang','zh-TW');
- await expect(page.locator('[data-mental-age-value]')).toHaveText('40歲');
- await expect(page.locator('a[href="/zh-TW/tests/explore/mental-age/results/understanding-your-playful-age"]')).toBeVisible();
- await page.getByRole('button',{name:other==='zh'?'简体中文':'English',exact:true}).click();
- await page.getByRole('button',{name:words(other,'Share Result','一键分享给朋友'),exact:true}).click();
- const shared = await page.evaluate(() => navigator.clipboard.readText());
- expect(shared).toMatch(/40 (?:years|岁)/u);
- expect(shared).not.toMatch(/\b35\b|\b125\b|actualAge|MAC_\d|[?&](?:score|answers)/u);
- expect(shared.split("\n").at(-1)).toBe(`https://fermatmind.com/${other}/tests/explore/mental-age`);
- expect(new URL(page.url()).search).toBe('');expect(leak).toEqual([]);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
- await page.screenshot({path:test.info().outputPath(`${locale}-${width}-classic.png`),fullPage:true});
- await page.getByRole('button',{name:words(other,'Retake','再测一次'),exact:true}).click();await expect(age).toHaveValue('');await expect(page.locator('[data-mental-age-report]')).toHaveCount(0);
-});
+import { test, expect } from "@playwright/test";
+import { enterMentalAge, finishMentalAge } from "./helpers/mental-age";
+
+for (const locale of ["en", "zh"] as const) for (const width of [390, 1280]) {
+  test(`@release mental-age ${locale} ${width}: 30 choices, private comparison, language isolation and restart`, async ({ page, context }) => {
+    const zh = locale === "zh";
+    await page.setViewportSize({ width, height: 900 });
+    await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+    const leaks: string[] = [];
+    page.on("request", r => {
+      if (r.method() === "POST" && /MAC_\d|MAGE_\d|actualAge|"answers"|"gender"/.test(r.postData() ?? "")) leaks.push(r.url());
+    });
+    await enterMentalAge(page, locale);
+    await finishMentalAge(page, locale);
+    const age = page.locator("#age"), gap = page.locator("#gap");
+    for (const invalid of ["0", "126", "1.5"]) {
+      await age.fill(invalid);
+      await expect(gap).toHaveText(zh ? "请输入 1–125 的整数" : "Enter a whole number from 1 to 125.");
+    }
+    await age.fill("35");
+    await expect(gap).toContainText(zh ? "大5岁" : "5 years older");
+    await age.fill("125");
+    await expect(gap).toContainText(zh ? "小85岁" : "85 years younger");
+    await expect(page.locator("#mental-card-heading")).toHaveText(/^40 /);
+    await page.locator("#copy").click();
+    const shared = await page.evaluate(() => navigator.clipboard.readText());
+    expect(shared).toContain("40");
+    expect(shared).not.toMatch(/\b35\b|\b125\b|actualAge|MAC_\d|[?&](?:score|answers)/);
+    expect(shared.split("\n").at(-1)).toBe(`https://fermatmind.com/${locale}/tests/explore/mental-age`);
+    expect(new URL(page.url()).search).toBe("");
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    await page.locator(".agebox button").click();
+    await expect(gap).toBeEmpty();
+    await page.locator("#again").click();
+    await expect(page.locator('[data-question-id="MAC_01"]')).toBeVisible();
+    await expect(page.getByRole("radio", { checked: true })).toHaveCount(0);
+    await expect(page.locator("#mental-card-heading")).toHaveCount(0);
+    for (const language of [zh ? "en" : "zh", "zh-TW"]) {
+      await page.goto(`/${language}/tests/explore/mental-age/take`);
+      await expect(page.locator('[data-question-id="MAC_01"]')).toBeVisible();
+      await expect(page.getByRole("radio", { checked: true })).toHaveCount(0);
+      expect(await page.evaluate(() => sessionStorage.getItem("fm_questionnaire_draft:mental-age"))).toBeNull();
+    }
+    expect(leaks).toEqual([]);
+  });
+}

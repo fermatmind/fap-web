@@ -1,3 +1,4 @@
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { entertainmentGuideProfile, entertainmentGuideStartLabel } from "../../lib/questionnaires/entertainmentGuideSeo";
 import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
@@ -49,7 +50,7 @@ for (const locale of ["en", "zh"] as const) {
     await page.goto(`/${locale}/tests`); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
     await expect(page).toHaveTitle(`${quiz.seoTitle[locale]} | FermatMind`);
-    await page.getByRole("link", { name: zh ? "浏览七种光环颜色的含义" : "Browse all seven aura color meanings" }).click();
+    await page.getByRole("link", { name: zh ? "浏览七种光环颜色的含义" : "Browse all seven aura color meanings" }).first().click();
     await expect(page.locator('[data-ent-result-id="blue"] [data-ent-guide]')).toHaveAttribute("href", `${entry}/results/blue`);
     await page.getByRole("link", { name: zh ? "先看结果示例" : "See sample results" }).click();
     const samples = page.locator("#aura-examples article");
@@ -61,9 +62,20 @@ for (const locale of ["en", "zh"] as const) {
     await expect(samples.nth(1).locator("dd")).toHaveText(["4 / 12", "2 / 12", "5 / 12", "5 / 12", "1 / 12", "2 / 12", "2 / 12"]);
     await samples.nth(0).getByRole("link").click();
     await expect(page.locator('[data-quiz-artwork="blue"]')).toBeVisible();
-    await page.getByRole("navigation", { name: zh ? "面包屑" : "Breadcrumb" }).getByRole("link", { name: quiz.title[locale], exact: true }).click();
+    const parent = page.locator(".fm-article-page-header .fm-article-inline-meta a").filter({ hasText: quiz.title[locale] });
+    await expect(parent).toHaveText(quiz.title[locale]);
+    await expect(parent).toHaveAttribute("href", entry);
+    if (device === "mobile") {
+      await parent.click();
+    } else {
+      const bodyLink = page.locator("main").getByRole("link", { name: quiz.title[locale], exact: true }).last();
+      await expect(bodyLink).toHaveAttribute("href", entry);
+      await bodyLink.click();
+    }
     await expect(page).toHaveURL(new RegExp(`${entry}$`));
-    await expect(page.getByText(zh ? "原创象征测验 · 完整结果免费" : "Original symbolic quiz · Full results free", { exact: true })).toBeVisible();
+    for (const fact of zh ? ["21 题", "免费", "免注册"] : ["21 questions", "Free", "No sign-up"]) {
+      await expect(page.getByText(fact, { exact: true }).first()).toBeVisible();
+    }
     await expect(page.locator('link[rel="canonical"]')).toHaveCount(1);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
     await expect(page.getByRole("link", { name: zh ? "了解MBTI与题本选择" : "Explore MBTI and its versions" })).toHaveCount(0);
@@ -119,7 +131,7 @@ test("@release Aura color symbolic expression all14public full guides, bilingual
     expect((await page.goto(path))?.status()).toBe(200); await expect(page.getByRole("heading", { level: 1 })).toHaveText(entertainmentGuideProfile(quiz.slug, locale, profile).title[locale]);
     await expect(page.locator("[data-archetype-count]")).toHaveCount(0);
     for (const section of profile.sections) await expect(page.locator(`#report-${section.id} h2`)).toHaveText(section.title[locale]);
-    await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com/en/tests/explore/aura-color/results/${profile.id}`);
+    await expectReadingLanguages(page, `/tests/explore/aura-color/results/${profile.id}`);
     await expect(page.getByRole("link", { name: entertainmentGuideStartLabel(quiz.slug, locale), exact: true })).toHaveAttribute("href", `/${locale}/tests/explore/aura-color#take-test`);
     await expect(page.locator(`[data-quiz-artwork="${profile.id}"]`)).toBeVisible();
     const shareImage = await page.locator('meta[property="og:image"]').getAttribute("content");

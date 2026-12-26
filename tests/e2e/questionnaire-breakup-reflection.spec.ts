@@ -1,3 +1,4 @@
+import { expectArchiveGuide } from "./helpers/foundation-entry";
 import { seedAnalyticsConsent } from "./helpers/consent";
 import { test, expect, type Page } from "@playwright/test";
 import data from "../../lib/questionnaires/data/breakup-reflection-test.json";
@@ -45,14 +46,13 @@ for (const locale of ["en", "zh"] as const) {
     await page.locator("#more-tests").getByRole("link", { name: data.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(data.title[locale]);
     await expect(page).toHaveTitle(`${data.seoTitle[locale]} | FermatMind`);
-    const method = page.locator('section[aria-labelledby="questionnaire-method"]');
-    await expect(method.locator("p")).toHaveCount(23);
-    for (const s of data.guide) for (const p of s.paragraphs) await expect(method.getByText(p[locale], { exact: true })).toBeVisible();
+    expect(data.guide.flatMap(section => section.paragraphs)).toHaveLength(23);
+    await expectArchiveGuide(page, data.guide, locale);
     await page.locator("#take-test [data-explore-start]").click();
     const heading = await page.getByRole("heading", { level: 2, name: data.questions[0].prompt[locale], exact: true }).boundingBox();
     expect(heading).not.toBeNull(); expect(heading!.y).toBeGreaterThanOrEqual(0); expect(heading!.y).toBeLessThan(420);
     await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click();
-    await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     await finish(page, locale, "worked");
     expect(await page.evaluate(() => sessionStorage.getItem("fm_questionnaire_draft:breakup-reflection-test"))).toBeNull();
     await expect(page.getByRole("link", { name: zh ? "了解MBTI与题本选择" : "Explore MBTI and its versions" })).toHaveCount(0);

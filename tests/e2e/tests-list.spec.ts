@@ -20,7 +20,7 @@ for (const locale of ["en", "zh"] as const) {
       "mbti-personality-test-16-personality-types", "big-five-personality-test-ocean-model",
       "holland-career-interest-test-riasec", "enneagram-personality-test-nine-types",
       "iq-test-intelligence-quotient-assessment", "eq-test-emotional-intelligence-assessment",
-      "disc-behavioral-style-test", "career-planning-and-work-style-test",
+      "disc-behavioral-style-test", "career-planning-and-work-style-test", "will-ai-replace-my-job",
     ];
     await expect(cards).toHaveCount(coreSlugs.length);
     for (const slug of coreSlugs) {

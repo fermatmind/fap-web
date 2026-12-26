@@ -42,6 +42,8 @@ it.each(["zh", "zh-TW", "en"] as const)("hands off one answer once, restores pro
   const first = screen.getAllByRole("radio")[3];
   await waitFor(() => expect(first).toBeEnabled());
   fireEvent.click(first);
+  expect(push).toHaveBeenCalledTimes(1);
+  expect(JSON.parse(sessionStorage.getItem(key(locale))!).answers).toEqual({ DISC_L60_001: "4" });
   expect(push).toHaveBeenCalledWith(`/${locale}/tests/explore/disc/take`);
   cleanup();
   render(<DiscTake locale={locale} />);

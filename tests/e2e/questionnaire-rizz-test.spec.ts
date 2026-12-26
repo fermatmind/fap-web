@@ -1,3 +1,4 @@
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { seedAnalyticsConsent } from "./helpers/consent";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
 import { test, expect, type Page } from "@playwright/test";
@@ -63,7 +64,7 @@ for (const locale of ["en", "zh"] as const) {
     await page.locator("[data-explore-start]:visible").first().click();
     await expectQuestionFocus(page);
     await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click();
-    await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     await finish(page, locale, "mixed");
     await expect(page.locator('[data-facet-score="offering-playfulness"]')).toContainText("3/5");
     await expect(page.locator('[data-facet-score="checking-the-invitation"]')).toContainText("2/5");
@@ -109,7 +110,7 @@ test("@release Rizz practices public guides, closed identities and bilingual ima
     const response = await page.goto(path); expect(response?.status()).toBe(200);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(profile.title[locale]);
     await expect(page.locator("[data-facet-score]")).toHaveCount(0);
-    await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com/en/tests/explore/rizz-test/results/${profile.id}`);
+    await expectReadingLanguages(page, `/tests/explore/rizz-test/results/${profile.id}`);
     await expect(page.getByRole("link", { name: locale === "zh" ? "免费开始完整测试" : "Start the full test for free", exact: true })).toHaveAttribute("href", `/${locale}/tests/explore/rizz-test#take-test`);
     const image = await request.get(`/og/fun/rizz-test?locale=${locale}&portrait=${profile.id}&v=1.0.0`);
     expect(image.status()).toBe(200); const bytes = await image.body(); expect(bytes.readUInt32BE(16)).toBe(1200); expect(bytes.readUInt32BE(20)).toBe(630);

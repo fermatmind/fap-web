@@ -47,10 +47,13 @@ for (const locale of ["en", "zh"] as const) {
   test(`@release ADEXI14 ${locale}: hub, minimum, maximum, raw total and separate part means, keyboard and complete results`, async ({ page }) => {
     const sensitivePosts: string[] = []; page.on("request", request => { if (request.method() === "POST" && /ADEXI_[0-9]{2}|answers|adexi14.*overall/.test(request.postData() ?? "")) sensitivePosts.push(request.url()); });
     await page.goto(`/${locale}/tests`); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]); const method = page.locator("#questionnaire-method").locator(".."); await expect(method.locator(":scope > h3")).toHaveCount(5); for (const section of quiz.guide) { await expect(method.getByRole("heading", { name: section.title[locale], exact: true })).toBeVisible(); for (const text of section.paragraphs) await expect(method).toContainText(text[locale]); } await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
+    const method = page.locator("details.reading-notes");
+    await method.locator("summary").click();
+    await expect(method.locator("h3")).toHaveCount(5); for (const section of quiz.guide) { await expect(method.getByRole("heading", { name: section.title[locale], exact: true })).toBeVisible(); for (const text of section.paragraphs) await expect(method).toContainText(text[locale]); } await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
     await page.locator("[data-explore-start]:visible").first().click();
     await expect(page.locator("#take-test").getByRole("radio").first()).toBeVisible({ timeout: 30000 }); await expectFocusedQuestion(page);
-    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     for (const mode of ["minimum", "maximum", "mixed"] as const) {
       if (mode !== "minimum") { await page.getByRole("button", { name: zh ? "重新测试" : "Retake test", exact: true }).click(); await expect(page.locator("[data-adexi14-result]")).toHaveCount(0); await expect(page.getByRole("radio").first()).not.toBeChecked(); }
       await finish(page, locale, mode);

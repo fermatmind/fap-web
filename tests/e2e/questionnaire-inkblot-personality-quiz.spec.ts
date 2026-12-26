@@ -1,3 +1,5 @@
+import { startLocalizedActivity } from "./helpers/foundation-entry";
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
 import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
@@ -55,10 +57,10 @@ for (const locale of ["en", "zh"] as const) {
     await expect(page.locator('link[rel="canonical"]')).toHaveCount(1);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
     await expect(page.getByRole("link", { name: zh ? "了解MBTI与题本选择" : "Explore MBTI and its versions" })).toHaveCount(0);
-    await page.locator("[data-explore-start]:visible").first().click();
+    await startLocalizedActivity(page, entry);
     await expect.poll(() => page.locator("#take-test img").evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)).toBe(true);
     await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click();
-    await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     await finish(page, locale, "whole-form");
     const guide = page.locator(`[data-archetype-match="whole-form"] a[href="${entry}/results/whole-form"]`);
     await expect(guide).toHaveAttribute("target", "_blank");
@@ -87,7 +89,7 @@ for (const locale of ["en", "zh"] as const) {
       Storage.prototype.setItem = function(key, value) { if (key.startsWith("fm_questionnaire_draft:")) throw new Error("synthetic storage denial"); return set.call(this, key, value); };
       Object.defineProperty(navigator, "clipboard", { configurable: true, value: { writeText: async () => { throw new Error("synthetic clipboard denial"); } } });
     });
-    await page.goto(entry); await page.locator("[data-explore-start]:visible").first().click();
+    await page.goto(entry); await startLocalizedActivity(page, entry);
     await expect(page.getByRole("checkbox")).toHaveCount(0);
     await finish(page, locale, "tie");
     await page.getByRole("button", { name: zh ? "一键分享给朋友" : "Share Result", exact: true }).click();
@@ -104,7 +106,7 @@ test("@release Original inkblot reading all10public full guides, bilingual image
     expect((await page.goto(path))?.status()).toBe(200); await expect(page.getByRole("heading", { level: 1 })).toHaveText(profile.title[locale]);
     await expect(page.locator("[data-archetype-count]")).toHaveCount(0);
     for (const section of profile.sections) await expect(page.locator(`#report-${section.id} h2`)).toHaveText(section.title[locale]);
-    await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com/en/tests/explore/inkblot-personality-quiz/results/${profile.id}`);
+    await expectReadingLanguages(page, `/tests/explore/inkblot-personality-quiz/results/${profile.id}`);
     await expect(page.getByRole("link", { name: locale === "zh" ? "免费开始完整测试" : "Start the full test for free", exact: true })).toHaveAttribute("href", `/${locale}/tests/explore/inkblot-personality-quiz#take-test`);
     const image = await request.get(`/og/fun/inkblot-personality-quiz?locale=${locale}&portrait=${profile.id}&v=1.0.0`); expect(image.status()).toBe(200);
     const bytes = await image.body(); expect(bytes.readUInt32BE(16)).toBe(1200); expect(bytes.readUInt32BE(20)).toBe(630);
@@ -117,13 +119,14 @@ test("@release Original inkblot reading all10public full guides, bilingual image
     const blocked = "**/images/questionnaires/inkblot-original/fm-inkblot-01.svg";
     await page.route(blocked, route => route.abort("failed"));
     await page.goto(`/${locale}/tests/explore/inkblot-personality-quiz`);
-    await page.getByRole("button", { name: locale === "zh" ? "开始测试" : "Start test", exact: true }).click();
+    await startLocalizedActivity(page, `/${locale}/tests/explore/inkblot-personality-quiz`);
     await expect(page.locator("#take-test").getByRole("alert")).toContainText(locale === "zh" ? "图像暂不可用" : "image is unavailable");
     await page.getByRole("radio").first().check();
     await expect(page.getByRole("button", { name: locale === "zh" ? "下一题" : "Next", exact: true })).toBeDisabled();
     await expect(page.locator("[data-archetype-count]")).toHaveCount(0);
     await page.unroute(blocked);
     await page.reload();
+    if (locale === "en") await startLocalizedActivity(page, "/en/tests/explore/inkblot-personality-quiz");
     await expect(page.getByRole("radio").first()).not.toBeChecked();
     await expect(page.getByRole("button", { name: locale === "zh" ? "下一题" : "Next", exact: true })).toBeEnabled();
     await expect.poll(() => page.locator("#take-test img").evaluate((img: HTMLImageElement) => img.naturalWidth)).toBe(720);

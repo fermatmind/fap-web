@@ -65,7 +65,7 @@ test("existing MBTI examples remain the fragment destination after direct load a
   await expect.poll(top).toBeGreaterThanOrEqual(70);
   await expect.poll(top).toBeLessThan(120);
   await expect(examples.getByRole("group", { name: "Switch sample profile" }).getByRole("button")).toHaveCount(3);
-  await expect(examples.getByRole("link", { name: "Read the complete four-chapter sample" })).toHaveAttribute("href", "/en/reports/samples/mbti");
+  await expect(examples.getByRole("link", { name: "Read the full sample report", exact: true })).toHaveAttribute("href", "/en/reports/samples/mbti");
 });
 
 test("article CMS example link preserves attribution and reaches the examples on click", async ({ page }) => {

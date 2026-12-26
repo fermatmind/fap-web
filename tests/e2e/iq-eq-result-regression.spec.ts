@@ -669,21 +669,45 @@ test(`IQ renders stem prompt/svg and submits with visual options (${graphicKind}
     await expect(page.getByRole("heading", { name: /Which option fits\?|哪个选项适合？/ })).toBeVisible();
     for (const viewport of [{ width: 320, height: 568 }, { width: 390, height: 844 }]) {
       await page.setViewportSize(viewport);
-      const board = page.getByTestId("iq-option-board-mobile");
+      const board = page.getByTestId("iq-option-board-visual");
       await expect(board).toBeVisible();
       const options = board.getByRole("radio");
       if (graphicKind === "image") {
         await expect(board.locator("img")).toHaveCount(6);
         await expect.poll(() => board.locator("img").evaluateAll((images) => images.every((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0))).toBe(true);
       }
-      for (const option of await options.all()) {
+      // The Chinese stable shell uses three equal columns with an 8px gap and square choices
+      // capped at 15svh. Assert the entire grid and the clickable surface.
+      await expect(options).toHaveCount(graphicKind === "image" ? 6 : 2);
+      await expect.poll(() => board.evaluate(el => getComputedStyle(el).gridTemplateColumns.split(" ").length)).toBe(locale === "zh" ? 3 : 2);
+      const grid = (await board.boundingBox())!;
+      const cellWidth = (grid.width - 16) / 3;
+      const cellHeight = Math.min(cellWidth, viewport.height * 0.15);
+      const border = 1; // The radio fills the interior of its bordered choice.
+      for (const [index, option] of (await options.all()).entries()) {
         const buttonBounds = await option.boundingBox();
         const graphic = option.locator("..").locator("svg, img");
         await expect(graphic).toHaveCount(1);
         const graphicBounds = await graphic.boundingBox();
         expect(buttonBounds).not.toBeNull();
         expect(graphicBounds).not.toBeNull();
-        expect(buttonBounds!.height).toBeGreaterThanOrEqual(128);
+        if (locale === "zh") {
+          expect(Math.abs(buttonBounds!.x - grid.x - border - (index % 3) * (cellWidth + 8))).toBeLessThanOrEqual(1);
+          expect(Math.abs(buttonBounds!.y - grid.y - border - Math.floor(index / 3) * (cellHeight + 8))).toBeLessThanOrEqual(1);
+          expect(Math.abs(buttonBounds!.width + 2 * border - cellWidth)).toBeLessThanOrEqual(1);
+          expect(Math.abs(buttonBounds!.height + 2 * border - cellHeight)).toBeLessThanOrEqual(1);
+        } else {
+          // English uses two columns and a 5.25rem minimum content height
+          // at both mobile widths. The hit area must fill the tile.
+          const columnWidth = (grid.width - 8) / 2;
+          const rowCount = graphicKind === "image" ? 3 : 1;
+          const rowHeight = (grid.height - (rowCount - 1) * 8) / rowCount;
+          expect(buttonBounds!.height).toBeGreaterThanOrEqual(5.25 * 16);
+          expect(Math.abs(buttonBounds!.width + 2 * border - columnWidth)).toBeLessThanOrEqual(1);
+          expect(Math.abs(buttonBounds!.height + 2 * border - rowHeight)).toBeLessThanOrEqual(1);
+          expect(Math.abs(buttonBounds!.x - grid.x - border - index % 2 * (columnWidth + 8))).toBeLessThanOrEqual(1);
+          expect(Math.abs(buttonBounds!.y - grid.y - border - Math.floor(index / 2) * (rowHeight + 8))).toBeLessThanOrEqual(1);
+        }
         expect(graphicBounds!.y).toBeGreaterThanOrEqual(buttonBounds!.y - 1);
         expect(graphicBounds!.y + graphicBounds!.height).toBeLessThanOrEqual(buttonBounds!.y + buttonBounds!.height + 1);
         expect(graphicBounds!.x).toBeGreaterThanOrEqual(buttonBounds!.x - 1);
@@ -705,14 +729,10 @@ test(`IQ renders stem prompt/svg and submits with visual options (${graphicKind}
   await expect(page.getByRole("button", { name: "Submit answers" })).toBeDisabled();
 
   expect(submitCalls).toBe(0);
-  await page.getByRole("radio", { name: "Option A" }).first().click();
-  const skipProfile = page.getByRole("button", { name: "Skip and see results" });
-  await expect(skipProfile).toBeVisible();
-  expect(submitCalls).toBe(0);
   const [submitResponse] = await Promise.all([
     page.waitForResponse(response => response.url().includes("/api/v0.3/attempts/submit")),
     page.waitForURL(new RegExp(`/en/result/${attemptId}`)),
-    skipProfile.click(),
+    page.getByTestId("iq-option-board-visual").getByRole("radio").first().click(),
   ]);
   expect(submitResponse.request().postDataJSON()).toMatchObject({
     attempt_id: attemptId,
@@ -722,10 +742,9 @@ test(`IQ renders stem prompt/svg and submits with visual options (${graphicKind}
   expect(submitResponse.status()).toBe(200);
   // Preserve the result reader's ten-second ready hold.
   await expect(page.getByTestId("iq-result-shell")).toBeVisible({ timeout: 20000 });
-  await expect(page.getByTestId("iq-standard-score-status")).toHaveText("Not available yet");
-  await expect(page.getByTestId("iq-standard-score-value")).toHaveText("—");
-  await expect(page.getByTestId("iq-percentile-unavailable")).toContainText("—");
+  await expect(page.getByTestId("iq-result-shell")).toContainText("This result does not include an IQ reference score.");
   await expect(page.getByTestId("iq-correct-count")).toContainText("1/1");
+  await expect(page.getByTestId("iq-accuracy")).toContainText("100%");
 });
 }
 

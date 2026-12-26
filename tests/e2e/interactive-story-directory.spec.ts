@@ -5,7 +5,7 @@ for(const locale of ['en','zh'] as const)test(`@release ${locale} hub keeps 286 
  await page.goto(`/${locale}/tests`);
  await expect(page.locator('#more-tests .catalog-item')).toHaveCount(286);
  const stories=page.locator('#interactive-stories');await expect(stories.locator('[data-story-slug]')).toHaveCount(101);
- const covers = page.locator('[data-directory-cover]');
+ const covers = page.locator('#more-tests [data-directory-cover], #interactive-stories [data-directory-cover]');
  await expect(covers).toHaveCount(387);
  const illustrated = covers.locator('img');
  await expect(illustrated).toHaveCount(387);

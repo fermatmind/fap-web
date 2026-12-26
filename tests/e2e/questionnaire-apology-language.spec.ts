@@ -1,3 +1,5 @@
+import { startLocalizedActivity } from "./helpers/foundation-entry";
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
 import { readFileSync } from "node:fs";
 import { expect, test, type Page } from "@playwright/test";
@@ -37,13 +39,14 @@ for (const locale of ["en", "zh"] as const) {
   test(`@release Apology preferences ${locale}: hub, keyboard, missing answer, exact extremes and all full readings`, async ({ page }) => {
     const sensitivePosts: string[] = []; page.on("request", request => { if (request.method() === "POST" && /APREF_[0-9]{2}|answers|facets.*mean/.test(request.postData() ?? "")) sensitivePosts.push(request.url()); });
     await page.goto(`/${locale}/tests`); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click(); await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
-    const method = page.locator('[aria-labelledby="questionnaire-method"]');
+    const method = page.locator("#scoring");
     await expect(method.getByRole("heading", { level: 2 })).toBeVisible();
-    await expect(method).toContainText(zh ? "20题、五组各4题" : "Twenty questions form five groups of four");
-    await expect(method).toContainText(zh ? "每组四题都有效才显示平均" : "All four ratings are required for a group mean");
+    await expect(page.locator("#bands tbody tr")).toHaveCount(5);
+    await expect(method).toContainText(zh ? "每组把四道题的分数相加，除以四" : "Each part of an apology needs all four ratings for an average.");
+    await expect(method).toContainText(zh ? "某组有题不计分，就只停这一组" : "There is no total or ranking");
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
-    await page.locator("[data-explore-start]:visible").first().click();
-    await expect(page.locator("#take-test").getByRole("radio").first()).toBeVisible({ timeout: 30000 }); await expectFocusedQuestion(page); await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await startLocalizedActivity(page, entry);
+    await expect(page.locator("#take-test").getByRole("radio").first()).toBeVisible({ timeout: 30000 }); await expectFocusedQuestion(page); await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     await finish(page, locale, "maximum"); await page.getByRole("button", { name: zh ? "再测一次" : "Retake", exact: true }).click(); await expect(page.getByRole("radio").first()).not.toBeChecked(); await finish(page, locale, "minimum"); expect(sensitivePosts).toEqual([]); expect(new URL(page.url()).search).toBe("");
   });
   test(`@release Apology preferences ${locale}: edit locally, then clear answers when refreshing, changing language or leaving`, async ({ page }) => {
@@ -55,7 +58,7 @@ for (const locale of ["en", "zh"] as const) {
     expect(await page.evaluate(slug => sessionStorage.getItem(`fm_questionnaire_draft:${slug}`), quiz.slug)).toBeNull();
   });
   test(`@release Apology preferences ${locale}: partial and all insufficient parts retain full guides and public-only copy`, async ({ page }) => {
-    await page.setViewportSize({ width: 390, height: 844 }); await page.addInitScript(() => { Object.defineProperty(navigator, "share", { configurable: true, value: undefined }); Object.defineProperty(navigator, "clipboard", { configurable: true, value: { writeText: async () => { throw new Error("synthetic clipboard denial"); } } }); }); await page.goto(entry); await page.locator("[data-explore-start]:visible").first().click();
+    await page.setViewportSize({ width: 390, height: 844 }); await page.addInitScript(() => { Object.defineProperty(navigator, "share", { configurable: true, value: undefined }); Object.defineProperty(navigator, "clipboard", { configurable: true, value: { writeText: async () => { throw new Error("synthetic clipboard denial"); } } }); }); await page.goto(entry); await startLocalizedActivity(page, entry);
     await expect(page.locator("#take-test").getByRole("radio").first()).toBeVisible({ timeout: 30000 }); await finish(page, locale, "one-skip"); await expect(page.locator('[data-apology-preference-score="regret"]')).toContainText("3/4");
     await page.getByRole("button", { name: zh ? "一键分享给朋友" : "Share Result", exact: true }).click(); const text = await page.locator("[data-archetype-honor-group] textarea").inputValue(); expect(text).toContain(quiz.title[locale]); expect(text).not.toMatch(/APREF_[0-9]{2}|answers|form_code|submission|3\s*\/\s*4|[?&]score/); const url = new URL(text.split("\n").at(-1)!); expect(url.pathname).toBe(entry); expect(url.search).toBe(""); expect(url.hash).toBe("");
     await page.getByRole("button", { name: zh ? "再测一次" : "Retake", exact: true }).click(); await finish(page, locale, "all-skip"); await expect(page.locator("[data-apology-preference-result]")).not.toContainText(" / 5 (");
@@ -67,7 +70,7 @@ test("@release Apology preferences: twelve bilingual native pages and images, cl
     for (const profile of quiz.profiles) {
       const path = `/${locale}/tests/explore/apology-language/results/${profile.id}`; expect((await page.goto(path))?.status()).toBe(200); await expect(page.getByRole("heading", { level: 1 })).toHaveText(profile.title[locale]); await expect(page.locator("[data-apology-preference-score]")).toHaveCount(0);
       for (const section of profile.sections) { const own = page.locator(`#report-${section.id}`); await expect(own.getByRole("heading", { level: 2 })).toHaveText(section.title[locale]); for (const paragraph of section.paragraphs) await expect(own).toContainText(paragraph[locale]); }
-      await expect(page).toHaveTitle(`${profile.seo!.title[locale]} | FermatMind`); await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", profile.seo!.description[locale]); await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${path}`); await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com/en/tests/explore/apology-language/results/${profile.id}`); const image = await request.get(`/og/fun/apology-language?locale=${locale}&portrait=${profile.id}`); expect(image.status()).toBe(200); expect(image.headers()["content-type"]).toContain("image/png");
+      await expect(page).toHaveTitle(`${profile.seo!.title[locale]} | FermatMind`); await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", profile.seo!.description[locale]); await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${path}`); await expectReadingLanguages(page, `/tests/explore/apology-language/results/${profile.id}`); const image = await request.get(`/og/fun/apology-language?locale=${locale}&portrait=${profile.id}`); expect(image.status()).toBe(200); expect(image.headers()["content-type"]).toContain("image/png");
       if (profile === quiz.profiles[0]) { const privateQuery = await request.get(`/og/fun/apology-language?locale=${locale}&portrait=${profile.id}&score=5&answers=SYNTHETIC_PRIVATE_ANSWER`); expect(privateQuery.status()).toBe(200); expect(await privateQuery.body()).toEqual(await image.body()); }
     }
   }

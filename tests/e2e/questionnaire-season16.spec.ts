@@ -47,8 +47,7 @@ for (const locale of ["en", "zh"] as const) {
     await page.addInitScript(() => Object.defineProperty(navigator, "clipboard", { configurable: true, value: { writeText: async () => { throw Error("synthetic clipboard denial"); } } }));
     await page.goto(`/${locale}/tests`); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
-    await expect(page.locator("[data-season-context-full-guide]")).toHaveCount(4); await expect(page.locator("[data-season-context-full-guide] h3")).toHaveCount(28);
-    await expect(page.locator("[data-season-context-support]")).toHaveCount(1);
+    await expect(page.locator("[data-ent-archive]")).toHaveCount(1); await expect(page.locator(`#bands a[href^="${path(locale)}/results/"]`)).toHaveCount(quiz.profiles.length);
     await page.locator("[data-explore-start]").click();
     await page.waitForURL(url => url.pathname === `${path(locale)}/take`);
     await expect(page.locator("#take-test").getByRole("radio").first()).toBeVisible({ timeout: 30000 });
@@ -76,7 +75,7 @@ test("@release archived observations:10publicpages, completebodies, noindex, pri
     await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(0);
     await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /\bnoindex, follow\b/);
     if (profile) for (const s of profile.sections) for (const t of s.paragraphs) await expect(page.locator(`[data-season-context-full-guide="${profile.id}"]`)).toContainText(t[locale]);
-    await expect(page.locator("[data-season-context-support]")).toHaveCount(1); await expect(page.locator("[data-season-context-result]")).toHaveCount(0);
+    if (profile) await expect(page.locator("[data-season-context-support]")).toHaveCount(1); else await expect(page.locator("[data-ent-archive]")).toHaveCount(1); await expect(page.locator("[data-season-context-result]")).toHaveCount(0);
     const og = `/og/fun/${quiz.slug}?locale=${locale}${profile ? `&portrait=${profile.id}` : ""}`, response = await request.get(og); expect(response.status()).toBe(200);
     const bytes = await response.body(); expect(response.headers()["content-type"]).toContain("image/png"); expect(bytes.readUInt32BE(16)).toBe(1200); expect(bytes.readUInt32BE(20)).toBe(630);
     expect(await (await request.get(og + "&answers=SYNTHETIC_PRIVATE&counts=5")).body()).toEqual(bytes);
