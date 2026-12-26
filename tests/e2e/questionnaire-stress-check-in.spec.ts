@@ -1,3 +1,4 @@
+import { expectArchiveGuide } from "./helpers/foundation-entry";
 import { expectQuestionnaireSessionPrivacy } from "./helpers/questionnaire-session-privacy";
 import { seedAnalyticsConsent } from "./helpers/consent";
 import { test, expect, type Page } from "@playwright/test";
@@ -31,7 +32,7 @@ for (const locale of ["en","zh"] as const) {
     await page.goto(`/${locale}/tests`);await page.locator("#more-tests").getByRole("link",{name:data.title[locale],exact:true}).click();
     await expect(page.getByRole("heading",{level:1})).toHaveText(data.title[locale]);await expect(page).toHaveTitle(`${data.seoTitle[locale]} | FermatMind`);
     await page.screenshot({path:test.info().outputPath(`monthly-stress-${locale}-entry.png`)});
-    const method=page.locator('section[aria-labelledby="questionnaire-method"]');for(const s of data.guide)for(const p of s.paragraphs)await expect(method.getByText(p[locale],{exact:true})).toBeVisible();
+    await expectArchiveGuide(page, data.guide, locale);
     await page.getByRole("button",{name:zh?"开始测试":"Start test",exact:true}).click();
     const header=await page.getByRole("banner").boundingBox(),progress=await page.locator("[data-stress-check-in-progress]").boundingBox();expect(header).not.toBeNull();expect(progress).not.toBeNull();expect(progress!.y).toBeGreaterThanOrEqual(header!.y+header!.height);
     await page.screenshot({path:test.info().outputPath(`monthly-stress-${locale}-question.png`)});

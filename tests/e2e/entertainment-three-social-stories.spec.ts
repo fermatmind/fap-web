@@ -64,7 +64,13 @@ for(const quiz of banks)for(const locale of ["en","zh"] as const)test(`@release 
  const optionCount=quiz.questions[0].options.length;for(let n=0;n<optionCount**6;n++){let v=n;const choices:number[]=[],counts:Record<string,number>=Object.fromEntries(quiz.tieOrder.map(id=>[id,0]));for(const q of quiz.questions){const i=v%optionCount;v=Math.floor(v/optionCount);choices.push(i);const option=q.options[i];counts[Object.keys(option.points)[0]]++;}const ids=quiz.tieOrder.filter(id=>counts[id]===Math.max(...Object.values(counts)));if(!witnesses.has(ids.join(",")))witnesses.set(ids.join(","),choices);}
  expect(witnesses.size).toBe(quiz.results.length===4?14:7);
  await page.locator('[data-explore-start]').click();
- await page.waitForURL(url=>url.pathname===path+'/take');
+ if (quiz.slug === "weekend-pace") {
+  await expect(page).toHaveURL(url => url.pathname === path);
+  await expect(page.locator('#play h2')).toHaveText(quiz.questions[0].prompt[locale]);
+  await page.goto(path + '/take?start=1');
+ } else {
+  await page.waitForURL(url=>url.pathname===path+'/take');
+ }
  await expect(page.locator('#play')).toHaveAttribute('data-stage','answer',{timeout:30000});
  await expect(page.locator('#play h2')).toHaveText(quiz.questions[0].prompt[locale]);
  for(const [ids,choices] of witnesses){

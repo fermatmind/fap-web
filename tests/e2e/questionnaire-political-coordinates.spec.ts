@@ -46,15 +46,15 @@ for (const locale of ["en", "zh", "zh-TW"] as const) {
       await expect(page.locator(".pcReadingSlot")).toBeHidden();
       await expect(page.locator("[data-entertainment-ad-slot], ins.adsbygoogle")).toHaveCount(0);
       if (id) {
-        await expect(page.locator('.pcGuide a[href="' + entry + '"]')).toHaveCount(1);
-        await expect(page.locator(".pcGuide")).toContainText("17–36");
-        await expect(page.locator(".pcGuide")).not.toContainText("NA");
+        await expect(page.locator('main a[href="' + entry + '"]:visible').first()).toBeVisible();
+        await expect(page.getByRole("main")).toContainText("17–36");
+        await expect(page.getByRole("main")).not.toContainText("NA");
       } else {
         expect(await page.title()).toBe(form.seoTitle[locale]);
         await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", form.description[locale]);
         await expect(page.locator("h1")).toHaveCount(1);
         if (locale === "en") await expect(page.locator("h1")).toHaveText("Free Political Compass Test");
-        await expect(page.locator(".pcArticle .chapter")).toHaveCount(9);
+        await expect(page.locator(".chapter")).toHaveCount(9);
         await expect(page.locator("#faq details")).toHaveCount(5);
         const faq = graph.find((n) => n["@type"] === "FAQPage").mainEntity;
         expect(faq).toHaveLength(5);

@@ -47,7 +47,7 @@ for (const locale of ["en", "zh"] as const) {
     await page.locator("[data-explore-start]:visible").first().click();
     await expect(page.locator("#take-test").getByRole("radio").first()).toBeVisible({ timeout: 30000 });
     await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click();
-    await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     await finish(page, locale, "autocratic");
     const guide = page.locator(`#take-test a[href^="${entry}/results/"][target="_blank"]`).first();
     await expect(guide).toHaveAttribute("rel", "noopener");

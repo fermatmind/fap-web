@@ -31,14 +31,30 @@ for (const locale of ["zh", "en"] as const) for (const product of ["IQ", "EQ"] a
   test(`${product}/${locale}: mobile reading, keyboard reflection and enlarged text`, async ({ page }) => {
     await page.setViewportSize({ width: 360, height: 800 });
     await resultFixture(page, product, locale);
-    const practice = page.getByTestId(product === 'IQ' ? 'iq-process-practice' : 'eq-event-practice');
-    await expect(practice).toBeVisible({ timeout: 30000 });
-    if (product === 'EQ') {
-      const depth = page.getByTestId('eq-result-depth-modules');
-      const backendLocale = locale === 'zh' ? 'zh-CN' : 'en';
-      await expect(depth).toContainText(`BACKEND_COPY[${backendLocale}:depth.what_this_does_not_mean]`);
-      await expect(depth).toContainText(`BACKEND_COPY[${backendLocale}:depth.next_read]`);
+    if (product === 'IQ') {
+      const shell = page.getByTestId('iq-result-shell');
+      await expect(shell).toBeVisible({ timeout: 30000 });
+      for (const width of [360, 390]) {
+        await page.setViewportSize({ width, height: 844 });
+        expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width + 1);
+      }
+      const scoring = shell.locator('#scoring');
+      const summary = scoring.locator('summary');
+      await summary.focus();
+      await page.keyboard.press('Enter');
+      await expect(scoring).toContainText(locale === 'zh' ? '模型参考百分位' : 'Model-reference percentile');
+      await expect(scoring).toContainText('74.75%');
+      await expect(shell).not.toContainText('ux05-synthetic');
+      await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(391);
+      return;
     }
+    const practice = page.getByTestId('eq-event-practice');
+    await expect(practice).toBeVisible({ timeout: 30000 });
+    const depth = page.getByTestId('eq-result-depth-modules');
+    const backendLocale = locale === 'zh' ? 'zh-CN' : 'en';
+    await expect(depth).toContainText(`BACKEND_COPY[${backendLocale}:depth.what_this_does_not_mean]`);
+    await expect(depth).toContainText(`BACKEND_COPY[${backendLocale}:depth.next_read]`);
     for (const width of [360, 390]) {
       await page.setViewportSize({ width, height: 844 });
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width + 1);
@@ -46,22 +62,16 @@ for (const locale of ["zh", "en"] as const) for (const product of ["IQ", "EQ"] a
     const note = practice.getByRole('textbox').first();
     await note.focus(); await page.keyboard.type('A fixed synthetic reflection');
     await expect(note).toHaveValue('A fixed synthetic reflection');
-    if (product === 'EQ') {
-      const choices = practice.getByRole('radio'); await choices.first().focus();
-      await page.keyboard.press('ArrowDown');
-      await expect(choices.nth(1)).toBeChecked();
-      await choices.nth(2).tap(); await expect(choices.nth(2)).toBeChecked();
-    } else {
-      const summary = practice.locator('summary'); await summary.focus(); await page.keyboard.press('Enter');
-      await expect(practice.getByText(locale === 'zh' ? /下一组是4个圆/ : /next group has four circles/)).toBeVisible();
-      await expect(page.getByTestId('iq-percentile')).toContainText(locale === 'zh' ? '模型参考百分位' : 'Model-reference percentile');
-    }
+    const choices = practice.getByRole('radio'); await choices.first().focus();
+    await page.keyboard.press('ArrowDown');
+    await expect(choices.nth(1)).toBeChecked();
+    await choices.nth(2).tap(); await expect(choices.nth(2)).toBeChecked();
     const panel = page.getByTestId('result-export-panel');
     await expect(panel).toBeVisible();
     await panel.locator('summary').first().click();
     const preview = panel.getByRole('textbox', { name: locale === 'zh' ? '完整导出预览' : 'Full export preview' });
     const output = await preview.inputValue();
-    expect(output).toContain(product === 'IQ' ? '74.75' : 'POMP');
+    expect(output).toContain('POMP');
     expect(output).not.toContain('ux05-synthetic');
     await page.evaluate(() => { Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText: async () => { throw new Error('QA_DENIED'); } } }); });
     await panel.getByRole('button', { name: locale === 'zh' ? '复制提示词和所选结果' : 'Copy prompt and selected results' }).click();

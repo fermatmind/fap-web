@@ -1,3 +1,4 @@
+import { expectArchiveGuide } from "./helpers/foundation-entry";
 import { expectQuestionContext } from "./helpers/question-context";
 import { expectQuestionnaireSessionPrivacy } from "./helpers/questionnaire-session-privacy";
 import { expect, test, type Page } from "@playwright/test";
@@ -46,11 +47,11 @@ for (const locale of ["en", "zh"] as const) {
     await page.goto(`/${locale}/tests`); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]); await expect(page).toHaveTitle(`${quiz.seoTitle[locale]} | FermatMind`);
     await expect(page.locator("#take-test").getByText(quiz.instructions![locale], { exact: true })).toBeVisible();
-    const method = page.locator("#questionnaire-method").locator("..");
-    await expect(page.locator("#questionnaire-results").locator("..")).not.toContainText(/tied combination|并列组合/);
-    for (const s of quiz.guide) for (const p of s.paragraphs) await expect(method).toContainText(p[locale]);
-    await page.locator("[data-explore-start]:visible").first().click(); await expectQuestionContext(page);
-    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await expect(page.locator("#bands")).toBeVisible();
+    await expect(page.locator("#bands")).not.toContainText(/tied combination|并列组合/);
+    await expectArchiveGuide(page, quiz.guide, locale);
+    await page.locator("[data-explore-start]:visible").first().click(); await expect(page.locator("#take-test progress")).toBeVisible({ timeout: 15000 }); await expectQuestionContext(page);
+    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     for (const mode of ["minimum", "maximum", "mixed"] as const) {
       if (mode !== "minimum") { await page.getByRole("button", { name: zh ? "再测一次" : "Retake", exact: true }).click(); await expect(page.locator("[data-preparation-actions-result]")).toHaveCount(0); await expect(page.getByRole("radio").first()).not.toBeChecked(); }
       await finish(page, locale, mode);
@@ -68,7 +69,7 @@ for (const locale of ["en", "zh"] as const) {
       Storage.prototype.setItem = function(k, v) { if (k.startsWith("fm_questionnaire_draft:")) throw Error("synthetic denial"); return set.call(this, k, v); };
       Object.defineProperty(navigator, "clipboard", { configurable: true, value: { writeText: async () => { throw Error("synthetic clipboard denial"); } } });
     });
-    await page.goto(entry); await page.locator("[data-explore-start]:visible").first().click(); await expectQuestionContext(page); await expect(page.locator("#take-test").getByRole("checkbox")).toHaveCount(0); await finish(page, locale, "one-na");
+    await page.goto(entry); await page.locator("[data-explore-start]:visible").first().click(); await expect(page.locator("#take-test progress")).toBeVisible({ timeout: 15000 }); await expectQuestionContext(page); await expect(page.locator("#take-test").getByRole("checkbox")).toHaveCount(0); await finish(page, locale, "one-na");
     await page.getByRole("button", { name: zh ? "一键分享给朋友" : "Share Result", exact: true }).click(); const copied = await page.locator("[data-archetype-honor-group] textarea").inputValue();
     expect(copied).toBe(`${quiz.title[locale]}\nhttps://fermatmind.com${entry}`); expect(copied).not.toMatch(/answers|3\.0|4\/5|FRA_\d\d|RWA_\d\d|[?&]score/);
     await page.getByRole("button", { name: zh ? "再测一次" : "Retake", exact: true }).click(); await finish(page, locale, "all-na");

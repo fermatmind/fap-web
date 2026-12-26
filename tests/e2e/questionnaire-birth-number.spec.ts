@@ -1,3 +1,4 @@
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import type { BirthNumberQuestionnaire } from "../../lib/questionnaires/birthNumber";
@@ -144,10 +145,28 @@ test("@release birthday rules: all 26 native pages, public PNGs, alternates and 
     expect((await page.goto(path))?.status()).toBe(200);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(profile ? profile.title[locale] : quiz.title[locale]);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${path}`);
-    await expect(page.locator('link[rel="alternate"][hreflang="zh-CN"]')).toHaveAttribute("href", `https://fermatmind.com${entry("zh")}${profile ? `/results/${profile.id}` : ""}`);
-    await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com${entry("en")}${profile ? `/results/${profile.id}` : ""}`);
+    if (profile) {
+      await expectReadingLanguages(page, `/tests/explore/life-path-number/results/${profile.id}`);
+    } else {
+      await expect(page.locator('link[rel="alternate"][hreflang="zh-CN"]')).toHaveAttribute("href", `https://fermatmind.com${entry("zh")}`);
+      await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com${entry("en")}`);
+    }
     if (profile) { await completeGuide(page, locale, profile.id); await expect(page.locator("[data-birth-number-client]")).toHaveCount(0); }
-    else for (const section of quiz.guide) await expect(page.locator("#birth-number-method").locator("..").getByText(section.paragraphs[0][locale], { exact: true })).toBeVisible();
+    else {
+      const method = page.locator("[data-ent-foundation] #scoring");
+      await expect(method).toBeVisible();
+      await expect(method).toContainText(locale === "zh" ? "8+1+2=11" : "8 + 1 + 2 = 11");
+      await expect(method).toContainText(locale === "zh" ? "20→2+0=2" : "Summing all digits gives 20, then 2.");
+      // This edition lists symbols as a table. Each separate public guide
+      // is opened and checked in the profile branch of this same loop.
+      const rows = page.locator("#bands tbody tr");
+      await expect(rows).toHaveCount(12);
+      expect(quiz.profiles).toHaveLength(12);
+      for (const [index, item] of quiz.profiles.entries()) {
+        await expect(rows.nth(index)).toBeVisible();
+        await expect(rows.nth(index)).toContainText(item.title[locale]);
+      }
+    }
     const image = await request.get(`/og/fun/life-path-number?locale=${locale}${profile ? `&portrait=${profile.id}` : ""}`);
     expect(image.status()).toBe(200); expect(image.headers()["content-type"]).toContain("image/png");
     const png = await image.body(); expect([...png.subarray(0, 8)]).toEqual([137, 80, 78, 71, 13, 10, 26, 10]);

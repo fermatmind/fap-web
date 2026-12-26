@@ -1,3 +1,4 @@
+import { restartAfterRefresh } from "./helpers/foundation-entry";
 import { test, expect, type Page } from "@playwright/test";
 import { archetypeResultName } from "../../lib/questionnaires/archetypeResultCard";
 import { expectArchetypeGuideAlternates } from "./helpers/archetype-standalone-cases";
@@ -47,7 +48,7 @@ for (const locale of ["en", "zh"] as const) {
     await page.locator("[data-explore-start]:visible").first().click();
     await expect(page.locator("#take-test").getByRole("radio").first()).toBeVisible({ timeout: 30000 });
     await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click();
-    await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     await finish(page, locale, "barbarian");
     const guide = page.locator(`[data-archetype-match="barbarian"] a[href="${entry}/results/barbarian"]`);
     await expect(guide).toHaveAttribute("target", "_blank");
@@ -70,6 +71,7 @@ for (const locale of ["en", "zh"] as const) {
     await expect(page.locator(`#take-test input[name="${quiz.questions[1].id}"]`).first()).toBeVisible();
     await expect(page.locator("legend").first()).not.toHaveText(first!);
     await page.reload();
+    await restartAfterRefresh(page);
     await expect(page.locator("legend").first()).toHaveText(first!);
     await expect(page.getByRole("radio").first()).not.toBeChecked();
     await expect(page.getByRole("checkbox")).toHaveCount(0);

@@ -1,3 +1,4 @@
+import { checkInlineAndOpenTake } from "./helpers/foundation-entry";
 import { entertainmentGuideProfile, entertainmentGuideStartLabel } from "../../lib/questionnaires/entertainmentGuideSeo";
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
@@ -75,9 +76,18 @@ for (const locale of ["en", "zh"] as const) {
       await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", root + entry);
       await expect(page.locator('link[hreflang="zh-CN"]')).toHaveAttribute("href", root + path("zh"));
       await expect(page.locator('link[hreflang="en"]')).toHaveAttribute("href", root + path("en"));
-      await page.getByRole("link", { name: zh ? "先看结果示例" : "See a sample result" }).click();
-      await expect(page.locator("#age-result-examples dd")).toHaveText(["8", "7", "3", "8", "8", "2", "6", "6", "6"]);
-      await page.getByRole("button", { name: zh ? "开始免费测试" : "Start the free test" }).click();
+      if (zh) {
+        await expect(page.locator("#age-result-examples")).toBeVisible();
+        await expect(page.locator("#age-result-examples dd")).toHaveText(["8", "7", "3", "8", "8", "2", "6", "6", "6"]);
+      } else {
+        await expect(page.locator("#scoring")).toContainText("8 older, 6 similar-age and 4 younger");
+        await expect(page.locator("#scoring")).toContainText("7, 7 and 4");
+        await expect(page.locator("#scoring")).toContainText("Two categories now share first place");
+        for (const profile of quiz.profiles) {
+          await expect(page.locator(`#bands a[href="${entry}/results/${profile.id}"]`)).toBeVisible();
+        }
+      }
+      await checkInlineAndOpenTake(page, entry);
       await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
       await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", root + entry);
       const indices = viewport === "mobile" ? [0, 3, 6] : [1, 2, 4, 5];

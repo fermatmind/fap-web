@@ -199,7 +199,7 @@ test("faq recovery copy explains report recovery, delivery resend, email prefere
 test("faq and contact help detail pages surface the lifecycle related links in English", async ({ page }) => {
   for (const slug of ["faq", "contact"] as const) {
     await page.goto(`/en/help/${slug}`);
-    const relatedLinks = page.locator("main");
+    const relatedLinks = page.getByTestId(`content-page-help-${slug}`);
     if (slug === "contact") await expect(relatedLinks).toContainText("Use these official options before contacting support");
 
     for (const href of lifecycleRelatedLinks.en) {
@@ -211,7 +211,7 @@ test("faq and contact help detail pages surface the lifecycle related links in E
 test("faq and contact help detail pages surface the lifecycle related links in Chinese", async ({ page }) => {
   for (const slug of ["faq", "contact"] as const) {
     await page.goto(`/zh/help/${slug}`);
-    const relatedLinks = page.locator("main");
+    const relatedLinks = page.getByTestId(`content-page-help-${slug}`);
     await expect(relatedLinks).toContainText(/订单查询|订单/);
 
     for (const href of lifecycleRelatedLinks.zh) {

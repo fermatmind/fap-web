@@ -1,3 +1,5 @@
+import { checkInlineAndOpenTake } from "./helpers/foundation-entry";
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { entertainmentGuideProfile, entertainmentGuideStartLabel } from "../../lib/questionnaires/entertainmentGuideSeo";
 import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
@@ -49,12 +51,21 @@ for (const locale of ["en", "zh"] as const) for (const device of ["mobile", "des
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
     await expect(page.locator('link[hreflang="zh-CN"]')).toHaveAttribute("href", `https://fermatmind.com/zh/tests/explore/${quiz.slug}`);
-    await page.getByRole("link", { name: zh ? "先看阅读结果示例" : "See sample reading results" }).click();
-    for (const [index, count] of [1, 2, 9].entries()) await expect(page.locator(`[data-philosopher-example="${index}"]`).getByRole("link")).toHaveCount(count);
-    await page.locator('[data-philosopher-example="1"] summary').click();
-    await expect(page.locator('[data-philosopher-example="1"]')).toContainText("BCBBDBBADDCCABCCBA");
+    if (zh) {
+      await expect(page.locator("#philosopher-examples")).toBeVisible();
+      for (const [index, count] of [1, 2, 9].entries()) await expect(page.locator(`[data-philosopher-example="${index}"]`).getByRole("link")).toHaveCount(count);
+      await page.locator('[data-philosopher-example="1"] summary').click();
+      await expect(page.locator('[data-philosopher-example="1"]')).toContainText("BCBBDBBADDCCABCCBA");
+    } else {
+      await expect(page.locator("#scoring")).toContainText("Socrates Association to Aristotle Association");
+      await expect(page.locator("#scoring")).toContainText("4 and 2 to 3 each");
+      await expect(page.locator("#scoring")).toContainText("remaining 7 before calling it a tie for first");
+      for (const profile of quiz.profiles) {
+        await expect(page.locator(`#bands a[href="${entry}/results/${profile.id}"]`)).toBeVisible();
+      }
+    }
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-    await page.getByRole("button", { name: zh ? "开始测试" : "Start test", exact: true }).click();
+    await checkInlineAndOpenTake(page, entry);
     await expect(page).toHaveURL(/\/take(?:\?start=1)?$/);
     await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
     const runner = page.locator('#take-test[data-stage]');
@@ -103,7 +114,7 @@ test("@release Philosopher all18public guides, bilingual share images and closed
     await expect(page.locator("[data-archetype-count]")).toHaveCount(0);
     for (const section of profile.sections) await expect(page.locator(`#report-${section.id} h2`)).toHaveText(section.title[locale]);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${path}`);
-    await expect(page.locator('link[hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com/en/tests/explore/${quiz.slug}/results/${profile.id}`);
+    await expectReadingLanguages(page, `/tests/explore/${quiz.slug}/results/${profile.id}`);
     await expect(page.getByRole("link", { name: entertainmentGuideStartLabel(quiz.slug, locale), exact: true })).toHaveAttribute("href", `/${locale}/tests/explore/${quiz.slug}#take-test`);
     await expect(page.locator("[data-philosopher-portrait]")).toHaveAttribute("data-philosopher-portrait", profile.id);
     const imageUrl = new URL((await page.locator('meta[property="og:image"]').getAttribute("content"))!);

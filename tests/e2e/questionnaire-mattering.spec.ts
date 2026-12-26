@@ -1,3 +1,4 @@
+import { expectArchiveGuide } from "./helpers/foundation-entry";
 import { seedAnalyticsConsent } from "./helpers/consent";
 import { test, expect, type Page } from "@playwright/test";
 import data from "../../lib/questionnaires/data/mattering.json";
@@ -23,7 +24,7 @@ for(const locale of ["en","zh"]as const){
     page.on("request",r=>{if(r.method()==="POST"&&/gms-0[1-5]|ams-0[1-5]|contributions/.test(r.postData()??""))leaks.push(r.url());});
     await page.goto(`/${locale}/tests`);await page.locator("#more-tests").getByRole("link",{name:data.title[locale],exact:true}).click();await expect(page.getByRole("heading",{level:1})).toHaveText(data.title[locale]);
     await expect(page).toHaveTitle(`${data.seoTitle[locale]} | FermatMind`);
-    for(const s of data.guide)for(const p of s.paragraphs)await expect(page.locator('#mattering10-method').locator('..').getByText(p[locale],{exact:true})).toBeVisible();
+    await expectArchiveGuide(page, data.guide, locale);
     await page.screenshot({path:test.info().outputPath(`mattering-${locale}-entry.png`)});
     await page.locator("[data-explore-start]:visible").first().click();await page.getByRole("button",{name:zh?"下一题":"Next",exact:true}).click();await expect(page.locator('#take-test [role=status]')).toContainText(zh?"请选择":"Choose how much");
     await finish(page,locale,[1,2,3,4,2,4,3,2,1,2]);await page.screenshot({path:test.info().outputPath(`mattering-${locale}-result.png`)});

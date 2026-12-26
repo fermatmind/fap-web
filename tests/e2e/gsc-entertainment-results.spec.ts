@@ -1,4 +1,5 @@
 import { test, expect } from "@playwright/test";
+import eightValues from "../../lib/questionnaires/data/8-values-political.json";
 import { readFileSync } from "node:fs";
 
 const characterTests = [
@@ -29,15 +30,28 @@ for (const locale of ["en", "zh"] as const) {
         Object.defineProperty(navigator, "clipboard", { configurable: true, value: { writeText: async () => { throw new Error("Synthetic clipboard denial"); } } });
       });
       await page.goto(`/${locale}/tests/explore/${slug}`);
-      await page.getByRole("button", { name: zh ? "开始测试" : "Start test", exact: true }).click();
-
-      for (const question of quiz.questions) {
-        const option = slug === "overthinking-screener" ? "2" : slug === "friendship-compatibility" ? "3" : question.options[0].id;
-        const choice = page.locator(`#take-test input[name="${question.id}"][value="${option}"]`);
-        await choice.click({ timeout: 12000 });
+      const political = slug === "8-values-political";
+      if (political) {
+        expect(eightValues.questions).toHaveLength(70);
+        for (const [index, question] of eightValues.questions.entries()) {
+          if (index === 1) await expect(page).toHaveURL(`/${locale}/tests/explore/${slug}/take`, { timeout: 15000 });
+          if (index > 0) {
+            await expect(page.locator("progress")).toHaveAttribute("value", String(index));
+            await expect(page.locator("#vQuestion")).toHaveText(question.prompt[locale]);
+          }
+          await page.getByRole("radio", { name: question.options[0].label[locale], exact: true }).click();
+        }
+        await expect(page.locator(".vReport [data-review]")).toHaveCount(70);
+      } else {
+        await page.getByRole("button", { name: zh ? "开始测试" : "Start test", exact: true }).click();
+        for (const question of quiz.questions) {
+          const option = slug === "overthinking-screener" ? "2" : slug === "friendship-compatibility" ? "3" : question.options[0].id;
+          const choice = page.locator(`#take-test input[name="${question.id}"][value="${option}"]`);
+          await choice.click({ timeout: 12000 });
+        }
       }
 
-      const result = page.locator('#take-test[data-stage="result"]');
+      const result = political ? page.locator(".vReport") : page.locator('#take-test[data-stage="result"]');
       await expect(result).toBeVisible();
       const portraitGrid = slug === "philosopher-personality-test" ? "[data-philosopher-reveal] img"
         : slug === "space-marine-chapter" ? "[data-space-marine-reveal] > ul > li img" : undefined;

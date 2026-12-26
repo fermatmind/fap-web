@@ -1,3 +1,4 @@
+import { checkInlineAndOpenTake } from "./helpers/foundation-entry";
 import { test, expect, type Page } from "@playwright/test";
 import { archetypeCorePath, archetypeResultName } from "../../lib/questionnaires/archetypeResultCard";
 import { expectArchetypeGuideAlternates } from "./helpers/archetype-standalone-cases";
@@ -46,9 +47,9 @@ for (const locale of ["en", "zh"] as const) {
     await expect(page.locator('link[rel="canonical"]')).toHaveCount(1);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
     await expect(page.getByRole("link", { name: zh ? "了解MBTI与题本选择" : "Explore MBTI and its versions" })).toHaveCount(0);
-    await page.locator("[data-ent-start] button").click();
+    await page.locator("[data-explore-start]").first().click();
     await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click();
-    await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     await finish(page, locale, "golden-retriever");
     await expect(page.locator('[data-archetype-core-assessment="MBTI"] a')).toHaveAttribute("href", archetypeCorePath(locale, "MBTI"));
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
@@ -72,7 +73,7 @@ for (const locale of ["en", "zh"] as const) {
       Object.defineProperty(navigator, "share", { configurable: true, value: undefined });
       Object.defineProperty(navigator, "clipboard", { configurable: true, value: { writeText: async () => { throw new Error("synthetic clipboard denial"); } } });
     });
-    await page.goto(entry); await page.locator("[data-ent-start] button").click();
+    await page.goto(entry); await checkInlineAndOpenTake(page, entry);
     await expect(page.getByRole("checkbox")).toHaveCount(0);
     await finish(page, locale, "tie");
     await page.getByRole("button", { name: zh ? "一键分享给朋友" : "Share Result", exact: true }).click();

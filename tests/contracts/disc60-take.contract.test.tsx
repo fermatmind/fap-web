@@ -41,8 +41,22 @@ it.each(["zh", "zh-TW", "en"] as const)("hands off one answer once, restores pro
   render(<DiscFirstQuestion locale={locale} />);
   const first = screen.getAllByRole("radio")[3];
   await waitFor(() => expect(first).toBeEnabled());
-  fireEvent.click(first);
-  expect(push).toHaveBeenCalledWith(`/${locale}/tests/explore/disc/take`);
+  const assign = vi.fn();
+  const realWindow = window;
+  vi.stubGlobal("window", new Proxy(realWindow, {
+    get(target, property) {
+      return property === "location" ? { assign } : Reflect.get(target, property, target);
+    },
+  }));
+  try {
+    fireEvent.click(first);
+  } finally {
+    vi.stubGlobal("window", realWindow);
+  }
+  expect(assign).toHaveBeenCalledTimes(1);
+  expect(assign).toHaveBeenCalledWith(`/${locale}/tests/explore/disc/take`);
+  expect(push).not.toHaveBeenCalled();
+  expect(JSON.parse(sessionStorage.getItem(key(locale))!).answers).toEqual({ DISC_L60_001: "4" });
   cleanup();
   render(<DiscTake locale={locale} />);
   expect(await screen.findAllByRole("radio")).toHaveLength(5);

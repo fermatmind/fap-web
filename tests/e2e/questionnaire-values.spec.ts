@@ -1,3 +1,5 @@
+import { restartAfterRefresh } from "./helpers/foundation-entry";
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import type { Questionnaire } from "../../lib/questionnaires/types";
@@ -64,6 +66,7 @@ for (const locale of ["en", "zh"] as const) {
     await page.locator('input[value="2"]').check();
     await expect(page.locator("legend").first()).not.toHaveText(first!);
     await page.reload();
+    await restartAfterRefresh(page);
     await expect(page.locator("legend").first()).toHaveText(first!);
     await expect(page.getByRole("radio").first()).not.toBeChecked();
     await expect(page.getByRole("checkbox")).toHaveCount(0);
@@ -98,7 +101,7 @@ test("@release Schwartz original ten value goals all20public full guides, biling
     expect((await page.goto(path))?.status()).toBe(200); await expect(page.getByRole("heading", { level: 1 })).toHaveText(profile.title[locale]);
     await expect(page.locator("[data-values-facet]")).toHaveCount(0);
     for (const section of profile.sections) await expect(page.locator(`#report-${section.id} h2`)).toHaveText(section.title[locale]);
-    await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com/en/tests/explore/values/results/${profile.id}`);
+    await expectReadingLanguages(page, `/tests/explore/values/results/${profile.id}`);
     await expect(page.getByRole("link", { name: locale === "zh" ? "免费开始完整测试" : "Start the full test for free", exact: true })).toHaveAttribute("href", `/${locale}/tests/explore/values#take-test`);
     const image = await request.get(`/og/fun/values?locale=${locale}&portrait=${profile.id}&v=1.0.0`); expect(image.status()).toBe(200); const b = await image.body(); expect(b.readUInt32BE(16)).toBe(1200); expect(b.readUInt32BE(20)).toBe(630);
   }

@@ -21,12 +21,18 @@ for (const l of ["en", "zh"] as const) {
     await page.goto(`/${l}/tests`); await consent(page, l);
     await page.locator("#more-tests").getByRole("link", { name: quiz.title[l], exact: true }).click();
     await expect(page.locator("h1")).toHaveText(quiz.title[l]); await expect(page).toHaveTitle(`${quiz.seoTitle[l]} | FermatMind`);
-    const related = page.getByRole("link", { name: label(l, "View the Big Five test entry", "查看大五人格测试入口"), exact: true });
-    await expect(related).toHaveAttribute("href", `/${l}/tests/big-five-personality-test-ocean-model`);
+    // These archived editions now link each public interpretation from the outcome table.
+    const guides = page.locator("#bands a");
+    await expect(guides).toHaveCount(quiz.profiles.length);
+    for (const profile of quiz.profiles) {
+      const link = page.locator(`#bands a[href="${path(l)}/results/${profile.id}"]`);
+      await expect(link).toBeVisible();
+      await expect(link).toHaveAccessibleName(/\S/);
+    }
     await click(page, l, "Start test", "开始测试");
     await expect(page.locator("#catq25-question")).toBeFocused();
     await click(page, l, "Next", "下一题");
-    await expect(page.getByRole("status")).toContainText(label(l, "Choose a number", "请选择一个数字"));
+    await expect(page.locator("#take-test").getByRole("status")).toContainText(label(l, "Choose a number", "请选择一个数字"));
     for (const [i, q] of quiz.questions.entries()) {
       const input = page.locator(`input[name="${q.id}"][value="4"]`);
       if (!i) { await input.focus(); await input.press("Space"); } else await input.check();

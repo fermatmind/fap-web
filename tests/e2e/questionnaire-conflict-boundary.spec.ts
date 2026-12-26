@@ -1,3 +1,4 @@
+import { expectArchiveGuide } from "./helpers/foundation-entry";
 import { correctConflictReadingPrivacy } from "../../lib/questionnaires/result-content/conflict-boundary-privacy";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
 import { test, expect, type Page } from "@playwright/test";
@@ -85,7 +86,7 @@ for (const locale of ["en", "zh"] as const) {
     await hubLink.click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(data.title[locale]);
     await expect(page).toHaveTitle(`${data.seoTitle[locale]} | FermatMind`);
-    for (const s of data.guide) for (const p of s.paragraphs) await expect(page.locator('section[aria-labelledby="questionnaire-method"]').getByText(p[locale], { exact: true })).toBeVisible();
+    await expectArchiveGuide(page, data.guide, locale);
     await start(page);
     const progress = page.locator("[data-conflict-progress]");
     await progress.scrollIntoViewIfNeeded();

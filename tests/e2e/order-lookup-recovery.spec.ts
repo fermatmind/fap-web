@@ -519,7 +519,13 @@ for (const locale of ["en", "zh"] as const) {
         }),
       });
     });
+    const reportPath = `/${locale}/result/${attemptId}`;
+    const reportResponse = page.waitForResponse(
+      response => new URL(response.url()).pathname === reportPath,
+      { timeout: 15000 }
+    );
     await page.goto(`/${locale}/orders/${orderNo}`);
-    await expect(page).toHaveURL(`/${locale}/result/${attemptId}`);
+    expect((await reportResponse).status()).toBe(200);
+    await expect(page).toHaveURL(reportPath);
   });
 }

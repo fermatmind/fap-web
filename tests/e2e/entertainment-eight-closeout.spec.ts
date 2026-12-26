@@ -36,7 +36,12 @@ for(const locale of ['en','zh'] as const){
   const owner=await c.newPage(),friend=await f.newPage();let id:string|undefined;
   try{
    await owner.goto(`${baseURL}/${locale}/tests/explore/friendship-quiz`);
-   await owner.locator("[data-explore-start]").click();
+   const take = `/${locale}/tests/explore/friendship-quiz/take`;
+   const start = owner.locator(`main a[href="${take}"]`).first();
+   await expect(start).toBeVisible();
+   await start.click();
+   await expect(owner).toHaveURL(baseURL + take);
+   await expect(owner.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
    await owner.locator('#fq-name').fill('Local creator');await owner.locator('input[name="length"][value="30"]').check();
    await owner.getByRole('button',{name:zh?'开始出题 →':'Start my quiz →',exact:true}).click();
    for(let i=0;i<30;i++){await owner.locator('.fq-options input').first().check();await owner.getByRole('button',{name:i===29?(zh?'检查答案':'Review answers'):(zh?'下一题':'Next'),exact:true}).click();}
@@ -87,8 +92,21 @@ for(const locale of ['en','zh'] as const){
    } finally { await recovery.close(); }
   }finally{
    if(id){
-    const status=await owner.evaluate(async challengeId=>(await fetch(`/friendship-browser/challenges/${challengeId}/manage`,{method:'DELETE'})).status,id);
-    expect.soft(status).toBe(200);
+    // The shared one-minute Laravel throttle can also reject cleanup.
+    // Retry only an explicit 429, once, after the server's window.
+    const removeChallenge = () => owner.evaluate(async challengeId => {
+     const response = await fetch(`/friendship-browser/challenges/${challengeId}/manage`, { method: "DELETE" });
+     return { status: response.status, retryAfter: response.headers.get("retry-after") };
+    }, id);
+    let cleanup = await removeChallenge();
+    if (cleanup.status === 429) {
+     const seconds = Number(cleanup.retryAfter) || 61;
+     expect(seconds).toBeGreaterThan(0);
+     expect(seconds).toBeLessThanOrEqual(65);
+     await new Promise(resolve => setTimeout(resolve, (seconds + 1) * 1000));
+     cleanup = await removeChallenge();
+    }
+    expect.soft(cleanup.status).toBe(200);
    }
    await c.close();await f.close();
   }
@@ -110,15 +128,32 @@ for(const locale of ['en','zh'] as const)test(`@release closeout project explana
 });
 for(const locale of ['en','zh'] as const)test(`@release closeout editorial layouts ${locale}: four exact products at phone and desktop widths`,async({page})=>{
  await page.addInitScript(v=>localStorage.setItem('fm_consent_v1',JSON.stringify(v)),deny);
- for(const slug of ['flower','chakra','multiple-intelligences','empathy'])for(const width of [390,1440]){
+ for(const slug of ['flower','chakra','multiple-intelligences','empathy'] as const)for(const width of [390,1440]){
   await page.setViewportSize({width,height:1000});await page.goto(`/${locale}/tests/explore/${slug}`);
-  const guideLibrary = page.locator('#questionnaire-results');
+  const master = page.locator(`[data-ent-master="${slug}"]`);
+  await expect(master).toBeVisible();
+  const guideLibrary = master.locator('#bands');
   await expect(guideLibrary).toBeVisible();
+  const rows = guideLibrary.locator('tbody tr');
+  await expect(rows).toHaveCount(({flower:6,chakra:7,'multiple-intelligences':8,empathy:1})[slug]!);
+  for (const row of await rows.all()) await expect(row.locator('th')).not.toHaveText('');
+  if(slug !== 'flower'){
+   const links = rows.locator('a');
+   await expect(links).toHaveCount(({chakra:7,'multiple-intelligences':8,empathy:1})[slug]!);
+   expect(await links.evaluateAll((nodes,prefix)=>nodes.every(link=>(link.getAttribute('href')||'').startsWith(prefix)),`/${locale}/tests/explore/${slug}/results/`)).toBe(true);
+  }
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
-  const startButtons = page.locator('[data-explore-start]');
-  await expect(startButtons).toHaveCount(slug === 'flower' ? 2 : 1);
-  await expect(startButtons.first()).toHaveAccessibleName(locale === 'zh' ? '开始测试' : 'Start test');
-  if (slug === 'flower') await expect(startButtons.nth(1)).toHaveAccessibleName(locale === 'zh' ? '找找你的象征花' : 'Find your symbolic flower');
+  // The hero and closing CTAs now lead to a single real native start.
+  const startLinks = master.locator('a[data-ent-start]');
+  await expect(startLinks).toHaveCount(2);
+  for (const link of await startLinks.all()){
+   await expect(link).toHaveAttribute('href','#ent-activity');
+   await expect(link).toHaveAccessibleName(locale==='zh'?(slug==='flower'||slug==='chakra'?'开始测试':'开始体验'):(slug==='flower'||slug==='chakra'?'Start test':'Get started'));
+  }
+  const activity = master.locator('#ent-activity');
+  const startButton = activity.locator('button[data-explore-start]');
+  await expect(startButton).toHaveCount(1);
+  await expect(startButton).toHaveAccessibleName(locale==='zh'?/^开始测试(?:\s*→)?$/:/^Start test(?:\s*→)?$/);
   await page.screenshot({path:test.info().outputPath(`${slug}-${locale}-${width}.png`),fullPage:true});
  }
 });

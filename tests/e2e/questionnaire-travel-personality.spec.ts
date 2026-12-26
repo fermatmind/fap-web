@@ -53,12 +53,20 @@ for (const locale of ["en", "zh"] as const) {
   });
   test(`@release Travel preferences ${locale}: refresh and language change start with blank answers`, async ({ page }) => {
     await page.goto(entry);
-    await expect(page.getByText(zh ? "这份测试不保存答题进度" : "This quiz does not save your progress", { exact: false }).first()).toBeVisible();
+    const disclosure = page.locator("main details").filter({
+      hasText: zh ? "这份测试不保存答题进度" : "This quiz does not save your progress",
+    });
+    await disclosure.locator("summary").click();
+    await expect(disclosure.locator("p").filter({
+      hasText: zh ? "刷新、切换语言或离开测试后，需要重新开始" : "If you refresh, switch languages or leave the quiz",
+    })).toBeVisible();
+    await expect(page.locator("[data-questionnaire-resume]")).toHaveCount(0);
     await page.getByRole("button", { name: zh ? "开始测试" : "Start test", exact: true }).click();
     const first = await page.locator("legend").first().textContent();
     await page.locator('input[value="B"]').check();
     await expect(page.locator("legend").first()).not.toHaveText(first!);
     await page.reload();
+    await expect(page).toHaveURL(url => url.pathname === entry + "/take");
     await expect(page.locator("legend").first()).toHaveText(first!);
     await expect(page.getByRole("radio").first()).not.toBeChecked();
     await expect(page.getByRole("checkbox")).toHaveCount(0);

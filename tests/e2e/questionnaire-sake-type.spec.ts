@@ -1,3 +1,4 @@
+import { expectArchiveGuide } from "./helpers/foundation-entry";
 import { sakeResultProfile } from "../../lib/questionnaires/result-content/sake-type";
 import { expectQuestionContext } from "./helpers/question-context";
 import { expectQuestionnaireSessionPrivacy } from "./helpers/questionnaire-session-privacy";
@@ -34,11 +35,16 @@ for (const locale of ["en", "zh"] as const) {
     await page.goto(`/${locale}/tests`); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]); await expect(page).toHaveTitle(`${quiz.seoTitle[locale]} | FermatMind`);
     await expect(page.locator("#take-test").getByText(quiz.instructions![locale], { exact: true })).toBeVisible();
-    await expect(page.locator("#questionnaire-method")).toHaveText(zh
-      ? "16题如何计次？对应表、位置轮换与最高并列"
-      : "How sixteen choices are counted: response key, rotating positions and highest ties");
+    await expect(page.locator("#questionnaire-method")).toHaveText(zh ? "操作步骤" : "Steps");
+    // The guide refers to its own disclosure by the current Foundation label.
+    await expectArchiveGuide(page, quiz.guide.map(section => ({
+      paragraphs: section.paragraphs.map(p => ({
+        en: p.en.replace("Questionnaire, reading guide and scope", "More detail"),
+        zh: p.zh.replace("题本、结果读法与使用范围", "展开详细解读"),
+      })),
+    })), locale);
     await page.locator("[data-explore-start]:visible").first().click(); await expectQuestionContext(page);
-    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     const patterns = [[16, 0, 0, 0], [0, 16, 0, 0], [0, 0, 16, 0], [0, 0, 0, 16], [6, 6, 3, 1], [5, 5, 5, 1], [4, 4, 4, 4]];
     for (const [i, counts] of patterns.entries()) { if (i) { await page.getByRole("button", { name: zh ? "再测一次" : "Retake", exact: true }).click(); await expect(page.locator("[data-archetype-match]")).toHaveCount(0); } await finish(page, locale, counts); }
     expect(leaked).toEqual([]); expect(await page.evaluate(() => sessionStorage.getItem("fm_questionnaire_draft:sake-type"))).toBeNull();
@@ -47,7 +53,7 @@ for (const locale of ["en", "zh"] as const) {
     await expectQuestionnaireSessionPrivacy(page, locale, quiz);
     const other = zh ? "en" : "zh";
     await page.goto(`/${other}/tests/explore/${quiz.slug}`);
-    await expect(page.locator("[data-archetype-match]")).toHaveCount(0); await expect(page.locator("#questionnaire-results").locator("..").getByRole("link")).toHaveCount(4);
+    await expect(page.locator("[data-archetype-match]")).toHaveCount(0); await expect(page.locator("#bands").getByRole("link")).toHaveCount(4);
   });
   test(`@release sake-type ${locale}: storage/clipboard denial still permits a full four-way tie and public-only copy`, async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 }); await page.addInitScript(() => {

@@ -241,12 +241,13 @@ function Session({ locale, copy, first = false }: Props & { first?: boolean }) {
     return save({ ...next, saved_at: Date.now(), active_ms: next.active_ms + elapsed, ...changes });
   }
   function pick(id: string, value: string) {
-    if (!draft || lock.current || (landing && count)) return;
+    if (!draft || lock.current || (landing && (count || current.current?.handoff))) return;
     if (owner.current !== identity()) { setBlocked(true); return; }
     const saved = update({ answers: { ...draft.answers, [id]: value }, handoff: landing });
     if (!count && !isAddedLocale(locale)) record(locale, "start");
     if (landing) {
-      if (saved) router.push(path);
+      // The saved draft can be resumed without waiting for pending shell hydration.
+      if (saved) window.location.assign(path);
       else {
         setInline(true);
         setIndex(1);

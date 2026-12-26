@@ -1,3 +1,4 @@
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
 import { readFileSync } from "node:fs";
 import { expect, test, type Page } from "@playwright/test";
@@ -33,7 +34,7 @@ for (const locale of ["en", "zh"] as const) {
   test(`@release Love conflict-process reflection ${locale}: hub, keyboard, missing answer, exact extremes and all full readings`, async ({ page }) => {
     const sensitivePosts: string[] = []; page.on("request", request => { if (request.method() === "POST" && /LCP_[0-9]{2}|answers|facets.*mean/.test(request.postData() ?? "")) sensitivePosts.push(request.url()); });
     await page.goto(`/${locale}/tests`); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click(); await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]); await expect(page.locator('[aria-labelledby="questionnaire-method"] h2')).toBeVisible(); await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
-    await page.locator("[data-explore-start]:visible").first().click(); await expectQuestionFocus(page); await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
+    await page.locator("[data-explore-start]:visible").first().click(); await expectQuestionFocus(page); await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click(); await expect(page.locator("#take-test").getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");
     await finish(page, locale, "maximum"); await page.getByRole("button", { name: zh ? "再测一次" : "Retake", exact: true }).click(); await expect(page.getByRole("radio").first()).not.toBeChecked(); await finish(page, locale, "minimum"); expect(sensitivePosts).toEqual([]); expect(new URL(page.url()).search).toBe("");
   });
   test(`@release Love conflict-process reflection ${locale}: edit locally, then reset after refresh, language change or exit`, async ({ page }) => {
@@ -56,7 +57,7 @@ test("@release Love conflict-process reflection: ten bilingual native pages and 
     for (const profile of quiz.profiles) {
       const path = `/${locale}/tests/explore/love-fight-style/results/${profile.id}`; expect((await page.goto(path))?.status()).toBe(200); await expect(page.getByRole("heading", { level: 1 })).toHaveText(profile.title[locale]); await expect(page.locator("[data-love-conflict-process-score]")).toHaveCount(0);
       for (const section of profile.sections) { const own = page.locator(`#report-${section.id}`); await expect(own.getByRole("heading", { level: 2 })).toHaveText(section.title[locale]); for (const paragraph of section.paragraphs) await expect(own).toContainText(paragraph[locale]); }
-      await expect(page).toHaveTitle(`${profile.seo!.title[locale]} | FermatMind`); await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", profile.seo!.description[locale]); await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${path}`); await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com/en/tests/explore/love-fight-style/results/${profile.id}`); const image = await request.get(`/og/fun/love-fight-style?locale=${locale}&portrait=${profile.id}`); expect(image.status()).toBe(200); expect(image.headers()["content-type"]).toContain("image/png");
+      await expect(page).toHaveTitle(`${profile.seo!.title[locale]} | FermatMind`); await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", profile.seo!.description[locale]); await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${path}`); await expectReadingLanguages(page, `/tests/explore/love-fight-style/results/${profile.id}`); const image = await request.get(`/og/fun/love-fight-style?locale=${locale}&portrait=${profile.id}`); expect(image.status()).toBe(200); expect(image.headers()["content-type"]).toContain("image/png");
       if (profile === quiz.profiles[0]) { const privateQuery = await request.get(`/og/fun/love-fight-style?locale=${locale}&portrait=${profile.id}&score=5&answers=SYNTHETIC_PRIVATE_ANSWER`); expect(privateQuery.status()).toBe(200); expect(await privateQuery.body()).toEqual(await image.body()); }
     }
   }

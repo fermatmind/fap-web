@@ -1,8 +1,10 @@
+import { openTimedActivity } from "./helpers/foundation-entry";
 import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import type { Questionnaire } from "../../lib/questionnaires/types";
 
 const quiz = JSON.parse(readFileSync("lib/questionnaires/data/ten-key-test.json", "utf8")) as Questionnaire;
+const landingTitle = { en: quiz.title.en, zh: "10-Key 测试：60 秒数字录入练习" };
 const path = (locale: string) => `/${locale}/tests/explore/ten-key-test`;
 async function controlledClock(page: Page) {
   await expect(page.locator('input[name="ten-key-mode"][value="whole"]')).toBeEnabled();
@@ -24,8 +26,9 @@ for (const locale of ["en", "zh"] as const) {
     page.on("request", request => { const body = request.postData(); if (request.method() !== "GET" && body && /"(?:entries|answers|confirmedKph|entryAccuracy|atMs)"\s*:/.test(body)) privateWrites.push(body); });
     await page.goto(`/${locale}/tests`);
     await page.locator(`a[href="${path(locale)}"]`).first().click();
-    await expect(page.locator("h1")).toHaveText(quiz.title[locale]);
-    await page.locator("[data-explore-start]").click();
+    await expect(page.locator("h1")).toHaveText(landingTitle[locale]);
+    await openTimedActivity(page);
+    expect((await page.goto(`${path(locale)}/take`))?.status()).toBe(200);
     await expect(page).toHaveURL(`${path(locale)}/take`);
     await controlledClock(page); await start(page, locale);
     const first = quiz.tenKey!.rounds[0].values[0];
@@ -97,7 +100,7 @@ test("@release 10-Key all eight public pages, native guide images and closed ide
   for (const locale of ["en", "zh"] as const) {
     for (const profile of [null, ...quiz.profiles]) {
       const url = path(locale) + (profile ? `/results/${profile.id}` : "");
-      await page.goto(url); await expect(page.locator("h1")).toHaveText((profile?.title ?? quiz.title)[locale]);
+      await page.goto(url); await expect(page.locator("h1")).toHaveText((profile?.title ?? landingTitle)[locale]);
       await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${url}`);
       if (profile) for (const section of profile.sections) for (const paragraph of section.paragraphs) await expect(page.locator(`#report-${section.id}`)).toContainText(paragraph[locale]);
       const og = await request.get(`/og/fun/ten-key-test?locale=${locale}&v=1.0.0${profile ? `&portrait=${profile.id}` : ""}`);

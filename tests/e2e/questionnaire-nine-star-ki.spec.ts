@@ -31,7 +31,7 @@ for (const locale of ["en", "zh"] as const) {
     await page.goto(`/${locale}/tests`); const card = page.locator("#more-tests article").filter({ has: page.getByRole("link", { name: quiz.title[locale], exact: true }) });
     await expect(card).toContainText(zh ? "年份与立春界点 · 九篇完整文化指南" : "Year & Spring boundary · Nine complete cultural guides"); await expect(card).not.toContainText(/0\s*题|0 questions/); await card.getByRole("link", { name: quiz.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]); await expect(page).toHaveTitle(`${quiz.seoTitle[locale]} | FermatMind`);
-    await expect(page.locator("#nine-star-public-guides").locator("..").getByRole("link")).toHaveCount(9); await expect(page.locator("[data-nine-star-result]")).toHaveCount(0);
+    await expect(page.locator("#bands").getByRole("link")).toHaveCount(9); await expect(page.locator("[data-nine-star-result]")).toHaveCount(0);
     await expect(page.locator("#nine-star-year")).toHaveValue(""); await expect(page.getByRole("radio", { checked: true })).toHaveCount(0);
     await fill(page, locale, "2025", "before-boundary"); await checkGuides(page, locale, [3]); await expect(page.locator("[data-nine-star-season-year]")).toHaveText("2024");
     await expect(page.locator("[data-nine-star-result-boundary]")).toHaveText("2025-02-03 23:10 JST (UTC+09:00)");

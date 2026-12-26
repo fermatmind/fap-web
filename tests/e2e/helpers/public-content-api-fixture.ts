@@ -6,6 +6,14 @@ import fixtures from "../../fixtures/public-content/marketing-public.json";
 export async function startPublicContentApiFixture(): Promise<() => Promise<void>> {
   const responses = fixtures as Record<string, unknown>;
   const server = createServer((req, res) => {
+    res.setHeader("access-control-allow-origin", req.headers.origin ?? "http://127.0.0.1:3000");
+    res.setHeader("access-control-allow-methods", "GET, POST, OPTIONS");
+    res.setHeader("access-control-allow-headers", req.headers["access-control-request-headers"] ?? "authorization, content-type, x-career-guest-token, x-anon-id, x-fm-locale");
+    if (req.method === "OPTIONS") {
+      res.statusCode = 204;
+      res.end();
+      return;
+    }
     const url = new URL(req.url ?? "/", "http://127.0.0.1:8000");
     const pathname = url.pathname.replace(/^\/api(?=\/)/, "");
     const locale = url.searchParams.get("locale")?.startsWith("zh") ? "zh-CN" : "en";

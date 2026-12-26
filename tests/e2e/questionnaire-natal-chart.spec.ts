@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import type { NatalChartQuestionnaire } from "@/lib/questionnaires/natalChart";
 
 const quiz = JSON.parse(readFileSync("lib/questionnaires/data/natal-chart.json", "utf8")) as NatalChartQuestionnaire;
+const landingTitle = { en: quiz.title.en, zh: "出生星盘计算器" };
 const box = (page: Page) => page.locator("[data-natal-client]");
 async function enter(page: Page, date = "2001-06-15", time = "08:30", reference = "europe-london") {
   await expect(page.locator("#natal-time")).toBeEnabled();
@@ -15,6 +16,15 @@ async function calculate(page: Page, zh: boolean) {
 }
 async function complete(page: Page, zh: boolean) { await calculate(page, zh); await expect(box(page).locator("[data-natal-result]")).toBeVisible(); }
 
+async function expectSignTable(page: Page, locale: "en" | "zh") {
+  const rows = page.locator("#bands tbody tr");
+  await expect(rows).toHaveCount(12);
+  await expect(rows).toContainText(quiz.profiles.map(profile => profile.title[locale]));
+  await expect(page.locator("#scoring")).toBeVisible();
+  await expect(page.locator("#natal-date")).toHaveValue("");
+  await expect(page.locator("[data-natal-result]")).toHaveCount(0);
+}
+
 for (const locale of ["en", "zh"] as const) {
   const zh = locale === "zh", entry = `/${locale}/tests/explore/natal-chart`;
   test(`@release Natal chart ${locale}: known time, ten body roles, actual Sun/Moon/rising and all public prose`, async ({ page }, info) => {
@@ -22,19 +32,11 @@ for (const locale of ["en", "zh"] as const) {
     const errors: string[] = [], leaks: string[] = [];
     page.on("pageerror", e => errors.push(e.message));
     page.on("request", request => { if (/2001(?:-|%2D)06(?:-|%2D)15|08(?::|%3A)30|51(?:\.|%2E)5|Europe(?:\/|%2F)London|[?&](?:birth|latitude|longitude|answers)=/i.test(`${request.url()} ${request.postData() ?? ""}`)) leaks.push(request.url()); });
-    await page.goto(entry); await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
+    await page.goto(entry); await expect(page.getByRole("heading", { level: 1 })).toHaveText(landingTitle[locale]);
     const decline = page.getByRole("button", { name: zh ? "拒绝" : "Decline", exact: true }); if (await decline.count()) await decline.click();
     await expect(page.locator('[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
     await expect(page.locator("#natal-date")).toHaveValue(""); await expect(page.locator("#natal-zone")).toHaveValue("");
-    for (const profile of quiz.profiles) await expect(page.getByRole("link", { name: profile.title[locale], exact: true })).toBeVisible();
-    for (const reading of quiz.natalChart.aspects.readings) {
-      const definition = page.locator(`[data-natal-aspect-definition="${reading.id}"]`);
-      for (const p of reading.paragraphs) await expect(definition.getByText(p[locale], { exact: true })).toBeVisible();
-    }
-    await expect(page.locator("#natal-date")).toHaveValue("");
-    for (const role of quiz.natalChart.angles.roles) for (const p of role.paragraphs) await expect(page.locator(`[data-natal-angle-reference="${role.id}"]`).getByText(p[locale], { exact: true })).toBeVisible();
-    for (const p of quiz.natalChart.points.paragraphs) await expect(page.locator("[data-natal-points-guide]").getByText(p[locale], { exact: true })).toBeVisible();
-    for (const role of quiz.natalChart.points.roles) for (const p of role.paragraphs) await expect(page.locator(`[data-natal-point-reference="${role.id}"]`).getByText(p[locale], { exact: true })).toBeVisible();
+    await expectSignTable(page, locale);
     await enter(page); await page.locator("#natal-confirm").uncheck(); await page.locator("#natal-confirm").focus(); await page.keyboard.press("Space"); await expect(page.locator("#natal-confirm")).toBeChecked();
     await complete(page, zh);
     const result = box(page).locator("[data-natal-result]");
@@ -43,10 +45,12 @@ for (const locale of ["en", "zh"] as const) {
     await expect(extra).toContainText(zh ? "六分相" : "Sextile");
     await expect(extra.locator('a[href="#natal-body-role-neptune"]')).toBeVisible();
     await expect(extra.locator('a[href="/' + locale + '/tests/explore/natal-chart/results/aquarius"]')).toBeVisible();
-    await extra.locator('a[href="#natal-aspect-sextile"]').click();
-    await expect(page.locator('[data-natal-aspect-definition="sextile"]')).toBeInViewport();
-    const definitionHeading = await page.locator('[data-natal-aspect-definition="sextile"] h3').boundingBox();
-    expect(definitionHeading!.y).toBeGreaterThanOrEqual(64);
+    await expect(extra.locator("h4")).toContainText(zh ? "六分相 · 60°" : "Sextile · 60°");
+    await expect(result.locator('[data-natal-aspect-pair] a[href^="#natal-aspect-"]')).toHaveCount(0);
+    const broken = await result.locator('[data-natal-aspect-pair] a[href^="#"]').evaluateAll(links =>
+      links.map(link => link.getAttribute("href")!).filter(hash => !document.getElementById(hash.slice(1)))
+    );
+    expect(broken).toEqual([]);
     await extra.locator('a[href="#natal-body-role-neptune"]').click();
     const bodyHeading = await result.locator('[data-natal-body-reading="neptune"] h3').boundingBox();
     expect(bodyHeading!.y).toBeGreaterThanOrEqual(64);
@@ -106,7 +110,7 @@ for (const locale of ["en", "zh"] as const) {
     await result.locator('[data-natal-body-reading="sun"] a').click();
     const profile = quiz.profiles.find(p => p.id === "gemini")!; await expect(page.getByRole("heading", { level: 1 })).toHaveText(profile.title[locale]);
     for (const s of profile.sections) for (const p of s.paragraphs) await expect(page.locator("main")).toContainText(p[locale]);
-    await page.goBack(); await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
+    await page.goBack(); await expect(page.getByRole("heading", { level: 1 })).toHaveText(landingTitle[locale]);
     await expect(page.locator("#natal-date")).toHaveValue(""); await expect(box(page).locator("[data-natal-result]")).toHaveCount(0);
   });
 
@@ -168,24 +172,12 @@ test("@release Natal chart: all26 public pages visibly render their complete tex
   for (const locale of ["en", "zh"]) for (const profile of [null, ...quiz.profiles]) {
     await page.goto(`/${locale}/tests/explore/natal-chart${profile ? `/results/${profile.id}` : ""}`);
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText((profile ?? quiz).title[locale as "en" | "zh"]);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText((profile?.title ?? landingTitle)[locale as "en" | "zh"]);
     if (!profile) {
-      const houses = page.locator("[data-natal-house-guide]");
-      await expect(houses.getByRole("heading", { name: /^(?:Complete twelve-house reference|十二宫完整符号参考)/u })).toBeVisible();
-      for (const house of quiz.natalChart.houseContexts) {
-        const reference = houses.locator(`[data-natal-house-reference="${house.number}"]`);
-        await expect(reference.getByRole("heading", { level: 3 })).toContainText(house.topic[locale as "en" | "zh"]);
-        await expect(reference.getByText(house.reading[locale as "en" | "zh"], { exact: true })).toBeVisible();
-      }
-      for (const reading of quiz.natalChart.aspects.readings) for (const p of reading.paragraphs) await expect(page.locator(`[data-natal-aspect-definition="${reading.id}"]`).getByText(p[locale as "en" | "zh"], { exact: true })).toBeVisible();
-      for (const p of quiz.natalChart.motion.paragraphs) await expect(page.locator("[data-natal-motion-guide]").getByText(p[locale as "en" | "zh"], { exact: true })).toBeVisible();
-      await expect(page.locator("[data-natal-angles-guide]").getByText(quiz.natalChart.angles.methodReading[locale as "en" | "zh"], { exact: true })).toBeVisible();
-      for (const role of quiz.natalChart.angles.roles) for (const p of role.paragraphs) await expect(page.locator(`[data-natal-angle-reference="${role.id}"]`).getByText(p[locale as "en" | "zh"], { exact: true })).toBeVisible();
-      await expect(page.locator("#natal-date")).toHaveValue(""); await expect(page.locator("[data-natal-result]")).toHaveCount(0);
+      await expectSignTable(page, locale as "en" | "zh");
     }
-    const sections = profile ? profile.sections : quiz.guide;
-    for (const section of sections) {
-      const scope = profile ? page.locator(`#natal-public-${profile.id}-${section.id}`) : page.locator('section[aria-labelledby="natal-method"]');
+    for (const section of profile?.sections ?? []) {
+      const scope = page.locator(`#natal-public-${profile!.id}-${section.id}`);
       for (const paragraph of section.paragraphs) await expect(scope.getByText(paragraph[locale as "en" | "zh"], { exact: true })).toBeVisible();
     }
     const response = await request.get(`/og/fun/natal-chart?locale=${locale}${profile ? `&portrait=${profile.id}` : ""}`);

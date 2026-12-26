@@ -1,3 +1,4 @@
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
 import { readFileSync } from "node:fs";
 import { expect, test, type Page } from "@playwright/test";
@@ -63,7 +64,7 @@ test("@release T094: all native bilingual guides, images, canonical pairs, close
     for (const p of quiz.profiles) {
       const path = `/${locale}/tests/explore/annoying-person-test/results/${p.id}`; expect((await page.goto(path))?.status()).toBe(200); await expect(page.getByRole("heading", { level: 1 })).toHaveText(p.title[locale]); await expect(page).toHaveTitle(`${p.seo!.title[locale]} | FermatMind`); await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", p.seo!.description[locale]); await expect(page.locator("[data-mini-friction-score]")).toHaveCount(0);
       for (const s of p.sections) { const own = page.locator(`#report-${s.id}`); await expect(own.getByRole("heading", { level: 2 })).toHaveText(s.title[locale]); for (const t of s.paragraphs) await expect(own).toContainText(t[locale]); }
-      await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${path}`); await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com/en/tests/explore/annoying-person-test/results/${p.id}`); const image = await request.get(`/og/fun/annoying-person-test?locale=${locale}&portrait=${p.id}`); expect(image.status()).toBe(200); expect(image.headers()["content-type"]).toContain("image/png"); const withPrivate = await request.get(`/og/fun/annoying-person-test?locale=${locale}&portrait=${p.id}&score=5&answers=SYNTHETIC_PRIVATE_ONLY`); expect(withPrivate.status()).toBe(200); expect(await withPrivate.body()).toEqual(await image.body());
+      await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${path}`); await expectReadingLanguages(page, `/tests/explore/annoying-person-test/results/${p.id}`); const image = await request.get(`/og/fun/annoying-person-test?locale=${locale}&portrait=${p.id}`); expect(image.status()).toBe(200); expect(image.headers()["content-type"]).toContain("image/png"); const withPrivate = await request.get(`/og/fun/annoying-person-test?locale=${locale}&portrait=${p.id}&score=5&answers=SYNTHETIC_PRIVATE_ONLY`); expect(withPrivate.status()).toBe(200); expect(await withPrivate.body()).toEqual(await image.body());
     }
   }
   expect((await request.get("/en/tests/explore/annoying-person-test/results/master")).status()).toBe(404); expect((await request.get("/og/fun/annoying-person-test?portrait=master")).status()).toBe(404);

@@ -14,9 +14,14 @@ const url = "/zh/tests/eq-test-emotional-intelligence-assessment";
 test("EQ60 public readings and historical anchors", async ({ page }) => {
   await page.goto(url);
   await expect(page.locator("main h1")).toHaveCount(1);
-  await expect(page.locator("main h2")).toHaveCount(13);
-  await expect(page.locator("#faq details[open]")).toHaveCount(3);
-  await expect(page.locator("#faq details:not([open])")).toHaveCount(5);
+  // Current master keeps all fourteen reading chapters plus the FAQ.
+  const chapters = ["how-it-works", "eq-basics", "trio-exploration", "reading-choice",
+    "eq-scoring", "eq-stories", "eq-retest", "eq-practice", "eq-start",
+    "eq-standardization", "reading-fermat", "trio-method", "eq-application", "trio-insight", "faq"];
+  await expect(page.locator("main h2")).toHaveCount(chapters.length);
+  for (const id of chapters) await expect(page.locator(`#${id} h2`)).toBeVisible();
+  await expect(page.locator("#faq details[open]")).toHaveCount(2);
+  await expect(page.locator("#faq details:not([open])")).toHaveCount(6);
   await expect(page.locator("#trio-insight svg")).toHaveCount(3);
   await expect(page.locator("#eq-application table")).toHaveCount(4);
   const tabs = page.locator("#scored-report-example [role=tab]");
@@ -25,8 +30,9 @@ test("EQ60 public readings and historical anchors", async ({ page }) => {
   await expect(tabs.last()).toHaveAttribute("aria-selected", "true");
   await page.keyboard.press("Home");
   await expect(tabs.first()).toBeFocused();
+  // The historical quality link now pinpoints the relevant subsection.
+  await expect(page.locator("#eq-standardization #eq-quality")).toBeAttached();
   for (const [alias, chapter] of [
-    ["eq-quality", "eq-standardization"],
     ["why-choose", "how-it-works"],
     ["eq-domains", "trio-exploration"],
   ]) {
@@ -50,21 +56,29 @@ for (const locale of ["zh", "zh-TW", "en"] as const) {
     await page.route("**/api/v0.3/auth/guest*", (r) =>
       r.fulfill({ json: { ok: true, token: "local-guest", expires_in: 3600 } }),
     );
-    await page.route("**/api/v0.3/scales/EQ_60/questions*", (r) =>
-      r.fulfill({
+    await page.route("**/api/v0.3/scales/EQ_60/questions*", (r) => {
+      const query = new URL(r.request().url()).searchParams;
+      const traditional = query.get("display_locale") === "zh-TW";
+      if (traditional) {
+        expect(locale).toBe("zh-TW");
+        expect(query.get("locale")).toBe("zh-CN");
+      }
+      const displayLabels = traditional ? ["非常不同意", "不同意", "中立", "同意", "非常同意"] : labels;
+      return r.fulfill({
         json: {
           ok: true,
           scale_code: "EQ_60",
+          ...(traditional ? { display_locale: "zh-TW" } : {}),
           questions: {
             items: Array.from({ length: 60 }, (_, i) => ({
               question_id: String(i + 1),
               order: i + 1,
-              text: i ? (en ? "Practice item " : "练习题 ") + (i + 1) : question,
+              text: i ? (en ? "Practice item " : traditional ? "練習題 " : "练习题 ") + (i + 1) : traditional ? "我能精準捕捉並識別自己當下的情緒狀態。" : question,
               options: [],
             })),
           },
           meta: {
-            option_anchors: labels.map((label, i) => ({
+            option_anchors: displayLabels.map((label, i) => ({
               code: "ABCDE"[i],
               label,
             })),
@@ -77,8 +91,8 @@ for (const locale of ["zh", "zh-TW", "en"] as const) {
             },
           },
         },
-      }),
-    );
+      });
+    });
     await page.route("**/api/v0.3/attempts/start", async (r) => {
       starts++;
       expect(r.request().postDataJSON()).toMatchObject({ utm: { source: "review" }, share_id: "example" });
@@ -96,6 +110,7 @@ for (const locale of ["zh", "zh-TW", "en"] as const) {
     await page.getByRole("button", { name: en ? /Agree and continue/ : locale === "zh" ? /同意并继续/ : /同意並繼續/ }).click();
     if (locale === "zh-TW") {
       await expect(page.getByText("第 2 題 / 共 60 題", { exact: true })).toBeVisible({ timeout: 20000 });
+      await expect(page.getByText("練習題 2", { exact: true })).toBeVisible();
       await expect(page.getByText("免費情商測驗（EQ）｜60 題四向度自評", { exact: true })).toBeVisible();
     } else await expect(page.getByText(en ? "Practice item 2" : "练习题 2", { exact: true })).toBeVisible({
       timeout: 20000,
@@ -123,6 +138,9 @@ test("English EQ dimension labels remain readable on narrow screens", async ({ p
   for (const width of [320, 390]) {
     await page.setViewportSize({ width, height: 844 });
     await page.evaluate(() => document.fonts.ready);
+    // The sample report selects one of three score pairs. Open the pair
+    // containing the relationship-management label before measuring it.
+    await page.locator("#trio-insight").getByRole("button", { name: /Empathy & response/ }).click();
     for (const id of ["how-it-works", "trio-insight", "eq-standardization"]) {
       const labels = page.locator(`#${id} svg text:visible`).filter({ hasText: "Relationship management" });
       await expectReadableSvgLabels(labels, 12);

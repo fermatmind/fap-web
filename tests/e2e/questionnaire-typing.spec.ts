@@ -1,3 +1,4 @@
+import { openTimedActivity } from "./helpers/foundation-entry";
 import { isArchivedEntertainmentPath } from "../../lib/seo/discoverabilityExposurePolicy";
 import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
@@ -7,7 +8,7 @@ const quiz=JSON.parse(readFileSync("lib/questionnaires/data/typing-speed.json","
 const startName=(locale:"en"|"zh")=>locale==="zh"?"开始60秒练习":"Start 60-second round";
 async function open(page:Page,locale:"en"|"zh",mode="english",fromHub=false){
   await page.addInitScript(() => localStorage.setItem("fm_consent_v1", JSON.stringify({ analytics: "denied", updatedAt: new Date().toISOString() })));
-  if(fromHub){await page.goto(`/${locale}/tests`);await page.locator("#more-tests").getByRole("link",{name:quiz.title[locale],exact:true}).click();}else await page.goto(`/${locale}/tests/explore/typing-speed`);await expect(page.getByRole("heading",{level:1})).toHaveText(quiz.title[locale]);await page.locator("[data-explore-start]").click();await expect(page.getByRole("button",{name:startName(locale),exact:true})).toBeEnabled();
+  if(fromHub){await page.goto(`/${locale}/tests`);await page.locator("#more-tests").getByRole("link",{name:quiz.title[locale],exact:true}).click();}else await page.goto(`/${locale}/tests/explore/typing-speed`);await expect(page.getByRole("heading",{level:1})).toHaveText(quiz.title[locale]);await openTimedActivity(page);await expect(page.getByRole("button",{name:startName(locale),exact:true})).toBeEnabled();
   await page.locator("#typing-mode").selectOption(String(quiz.typing!.rounds.findIndex(r=>r.id===mode)));
 }
 async function checkGuides(page:Page,locale:"en"|"zh"){

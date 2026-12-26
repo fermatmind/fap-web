@@ -30,7 +30,7 @@ for (const locale of ["zh", "zh-TW", "en"] as const) {
       );
       if (suffix) {
         await expect(page.locator('a[href^="' + entry + '#8V-"]')).toHaveCount(3);
-        await expect(page.locator('a[href="' + entry + '"]').first()).toBeVisible();
+        await expect(page.locator('main a[href="' + entry + '/take"]').first()).toBeVisible();
         continue;
       }
       await expect(page.locator(".vChapter")).toHaveCount(11);

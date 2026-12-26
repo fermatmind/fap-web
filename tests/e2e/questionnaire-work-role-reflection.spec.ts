@@ -37,8 +37,8 @@ for (const locale of ["en", "zh"] as const) {
     await page.goto(`/${locale}/tests`);
     await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
-    await expect(page.locator('[aria-labelledby="questionnaire-method"]')).toContainText(quiz.instructions![locale]);
-    for (const profile of quiz.profiles) await expect(page.locator('[aria-labelledby="questionnaire-results"]').getByRole("link", { name: profile.title[locale], exact: true })).toHaveAttribute("href", `${entry}/results/${profile.id}`);
+    await expect(page.locator("#take-test")).toContainText(quiz.instructions![locale]);
+    for (const profile of quiz.profiles) await expect(page.locator("#bands tr").filter({ hasText: profile.title[locale] }).getByRole("link")).toHaveAttribute("href", `${entry}/results/${profile.id}`);
     await page.locator("[data-explore-start]:visible").first().click();
     await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click();
     await expect(page.getByRole("status")).toContainText(zh ? "请选择" : "Choose an option");

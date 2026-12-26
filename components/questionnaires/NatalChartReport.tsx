@@ -184,7 +184,7 @@ export function NatalChartReport({ quiz, chart, locale, readingProfiles, display
         {aspects.aspects.length === 0 ? <p data-natal-aspects-empty>{zh ? displayText("没有天体对符合这项角度与容许度约定。这不表示某种能力、关系或经历缺失。") : "No pair meets these angle and orb conventions. This does not mean an ability, relationship or experience is missing."}</p> : <ol className="space-y-4">{aspects.aspects.map(aspect => {
           const reading = c.aspects.readings.find(item => item.id === aspect.type)!;
           return <li key={aspect.id} data-natal-aspect-pair={aspect.id} className="rounded-lg border border-slate-200 bg-white p-5">
-            <h4 className="font-semibold"><a className="underline" href={`#natal-aspect-${aspect.type}`}>{reading.name[locale]} · {aspect.targetDegrees}°</a></h4>
+            <h4 className="font-semibold">{reading.name[locale]} · {aspect.targetDegrees}°</h4>
             <ul className="mt-2 space-y-2">{[aspect.first, aspect.second].map(body => {
               const placement = chart.placements.find(item => item.body === body)!;
               return <li key={body}><a className="inline-block min-h-11 py-2 underline" href={`#natal-body-role-${body}`}>{bodyName(body)}</a>{" · "}<Link prefetch={false} className="inline-block min-h-11 py-2 underline" href={questionnaireGuidePath(displayCopy ? "zh-TW" : locale, quiz.slug, placement.coordinate.sign)}>{coordinateLabel(quiz, placement.coordinate, locale)}</Link></li>;

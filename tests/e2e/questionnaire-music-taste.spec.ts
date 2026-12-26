@@ -1,3 +1,6 @@
+import { checkInlineAndOpenTake } from "./helpers/foundation-entry";
+import { checkProgressDisclosure } from "./helpers/foundation-entry";
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import type { Questionnaire } from "../../lib/questionnaires/types";
@@ -39,10 +42,10 @@ for (const locale of ["en", "zh"] as const) {
     await page.goto(`/${locale}/tests`);
     await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
-    await expect(page.getByText(zh ? "原创音乐喜好回顾 · 完整结果免费" : "Original music preference reflection · Full results free", { exact: true })).toBeVisible();
+    await expect(page.locator("[data-ent-foundation] [data-hero-facts]")).toContainText(zh ? "免注册" : "No sign-up");
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
     await expect(page.getByRole("link", { name: zh ? "了解MBTI与题本选择" : "Explore MBTI and its versions" })).toHaveCount(0);
-    await page.locator("#take-test [data-explore-start]").click();
+    await checkInlineAndOpenTake(page, entry);
     await expect(page).toHaveURL(url => url.pathname === `${entry}/take`);
     await expectQuestionContext(page);
     await finish(page, locale, "patterns");
@@ -55,10 +58,14 @@ for (const locale of ["en", "zh"] as const) {
   });
   test(`@release Music preferences ${locale}: refresh and language change start with blank answers`, async ({ page }) => {
     await page.goto(entry);
-    const disclosureLabel = zh ? "展开来源、隐私与解读边界" : "Sources, privacy and interpretation limits";
-    const disclosure = page.locator("details").filter({ has: page.getByText(disclosureLabel, { exact: true }) });
-    await disclosure.getByText(disclosureLabel, { exact: true }).click();
-    await expect(disclosure.getByText(zh ? "这份测试不保存答题进度" : "This quiz does not save your progress")).toBeVisible();
+    if (zh) {
+      const disclosureLabel = zh ? "展开来源、隐私与解读边界" : "Sources, privacy and interpretation limits";
+      const disclosure = page.locator("details").filter({ has: page.getByText(disclosureLabel, { exact: true }) });
+      await disclosure.getByText(disclosureLabel, { exact: true }).click();
+      await expect(disclosure.getByText(zh ? "这份测试不保存答题进度" : "This quiz does not save your progress")).toBeVisible();
+    } else {
+      await checkProgressDisclosure(page, false);
+    }
     await expectQuestionnaireSessionPrivacy(page, locale, quiz);
   });
   test(`@release Music preferences ${locale}: denied storage/clipboard, unscored and one missing pattern retain all full guides with safe share`, async ({ page }) => {
@@ -85,7 +92,7 @@ test("@release Music preferences all16public full guides, bilingual images and c
     expect((await page.goto(path))?.status()).toBe(200); await expect(page.getByRole("heading", { level: 1 })).toHaveText(profile.title[locale]);
     await expect(page.locator("[data-music-facet]")).toHaveCount(0);
     for (const section of profile.sections) await expect(page.locator(`#report-${section.id} h2`)).toHaveText(section.title[locale]);
-    await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com/en/tests/explore/music-taste-test/results/${profile.id}`);
+    await expectReadingLanguages(page, `/tests/explore/music-taste-test/results/${profile.id}`);
     await expect(page.getByRole("link", { name: locale === "zh" ? "免费开始完整测试" : "Start the full test for free", exact: true })).toHaveAttribute("href", `/${locale}/tests/explore/music-taste-test#take-test`);
     const image = await request.get(`/og/fun/music-taste-test?locale=${locale}&portrait=${profile.id}&v=1.0.0`); expect(image.status()).toBe(200); const b = await image.body(); expect(b.readUInt32BE(16)).toBe(1200); expect(b.readUInt32BE(20)).toBe(630);
   }

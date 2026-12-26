@@ -4,7 +4,7 @@ import { archetypeStandaloneCases, expectArchetypeGuideAlternates } from "./help
 import type { Questionnaire } from "../../lib/questionnaires/types";
 
 const quiz = JSON.parse(readFileSync("lib/questionnaires/data/amazing-digital-circus.json", "utf8")) as Questionnaire;
-archetypeStandaloneCases(quiz, "Amazing Digital Circus", "pomni", "ADC");
+archetypeStandaloneCases(quiz, "Amazing Digital Circus", "pomni", "ADC", { ...quiz.title, en: "The Amazing Digital Circus Character Quiz" });
 
 test("@release Amazing Digital Circus fan choices all12public full guides, bilingual images and closed identities", async ({ page, request }) => {
   for (const locale of ["en", "zh"] as const) for (const profile of quiz.profiles) {

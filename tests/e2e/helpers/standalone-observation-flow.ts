@@ -34,6 +34,13 @@ export async function expectStandaloneObservationPrivacy(
   await expect(second).toBeVisible();
   await page.getByRole("link", { name: /^(Back to assessment|返回测评介绍)$/u }).first().click();
   await page.waitForURL(url => url.pathname === landing);
-  await page.locator("[data-explore-start]:visible").first().click();
+  if (/^\/zh\/tests\/explore\/(aesthetic-core-test|color-season|inkblot-personality-quiz|love-personality|apology-language)$/.test(landing)) {
+    const start = page.locator(".heroLinks a[data-ent-start]").first();
+    await expect(start).toHaveAttribute("href", take);
+    await start.click();
+    await expect(page).toHaveURL(url => url.pathname === take);
+  } else {
+    await page.locator("[data-explore-start]:visible").first().click();
+  }
   await expectFreshAttempt();
 }

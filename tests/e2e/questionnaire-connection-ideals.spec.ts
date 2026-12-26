@@ -1,3 +1,5 @@
+import { checkInlineAndOpenTake } from "./helpers/foundation-entry";
+import { expectReadingLanguages } from "./helpers/result-alternates";
 import { test, expect, type Page } from "@playwright/test";
 import { isArchivedEntertainmentPath } from "../../lib/seo/discoverabilityExposurePolicy";
 import { readFileSync } from "node:fs";
@@ -51,9 +53,9 @@ for (const locale of ["en", "zh"] as const) {
     await page.goto(`/${locale}/tests`); await acceptCookies(page, locale);
     await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
-    await expect(page.getByText(zh ? "12次比较 · 约4分钟 · 无需注册 · 完整指南免费" : "12 comparisons · about 4 minutes · no signup · full guides free", { exact: true })).toBeVisible();
+    await expect(page.locator("[data-ent-foundation] [data-hero-facts]")).toContainText(zh ? "免注册" : "No sign-up");
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);
-    await page.locator("[data-explore-start]:visible").first().click();
+    await checkInlineAndOpenTake(page, entry);
     await expect(page.locator("#take-test").getByRole("radio").first()).toBeVisible({ timeout: 30000 });
     await expect(page.getByRole("checkbox")).toHaveCount(0);
     await page.getByRole("button", { name: zh ? "下一题" : "Next", exact: true }).click();
@@ -86,7 +88,7 @@ for (const locale of ["en", "zh"] as const) {
     });
     await page.goto(entry, { waitUntil: "domcontentloaded" }); await acceptCookies(page, locale);
     await expect(page.getByRole("button", { name: /Resume this tab|恢复本标签页/ })).toHaveCount(0);
-    await page.locator("[data-explore-start]:visible").first().click();
+    await checkInlineAndOpenTake(page, entry);
     await expect(page.locator("#take-test").getByRole("radio").first()).toBeVisible({ timeout: 30000 });
     await expect(page.locator('input[value="A"]')).toBeVisible(); await expect(page.locator('input[value="A"]')).not.toBeChecked();
     await page.locator('input[value="C"]').click();
@@ -125,7 +127,7 @@ test("@release Connection ideals all12 public guides, bilingual images and close
       await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /^noindex, follow(?:,|$)/u);
       await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(0);
     } else {
-      await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", `https://fermatmind.com/en/tests/explore/connection-ideals/results/${profile.id}`);
+      await expectReadingLanguages(page, `/tests/explore/connection-ideals/results/${profile.id}`);
     }
     await expect(page.getByRole("link", { name: locale === "zh" ? "免费开始完整测试" : "Start the full test for free", exact: true })).toHaveAttribute("href", `/${locale}/tests/explore/connection-ideals#take-test`);
     const image = await request.get(`/og/fun/connection-ideals?locale=${locale}&portrait=${profile.id}&v=${quiz.version}`); expect(image.status()).toBe(200);
