@@ -86,7 +86,16 @@ export function CareerRiasecExploreLink({ interestAlreadyShown, locale, careerNa
         {steps.map((step, index) => (
           <li key={step.action} className="min-w-0 py-4">
             <h3 className="m-0 text-base font-semibold text-slate-950">{text(step.title)}</h3>
-            <p className="mb-0 mt-2 text-sm leading-7 text-slate-600">{text(step.body)}</p>
+            <p className="mb-0 mt-2 text-sm leading-7 text-slate-600">
+              {text(step.body)}
+              {step.action === "plan_career_action" && prompt ? (
+                <>{" "}{prompt}{" "}
+                  <Link href={`/${prefix}/tests/disc-behavioral-style-test`} prefetch={false}>
+                    {traditionalCopy ? "用 DISC 測驗了解自己的溝通風格" : zh ? "用 DISC 测试了解自己的沟通风格" : "Explore your communication style with the DISC test"}
+                  </Link>
+                </>
+              ) : null}
+            </p>
             <div className="flex flex-wrap items-center gap-x-6">
               <TrackedCareerLink href={step.path} className={linkClass} eventName={CAREER_TRACKING_EVENTS.jobDetailCtaClick} eventPayload={payload(step.action)} data-target-action={step.action}>
                 {text(step.label)}
@@ -98,14 +107,6 @@ export function CareerRiasecExploreLink({ interestAlreadyShown, locale, careerNa
                 </CareerJobAssessmentLink>
               ) : null}
             </div>
-            {step.action === "plan_career_action" && prompt ? (
-              <p className="mb-0 mt-2 text-sm leading-7 text-slate-600">
-                {prompt}{" "}
-                <Link href={`/${prefix}/tests/disc-behavioral-style-test`} prefetch={false} className={linkClass}>
-                  {traditionalCopy ? "用 DISC 測驗了解自己的溝通風格" : zh ? "用 DISC 测试了解自己的沟通风格" : "Explore your communication style with the DISC test"}
-                </Link>
-              </p>
-            ) : null}
             {index === 1 && comparisonCareer ? (
               <div className="mt-2 grid gap-3 rounded-xl border border-teal-200 bg-teal-50 p-4 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-center">
                 <div>

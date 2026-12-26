@@ -187,17 +187,7 @@ export function IqResultEditorial({ locale, accuracy, referenceScore, benchmark,
         </article>
         <article className="result-panel" id="career-exploration">
           <h3>{t("探索分析型职业", "探索分析型職業", "Explore analytical careers")}</h3>
-          <p className="sub">
-            {sample
-              ? t("比较下面三个岗位的日常任务，再用这份测试梳理自己的兴趣和工作偏好。", "比較以下三種工作的日常任務，再用這份測驗整理自己的興趣和工作偏好。", "Compare the daily tasks in these three roles, then explore your interests and work preferences. ")
-              : t("探索三个岗位，来自", "探索三個職業，收錄於", "Explore three occupations featured in the ")}
-            <a href={displayNavigationPath("/tests/career-planning-and-work-style-test", locale)}>
-              {sample
-                ? t("做职业规划测试", "做職涯規劃測驗", "Take the career planning test")
-                : t("Career94 职业测试样张", "Career94 職涯測驗範例", "Career94 assessment preview")}
-            </a>
-            {!sample && t("。", "。", ".")}
-          </p>
+          <p className="sub">{t("探索三个岗位，来自", "探索三個職業，收錄於", "Explore three occupations featured in the ")}<a href={displayNavigationPath("/tests/career-planning-and-work-style-test", locale)}>{t("Career94 职业测试样张", "Career94 職涯測驗範例", "Career94 assessment preview")}</a>{t("。", "。", ".")}</p>
           <ul className="career-list">{careers.map(([slug, name, task]) => <li key={slug}><a href={displayNavigationPath(`/career/jobs/${slug}`, locale)}>{name[index]}<span>{task[index]}</span></a></li>)}</ul>
         </article>
       </section>

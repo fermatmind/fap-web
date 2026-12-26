@@ -1,6 +1,5 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
-import { IqResultEditorial } from "@/components/result/iq/IqResultEditorial";
 import { aiRoute } from "@/components/ai-suite/route";
 import { CareerRiasecExploreLink } from "@/components/career/CareerRiasecExploreLink";
 import { traditionalTopicLinks } from "@/components/topics/traditionalTopicLinks";
@@ -23,20 +22,6 @@ describe.each(["zh", "zh-TW", "en"] as const)("localized discovery in %s", (loca
       expect(doc.querySelectorAll(`#jung a[href="/${locale}/tests/${test}"]`)).toHaveLength(1);
     }
     expect(doc.querySelector(`#jung a[href="/${locale}/learn/jung-archetypes"]`)).not.toBeNull();
-  });
-
-  it("names the destination in the IQ sample and leaves private copy alone", () => {
-    for (const sample of [true, false]) {
-      const doc = parse(renderToStaticMarkup(<IqResultEditorial locale={locale} accuracy={75}
-        referenceScore={null} sample={sample} benchmark={false} form="IQ52" rows={[]} />));
-      const link = doc.querySelector(`#career-exploration a[href="/${locale}/tests/career-planning-and-work-style-test"]`);
-      expect(link).not.toBeNull();
-      if (sample) {
-        expect(link!.textContent).toBe({ en: "Take the career planning test", zh: "做职业规划测试", "zh-TW": "做職涯規劃測驗" }[locale]);
-      } else {
-        expect(link!.textContent).toContain("Career94");
-      }
-    }
   });
 
   it.each([...jobs, "accountants-and-auditors"])("scopes the DISC reflection to the planned jobs: %s", (job) => {
