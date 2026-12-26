@@ -481,7 +481,7 @@ export const enneagramEn = {
           rows: [
             ["Enneagram (105 items)", "Motivation · What am I protecting?", "Test ideas from nine ratings against examples and exceptions.", "The same tension keeps coming up."],
             ["Big Five (90 items)", "Traits · How strong are my usual tendencies?", "Five continuous dimensions with a broad research base.", "Understand habits and emotional responses."],
-            ["MBTI (93 or 144 items)", "Preferences · How do I take in information and decide?", "Four preference pairs describe differences without measuring ability.", "Find common language for teamwork."],
+            ["MBTI (36 or 144 items)", "Preferences · How do I take in information and decide?", "Four preference pairs describe differences without measuring ability.", "Find common language for teamwork."],
             ["DISC (60 items)", "Work style · How do I collaborate?", "Compare four patterns of observable behavior.", "Adjust how you give feedback."],
             ["Jungian archetypes (48 items)", "Narrative · What role do I tend to play?", "Explore 12 archetypes in your story. These don’t measure cognitive functions.", "Reflect on changing roles and expectations."],
             ["Holland (60 items)", "Interests · What do I enjoy doing?", "Compare six RIASEC interests. Assess skills separately.", "Choose tasks to try in practice."],

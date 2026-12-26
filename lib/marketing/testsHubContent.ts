@@ -194,6 +194,14 @@ function assertHubContent(value: unknown): TestsHubContent {
 function projectPublicCards(items: HubTestCardItem[], locale: DisplayLocale): HubTestCardItem[] {
   return filterVisiblePublicTestEntries(items).map((item) => {
     const slug = extractTestSlugFromEntryHref(item.detailsHref ?? item.href) ?? item.key;
+    if (slug === SCALE_CANONICAL_SLUG_MAP.MBTI) {
+      const unit = locale === "en" ? "questions" : locale === "zh-TW" ? "題" : "题";
+      return {
+        ...item,
+        questionsLabel: `36 / 144 ${unit}`,
+        durationLabel: locale === "en" ? "144 questions: about 15 minutes" : locale === "zh-TW" ? "144 題約 15 分鐘" : "144 题约 15 分钟",
+      };
+    }
     if (slug === IQ_PUBLIC_SLUG) {
       const { title, description, questionsLabel, durationLabel, action } = getPublicIqEntry(locale);
       const detailsHref = `/${locale}${IQ_CANONICAL_PUBLIC_PATH}`;
