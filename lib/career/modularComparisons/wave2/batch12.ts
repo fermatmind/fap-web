@@ -350,13 +350,13 @@ export const wave2Batch12: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "职业测试",
           "meta": "工作风格",
           "tone": "roleB",
           "title": "看看证据不齐时如何交给同事",
           "description": "想清楚什么已核、什么待办。",
           "purposeHint": "再问团队平时怎么交接。",
-          "ctaLabel": "做 Career94",
+          "ctaLabel": "做职业规划与工作方式测试",
           "href": "/zh/tests/career-planning-and-work-style-test"
         }
       ],
@@ -809,13 +809,13 @@ export const wave2Batch12: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "Career test",
           "meta": "Work style",
           "tone": "roleB",
           "title": "Reflect on team handoff boundaries",
           "description": "Think about what you can do with partial evidence.",
           "purposeHint": "Prepare a question about supervision.",
-          "ctaLabel": "Take Career94",
+          "ctaLabel": "Take the career and work style test",
           "href": "/en/tests/career-planning-and-work-style-test"
         }
       ],
@@ -1280,13 +1280,13 @@ export const wave2Batch12: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "職涯測驗",
           "meta": "工作風格",
           "tone": "roleB",
           "title": "看看資料不足時會怎麼交接",
           "description": "想要如何說明哪件仍未完成。",
           "purposeHint": "評估後核對工作環境。",
-          "ctaLabel": "做 Career94",
+          "ctaLabel": "做職涯規劃與工作方式測驗",
           "href": "/zh-TW/tests/career-planning-and-work-style-test"
         }
       ],
@@ -1753,13 +1753,13 @@ export const wave2Batch12: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "职业测试",
           "meta": "工作风格",
           "tone": "roleB",
           "title": "观察审批延迟如何沟通",
           "description": "想想能给出哪些确定的状态。",
           "purposeHint": "核团队怎样协助。",
-          "ctaLabel": "做 Career94",
+          "ctaLabel": "做职业规划与工作方式测试",
           "href": "/zh/tests/career-planning-and-work-style-test"
         }
       ],
@@ -2234,13 +2234,13 @@ export const wave2Batch12: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "Career test",
           "meta": "Work style",
           "tone": "roleB",
           "title": "Reflect on separate approvals",
           "description": "Think about what you tell stakeholders when only one track is ready.",
           "purposeHint": "Use that to prepare a practical interview question.",
-          "ctaLabel": "Take Career94",
+          "ctaLabel": "Take the career and work style test",
           "href": "/en/tests/career-planning-and-work-style-test"
         }
       ],
@@ -2747,13 +2747,13 @@ export const wave2Batch12: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "職涯測驗",
           "meta": "工作風格",
           "tone": "roleB",
           "title": "探索截點遇缺證時的做法",
           "description": "思考如何寫出哪些項目可查。",
           "purposeHint": "從結果問工作支援。",
-          "ctaLabel": "做 Career94",
+          "ctaLabel": "做職涯規劃與工作方式測驗",
           "href": "/zh-TW/tests/career-planning-and-work-style-test"
         }
       ],
@@ -3252,13 +3252,13 @@ export const wave2Batch12: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "职业测试",
           "meta": "工作风格",
           "tone": "roleB",
           "title": "看看改稿时怎样对齐资料",
           "description": "考虑如何处理来不及核的一项。",
           "purposeHint": "用结果问实际工作支持。",
-          "ctaLabel": "做 Career94",
+          "ctaLabel": "做职业规划与工作方式测试",
           "href": "/zh/tests/career-planning-and-work-style-test"
         }
       ],
@@ -3727,13 +3727,13 @@ export const wave2Batch12: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "Career test",
           "meta": "Work style",
           "tone": "roleB",
           "title": "Reflect on creative revision",
           "description": "Consider how you discuss a last-minute editorial change.",
           "purposeHint": "Use the result to plan a work example.",
-          "ctaLabel": "Take Career94",
+          "ctaLabel": "Take the career and work style test",
           "href": "/en/tests/career-planning-and-work-style-test"
         }
       ],
@@ -4235,13 +4235,13 @@ export const wave2Batch12: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "職涯測驗",
           "meta": "工作風格",
           "tone": "roleB",
           "title": "看截稿遇到新資料時",
           "description": "思考如何向編輯說明影響。",
           "purposeHint": "核對工作流程。",
-          "ctaLabel": "做 Career94",
+          "ctaLabel": "做職涯規劃與工作方式測驗",
           "href": "/zh-TW/tests/career-planning-and-work-style-test"
         }
       ],
@@ -4703,13 +4703,13 @@ export const wave2Batch12: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "职业测试",
           "meta": "工作风格",
           "tone": "roleB",
           "title": "看轮班与返工如何沟通",
           "description": "想想证据不齐时怎样交给同事。",
           "purposeHint": "用于问质量支援。",
-          "ctaLabel": "做 Career94",
+          "ctaLabel": "做职业规划与工作方式测试",
           "href": "/zh/tests/career-planning-and-work-style-test"
         }
       ],
@@ -5203,13 +5203,13 @@ export const wave2Batch12: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "Career test",
           "meta": "Work style",
           "tone": "roleB",
           "title": "Explore a shift and handoff scenario",
           "description": "Think about how you communicate when evidence is incomplete.",
           "purposeHint": "Prepare questions about staffing.",
-          "ctaLabel": "Take Career94",
+          "ctaLabel": "Take the career and work style test",
           "href": "/en/tests/career-planning-and-work-style-test"
         }
       ],
@@ -5721,13 +5721,13 @@ export const wave2Batch12: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "職涯測驗",
           "meta": "工作風格",
           "tone": "roleB",
           "title": "找出輪班時的協作偏好",
           "description": "想想如何告知可能延期的同事。",
           "purposeHint": "追問支援和權責。",
-          "ctaLabel": "做 Career94",
+          "ctaLabel": "做職涯規劃與工作方式測驗",
           "href": "/zh-TW/tests/career-planning-and-work-style-test"
         }
       ],
@@ -6189,13 +6189,13 @@ export const wave2Batch12: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "职业测试",
           "meta": "工作风格",
           "tone": "roleB",
           "title": "探发布期的协作方式",
           "description": "想想如何说清观察和猜测。",
           "purposeHint": "再核实际流程。",
-          "ctaLabel": "做 Career94",
+          "ctaLabel": "做职业规划与工作方式测试",
           "href": "/zh/tests/career-planning-and-work-style-test"
         }
       ],
@@ -6670,13 +6670,13 @@ export const wave2Batch12: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "Career test",
           "meta": "Work style",
           "tone": "roleB",
           "title": "Consider launch-week work style",
           "description": "Think about how you respond to imperfect evidence.",
           "purposeHint": "Check deadlines and teamwork in interviews.",
-          "ctaLabel": "Take Career94",
+          "ctaLabel": "Take the career and work style test",
           "href": "/en/tests/career-planning-and-work-style-test"
         }
       ],
@@ -7161,13 +7161,13 @@ export const wave2Batch12: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "職涯測驗",
           "meta": "工作風格",
           "tone": "roleB",
           "title": "看上線期協作偏好",
           "description": "面對未確認原因時，想想怎麼提出下一步。",
           "purposeHint": "用評估結果找面談問題。",
-          "ctaLabel": "做 Career94",
+          "ctaLabel": "做職涯規劃與工作方式測驗",
           "href": "/zh-TW/tests/career-planning-and-work-style-test"
         }
       ],

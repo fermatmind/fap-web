@@ -1,3 +1,5 @@
+import type { ReactNode } from "react";
+import { cognitivePath, cognitiveSlug } from "@/lib/tests/cognitiveRoutes";
 import Link from "next/link";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 
@@ -5,17 +7,25 @@ const BASE_MBTI_TYPE = /^[ie][ns][tf][jp]$/u;
 
 type CrossLinkLocaleCopy = Record<DisplayLocale, (typeCode: string) => { lead: string; anchor: string }>;
 
-const PROFILE_TO_FUNCTIONS_COPY: CrossLinkLocaleCopy = {
-  en: (typeCode) => ({
-    lead: "The four-letter profile describes preferences across four pairs. The 64-item cognitive functions self-report records how often you report using eight processes. They are separate scales, and one does not confirm the other.",
+function testLink(locale: DisplayLocale, label: string) {
+  return (
+    <Link className="underline underline-offset-4" href={`/${locale}/tests/${cognitiveSlug}`}>
+      {label}
+    </Link>
+  );
+}
+
+const PROFILE_TO_FUNCTIONS_COPY = {
+  en: (typeCode: string, locale: DisplayLocale) => ({
+    lead: <>The four-letter profile describes preferences across four pairs. The {testLink(locale, "64-item cognitive functions self-report")} records how often you report using eight processes. They are separate scales, and one does not confirm the other.</>,
     anchor: `Explore ${typeCode} cognitive functions`,
   }),
-  zh: (typeCode) => ({
-    lead: "四字母画像描述四组偏好；64 题认知功能自评记录八种功能的自报使用频率。两者是不同量表，不能互相确认类型。",
+  zh: (typeCode: string, locale: DisplayLocale) => ({
+    lead: <>四字母画像描述四组偏好；{testLink(locale, "64 题认知功能自评")}记录八种功能的自报使用频率。两者是不同量表，不能互相确认类型。</>,
     anchor: `了解 ${typeCode} 的认知功能栈`,
   }),
-  "zh-TW": (typeCode) => ({
-    lead: "四字母側寫描述四組偏好；64 題認知功能自評記錄八種程序的自報使用頻率。兩者是不同量表，不能互相確認類型。",
+  "zh-TW": (typeCode: string, locale: DisplayLocale) => ({
+    lead: <>四字母側寫描述四組偏好；{testLink(locale, "64 題認知功能自評")}記錄八種程序的自報使用頻率。兩者是不同量表，不能互相確認類型。</>,
     anchor: `了解 ${typeCode} 的認知功能順序`,
   }),
 };
@@ -46,7 +56,7 @@ export function normalizeBaseMbtiTypeCode(value: string | null | undefined): str
 
 export function cognitiveFunctionsResultPath(locale: DisplayLocale, typeCode: string): string | null {
   const baseType = normalizeBaseMbtiTypeCode(typeCode);
-  return baseType ? `/${locale}/tests/jung-cognitive-functions-test/results/${baseType.toLowerCase()}` : null;
+  return baseType ? cognitivePath(locale, baseType) : null;
 }
 
 export function personalityProfilePath(locale: DisplayLocale, typeCode: string): string | null {
@@ -61,7 +71,7 @@ function CrossLinkNotice({
   anchor,
 }: {
   testId: string;
-  lead: string;
+  lead: ReactNode;
   href: string;
   anchor: string;
 }) {
@@ -94,7 +104,7 @@ export function CognitiveFunctionsEntryLink({
   if (!baseType) return null;
   const href = cognitiveFunctionsResultPath(locale, baseType);
   if (!href) return null;
-  const copy = PROFILE_TO_FUNCTIONS_COPY[locale](baseType);
+  const copy = PROFILE_TO_FUNCTIONS_COPY[locale](baseType, locale);
 
   return (
     <CrossLinkNotice

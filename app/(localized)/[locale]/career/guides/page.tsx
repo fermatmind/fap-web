@@ -461,7 +461,7 @@ export default async function CareerGuidesPage({ params }: { params: Promise<{ l
           </ul>
           <p>{t("用结果写出求职时要验证的问题，再查实际任务与任职要求。自评无法判断任职资格或工作表现。", "Turn the results into questions to investigate, then check real duties and entry requirements. Self-report cannot establish qualification or job performance.", "把結果寫成求職時要查核的問題，再比對實際任務與任職門檻。自評無法判定資格或工作表現。")}</p>
           <div className={styles.actionRow}>
-            {planningLink(displayPath(CAREER_ASSESSMENT_LANDING_PATH), "open_career94", t("查看费马职业规划与工作方式测评", "View FermatMind Career94", "查看費馬職涯規劃與工作方式測驗"), styles.outlineAction)}
+            {planningLink(displayPath(CAREER_ASSESSMENT_LANDING_PATH), "open_career94", t("查看费马职业规划与工作方式测评", "Explore the career and work style test", "查看費馬職涯規劃與工作方式測驗"), styles.outlineAction)}
             {planningLink(comparePath, "open_planning_compare", t("并排比较两个职业", "Compare two roles side by side", "並排比較兩個職務"), styles.outlineAction)}
             {planningLink(worksheetPath, "open_planning_review", t("用工作表记录证据", "Record evidence in the worksheet", "用工作表記錄證據"), styles.outlineAction)}
             {traditional ? planningLink(jobsPath, "open_career_directory", "瀏覽職涯資料庫", styles.outlineAction) : null}

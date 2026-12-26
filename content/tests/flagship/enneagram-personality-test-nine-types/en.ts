@@ -485,7 +485,7 @@ export const enneagramEn = {
             ["DISC (60 items)", "Work style · How do I collaborate?", "Compare four patterns of observable behavior.", "Adjust how you give feedback."],
             ["Jungian archetypes (48 items)", "Narrative · What role do I tend to play?", "Explore 12 archetypes in your story. These don’t measure cognitive functions.", "Reflect on changing roles and expectations."],
             ["Holland (60 items)", "Interests · What do I enjoy doing?", "Compare six RIASEC interests. Assess skills separately.", "Choose tasks to try in practice."],
-            ["Career94 (94 items)", "Career decisions · Which paths should I try?", "Weigh interests and working styles alongside hours and income.", "Explore occupations or plan a career change."],
+            ["Career planning test (94 questions)", "Career decisions · Which paths should I try?", "Weigh interests and working styles alongside hours and income.", "Explore occupations or plan a career change."],
           ],
         },
         {

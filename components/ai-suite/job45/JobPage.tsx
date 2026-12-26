@@ -1,3 +1,4 @@
+import { JobPageSchema } from "./JobPageSchema";
 import { job } from "@/content/iq-master/entries/job.zh";
 import {JobReading} from "./JobReading";
 import {JobPractice} from "./JobPractice";
@@ -59,6 +60,7 @@ export function JobPage({ locale }: { locale: "zh" }) {
   }))};
   return (
     <main className={`fm-page ai4 ${layout.landing}`} data-locale={locale} data-slug={slug}>
+      <JobPageSchema locale={locale} />
       <div className="fm-main">
         <div id="interactive-tool" className="fm-tool-mount">
           <Job45 locale={locale} directory={directory} opening={{

@@ -974,7 +974,7 @@ export const jung = {
               "Time spent on those tasks at work",
             ],
             [
-              { label: "Career94 · 94 items", href: "/en/tests/career-planning-and-work-style-test" },
+              { label: "Career planning test · 94 questions", href: "/en/tests/career-planning-and-work-style-test" },
               "Career choices",
               "Which directions should I try first?",
               "Pay, hours and entry requirements",
@@ -984,7 +984,7 @@ export const jung = {
         plot("careerPractice"),
         note(
           "A trial tells you more than a role name",
-          "If Creator ranks high, try a task from your Holland interests for half an hour. Note when you want to continue and where you need help. Check pay, hours and entry requirements with Career94. Archetype scores can’t choose a career for you and are unsuitable for screening applicants or judging partner compatibility.",
+          "If Creator ranks high, try a task from your Holland interests for half an hour. Note when you want to continue and where you need help. Use the career planning test to identify your priorities, then check pay, hours and entry requirements in job listings. Archetype scores can’t choose a career for you and are unsuitable for screening applicants or judging partner compatibility.",
         ),
       ],
     },
