@@ -148,11 +148,16 @@ describe("A3 zh-TW MBTI topic anchor localisation", () => {
     expect(localizeTraditionalMbtiTopicHref("/zh/unlisted-path")).toBe("/zh/unlisted-path");
   });
 
-  it("localises the 13 deep-dive source links and the 1 answer-surface link on the zh-TW MBTI topic", () => {
+  it("localises the 16 deep-dive source links and the 1 answer-surface link on the zh-TW MBTI topic", () => {
     const legacyDeepLinks = buildMbtiTopicScenarioDeepModules("zh")
       .flatMap((module) => module.links)
       .filter((link) => link.kind !== "start_test" && link.href.startsWith("/zh/"));
-    expect(legacyDeepLinks).toHaveLength(15);
+    expect(legacyDeepLinks).toHaveLength(16);
+    const discLinks = buildMbtiTopicScenarioDeepModules("zh").flatMap((scene) =>
+      scene.links.filter((link) => link.href === "/zh/tests/disc-behavioral-style-test")
+        .map((link) => [scene.sceneKey, localizeTraditionalMbtiTopicHref(link.href)]),
+    );
+    expect(discLinks).toEqual([["team_collaboration", "/zh-TW/tests/disc-behavioral-style-test"]]);
     for (const link of legacyDeepLinks) {
       const localized = localizeTraditionalMbtiTopicHref(link.href);
       expect(localized.startsWith("/zh-TW/")).toBe(true);
