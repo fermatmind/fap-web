@@ -40,23 +40,27 @@ export function FirstQuestion({
   const question = mbtiFirst[lang];
   const [short, selectShort] = useState(false);
   const isQuick = short && !!quick;
-  const form = isQuick ? "mbti_93" : "mbti_144";
+  const form = isQuick ? "mbti_36" : "mbti_144";
   const destination = isQuick ? quick.href : href;
   const properties = isQuick ? (quick.eventProperties ?? {}) : events;
   const [resume, setResume] = useState(false);
   const [quickDraft, setQuickDraft] = useState(false);
+  const [legacyDraft, setLegacyDraft] = useState(false);
   const [answer, pick] = useState<string>();
   const [pending, start] = useTransition();
   const router = useRouter();
   useEffect(() => {
     const update = () => {
       setResume(hasProgress());
-      setQuickDraft(Boolean(quick) && hasProgress("mbti_93"));
+      setLegacyDraft(hasProgress("mbti_93"));
+      setQuickDraft(Boolean(quick) && hasProgress("mbti_36"));
     };
     update();
+    window.addEventListener("storage", update);
     window.addEventListener("pageshow", update);
     window.addEventListener("focus", update);
     return () => {
+      window.removeEventListener("storage", update);
       window.removeEventListener("pageshow", update);
       window.removeEventListener("focus", update);
     };
@@ -67,6 +71,11 @@ export function FirstQuestion({
       className={styles.practice}
       data-simplified-inline={hasDraft || undefined}
     >
+      {legacyDraft && (
+        <a href={'/'+lang+'/tests/'+mbtiSlug+'/take?form=mbti_93'}>
+          {lang === "en" ? "Continue your 93-question test" : lang === "zh-TW" ? "繼續原本的 93 題測驗" : "继续原来的 93 题测试"}
+        </a>
+      )}
       {quick && (
         <div role="group" aria-label={t.version} className="fm-mbti-main-forms">
           <button

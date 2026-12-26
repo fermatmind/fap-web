@@ -23,7 +23,7 @@ export function mbtiReportAccess(fullReport: boolean) {
 
 export function mbtiLandingFaq(fullReport: boolean): LandingFaq[] {
   return [
-    { question: "MBTI 免费测试测什么？93 题与 144 题怎么选？", answer: `两版都看 E/I、S/N、T/F、J/P 四组偏好。93 题约 10 分钟，适合第一次测，先看哪些偏好比较鲜明。144 题约 15 分钟，可以用更多题目比较不同情境下的偏好。${mbtiReportAccess(fullReport)} 如果两版代码不同，先比较哪一组分数跨过了 50%，再回想当时想到的例子。` },
+    { question: "MBTI 免费测试测什么？36 题与 144 题怎么选？", answer: `两版都看 E/I、S/N、T/F、J/P 四组偏好。36 题快速版，适合第一次测，先看哪些偏好比较鲜明。144 题约 15 分钟，可以用更多题目比较不同情境下的偏好。${mbtiReportAccess(fullReport)} 如果两版代码不同，先比较哪一组分数跨过了 50%，再回想当时想到的例子。` },
     { question: "四维偏好、荣格八维和 A/T 分别代表什么？", answer: "四组偏好来自题本作答，组成你的四字母类型。荣格八维把四种心理功能各分为内倾和外倾，用来解释同样偏直觉的人，为什么可能一个更善于发散，另一个更习惯归纳。主导与辅助属于类型理论的排序。A/T 是费马报告独立展示的附加轴，描述自我评价与应对压力的作答倾向，四字母类型由原来的四组偏好决定。" },
     { question: "某项接近 50%，比如 52% P，说明我是“双面人格”吗？", answer: "52% P 表示这次答题在 J/P 这组里略偏 P，配对结果是 48% J，清晰度为 4。你可以回想两件事：独自旅行时是否愿意留白，和朋友同游时是否更想提前确认安排。先记录改变做法的条件，再对照只差一个字母的类型。这个分数无法据以判断人格分裂、适应力或哪一面才是真正的你。" },
     { question: "为什么不同时间测出的 MBTI 类型会变？", answer: "接近中点的一组只要几道答案变化，四字母标签就可能换一位。换了题本、近期的生活压力，或把题目理解为「现在该怎么做」而非「平时更愿意怎么做」，也会改变作答。重测时用同一版本，把四组分数逐项对照，先看分差较大的偏好是否稳定，再用几次具体经历核对容易波动的那一组。" },
@@ -43,7 +43,7 @@ export const careerLandingFaq: LandingFaq[] = [
 ];
 
 export const choiceRows = [
-  { key: "mbti", title: "MBTI 免费测试", question: "我怎样获取信息、决策与协作？", timing: "93 题 · 约 10 分钟；144 题 · 约 15 分钟", audience: "想理解性格偏好和沟通摩擦" },
+  { key: "mbti", title: "MBTI 免费测试", question: "我怎样获取信息、决策与协作？", timing: "36 题快速版；144 题 · 约 15 分钟", audience: "想理解性格偏好和沟通摩擦" },
   { key: "holland", title: "霍兰德职业兴趣测试", question: "哪些工作活动更吸引我？", timing: "60 题 · 约 8 分钟", audience: "想先厘清职业活动兴趣" },
   { key: "career", title: "费马职业测试", question: "哪些方向值得结合现实条件进一步了解？", timing: "94 题 · 约 12–15 分钟", audience: "选专业、找工作或准备转行" },
 ] as const;

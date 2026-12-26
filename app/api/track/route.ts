@@ -296,7 +296,7 @@ export async function POST(request: NextRequest) {
   const isMbtiLandingClick = normalizedEventName === "mbti_landing_cta_click";
   if (isMbtiLandingClick && (!isMbtiCanonicalLandingPath(payload.landing_path)
     || payload.landing_path !== path.split("?")[0]
-    || (payload.form_code !== "mbti_93" && payload.form_code !== "mbti_144"))) {
+    || (payload.form_code !== "mbti_36" && payload.form_code !== "mbti_93" && payload.form_code !== "mbti_144"))) {
     return NextResponse.json({ ok: false, error: "invalid_mbti_landing_click" }, { status: 400 });
   }
   const historyEngine = SEARCH_INTELLIGENCE_SOURCE_ENGINE_VALUES.find(value => value === rawPayload.source_engine);

@@ -17,7 +17,7 @@ describe("English assessment search copy", () => {
     expect(en.seoDescription).toContain(explanation);
     if (code === "MBTI") {
       expect(en.seoDescription).toContain("four preference scores");
-      expect(en.seoDescription).toContain("93 questions");
+      expect(en.seoDescription).toContain("36 questions");
       expect(en.seoDescription).toContain("144");
     }
     if (code !== "EQ_60") expect(en.seoTitle).not.toEqual(en.title);
@@ -33,7 +33,7 @@ describe("English assessment search copy", () => {
   it.each([
     ["IQ_RAVEN", "zh", "免费智商测试（IQ）", "免费智商测试（IQ）：52 题综合推理与成绩解读", "完成 52 道推理题与任务"],
     ["IQ_RAVEN", "en", "Free IQ Test", "Free IQ Test: 52 Mixed Reasoning Questions & Free Results", "52 mixed reasoning questions and tasks"],
-    ["MBTI", "zh", "MBTI 16 型人格免费测试", "MBTI测试免费版（93/144题完整版）：16型人格与荣格八维解析", "了解你的 16 型人格结果与四组偏好。"],
+    ["MBTI", "zh", "MBTI 16 型人格免费测试", "MBTI测试免费版（36/144题完整版）：16型人格与荣格八维解析", "了解你的 16 型人格结果与四组偏好。"],
     ["MBTI", "en", "Free 16-Type MBTI-Style Personality Test", "Free MBTI Personality Test with Results", "Both versions include free basic results."],
     ["RIASEC", "zh", "霍兰德职业兴趣测试（免费版）", "霍兰德职业兴趣测试免费版（60题）：RIASEC 三字代码与职业探索", "60 题约 8 分钟"],
     ["RIASEC", "en", "Free Holland Code Career Interest Test (RIASEC)", "Free Career Interest Test: Holland Code (RIASEC)", "Find work activities you would like to explore"],
@@ -54,12 +54,12 @@ describe("English assessment search copy", () => {
 
     expect(copy).toMatchObject({
       title: "MBTI 16 型人格免费测试",
-      seoTitle: "MBTI测试免费版（93/144题完整版）：16型人格与荣格八维解析",
-      seoDescription: "费马 MBTI 免费测试支持 93 题快速版与 144 题深度版，约 10–15 分钟。查看四维偏好百分比与 16 型人格，探索荣格八维、亲密关系及职场沟通案例。",
+      seoTitle: "MBTI测试免费版（36/144题完整版）：16型人格与荣格八维解析",
+      seoDescription: "费马 MBTI 免费测试支持 36 题快速版与 144 题深度版，免注册。查看四维偏好百分比与 16 型人格，探索荣格八维、亲密关系及职场沟通案例。",
     });
     expect(copy?.entryLabels).toMatchObject({
       mbti_144: "144 题 · 约 15 分钟 · 免费测试",
-      mbti_93: "93 题 · 约 10 分钟 · 免费测试",
+      mbti_36: "36 题快速版 · 免费测试",
     });
   });
 
@@ -69,11 +69,11 @@ describe("English assessment search copy", () => {
     const traditional = getAssessmentLandingUi(slug, "zh", "zh-TW")!;
     expect(traditional.traditionalSearchCopy).toEqual({
       title: "免費 MBTI 人格測驗｜查看 16 型結果與四組偏好",
-      description: "93 題約 10 分鐘，144 題約 15 分鐘。交卷後可免費查看基本人格類型與四組偏好，也可先看實際計分的報告範例。",
+      description: "36 題快速版，144 題約 15 分鐘。交卷後可免費查看基本人格類型與四組偏好，也可先看實際計分的報告範例。",
     });
-    expect(traditional.heroDescription).toContain("93 題約 10 分鐘，144 題約 15 分鐘");
+    expect(traditional.heroDescription).toContain("36 題快速版，144 題約 15 分鐘");
     expect(traditional.heroDescription).not.toMatch(/题|组|结果|分钟|付费/);
-    expect(simplified.heroDescription).toContain("时间有限，可以先做 93 题版");
+    expect(simplified.heroDescription).toContain("时间有限，可以先做 36 题版");
     expect(getAssessmentLandingUi(SCALE_CANONICAL_SLUG_MAP.RIASEC, "zh", "zh-TW")?.traditionalSearchCopy).toBeUndefined();
   });
 });

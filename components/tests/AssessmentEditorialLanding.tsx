@@ -80,7 +80,7 @@ export function AssessmentEditorialLanding({ profile, choices, faq, fullMbtiRepo
   const title = mbti ? mbtiLandingTitle : careerLandingTitle;
   const [heading, subtitle] = title.split("：");
   const available = choices.filter((choice): choice is Choice & { href: string } => Boolean(choice.href));
-  const primary = (mbti ? available.find(choice => choice.key === "mbti_93") : undefined) ?? available[0];
+  const primary = (mbti ? available.find(choice => choice.key === "mbti_36") : undefined) ?? available[0];
   const reportAccess = mbti ? mbtiReportAccess(fullMbtiReport) : careerFree;
   const sampleHref = "/zh/reports/samples/career94";
   const benefits = mbti ? [
@@ -106,7 +106,7 @@ export function AssessmentEditorialLanding({ profile, choices, faq, fullMbtiRepo
           <div className={shared.heroCopy}>
             {mbti ? <>
               <h1 className={styles.mbtiHeading}>{headline}</h1>
-              <p className={styles.mbtiEdition}>93 题快速版 · 144 题深度版</p>
+              <p className={styles.mbtiEdition}>36 题快速版 · 144 题深度版</p>
               <p className={shared.lead}>有些人边聊边想，有些人想清楚才开口。看看你更习惯怎么接收信息、做决定、和别人相处。</p>
               <p className={styles.mbtiAccess}>{fullMbtiReport
                 ? "无需注册，两版做完都能在作答浏览器免费查看完整四章报告。"
@@ -121,10 +121,10 @@ export function AssessmentEditorialLanding({ profile, choices, faq, fullMbtiRepo
                 {primary && <details className={styles.versionPicker}>
                   <summary className={shared.primary}>开始免费测试 <ArrowRight size={16} aria-hidden="true" /></summary>
                   <div className={styles.versionMenu}>
-                    {[...available].sort((a, b) => Number(b.key === "mbti_93") - Number(a.key === "mbti_93")).map(choice => {
-                      const quick = choice.key === "mbti_93";
+                    {[...available].sort((a, b) => Number(b.key === "mbti_36") - Number(a.key === "mbti_36")).map(choice => {
+                      const quick = choice.key === "mbti_36";
                       return <TrackedEntryCtaLink key={choice.key} href={choice.href} data-testid={choice.testId} eventProperties={choice.eventProperties ?? {}}>
-                        <span><b>{quick ? "93 题快速版" : "144 题深度版"}</b><small>{quick ? "约 10 分钟 · 初次测试推荐" : "约 15 分钟 · 多看一些判断情境"}</small></span>
+                        <span><b>{quick ? "36 题快速版" : "144 题深度版"}</b><small>{quick ? "初次测试推荐" : "约 15 分钟 · 多看一些判断情境"}</small></span>
                         <ArrowRight size={16} aria-hidden="true" />
                       </TrackedEntryCtaLink>;
                     })}
@@ -147,7 +147,7 @@ export function AssessmentEditorialLanding({ profile, choices, faq, fullMbtiRepo
     <section className={`${shared.shell} ${shared.section}`} aria-labelledby="assessment-deliverables">
       <h2 id="assessment-deliverables">{mbti ? "测完，你会看到什么？" : "交卷后，你会看到什么？"}</h2>
       <p className={shared.definition}>{mbti
-        ? `费马测试（FermatMind）提供 93 题快速版（约 10 分钟）和 144 题深度版（约 15 分钟）。题本计分 E/I、S/N、T/F、J/P 四组自陈偏好，荣格八维用于解释类型。${reportAccess}${fullMbtiReport ? "可查看四维百分比、16 型人格画像和亲密关系与职业探索建议。" : ""}也可继续浏览 185 页 MBTI 人格百科。`
+        ? `费马测试（FermatMind）提供 36 题快速版和 144 题深度版（约 15 分钟）。题本计分 E/I、S/N、T/F、J/P 四组自陈偏好，荣格八维用于解释类型。${reportAccess}${fullMbtiReport ? "可查看四维百分比、16 型人格画像和亲密关系与职业探索建议。" : ""}也可继续浏览 185 页 MBTI 人格百科。`
         : `费马职业测试共 94 题，约 12–15 分钟，梳理职业兴趣、工作方式、择业条件和当前情况。${reportAccess}`}</p>
       <div className={shared.benefits}>{benefits.map(([heading, body], i) => {
         const Icon = [ChartNoAxesCombined, BookOpen, Compass][i];

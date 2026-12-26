@@ -14,13 +14,22 @@ function articleReaderHref(pathname: string, language: "zh-CN" | "en" | "zh-TW",
   if (href && new RegExp(`^/${prefix}/articles/[A-Za-z0-9][A-Za-z0-9_-]{0,127}$`, "u").test(href)) return href;
 }
 
+function mbtiTakeTarget(pathname: string, target: string, search: string): string | null {
+  if (!/^\/(?:zh|zh-TW|en)\/tests\/mbti-personality-test-16-personality-types\/take\/?$/u.test(pathname)) return null;
+  const params = new URLSearchParams(search);
+  const raw = [...params.getAll("form"), ...params.getAll("form_code")].find(value => value.trim());
+  if (!raw) return target;
+  const form = /^(?:mbti_|standard_)?(36|93|144)$/u.exec(raw.trim().toLowerCase());
+  return form ? target + "?form=mbti_" + form[1] : target.replace(/\/take\/?$/u, "");
+}
+
 export function resolveLocaleSwitchHref(pathname: string, targetLocale: Locale, head?: ParentNode, search = ""): string {
   const isCategory = /^\/(?:en|zh|zh-TW)\/articles\/category\/[^/]+\/?$/.test(pathname);
   if (!isCategory && !/^\/(?:en|zh|zh-TW)\/articles\/[^/]+\/?$/.test(pathname)) {
     const target = pathname === "/zh-TW" || pathname.startsWith("/zh-TW/")
       ? localizedPath(pathname.slice("/zh-TW".length) || "/", targetLocale)
       : toggleLocalePath(pathname, targetLocale);
-    return emailTokenSwitchHref(pathname, target, search);
+    return mbtiTakeTarget(pathname, target, search) ?? emailTokenSwitchHref(pathname, target, search);
   }
 
   const language = targetLocale === "zh" ? "zh-CN" : "en";
@@ -87,6 +96,8 @@ export function resolveTraditionalSwitchHref(pathname: string, head?: ParentNode
     if (topicHref === `/zh-TW${pathname.slice(pathname.indexOf("/", 1))}`) return topicHref;
   }
   const assessmentPath = pathname.replace(/^\/(?:zh|en)(?=\/)/u, "");
+  const takeTarget = mbtiTakeTarget(pathname, "/zh-TW" + assessmentPath, search);
+  if (takeTarget) return takeTarget;
   if (assessmentPath !== pathname && hasTraditionalAssessmentSearchPath(assessmentPath)) return `/zh-TW${assessmentPath}`;
   const registered = traditionalPath(pathname);
   if (registered) return emailTokenSwitchHref(pathname, registered, search);

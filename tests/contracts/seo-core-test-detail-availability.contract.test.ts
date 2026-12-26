@@ -676,7 +676,7 @@ describe("SEO core test detail availability", () => {
       source: "fresh", stale: false, updatedAt: "2026-09-07T00:00:00Z", error: null,
     });
     const metadata = await generateMetadata({ params: Promise.resolve({ locale: "zh", slug }) });
-    expect(JSON.stringify(metadata.title)).toContain("MBTI测试免费版（93/144题完整版）：16型人格与荣格八维解析");
+    expect(JSON.stringify(metadata.title)).toContain("MBTI测试免费版（36/144题完整版）：16型人格与荣格八维解析");
     expect(JSON.stringify(metadata.title)).not.toContain("Stale");
     const tree = await TestLandingPage({ params: Promise.resolve({ locale: "zh", slug }), searchParams: Promise.resolve({}) });
     const root = await renderLanding(tree);

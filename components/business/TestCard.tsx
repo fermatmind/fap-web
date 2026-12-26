@@ -14,7 +14,7 @@ import {
   getMbtiStartLabel,
   isMbtiScaleCode,
   isMbtiSlug,
-  listMbtiFormMetas,
+  listCurrentMbtiForms,
 } from "@/lib/mbti/forms";
 import { formatCardTitleForUi } from "@/lib/ui/testTitleDisplay";
 
@@ -121,7 +121,7 @@ export function TestCard({
       </CardContent>
 
       <CardFooter className="flex flex-wrap gap-[var(--fm-gap-xs)]">
-        {showsMbtiActions ? listMbtiFormMetas().map((form) => (
+        {showsMbtiActions ? listCurrentMbtiForms().map((form) => (
           <Link
             key={form.formCode}
             href={buildMbtiTakeHref(slug, locale, form.formCode)}

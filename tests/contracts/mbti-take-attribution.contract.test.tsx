@@ -179,7 +179,12 @@ vi.mock("@/lib/observability/sentry", () => ({
 }));
 
 vi.mock("@/lib/quiz/normalizeQuestions", () => ({
-  normalizeQuizQuestions: () => [
+  normalizeQuizQuestions: ({ items }: { items: {question_id: string}[] }) => items.length > 1
+    ? items.map((item, i) => ({
+      id: item.question_id, title: "Question " + (i + 1),
+      options: ["OPT_A", "B", "C", "D", "E"].map(id => ({ id, text: id })),
+    }))
+    : [
     {
       id: "q1",
       title: "Question 1",
@@ -384,13 +389,50 @@ describe("MBTI take attribution contract", () => {
     expect(payload).not.toHaveProperty("auth");
   });
 
-  it("uses the explicit mbti_93 form when loading questions and starting the attempt", async () => {
+  it("offers 36 without opening a new attempt from a retired link", async () => {
     renderClient("mbti_93");
+    expect(await screen.findByRole("link", {name: /36-question/})).toHaveAttribute("href", expect.stringContaining("?form=mbti_36"));
+    expect(hoisted.fetchScaleQuestions).not.toHaveBeenCalled();
+    expect(hoisted.startAttempt).not.toHaveBeenCalled();
+  });
+
+  it.each([36, 93])("recovers a %i-item draft saved before start returned", async (count) => {
+    const formCode = "mbti_" + count;
+    const slug = "mbti-personality-test-16-personality-types";
+    const anonId = "anon_take_test";
+    const state = { slug, anonId, formCode, answers: { q1: "OPT_A" }, currentIndex: 1, lastSavedAt: Date.now() };
+    window.localStorage.setItem("fm_quiz_v4_" + slug + "_" + anonId + "_" + formCode,
+      JSON.stringify({version: 4, state: {version: 4, state}}));
+    hoisted.fetchScaleQuestions.mockResolvedValueOnce({
+      ...buildQuestionResponse(), form_code: formCode,
+      questions: { items: Array.from({length: count}, (_, i) => ({question_id: "q" + (i+1), order: i+1})) },
+    });
+    renderClient(formCode);
+    await waitFor(() => expect(hoisted.startAttempt).toHaveBeenCalledTimes(1));
+    expect(hoisted.startAttempt).toHaveBeenCalledWith(expect.objectContaining({ formCode, anonId }));
+    const meta = hoisted.startAttempt.mock.calls[0][0].meta;
+    if (count === 93) expect(meta.mbti_legacy_answered_count).toBe(1);
+    else expect(meta).not.toHaveProperty("mbti_legacy_answered_count");
+    for (let i = 2; i <= count; i++) {
+      await screen.findByText("Question " + i);
+      await act(async () => { fireEvent.click(screen.getByRole("button", { name: "Choose option" })); });
+    }
+    await waitFor(() => expect(hoisted.submitAttempt).toHaveBeenCalledTimes(1));
+    expect(hoisted.submitAttempt.mock.calls[0][0].answers).toHaveLength(count);
+    expect(hoisted.startAttempt).toHaveBeenCalledTimes(1);
+  }, 20000);
+
+  it("uses the explicit mbti_36 form when loading questions and starting the attempt", async () => {
+    hoisted.fetchScaleQuestions.mockResolvedValueOnce({
+      ...buildQuestionResponse(), form_code: "mbti_36",
+      questions: {items: Array.from({length:36}, (_, i) => ({question_id:"q"+(i+1), order:i+1}))},
+    });
+    renderClient("mbti_36");
 
     await waitFor(() => {
       expect(hoisted.fetchScaleQuestions).toHaveBeenCalledWith({
         scaleCode: "MBTI",
-        formCode: "mbti_93",
+        formCode: "mbti_36",
         anonId: "anon_take_test",
         locale: "en",
       });
@@ -401,7 +443,7 @@ describe("MBTI take attribution contract", () => {
     await waitFor(() => {
       expect(hoisted.startAttempt).toHaveBeenCalledWith(expect.objectContaining({
         scaleCode: "MBTI",
-        formCode: "mbti_93",
+        formCode: "mbti_36",
         anonId: "anon_take_test",
         locale: "en",
       }));

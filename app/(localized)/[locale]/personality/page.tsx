@@ -245,8 +245,8 @@ function Finish({ locale }: { locale: DisplayLocale }) {
       <a href={take + "mbti_144"}>
         {t("144 题完整版", "144 題完整版", "Full test · 144 questions")} →
       </a>
-      <a href={take + "mbti_93"}>
-        {t("93 题快速版", "93 題快速版", "Quick test · 93 questions")} →
+      <a href={take + "mbti_36"}>
+        {t("36 题快速版", "36 題快速版", "Quick test · 36 questions")} →
       </a>
       <p>
         {locale === "zh-TW" && (

@@ -1,7 +1,7 @@
 import { resolveCanonicalSlug, SCALE_CANONICAL_SLUG_MAP } from "@/lib/assessmentSlugMap";
 import { localizedPath, type Locale } from "@/lib/i18n/locales";
 
-export const MBTI_FORM_CODES = ["mbti_144", "mbti_93"] as const;
+export const MBTI_FORM_CODES = ["mbti_144", "mbti_36", "mbti_93"] as const;
 export type MbtiFormCode = (typeof MBTI_FORM_CODES)[number];
 
 export const DEFAULT_MBTI_FORM_CODE: MbtiFormCode = "mbti_144";
@@ -18,6 +18,7 @@ const MBTI_FORM_META: Record<MbtiFormCode, MbtiFormMeta> = {
     questionCount: 144,
     estimatedMinutes: 15,
   },
+  mbti_36: { formCode: "mbti_36", questionCount: 36, estimatedMinutes: 0 },
   mbti_93: {
     formCode: "mbti_93",
     questionCount: 93,
@@ -30,6 +31,9 @@ const MBTI_FORM_ALIAS_MAP = new Map<string, MbtiFormCode>([
   ["144", "mbti_144"],
   ["standard_144", "mbti_144"],
   ["mbti_93", "mbti_93"],
+  ["36", "mbti_36"],
+  ["standard_36", "mbti_36"],
+  ["mbti_36", "mbti_36"],
   ["93", "mbti_93"],
   ["standard_93", "mbti_93"],
 ]);
@@ -57,8 +61,13 @@ export function resolveMbtiFormMeta(value: string | null | undefined): MbtiFormM
   return MBTI_FORM_META[formCode];
 }
 
+// Preserve the comparison text embedded in existing entertainment results.
 export function listMbtiFormMetas(): MbtiFormMeta[] {
-  return MBTI_FORM_CODES.map((formCode) => MBTI_FORM_META[formCode]);
+  return [MBTI_FORM_META.mbti_144, MBTI_FORM_META.mbti_93];
+}
+
+export function listCurrentMbtiForms(): MbtiFormMeta[] {
+  return [MBTI_FORM_META.mbti_144, MBTI_FORM_META.mbti_36];
 }
 
 export function getMbtiVariantName(formCode: string | null | undefined): string {
@@ -69,9 +78,9 @@ export function getMbtiVariantName(formCode: string | null | undefined): string 
 export function getMbtiVariantDescriptor(formCode: string | null | undefined, locale: Locale): string {
   const meta = resolveMbtiFormMeta(formCode);
   if (locale === "zh") {
-    return meta.formCode === "mbti_93" ? "快速版" : "深度版";
+    return meta.formCode !== "mbti_144" ? "快速版" : "深度版";
   }
-  return meta.formCode === "mbti_93" ? "Quick Read" : "Deep Profile";
+  return meta.formCode !== "mbti_144" ? "Quick Read" : "Deep Profile";
 }
 
 export function getMbtiVariantLabel(formCode: string | null | undefined, locale: Locale): string {
@@ -80,6 +89,7 @@ export function getMbtiVariantLabel(formCode: string | null | undefined, locale:
 
 export function getMbtiVariantSummary(formCode: string | null | undefined, locale: Locale): string {
   const meta = resolveMbtiFormMeta(formCode);
+  if (meta.formCode === "mbti_36") return locale === "zh" ? "36 题，快速了解四组偏好。" : "Explore the four preference pairs in 36 questions.";
   if (locale === "zh") {
     return meta.formCode === "mbti_93"
       ? `约 ${meta.estimatedMinutes} 分钟，先读懂人格轮廓与协作风格。`
@@ -93,21 +103,19 @@ export function getMbtiVariantSummary(formCode: string | null | undefined, local
 export function getMbtiStartLabel(formCode: string | null | undefined, locale: Locale): string {
   const meta = resolveMbtiFormMeta(formCode);
   if (locale === "zh") {
-    return meta.formCode === "mbti_93" ? "开始快速版" : "开始深度版";
+    return meta.formCode !== "mbti_144" ? "开始快速版" : "开始深度版";
   }
-  return meta.formCode === "mbti_93" ? "Start Quick Read" : "Start Deep Profile";
+  return meta.formCode !== "mbti_144" ? "Start Quick Read" : "Start Deep Profile";
 }
 
 export function getMbtiQuestionSummary(locale: Locale): string {
-  return listMbtiFormMetas()
+  return listCurrentMbtiForms()
     .map((form) => (locale === "zh" ? `${form.questionCount}题` : `${form.questionCount} questions`))
     .join(" / ");
 }
 
 export function getMbtiDurationSummary(locale: Locale): string {
-  return listMbtiFormMetas()
-    .map((form) => (locale === "zh" ? `${form.estimatedMinutes}分钟` : `${form.estimatedMinutes} min`))
-    .join(" / ");
+  return locale === "zh" ? "用时因版本而异" : "Time varies by version";
 }
 
 export function buildMbtiTakeHref(slug: string, locale: Locale, formCode: string | null | undefined): string {

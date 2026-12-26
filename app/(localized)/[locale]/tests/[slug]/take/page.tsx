@@ -273,6 +273,7 @@ export default async function TakePage({
         <ClinicalTakeClient slug={slug} scaleCode={test.scale_code} />
       ) : (
         <QuizTakeClient
+          key={mbtiFormCode ?? undefined}
           slug={slug}
           testTitle={localizedTestTitle}
           scaleCode={test.scale_code}

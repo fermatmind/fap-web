@@ -1,7 +1,7 @@
 import type { QuizQuestion } from "./types";
 
 export const mbtiSlug = "mbti-personality-test-16-personality-types";
-type Form = "mbti_93" | "mbti_144";
+type Form = "mbti_36" | "mbti_93" | "mbti_144";
 type Language = "zh" | "en" | "zh-TW";
 const key = (form: Form, lang: Language) => `fermatmind.${form}.${lang}.first`;
 function item(text: string, options: string[]) {
@@ -64,7 +64,7 @@ export function consumeMbtiAnswer(
       !stored ||
       !anonId ||
       hasProgress ||
-      questions.length !== (form === "mbti_93" ? 93 : 144) ||
+      questions.length !== (form === "mbti_36" ? 36 : form === "mbti_93" ? 93 : 144) ||
       q.id !== mbtiFirst[lang].id ||
       q.title !== mbtiFirst[lang].text ||
       q.options.length !== 5 ||

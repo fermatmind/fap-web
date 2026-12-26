@@ -282,7 +282,7 @@ describe("RIASEC shared QuizStore take flow contract", () => {
   });
 
   it.each(["en", "zh"].flatMap((locale) => [
-    [locale, "MBTI", "mbti_93", "mbti-personality-test-16-personality-types"],
+    [locale, "MBTI", "mbti_36", "mbti-personality-test-16-personality-types"],
     [locale, "MBTI", "mbti_144", "mbti-personality-test-16-personality-types"],
     [locale, "RIASEC", "riasec_60", "holland-career-interest-test-riasec"],
     [locale, "RIASEC", "riasec_140", "holland-career-interest-test-riasec"],
@@ -293,9 +293,20 @@ describe("RIASEC shared QuizStore take flow contract", () => {
     hoisted.startAttempt.mockResolvedValue({ ok: true, attempt_id: "matrix-original", scale_code: scaleCode, form_code: formCode });
     hoisted.submitAttempt.mockRejectedValueOnce(new TypeError("Response lost"));
     hoisted.fetchAttemptSubmission.mockResolvedValue({ ok: true, attempt_id: "matrix-original", submission: { state: "pending" } });
-    render(<QuizTakeClient slug={slug} testTitle="Synthetic assessment" scaleCode={scaleCode} formCode={formCode} estimatedMinutes={10} questionCount={2} />);
-    await answerCurrent("riasec-q1");
-    await answerCurrent("riasec-q2");
+    const count = formCode === "mbti_36" ? 36 : 2;
+    if (formCode === "mbti_36") {
+      const item = buildRiasecQuestionResponse().questions.items[0];
+      hoisted.fetchScaleQuestions.mockResolvedValueOnce({
+        ok: true, scale_code: scaleCode, form_code: formCode,
+        questions: { items: Array.from({length: count}, (_, i) => ({
+          ...item, question_id: "mbti-q" + (i + 1), order: i + 1,
+        })) },
+      });
+    }
+    render(<QuizTakeClient slug={slug} testTitle="Synthetic assessment" scaleCode={scaleCode} formCode={formCode} estimatedMinutes={10} questionCount={count} />);
+    for (let i = 1; i <= count; i++) {
+      await answerCurrent((formCode === "mbti_36" ? "mbti-q" : "riasec-q") + i);
+    }
     await waitFor(() => expect(hoisted.routerPush).toHaveBeenCalledWith(`/${locale}/result/matrix-original`));
     expect(hoisted.startAttempt).toHaveBeenCalledTimes(1);
     expect(hoisted.startAttempt).toHaveBeenCalledWith(expect.objectContaining({ scaleCode, formCode, locale: locale === "zh" ? "zh-CN" : "en" }));

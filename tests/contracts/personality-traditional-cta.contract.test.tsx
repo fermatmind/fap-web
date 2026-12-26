@@ -74,7 +74,7 @@ describe("Traditional MBTI personality reading CTA", () => {
     const primary = doc.querySelectorAll(`#type-directory a[href="${test}"]`);
     expect(primary).toHaveLength(1);
     if (locale === "zh-TW") expect(primary[0].textContent).toBe("還不確定自己的類型？免費做 MBTI 人格測驗 →");
-    for (const form of ["mbti_144", "mbti_93"]) {
+    for (const form of ["mbti_144", "mbti_36"]) {
       expect(doc.querySelectorAll(`a[href="${test}/take?form=${form}"]`)).toHaveLength(1);
     }
     expect(doc.querySelector(`a[href="/${locale}/tests/jung-cognitive-functions-test"]`)).not.toBeNull();

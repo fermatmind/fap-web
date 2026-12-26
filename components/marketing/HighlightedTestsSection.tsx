@@ -18,7 +18,7 @@ import {
   getMbtiQuestionSummary,
   getMbtiStartLabel,
   isMbtiSlug,
-  listMbtiFormMetas,
+  listCurrentMbtiForms,
   resolveMbtiFormMeta,
 } from "@/lib/mbti/forms";
 import type { ProductPriorityEnvSnapshot } from "@/lib/rollout/scaleRollout";
@@ -461,7 +461,7 @@ export function HighlightedTestsSection({
                       </button>
                     ) : isMbtiSlug(card.slug) ? (
                       <div className="flex flex-wrap justify-end gap-2">
-                        {listMbtiFormMetas().map((form) => (
+                        {listCurrentMbtiForms().map((form) => (
                           <Link
                             key={form.formCode}
                             href={buildMbtiTakeHref(card.slug, locale, form.formCode)}

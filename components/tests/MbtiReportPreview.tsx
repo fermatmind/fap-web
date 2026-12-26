@@ -9,7 +9,7 @@ const COPY = {
     sampleLink: "See a scored sample report",
     sampleHeading: "Sample report from synthetic answers",
     source: "93 questions · Scoring version 2026.01.mbti_93 · English preview",
-    summary: "FermatMind scored a synthetic set of answers using the live 93-question form. This abridged example shows the resulting type, preference scores, and the four chapter topics.",
+    summary: "FermatMind scored a synthetic set of answers using the earlier 93-question form. This abridged example shows the resulting type, preference scores, and the four chapter topics.",
     poles: ["Introversion", "Intuition", "Thinking", "Judging"],
     additionalAxis: "Additional A/T description · T (Turbulent)",
     chapters: [
@@ -28,7 +28,7 @@ const COPY = {
     sampleLink: "看一份实际计分的报告示例",
     sampleHeading: "合成作答报告示例",
     source: "93 题 · 计分版本 2026.01.mbti_93 · 简体中文预览",
-    summary: "费马测试用线上 93 题题本给一组人工构造的作答计分。以下节选展示实际得到的类型、偏好分数和报告四章的阅读重点。",
+    summary: "费马测试用旧版 93 题题本给一组人工构造的作答计分。以下节选展示实际得到的类型、偏好分数和报告四章的阅读重点。",
     poles: ["内向", "直觉", "思考", "判断"],
     additionalAxis: "A/T 补充描述 · T",
     chapters: [
@@ -47,7 +47,7 @@ const COPY = {
     sampleLink: "看一份實際計分的報告範例",
     sampleHeading: "合成作答報告範例",
     source: "93 題 · 計分版本 2026.01.mbti_93 · 台灣繁體中文預覽",
-    summary: "費馬測試以正式上線的 93 題題本，為一組人工設計的答案計分。這份節錄展示實際得到的類型、偏好分數，以及報告四章的閱讀重點。",
+    summary: "費馬測試以舊版 93 題題本，為一組人工設計的答案計分。這份節錄展示實際得到的類型、偏好分數，以及報告四章的閱讀重點。",
     poles: ["內向", "直覺", "思考", "判斷"],
     additionalAxis: "A/T 補充描述 · T",
     chapters: [
