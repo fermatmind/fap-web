@@ -1,4 +1,3 @@
-import { clickRatingOption } from "./helpers/rating-option";
 import { expectReadingLanguages } from "./helpers/result-alternates";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
 import { test, expect, type Page } from "@playwright/test";
@@ -22,8 +21,19 @@ async function finish(page: Page, l: Locale, values: string[]) {
       await button(page, l, "Next", "下一题");
     }
     if (i === 0) await radio.press("Space");
-    else await clickRatingOption(radio);
-    await expect(radio).toHaveCount(0);
+    else {
+      // A reused label can still be moving back from its hover position.
+      await page.mouse.move(1, 1);
+      await radio.evaluate(async input => {
+        const transitions = input.closest("label")!.getAnimations()
+          .filter(a => a instanceof CSSTransition && a.transitionProperty === "transform");
+        await Promise.allSettled(transitions.map(a => a.finished));
+        input.scrollIntoView({ block: "center", behavior: "instant" });
+      });
+      await radio.click();
+    }
+    // Three full runs share one deadline. Observe removal without long backoff per answer.
+    await expect.poll(() => radio.count(), { intervals: [50], timeout: 5000 }).toBe(0);
   }
   await expect(page.locator("#take-test h2")).toBeFocused(); const report = page.locator("[data-cultural-dimensions-report]"); await expect(report).toHaveCount(1); await expect(report.locator("[data-cultural-full]")).toHaveCount(6);
   for (const [i, d] of quiz.directions.entries()) {
