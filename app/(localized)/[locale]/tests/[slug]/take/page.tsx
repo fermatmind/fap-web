@@ -1,3 +1,6 @@
+import { isAddedLocale } from "@/lib/i18n/assessmentPaths";
+import { publishedLanding } from "@/lib/i18n/editions";
+import { EditionTake } from "@/components/quiz/EditionTake";
 import { isRetiredJungAssessment } from "@/lib/tests/publicTestEntryVisibility";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
@@ -106,6 +109,11 @@ export async function generateMetadata({
   params: Promise<{ locale: string; slug: string }>;
 }): Promise<Metadata> {
   const { locale: localeParam, slug: requestedSlug } = await params;
+  if (isAddedLocale(localeParam)) {
+    const view = publishedLanding("/" + localeParam + "/tests/" + requestedSlug);
+    if (!view) notFound();
+    return { title: { absolute: view.copy.title }, robots: NOINDEX_ROBOTS };
+  }
   const locale = resolveLocale(localeParam);
   const displayLocale = normalizeDisplayLocale(localeParam) ?? locale;
   const slug = resolveCanonicalSlug(requestedSlug);
@@ -145,6 +153,10 @@ export default async function TakePage({
 }) {
   const { locale: localeParam, slug: requestedSlug } = await params;
   const query = await searchParams;
+  if (isAddedLocale(localeParam)) {
+    if (typeof query?.form !== "string") notFound();
+    return <EditionTake path={"/" + localeParam + "/tests/" + requestedSlug + "/take"} form={query.form} />;
+  }
   const locale = resolveLocale(localeParam);
   const displayLocale = normalizeDisplayLocale(localeParam) ?? locale;
   const dict = getDictSync(displayLocale);

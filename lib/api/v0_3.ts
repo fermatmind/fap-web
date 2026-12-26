@@ -175,6 +175,7 @@ export type QuestionsResponse = {
 };
 
 export type AttemptQuestionDeliveryResponse = QuestionsResponse & {
+  release?: string;
   schema_version?: string;
   attempt_id?: string;
   question_count?: number;
@@ -189,6 +190,7 @@ export type AttemptQuestionDeliveryResponse = QuestionsResponse & {
 };
 
 export type StartAttemptResponse = {
+  release?: string;
   ok: boolean;
   attempt_id: string;
   form_code?: string;
@@ -3098,6 +3100,7 @@ function normalizeShareClickMeta(meta?: ShareClickMeta): ShareClickMeta | undefi
 export async function startAttempt({
   scaleCode,
   formCode,
+  release,
   anonId,
   region,
   locale,
@@ -3117,11 +3120,13 @@ export async function startAttempt({
 }: {
   scaleCode: string;
   formCode?: string;
+  release?: string;
   anonId?: string;
   region?: string;
   locale?: string;
   consent?: {
     accepted: boolean;
+    hash?: string;
     version: string;
     locale?: string;
   };
@@ -3154,6 +3159,7 @@ export async function startAttempt({
       "/v0.3/attempts/start",
       {
         scale_code: resolvedScaleCode,
+        ...(release ? { release } : {}),
         ...(formCode ? { form_code: formCode } : {}),
         anon_id: resolvedAnonId,
         ...(region ? { region } : {}),
@@ -3163,6 +3169,7 @@ export async function startAttempt({
               consent: {
                 accepted: Boolean(consent.accepted),
                 version: consent.version,
+                ...(consent.hash ? {hash:consent.hash} : {}),
                 ...(consent.locale ? { locale: consent.locale } : {}),
               },
             }
@@ -3178,6 +3185,9 @@ export async function startAttempt({
   );
 
   const started = assertApiOk(response, "Failed to start attempt.");
+  if (release && (started.locale !== locale || started.release !== release || started.form_code !== formCode || !started.attempt_id)) {
+    throw new Error("ASSESSMENT_RELEASE_MISMATCH");
+  }
   saveOwnershipProof(started.attempt_id, started.resume_token);
   return started;
 }
@@ -3242,16 +3252,21 @@ export async function fetchAttemptQuestions({
   index,
   anonId,
   locale,
+  release,
+  formCode,
 }: {
   attemptId: string;
   index: number;
   anonId?: string;
   locale?: string;
+  release?: string;
+  formCode?: string;
 }): Promise<AttemptQuestionDeliveryResponse> {
   const resolvedAnonId = resolveAnonId(anonId);
   const query = new URLSearchParams();
   query.set("index", String(index));
   if (locale) query.set("locale", locale);
+  if (release) query.set("release", release);
 
   const response = await apiClient.get<AttemptQuestionDeliveryResponse>(
     `/v0.3/attempts/${encodeURIComponent(attemptId)}/questions?${query.toString()}`,
@@ -3260,6 +3275,11 @@ export async function fetchAttemptQuestions({
 
   assertApiOk(response, "Failed to load attempt question.");
 
+  if (release && (response.attempt_id !== attemptId || response.locale !== locale ||
+    response.release !== release || response.form_code !== formCode ||
+    (response.delivery && response.delivery.index !== index))) {
+    throw new Error("ASSESSMENT_RELEASE_MISMATCH");
+  }
   const items = Array.isArray(response.questions?.items) ? response.questions.items : [];
 
   return {
@@ -4562,7 +4582,18 @@ export async function resendOrderDelivery({
   return assertApiOk(response, "Unable to resend delivery link.");
 }
 
-export async function saveDiscAssessment(answers: Record<string, string>, locale: string, clientRef: string, v2?: { activeMs: number; sameOwner: () => boolean }): Promise<ResultResponse & { attempt_id: string }> {
+export async function bindDiscDraft(locale:string,clientRef:string,release:string) {
+  const anonId=getOrCreateAnonId();
+  const {ensureFmTokenReady,runWithGuestTokenRetry}=await import("@/lib/auth/authRetry");
+  await ensureFmTokenReady({anonId,locale});
+  const response=await runWithGuestTokenRetry({anonId,locale,runner:()=>
+    apiClient.post<{draft_only:boolean;release:string}>("/v0.3/disc-assessment/results",{
+      draft_only:true,client_ref:clientRef,locale,release,form_code:"disc_likert_60",form_version:"2.0.0",
+    },anonHeader(anonId,careerGuestHeaders(true,true)))});
+  if(response.draft_only!==true || response.release!==release)throw new Error("INVALID_DRAFT_BINDING");
+}
+
+export async function saveDiscAssessment(answers: Record<string, string>, locale: string, clientRef: string, v2?: { activeMs: number; sameOwner: () => boolean; release?: string }): Promise<ResultResponse & { attempt_id: string }> {
   const anonId = getOrCreateAnonId();
   const { ensureFmTokenReady, runWithGuestTokenRetry } = await import("@/lib/auth/authRetry");
   await ensureFmTokenReady({ anonId, locale });
@@ -4570,6 +4601,7 @@ export async function saveDiscAssessment(answers: Record<string, string>, locale
     if (v2 && !v2.sameOwner()) throw new Error("DISC session changed");
     return apiClient.post<ResultResponse & { attempt_id: string }>("/v0.3/disc-assessment/results", {
       answers, client_ref: clientRef, locale: locale === "zh" ? "zh-CN" : locale,
+      ...(v2?.release ? {release:v2.release} : {}),
       ...(v2 ? { form_code: "disc_likert_60", form_version: "2.0.0", active_ms: v2.activeMs } : {}),
     }, anonHeader(anonId, careerGuestHeaders(true, true)));
   } });

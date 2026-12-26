@@ -14,3 +14,7 @@ export function IqImageCacheProvider({ children }: { children: ReactNode }) {
 export function useIqImageCache() {
   return useContext(IqImageCacheContext);
 }
+
+export const IqAssetCopy = createContext<{
+  loading:string; error:string; retry:string; option:string;
+} | null>(null);

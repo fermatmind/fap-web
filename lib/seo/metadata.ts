@@ -1,3 +1,4 @@
+import { addedAlternates } from "@/lib/i18n/editions";
 import { traditionalSearchEquivalent } from "@/lib/seo/traditionalSearchMetadata";
 import type { Metadata } from "next";
 import { getSiteUrlOrThrow, isConfiguredStagingSiteUrl } from "@/lib/site";
@@ -273,6 +274,7 @@ export function buildPageMetadata(input: BuildPageMetadataInput): Metadata {
         "zh-CN": toAbsoluteUrl(alternates["zh-CN"] || input.alternatesByLocale.zh),
         "x-default": toAbsoluteUrl(xDefaultPath),
         ...(traditional ? { "zh-TW": toAbsoluteUrl(traditional) } : {}),
+        ...(!noindex ? addedAlternates(canonical) : {}),
       };
   const noindexFollow = input.noindexFollow === true
     || (archivedEntertainment && !forceStagingNoindex);

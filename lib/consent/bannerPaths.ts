@@ -1,3 +1,4 @@
+import { assessmentRoute } from "@/lib/i18n/assessmentPaths";
 import { isBlockedAnalyticsRoutePath, isPrivateAnalyticsSuppressedPath } from "@/lib/tracking/browserAnalyticsSuppression";
 import { isCoreAssessmentSlug } from "@/lib/tests/coreAssessmentSlugs";
 import { SCALE_CANONICAL_SLUG_MAP } from "@/lib/assessmentSlugMap";
@@ -20,7 +21,7 @@ const hiddenSections = new Set([
 ]);
 
 export function isCookieBannerPath(pathname: string, hash = ""): boolean {
-  if (pathname === "/") return true;
+  if (pathname === "/" || assessmentRoute(pathname)) return true;
   if (!/^\/(zh|en|zh-TW)(\/|$)/i.test(pathname)) return false;
   if (isPrivateAnalyticsSuppressedPath(pathname) || isBlockedAnalyticsRoutePath(pathname)) return false;
   const [, section, slug, stage] = pathname.toLowerCase().split("/").filter(Boolean);

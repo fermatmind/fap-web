@@ -1,4 +1,5 @@
 "use client";
+import { homeChoices, type EditionNavigation } from "@/lib/i18n/editions";
 import { displayNavigationPath } from "@/lib/i18n/traditionalRoutes";
 
 import { ChevronDown, Menu, X } from "lucide-react";
@@ -45,7 +46,40 @@ function shouldHideMenuHref(href: string, flags: ProductPriorityEnvSnapshot): bo
   return false;
 }
 
-export function SiteHeader({
+function HomeLanguages({ label, current }: { label: string; current: string }) {
+  return <details className="relative">
+    <summary className="fm-site-header-link">{label}</summary>
+    <div className="absolute end-0 z-50 max-h-[70vh] overflow-y-auto rounded-lg bg-white p-2 shadow-lg">
+      {homeChoices().map(({ locale, href, name, tag }) =>
+        <a key={locale} lang={tag} href={href} aria-current={locale === current ? "page" : undefined}
+          className="flex min-h-11 items-center whitespace-nowrap rounded-lg px-3 py-2 text-sm font-semibold">{name}</a>)}
+    </div>
+  </details>;
+}
+
+export function SiteHeader(props: { locale?: DisplayLocale; productPriority?: ProductPriorityEnvSnapshot; edition?: EditionNavigation }) {
+  const pathname = usePathname();
+  const nav = props.edition;
+  if (!nav) return <StandardHeader {...props} />;
+  return <header data-site-header="true" data-private-result-print-hidden="true"
+    className="sticky top-0 z-50 border-b border-[var(--fm-border-soft)] bg-white text-[var(--fm-text-main)]">
+    <Container data-testid="site-header-container" className="max-w-[1320px] px-6 py-2.5 md:px-10 xl:px-12">
+      <div className="flex items-center justify-between gap-3">
+        {nav.home ? <a href={nav.home} className="font-serif font-semibold tracking-tight">{nav.brand}</a> : nav.brand}
+        {nav.tests.length>0 && <details className="relative">
+          <summary className="fm-site-header-link">{nav.navigationLabel}</summary>
+          <nav aria-label={nav.navigationLabel} className="absolute end-0 z-50 max-h-[70vh] overflow-y-auto rounded-lg bg-white p-2 shadow-lg">
+            {nav.tests.map(item=><a key={item.href} href={item.href}
+              className="flex min-h-11 items-center whitespace-nowrap rounded-lg px-3 py-2 text-sm font-semibold">{item.label}</a>)}
+          </nav>
+        </details>}
+        {nav.home && pathname === nav.home && <HomeLanguages label={nav.language} current={nav.locale} />}
+      </div>
+    </Container>
+  </header>;
+}
+
+function StandardHeader({
   locale: displayLocale,
   productPriority,
 }: {
@@ -78,6 +112,7 @@ export function SiteHeader({
     () => sinsPage,
   );
   const isHomeRoute = pathname === "/zh-TW" || pathname === "/zh" || pathname === "/en" || pathname === "/";
+  const expandedHome = isHomeRoute && pathname !== "/zh" && homeChoices().length > LANGUAGE_MENU_ORDER.length;
   const localeHrefs = {
     zh: useLocaleSwitchHref(pathname, "zh"),
     en: useLocaleSwitchHref(pathname, "en"),
@@ -367,7 +402,9 @@ export function SiteHeader({
             </nav>
 
             <div className="flex shrink-0 items-center gap-2">
-              {hasSinsMenu ? <LanguageButton lang={locale} /> : <LocaleSwitcher locale={locale} />}
+              {hasSinsMenu ? <LanguageButton lang={locale} /> : expandedHome
+                ? <HomeLanguages label={LANGUAGE_MENU_LABELS[locale]} current={locale} />
+                : <LocaleSwitcher locale={locale} />}
 
               {/* A new document gives private account metadata its own lifecycle. */}
               <a
@@ -473,7 +510,12 @@ export function SiteHeader({
                   );
                 })}
 
-                {!hasSinsMenu && !disableLocaleSwitchLinks && LANGUAGE_MENU_ORDER.map((language) => {
+                {!hasSinsMenu && !disableLocaleSwitchLinks && expandedHome && homeChoices().map(choice=>
+                  <a key={choice.locale} href={choice.href} lang={choice.tag} aria-current={choice.locale===locale?"page":undefined}
+                    className="flex min-h-11 items-center rounded-lg border border-[var(--fm-border-soft)] px-3 py-2 text-sm font-semibold">
+                    {choice.name}
+                  </a>)}
+                {!hasSinsMenu && !disableLocaleSwitchLinks && !expandedHome && LANGUAGE_MENU_ORDER.map((language) => {
                   const lang = language === "zh" ? "zh-CN" : language;
                   const label = LANGUAGE_MENU_LABELS[language];
                   const className = "flex min-h-11 items-center rounded-lg border border-[var(--fm-border-soft)] px-3 py-2 text-sm font-semibold";

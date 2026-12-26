@@ -1,3 +1,4 @@
+import { DISPLAY_LOCALES, type ContentLocale } from "@/lib/i18n/locales";
 import type opening from "@/content/tests/iq-master/opening.zh.json";
 import layout from "../../master/opening.module.css";
 import {Value} from "../../master/Opening";
@@ -26,7 +27,7 @@ function Scores({ scores, labels, tie }: {
   </div>;
 }
 
-function DeepPreview({ preview }: { preview: Extract<FlagshipBlock, { type: "sample" }>["deep"] }) {
+function DeepPreview({ preview }: { preview: SampleBlock["deep"] }) {
   const { axes, context } = career94SyntheticProfile();
   return <article className={`${local.card} ${local.optionalCard}`} data-career-deep-preview>
     <h3>{preview.title}</h3>
@@ -64,11 +65,14 @@ function DeepPreview({ preview }: { preview: Extract<FlagshipBlock, { type: "sam
   </article>;
 }
 
-type CareerBlock = Extract<FlagshipBlock, { type: "spectra" | "conditions" | "formula" | "sample" }>;
+type SampleBlock = Extract<FlagshipBlock, { type: "sample" }>;
+type CareerBlock = Extract<FlagshipBlock, { type: "spectra" | "conditions" | "formula" }>
+  | (Omit<SampleBlock, "deep"> & { deep?: SampleBlock["deep"] });
+type CareerCopy = Omit<Career94FlagshipContent, "locale"> & { locale: ContentLocale };
 
 type CareerOverview = Pick<typeof opening.career, "intro" | "points" | "caption" | "source" | "interest" | "free" | "conditions" | "optional" | "conditionText">;
 
-export function Career94Blocks({ block, copy, overview }: { block: CareerBlock; copy: Career94FlagshipContent; overview?: CareerOverview }) {
+export function Career94Blocks({ block, copy, overview }: { block: CareerBlock; copy: CareerCopy; overview?: CareerOverview }) {
   switch (block.type) {
     case "spectra": {
       const { style } = career94SyntheticProfile().axes;
@@ -133,10 +137,11 @@ export function Career94Blocks({ block, copy, overview }: { block: CareerBlock; 
     }
     case "sample": {
       const { scores, code, tie } = career94SyntheticInterest();
-      if (overview) {
+      const deep = DISPLAY_LOCALES.some(locale => locale === copy.locale) ? block.deep : undefined;
+      if (overview && deep) {
         const { axes, context } = career94SyntheticProfile();
         const entry = overview;
-        const conditions = block.deep.conditions.axes.filter(({ axis }) =>
+        const conditions = deep.conditions.axes.filter(({ axis }) =>
           axis === "predictable_hours" || axis === "stable_income");
         return <div data-career-result-overview>
         <Value copy={entry}>
@@ -155,7 +160,7 @@ export function Career94Blocks({ block, copy, overview }: { block: CareerBlock; 
                 <span aria-hidden="true"><i style={{width: score + "%"}} /></span><b>{score}</b>
               </li>;
             })}</ul>
-            {context.night_shifts === "cannot" && <strong><TriangleAlert size={16} aria-hidden />{block.deep.conditions.constraint}</strong>}
+            {context.night_shifts === "cannot" && <strong><TriangleAlert size={16} aria-hidden />{deep.conditions.constraint}</strong>}
             <p>{entry.conditionText}</p>
           </figure>
         </Value>
@@ -163,7 +168,7 @@ export function Career94Blocks({ block, copy, overview }: { block: CareerBlock; 
       }
       return <div data-career-result-overview>
         <p className={local.sampleIdentity}>{copy.samplePreview.example} · {copy.sampleCaption}</p>
-        <div className={local.grid} data-columns="2">
+        <div className={local.grid} data-columns={deep ? "2" : "1"}>
           <article className={local.card}>
             <h3>{block.free.title}</h3><p><strong>{code} · {tie.join("/")} {copy.samplePreview.tie}</strong></p>
             <Scores scores={scores} labels={copy.sampleLabels} tie={tie} />
@@ -176,7 +181,7 @@ export function Career94Blocks({ block, copy, overview }: { block: CareerBlock; 
               </li>)}</ul>
             </>
           </article>
-          <DeepPreview preview={block.deep} />
+          {deep && <DeepPreview preview={deep} />}
         </div>
       </div>;
     }

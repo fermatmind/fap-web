@@ -1,3 +1,5 @@
+import type { Guide } from "./schema";
+
 export const order={
   "career": [
     "career-results-title",
@@ -128,3 +130,16 @@ export const order={
     "profiles"
   ]
 };
+
+export function editionOrder(product: keyof typeof order, guide?: Guide): readonly string[] {
+  const defaults = order[product];
+  const requested = guide?.chapterOrder;
+  if (requested === undefined) return defaults;
+
+  const ids = new Set(requested);
+  if (requested.length !== defaults.length || ids.size !== defaults.length ||
+      defaults.some(id => !ids.has(id))) {
+    throw new Error("Invalid chapter order for " + product);
+  }
+  return requested;
+}

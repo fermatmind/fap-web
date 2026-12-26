@@ -1,6 +1,9 @@
 "use client";
 
-import type { DisplayLocale } from "@/lib/i18n/locales";
+import {useRouter} from "next/navigation";
+import { isAddedLocale } from "@/lib/i18n/assessmentPaths";
+import { formDraftKey,formText,progressText,type FormCopy } from "@/lib/i18n/formCopy";
+import type { ContentLocale } from "@/lib/i18n/locales";
 import { trackHistoryCoreStart } from "@/lib/tracking/publicResultCta";
 import { abortAfter, randomUuid } from "@/lib/browser/compat";
 import { career94DraftKey, consumeCareer94FirstAnswer, saveCareer94Draft } from "@/lib/career/career94Draft";
@@ -26,7 +29,7 @@ const sectionNames = {
 } as const;
 
 export type Locale = "zh" | "en";
-type ItemLocale = "zh-CN" | "zh-TW" | "en";
+type ItemLocale = "zh-CN" | ContentLocale;
 type Localized<T> = Record<ItemLocale, T>;
 type Section = keyof typeof sectionNames;
 type RatedSection = Exclude<Section, "context">;
@@ -63,15 +66,15 @@ function choicesFor(form: Questionnaire, item: Item, locale: ItemLocale): [Answe
   return [...choices, [null, form.unknown_option[locale]]];
 }
 
-function readDraft(form: Questionnaire): { answers: Answers; index: number } {
+function readDraft(form: Questionnaire, language:ItemLocale, storageKey:string): { answers: Answers; index: number } {
   const empty = { answers: {}, index: 0 };
   try {
-    const draft = JSON.parse(sessionStorage.getItem(career94DraftKey) ?? "null");
+    const draft = JSON.parse(sessionStorage.getItem(storageKey) ?? "null");
     if (!draft?.answers) return empty;
     const answers: Answers = {};
     for (const item of form.items) {
       const value = draft.answers[item.id];
-      if (choicesFor(form, item, "en").some(([option]) => value === option)) answers[item.id] = value;
+      if (choicesFor(form, item, language).some(([option]) => value === option)) answers[item.id] = value;
     }
     const legacyItem = Number.isInteger(draft.page) ? pagesFor(form)[draft.page]?.items[0] : undefined;
     const index = Number.isInteger(draft.index) ? draft.index : legacyItem ? form.items.indexOf(legacyItem) : 0;
@@ -81,10 +84,44 @@ function readDraft(form: Questionnaire): { answers: Answers; index: number } {
   }
 }
 
-export function CareerAssessmentForm({ locale }: { locale: DisplayLocale }) {
+export type CareerCopy = FormCopy & {
+  items: {id:string;section:Section;text:string;options?:Record<string,string>}[];
+  instructions:Record<Section,string>; anchors:Record<RatedSection,string[]>;
+  unknown_option:string; sections:Record<Section,string>;
+};
+
+export function applyCareerCopy(form:Questionnaire, language:ItemLocale, copy:CareerCopy) {
+  if (copy.release.locale !== language || copy.release.object !== "career94" || copy.release.form !== form.form_version ||
+      copy.items.length !== form.items.length || !copy.unknown_option?.trim()) throw new Error("INVALID_CAREER_FORM");
+  form.unknown_option[language] = copy.unknown_option;
+  for (const [index,item] of form.items.entries()) {
+    const row = copy.items[index];
+    if (row.id !== item.id || row.section !== item.section || !row.text?.trim() || !copy.instructions[item.section]?.trim() ||
+        !copy.sections[item.section]?.trim()) throw new Error("INCOMPLETE_CAREER_FORM");
+    item.text[language] = row.text;
+    form.instructions[item.section][language] = copy.instructions[item.section];
+    if (item.section === "context") {
+      const codes = Object.keys(item.options ?? {});
+      if (!codes.length || Object.keys(row.options ?? {}).length !== codes.length) throw new Error("INVALID_CAREER_OPTIONS");
+      for (const code of codes) {
+        const text = row.options?.[code];
+        if (!text?.trim()) throw new Error("INVALID_CAREER_OPTIONS");
+        item.options![code][language] = text;
+      }
+    } else {
+      const labels = copy.anchors[item.section];
+      if (!labels || labels.length !== form.anchors[item.section].en.length || labels.some(text=>!text.trim())) throw new Error("INVALID_CAREER_OPTIONS");
+      form.anchors[item.section][language] = labels;
+    }
+  }
+}
+
+export function CareerAssessmentForm({ locale,copy }: { locale: ContentLocale; copy?: CareerCopy }) {
+  const router=useRouter();
+  const storageKey = copy ? formDraftKey(career94DraftKey, copy.release) : career94DraftKey;
   const baseLocale = locale === "en" ? "en" : "zh";
   const language = locale === "zh" ? "zh-CN" : locale;
-  const t = (cn: string, en: string, tw: string) => locale === "zh-TW" ? tw : locale === "zh" ? cn : en;
+  const t = (cn: string, en: string, tw: string) => copy ? formText(copy,cn) : locale === "zh-TW" ? tw : locale === "zh" ? cn : en;
   const [form, setForm] = useState<Questionnaire>();
   const [loadFailed, setLoadFailed] = useState(false);
   const [loadAttempt, setLoadAttempt] = useState(0);
@@ -112,6 +149,16 @@ export function CareerAssessmentForm({ locale }: { locale: DisplayLocale }) {
         if (!response.ok) throw new Error("Questionnaire unavailable");
         const next: Questionnaire = await response.json();
         if (next.form_version !== "career_v1" || next.items.length !== 94) throw new Error("Unexpected questionnaire");
+        if (isAddedLocale(language)) {
+          if (!copy) throw new Error("MISSING_CAREER_COPY");
+          applyCareerCopy(next, language, copy);
+          const id=sessionStorage.getItem(storageKey+":id")??randomUuid();
+          sessionStorage.setItem(storageKey+":id",id);
+          const pinned:unknown=await requestCareer94Result("",{draft_only:true,submission_id:id,
+            form_version:next.form_version,locale:language,release:copy.release.revision},controller.signal);
+          if(!pinned || typeof pinned!=="object" || !("draft_only" in pinned) || pinned.draft_only!==true ||
+             !("release" in pinned) || pinned.release!==copy.release.revision)throw new Error("INVALID_DRAFT_BINDING");
+        }
         if (language === "zh-TW" && (!next.unknown_option[language] || next.items.some(item => {
           if (!item.text[language] || !next.instructions[item.section][language]) return true;
           const labels = item.section === "context"
@@ -120,14 +167,14 @@ export function CareerAssessmentForm({ locale }: { locale: DisplayLocale }) {
           return !labels?.length || labels.some(label => !label?.trim());
         }))) throw new Error("Incomplete Traditional Chinese questionnaire");
         if (controller.signal.aborted) return;
-        const draft = readDraft(next);
-        const entryAnswer = consumeCareer94FirstAnswer();
+        const draft = readDraft(next,language,storageKey);
+        const entryAnswer = copy ? undefined : consumeCareer94FirstAnswer();
         const first = next.items[0];
         if (entryAnswer?.id === first.id && choicesFor(next, first, language).some(([value]) => value === entryAnswer.answer)) {
           draft.answers[first.id] = entryAnswer.answer;
           draft.index = 1;
           saveCareer94Draft(draft.answers, draft.index);
-          trackHistoryCoreStart();
+          if (!copy) trackHistoryCoreStart();
         }
         setAnswers(draft.answers);
         setIndex(draft.index);
@@ -138,7 +185,7 @@ export function CareerAssessmentForm({ locale }: { locale: DisplayLocale }) {
     }
     void load();
     return () => controller.abort();
-  }, [language, loadAttempt]);
+  }, [language, loadAttempt,copy,storageKey]);
 
   useEffect(() => {
     if (viewModel) reportRegion.current?.focus();
@@ -163,13 +210,13 @@ export function CareerAssessmentForm({ locale }: { locale: DisplayLocale }) {
     setIndex(nextIndex);
     setMissing(showMissing);
     setSubmitError(undefined);
-    saveCareer94Draft(answers, nextIndex);
+    saveCareer94Draft(answers, nextIndex,storageKey);
     requestAnimationFrame(() => heading.current?.focus());
   }
 
   function selectAnswer(answer: Answer) {
     if (submitInFlight.current) return;
-    trackHistoryCoreStart();
+    if (!copy) trackHistoryCoreStart();
     submissionIds.current = {};
     const nextAnswers = { ...answers, [item.id]: answer };
     const nextIndex = last ? index : index + 1;
@@ -177,7 +224,7 @@ export function CareerAssessmentForm({ locale }: { locale: DisplayLocale }) {
     setMissing(false);
     setSubmitError(undefined);
     setIndex(nextIndex);
-    saveCareer94Draft(nextAnswers, nextIndex);
+    saveCareer94Draft(nextAnswers, nextIndex,storageKey);
     if (!last) requestAnimationFrame(() => heading.current?.focus());
   }
 
@@ -193,6 +240,21 @@ export function CareerAssessmentForm({ locale }: { locale: DisplayLocale }) {
     setBusy(true);
     setSubmitError(undefined);
     try {
+      if (copy) {
+        const market = "INTERNATIONAL";
+        const draftId=sessionStorage.getItem(storageKey+":id");
+        if(!draftId)throw new Error("MISSING_DRAFT_BINDING");
+        submissionIds.current[market]=draftId;
+        const saved = await requestCareer94Result("", {
+          submission_id:submissionIds.current[market], market, form_version:form.form_version,
+          answers, locale, release:copy.release.revision,
+        });
+        if (saved.attempt_id !== submissionIds.current[market]) throw new Error("INVALID_CAREER_RESULT");
+        sessionStorage.removeItem(storageKey);
+        sessionStorage.removeItem(storageKey+":id");
+        router.push("/"+locale+"/career/assessment/result/"+encodeURIComponent(saved.attempt_id));
+        return;
+      }
       const response = await fetch(`${endpoint}/score`, {
         method: "POST", credentials: "omit",
         headers: { "Content-Type": "application/json" },
@@ -218,7 +280,7 @@ export function CareerAssessmentForm({ locale }: { locale: DisplayLocale }) {
     }
   }
 
-  if (viewModel) {
+  if (viewModel && !isAddedLocale(locale)) {
     return <div ref={reportRegion} tabIndex={-1}>
       <CareerAssessmentResult nativeTaiwan={!!report && hasTaiwanCareerReading(report)} purchase={(offers.length > 0 || complimentaryReport) && <Career94SaveResult locale={locale} offers={offers} complimentary={complimentaryReport} onSave={async market => {
         submissionIds.current[market] ??= randomUuid();
@@ -256,7 +318,7 @@ export function CareerAssessmentForm({ locale }: { locale: DisplayLocale }) {
       headerSlot={<QuizTakeHeaderV2 appearance="focused" brand={t("费马职业测试（94 题）", "FermatMind Career Assessment (94 questions)", "費馬職涯測驗（94 題）")}
         showCompletedCount={false} completedPrefix="" completedSuffix=""
         estimatedTimeLabel={t("预计用时", "Estimated time", "預計時間")} minutesUnit={t("分钟", "min", "分鐘")} estimatedMinutes={15}
-        progressText={t(`第 ${index + 1} 题 / 共 ${form.items.length} 题`, `Question ${index + 1} / ${form.items.length}`, `第 ${index + 1} 題 / 共 ${form.items.length} 題`)}
+        progressText={copy ? progressText(copy,index+1) : t(`第 ${index + 1} 题 / 共 ${form.items.length} 题`, `Question ${index + 1} / ${form.items.length}`, `第 ${index + 1} 題 / 共 ${form.items.length} 題`)}
         current={index + 1} total={form.items.length} answered={completed} />}
       footerSlot={last ? <Button disabled={busy} onClick={() => void submit()}>
         {busy ? t("正在计分…", "Scoring…", "正在計分…") : t("提交并查看报告", "Submit and view report", "交卷並查看報告")}
@@ -275,7 +337,7 @@ export function CareerAssessmentForm({ locale }: { locale: DisplayLocale }) {
             options={options} value={selected == null ? undefined : String(selected)} disabled={busy} onChange={chooseOption} />
         )}
         <div className={takeStyles.feedback}>
-          <p className="m-0">{sectionNames[item.section][locale === "zh-TW" ? 2 : locale === "en" ? 1 : 0]} · {form.instructions[item.section][language]}</p>
+          <p className="m-0">{copy ? copy.sections[item.section] : sectionNames[item.section][locale === "zh-TW" ? 2 : locale === "en" ? 1 : 0]} · {form.instructions[item.section][language]}</p>
           <button type="button" className="rounded-full px-3 py-1 text-xs text-[var(--quiz-muted)] underline underline-offset-2 focus-visible:outline-2"
             aria-pressed={selected === null} disabled={busy} onClick={() => selectAnswer(null)}>{form.unknown_option[language]}</button>
         </div>

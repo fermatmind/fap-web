@@ -9,7 +9,10 @@ import {
   ChartNoAxesCombined,
 } from "lucide-react";
 import type { DirectoryRow } from "../JobLookup";
-import { translator, type Language } from "./i18n";
+import { isAddedLocale } from "@/lib/i18n/assessmentPaths";
+import type { ContentLocale } from "@/lib/i18n/locales";
+import { formDraftKey } from "@/lib/i18n/formCopy";
+import { translator, type JobCopy } from "./i18n";
 type JobFile = { rows: string[][]; duties: string[]; shared?: boolean };
 import {
   answer,
@@ -60,15 +63,15 @@ const genericTasks = (tr: ReturnType<typeof translator>) =>
     weight: 2,
     source: tr("通用活动"),
   }));
-function tasks(locale: Language, slug: string, job?: JobFile): Task[] {
+function tasks(locale: ContentLocale, slug: string, job?: JobFile, native?: JobCopy): Task[] {
   if (!job) return [];
-  const tr = translator(locale);
+  const tr = translator(locale,native);
   const pre = reviewed[slug];
   return job.rows.map(([direction, title, aid, human], i) => {
     const preset =
       locale === "zh" && pre && pre[1][i] === title
         ? (pre[0][i] as Form)
-        : localizedPreset(locale, slug, title);
+        : isAddedLocale(locale) ? undefined : localizedPreset(locale, slug, title);
     const specific =
       slug === "accountants-and-auditors"
         ? [
@@ -103,21 +106,26 @@ export function JobExampleLink({href, label}: {href: string; label: string}) {
 export function Job45({
   opening,
   locale,
+  native,
   directory,
   children,
   onFocus,
   onStage,
 }: {
-  locale: Language;
+  locale: ContentLocale;
+  native?: JobCopy;
   opening?: JobOpening;
   directory: DirectoryRow[];
   children?: React.ReactNode;
   onFocus?: (v: boolean) => void;
   onStage?: (v: boolean) => void;
 }) {
-  const tr = translator(locale);
+  const tr = translator(locale,native);
+  const added = isAddedLocale(locale);
+  const jobName = (row:DirectoryRow) => added ? native!.titles[row.slug] : row[locale];
+  const displayTask = (title:string) => added ? title : taskLabel(locale,slug,title);
   const generic = genericTasks(tr);
-  const [db, setDb] = useState<Record<string, JobFile>>();
+  const [db, setDb] = useState<Record<string, JobFile> | undefined>(native?.tasks);
   const [failed, fail] = useState(false),
     [retry, reload] = useState(0);
   const [query, search] = useState(""),
@@ -130,8 +138,39 @@ export function Job45({
   const [demo, showDemo] = useState(false);
   const [editing, edit] = useState(false);
   const [explore, preview] = useState(false);
+  const draftKey=native ? formDraftKey("job45",native.release) : "";
+  const [restored,markRestored]=useState(false);
+  useEffect(()=>{
+    if(!native)return;
+    try{
+      const state=JSON.parse(sessionStorage.getItem(draftKey)??"null");
+      if(!state)return;
+      const answers:Answers=state.a;
+      const ids=order(answers);
+      if(state.key!==draftKey || Date.now()-state.at>86400000 ||
+        (state.slug && !native.tasks[state.slug]) || !Number.isInteger(state.step) ||
+        state.step<1 || (state.step>ids.length+2 && state.step!==30) ||
+        !Array.isArray(state.selected) || state.selected.length>5 ||
+        state.selected.some((task:Task)=>!task?.id || !Number.isFinite(task.weight) ||
+          (task.kind!=="" && !forms.includes(task.kind))) ||
+        Object.entries(answers).some(([key,value])=>!ids.includes(Number(key)) || !Number.isInteger(value) ||
+          value<0 || value>=getQuestion(Number(key),answers,native)[1].length) ||
+        (state.step===30 && !ids.every(key=>answers[key]!=null)))return;
+      pick(state.slug); select(state.selected); other(state.u); tune(state.exact);
+      set(answers); go(state.step); edit(state.editing);
+    }catch{
+      // Ignore corrupt or inaccessible tab storage.
+    }finally{markRestored(true);}
+  },[draftKey,native]);
+  useEffect(()=>{
+    if(!draftKey || !restored || demo || step<0)return;
+    try{
+      if(!step)sessionStorage.removeItem(draftKey);
+      else sessionStorage.setItem(draftKey,JSON.stringify({key:draftKey,at:Date.now(),slug,selected,u,exact,a,step,editing}));
+    }catch{ /* In-memory answers remain available. */ }
+  },[draftKey,restored,demo,slug,selected,u,exact,a,step,editing]);
   const job = db?.[slug],
-    name = directory.find((r) => r.slug === slug)?.[locale] || tr("通用岗位");
+    name = (added ? native!.titles[slug] : directory.find((r) => r.slug === slug)?.[locale]) || tr("通用岗位");
   const ids = order(a),
     id = ids[step - 3],
     done = step === 30;
@@ -160,8 +199,8 @@ export function Job45({
     (data: Record<string, JobFile> | undefined) => {
       pick(hot[0]);
       showDemo(true);
-      const tr = translator(locale);
-      const base = tasks(locale, hot[0], data?.[hot[0]]);
+      const tr = translator(locale,native);
+      const base = tasks(locale, hot[0], data?.[hot[0]],native);
       if (base.length < 3) {
         go(-1);
         return;
@@ -192,9 +231,10 @@ export function Job45({
       tune(true);
       go(30);
     },
-    [locale],
+    [locale,native],
   );
   useEffect(() => {
+    if (native) return;
     const c = new AbortController();
     fetch("/ai-suite/job-tasks/" + locale + ".json", { signal: c.signal })
       .then(async (r) => {
@@ -215,7 +255,7 @@ export function Job45({
         if (!c.signal.aborted) fail(true);
       });
     return () => c.abort();
-  }, [retry, directory, locale]);
+  }, [retry, directory, locale,native]);
   function reset() {
     go(0);
     search("");
@@ -231,23 +271,23 @@ export function Job45({
   useEffect(() => {
     const clear = () => {
       if (timer.current) clearTimeout(timer.current);
-      reset();
+      if(!native)reset();
     };
     window.addEventListener("pagehide", clear);
     return () => window.removeEventListener("pagehide", clear);
-  }, []);
+  }, [native]);
   const q = query.trim().toLowerCase();
   const hits = q
     ? directory
         .filter((r) =>
-          [r.zh, r.en, r["zh-TW"], r.slug].some((s) =>
+          (added ? [jobName(r)] : [r.zh, r.en, r["zh-TW"], r.slug]).some((s) =>
             s.toLowerCase().includes(q),
           ),
         )
         .sort(
           (x, y) =>
-            Number(y[locale] === q || y.slug === q) -
-            Number(x[locale] === q || x.slug === q),
+            Number(jobName(y) === q || y.slug === q) -
+            Number(jobName(x) === q || x.slug === q),
         )
     : hot
         .map((k) => directory.find((r) => r.slug === k))
@@ -320,9 +360,9 @@ export function Job45({
   const fractions = roundParts([...portions(selected, u), Math.max(0, u)]);
   const proceed = (n: number) => go(editing && valid ? 30 : n);
   const question = () => {
-    const [prompt, raw] = getQuestion(id, a);
-    const text = tr(prompt),
-      choices = raw.map(tr);
+    const [prompt, raw] = getQuestion(id, a,native);
+    const text = added ? prompt : tr(prompt),
+      choices = added ? raw : raw.map(tr);
     return (
       <div data-question={id}>
         <h2>{text}</h2>
@@ -401,7 +441,7 @@ export function Job45({
           headerSlot={
             <header>
               <div className={take.headerRow}>
-                <p className={take.testName}>{jobLabels(locale).title} · {name}</p>
+                <p className={take.testName}>{added ? native!.title : jobLabels(locale).title} · {name}</p>
                 <button className="j45-reset" onClick={reset}><RotateCcw size={14} />{tr("重新开始")}</button>
               </div>
               <QuizTakeProgress progressText={progressText} percent={Math.round(100 * answered / total)} />
@@ -410,7 +450,7 @@ export function Job45({
           footerSlot={setup && (
             <>
               <span className="j45-count" role="status">
-                {locale === "en" ? "Selected" : locale === "zh-TW" ? "已選" : "已选"} {selected.length} / 5
+                {added ? native!.selected : locale === "en" ? "Selected" : locale === "zh-TW" ? "已選" : "已选"} {selected.length} / 5
               </span>
               <div className="j45-take-action">
                 <button className="j45-next"
@@ -440,8 +480,8 @@ export function Job45({
                       <p>{tr("这些例子适用于多个职业，请按自己的职责选择。")}</p>
                     )}
                     <div className="j45-tasks">
-                      {job ? tasks(locale, slug, job).map(task =>
-                        taskButton({ ...task, title: taskLabel(locale, slug, task.title) })
+                      {job ? tasks(locale, slug, job,native).map(task =>
+                        taskButton({ ...task, title: displayTask(task.title) })
                       ) : generic.map(taskButton)}
                     </div>
                     {job && (
@@ -451,7 +491,7 @@ export function Job45({
                             <summary>{tr("从工作职责里补选")}{dutyCount > 0 && <span> ({dutyCount})</span>}</summary>
                             {job.duties.map((title, i) =>
                               taskButton({
-                                title: taskLabel(locale, slug, title),
+                                title: displayTask(title),
                                 id: "d" + i,
                                 kind: "",
                                 source: tr("职业职责"),
@@ -474,12 +514,12 @@ export function Job45({
                           <div>
                             {job.rows.slice(0, 2).map(r => (
                               <p key={r[1]}>
-                                {taskLabel(locale, slug, r[1])} · {r[2]} · {r[3]}
+                                {displayTask(r[1])} · {r[2]} · {r[3]}
                               </p>
                             ))}
-                            <a href={"/" + locale + "/career/jobs/" + slug}>
+                            {!added && <a href={"/" + locale + "/career/jobs/" + slug}>
                               {tr("看完整职业资料 ↗")}
-                            </a>
+                            </a>}
                           </div>
                         )}
                       </>
@@ -607,14 +647,14 @@ export function Job45({
   }
   return (
     <>
-    {step === 0 && opening && (
+    {step === 0 && opening && !added && (
       <JobHero locale={locale} opening={opening} question={tr("AI 会取代我的工作吗？")}
         onExample={db ? () => startExample(db) : undefined} />
     )}
     <section className="j45" data-opening={step === 0 && opening ? "" : undefined} lang={locale === "zh" ? "zh-CN" : locale}>
       {done ? (
         <Report45
-          locale={locale}
+          native={native} locale={locale}
           {...{ name, slug, selected, u, exact, a, reset, jump, demo }}
         />
       ) : (
@@ -659,7 +699,7 @@ export function Job45({
               </div>}
               <div id="job-find" className="j45-sheet">
                 <h2 id={opening?.sampleLabel ? "ai-prompt" : undefined}>{tr("你现在做什么工作？")}</h2>
-                {opening && <p className="j45-hint">{jobLabels(locale).hint}</p>}
+                {!added && opening && <p className="j45-hint">{jobLabels(locale).hint}</p>}
                 <div className="j45-search">
                   <Search size={20} />
                   <input
@@ -670,7 +710,7 @@ export function Job45({
                     value={query}
                     onChange={(e) => search(e.target.value)}
                   />
-                  {query && <button type="button" aria-label={jobLabels(locale).clear} onClick={event => {
+                  {query && <button type="button" aria-label={added ? native!.clear : jobLabels(locale).clear} onClick={event => {
                     search("");
                     event.currentTarget.parentElement?.querySelector("input")?.focus();
                   }}><X size={18} /></button>}
@@ -703,8 +743,8 @@ export function Job45({
                       }}
                     >
                       {!q && Icon && <Icon size={18} aria-hidden />}
-                      <span>{r[locale]}</span>
-                      {q && locale !== "en" && <small>{r.en}</small>}
+                      <span>{jobName(r)}</span>
+                      {!added && q && locale !== "en" && <small>{r.en}</small>}
                     </button>
                   );})}
                 </div>

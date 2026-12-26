@@ -1,3 +1,8 @@
+import { isAddedLocale } from "@/lib/i18n/assessmentPaths";
+import { editions,resultBindings } from "@/lib/i18n/editions";
+import { LocalizedResult } from "@/components/result/LocalizedResult";
+import { notFound } from "next/navigation";
+import { isSavedCareerAssessmentId } from "@/lib/career/privateAssessmentResultPath";
 import type { Metadata } from "next";
 import { Container } from "@/components/layout/Container";
 import { NOINDEX_ROBOTS } from "@/lib/seo/noindex";
@@ -20,6 +25,12 @@ export default async function ResultPage({
   searchParams?: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const { locale: localeParam, id } = await params;
+  if (isAddedLocale(localeParam)) {
+    const labels=editions.resultLabels?.[localeParam];
+    const bindings=resultBindings(localeParam,false);
+    if(!labels || !bindings.length || !isSavedCareerAssessmentId(id))notFound();
+    return <main><LocalizedResult key={localeParam+id} locale={localeParam} id={id} career={false} bindings={bindings} labels={labels}/></main>;
+  }
   const query = (await searchParams) ?? {};
   const locale = resolveLocale(localeParam);
   const traditional = localeParam === "zh-TW";

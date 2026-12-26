@@ -1,4 +1,5 @@
-import { translator, type Language } from "./i18n";
+import type { ContentLocale } from "@/lib/i18n/locales";
+import { translator, type JobCopy } from "./i18n";
 import { useState, useRef } from "react";
 import {
   Download,
@@ -20,7 +21,7 @@ import {
   type Form,
 } from "./model";
 type Props = {
-  locale: Language;
+  locale: ContentLocale; native?: JobCopy;
   name: string;
   slug: string;
   selected: Task[];
@@ -68,12 +69,12 @@ const actions = (
 const colors = ["#4da6ff", "#f6bb56", "#40ceb5", "#93a4c1"];
 function Radar({
   values,
-  locale,
+  locale, native,
 }: {
-  locale: Language;
+  locale: ContentLocale; native?: JobCopy;
   values: (number | null)[];
 }) {
-  const tr = translator(locale);
+  const tr = translator(locale,native);
   const xy = (i: number, n: number) => {
     const angle = -Math.PI / 2 + (i * 2 * Math.PI) / 3;
     return [
@@ -143,7 +144,7 @@ function Radar({
   );
 }
 export function Report45({
-  locale,
+  locale, native,
   name,
   slug,
   selected,
@@ -154,7 +155,7 @@ export function Report45({
   reset,
   jump,
 }: Props) {
-  const tr = translator(locale),
+  const tr = translator(locale,native),
     action = actions(tr);
   const card = useRef<HTMLDivElement>(null);
   const [saving, save] = useState(false),
@@ -327,7 +328,7 @@ export function Report45({
           {tr("重新测试")}
         </button>
         <span>{message}</span>
-        <button onClick={() => window.print()}>
+        {!native && <><button onClick={() => window.print()}>
           <Printer size={16} />
           {tr("打印")}
         </button>
@@ -339,7 +340,7 @@ export function Report45({
         >
           <Download size={16} />
           {saving ? tr("生成中") : tr("保存结果卡")}
-        </button>
+        </button></>}
       </div>
       <div className="j45-card" ref={card}>
         <div className="j45-card-inner">
@@ -487,7 +488,7 @@ export function Report45({
               )
             : tr("你选的工作中，「") +
               lead.title +
-              (locale === "en" ? "”" : "」") +
+              (native?.quoteClose ?? (locale === "en" ? "”" : "」")) +
               (sorted[1]?.duration === lead.duration
                 ? tr("是耗时最多的任务之一。")
                 : tr("占用时间最多。")) +
@@ -567,7 +568,7 @@ export function Report45({
                 </div>
               ))}
           </div>
-          <Radar locale={locale} values={ready} />
+          <Radar native={native} locale={locale} values={ready} />
         </div>
         <div className="j45-action">
           <CheckCircle2 />
@@ -597,7 +598,7 @@ export function Report45({
           ))}
         </details>
       </section>
-      <section className="j45-links">
+      {!native && <section className="j45-links">
         {[
           [
             slug ? "/zh/career/jobs/" + slug : "/zh/career/jobs",
@@ -615,7 +616,7 @@ export function Report45({
             <ArrowUpRight size={16} />
           </a>
         ))}
-      </section>
+      </section>}
     </article>
   );
 }

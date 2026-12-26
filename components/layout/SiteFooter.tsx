@@ -22,7 +22,15 @@ type FooterGroup = {
   links: FooterLinkItem[];
 };
 
-export function SiteFooter({ locale = "en", allowWebViewImageStyles }: { locale?: DisplayLocale; allowWebViewImageStyles?: boolean }) {
+export function SiteFooter({ locale = "en", allowWebViewImageStyles, edition }: { locale?: DisplayLocale; allowWebViewImageStyles?: boolean; edition?: import("@/lib/i18n/editions").EditionNavigation }) {
+  if (edition) return <footer data-private-result-print-hidden="true" data-site-footer="true"
+    className={`${styles.footer} fm-section-footer fm-site-footer-light border-t border-[var(--fm-border-subtle)] text-[var(--fm-text-main)]`}>
+    <Container className="fm-footer-container">
+      <nav className="fm-footer-navigation" aria-label={edition.navigationLabel}>
+        {edition.testLinks.map(item => <a key={item.href} href={item.href}>{item.label}</a>)}
+      </nav>
+    </Container>
+  </footer>;
   const dict = getDictSync(locale);
   const withLocale = (path: string) => displayNavigationPath(path, locale);
   const taiwan = locale === "zh-TW";

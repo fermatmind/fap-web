@@ -83,7 +83,7 @@ const profileHeadings: Record<string, [string, string, string]> = {
 const traitIcons = { O: Palette, C: Target, E: Zap, A: Handshake, N: Waves };
 const traitPositions = [[50, 9], [86, 39], [74, 88], [26, 88], [14, 39]];
 
-function ResultRadar({ axes, perimeter = false }: {
+export function ResultRadar({ axes, perimeter = false }: {
   axes: { key: string; label: string; value: number }[];
   perimeter?: boolean;
 }) {
@@ -390,4 +390,27 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
       </div>
     </>}
   </div>{!paid && reasoning && <ReasoningUnlockExplore locale={locale} result={reasoning} samplePath={samplePath} />}</>;
+}
+
+export function EditionFreeOverview({view}:{view:import("@/lib/i18n/freeProjection").FreeProjection}){
+  const {profile,axes,reference,locale}=view;
+  return <div className={styles.page} data-result-visible-root data-testid="mainstream-paid-result">
+    <div className={styles.shell}>
+      <header className={styles.hero}>
+        <h1>{profile.title}</h1>
+        {reference?.label && <p className={styles.iqUnlockScoreValue}>{reference.label}</p>}
+        <p className={styles.heroLine}>{profile.intro}</p>
+      </header>
+      {axes.length>0 && <section className={styles.section}>
+        {axes.length>=3 && !reference && axes.every(row=>row.value>=0&&row.value<=100)
+          ? <ResultRadar axes={axes}/>
+          : <dl className={styles.scores}>{axes.map(row=><div key={row.key}>
+            <dt>{row.label}</dt><dd>{row.value.toLocaleString(locale,{maximumFractionDigits:1})}</dd>
+          </div>)}</dl>}
+      </section>}
+      {profile.chapters.map((row,i)=><section key={i} className={styles.section}>
+        <h2>{row.title}</h2>{row.paragraphs.map((p,j)=><p key={j}>{p}</p>)}
+      </section>)}
+    </div>
+  </div>;
 }

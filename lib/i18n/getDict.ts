@@ -26,3 +26,8 @@ export function getDictSync(locale?: string | null): SiteDictionary {
 export async function getDict(locale?: string | null): Promise<SiteDictionary> {
   return getDictSync(locale);
 }
+
+/** A partial public shell is not a legacy full-site dictionary. */
+export function getEditionDict(locale: import("./assessmentPaths").AddedLocale, shell: import("./editions").ShellCopy) {
+  return shell._meta.locale === locale ? shell.dict : null;
+}

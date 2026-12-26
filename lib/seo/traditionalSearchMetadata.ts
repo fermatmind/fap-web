@@ -1,3 +1,4 @@
+import { addedAlternates } from "@/lib/i18n/editions";
 import { resultSearchMetadata } from "@/lib/seo/resultSearchPolicy";
 import { test as sinsTest, guides as sinsGuides } from "@/lib/sevenSinsLocal/registry";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
@@ -47,6 +48,7 @@ export function traditionalSearchMetadata(path: string, metadata: Metadata): Met
     alternates: {
       canonical: CANONICAL_SITE_URL + path,
       languages: (suffix === sinsTest || sinsGuides.includes(suffix) ? metadata.alternates?.languages : undefined) ?? {
+        ...addedAlternates(CANONICAL_SITE_URL + path),
         "zh-TW": CANONICAL_SITE_URL + path,
         "zh-CN": `${CANONICAL_SITE_URL}/zh${suffix}`,
         en: `${CANONICAL_SITE_URL}/en${suffix}`,

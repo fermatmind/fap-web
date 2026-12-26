@@ -1,4 +1,4 @@
-import { order } from "@/content/iq-master/entries/order";
+import { editionOrder, order } from "@/content/iq-master/entries/order";
 import { chinese } from "@/content/iq-master/entries/chinese";
 import { sections } from "@/content/iq-master/entries/sections.zh";
 import {CareerScience} from "./CareerScience";
@@ -49,7 +49,7 @@ function article(id:string,key:keyof typeof content):Chapter {
 // Anchor IDs survive translations and changes to the original chapter order.
 export function readingPlan(product:keyof typeof order,chapters:readonly ChapterHeading[],body:Record<string,ReactNode>){
  const byId=new Map(chapters.map(c=>[c.id,c]));
- return order[product].map(id=>{
+ return editionOrder(product, chinese[product].guide).map(id=>{
   if(id==="reading-choice" && product==="career")return {id,tone:"warm" as const,title:content.career.title,question:chinese.career.sections["reading-choice"].question,comparisonLead:chinese.career.sections["reading-choice"].lead,body:<CareerChoice/>};
   if(id==="reading-choice" && product==="big5")return {id,tone:"warm" as const,title:content.big5.title,question:chinese.big5.sections["reading-choice"].question,comparisonLead:chinese.big5.sections["reading-choice"].lead,body:<BigFiveChoice/>};
   if(id==="reading-choice" && product==="enneagram")return {id,tone:"warm" as const,title:content.enneagram.title,question:chinese.enneagram.sections["reading-choice"].question,comparisonLead:chinese.enneagram.sections["reading-choice"].lead,body:<EnneagramChoice/>};

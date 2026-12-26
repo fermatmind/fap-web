@@ -65,3 +65,33 @@ export function normalizeDisplayLocale(value: string | null | undefined): Displa
 export function apiLocaleForDisplay(value: DisplayLocale): "en" | "zh-CN" | null {
   return value === "zh-TW" ? null : value === "zh" ? "zh-CN" : "en";
 }
+
+// Registration describes content. Only a published page can enable a route.
+export const contentLocales = {
+  zh: { tag: "zh-CN", name: LANGUAGE_MENU_LABELS.zh, script: "Hans" },
+  "zh-TW": { tag: "zh-TW", name: LANGUAGE_MENU_LABELS["zh-TW"], script: "Hant" },
+  en: { tag: "en", name: LANGUAGE_MENU_LABELS.en, script: "Latn" },
+  es: { tag: "es", name: "Español", script: "Latn" },
+  pt: { tag: "pt-BR", name: "Português do Brasil", script: "Latn" },
+  fr: { tag: "fr", name: "Français", script: "Latn" },
+  de: { tag: "de", name: "Deutsch", script: "Latn" },
+  ja: { tag: "ja", name: "日本語", script: "Jpan" },
+  ko: { tag: "ko", name: "한국어", script: "Kore" },
+  it: { tag: "it", name: "Italiano", script: "Latn" },
+  nl: { tag: "nl", name: "Nederlands", script: "Latn" },
+  pl: { tag: "pl", name: "Polski", script: "Latn" },
+  tr: { tag: "tr", name: "Türkçe", script: "Latn" },
+  id: { tag: "id", name: "Bahasa Indonesia", script: "Latn" },
+} as const;
+
+export type ContentLocale = keyof typeof contentLocales;
+
+export function contentLocale(value: string): ContentLocale | null {
+  const normalized = value.trim().replaceAll("_", "-").toLowerCase();
+  if (/^zh-(hant(-[a-z]{2})?|hk|mo)$/.test(normalized)) return "zh-TW";
+  if (/^zh-(hans(-[a-z]{2})?|sg)$/.test(normalized)) return "zh";
+  for (const key of Object.keys(contentLocales) as ContentLocale[]) {
+    if (key.toLowerCase() === normalized || contentLocales[key].tag.toLowerCase() === normalized) return key;
+  }
+  return null;
+}

@@ -1,3 +1,4 @@
+import { addedAlternates } from "@/lib/i18n/editions";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { withOpenDatasetSameAs } from "@/lib/site/openDatasetArchives";
 import type { Metadata } from "next";
@@ -11,7 +12,7 @@ import { traditionalUi } from "@/lib/i18n/zh-TW/chiikawa";
 import { getHomePageContent } from "@/lib/marketing/homepageContent";
 import { getHomepageRecommendedArticles } from "@/lib/marketing/homepageRecommendedArticles";
 import { listVisibleTestsHubCards } from "@/lib/marketing/testsHubContent";
-import { SITE_URL } from "@/lib/site";
+import { CANONICAL_SITE_URL, SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 
@@ -32,6 +33,7 @@ export async function generateMetadata(): Promise<Metadata> {
     alternates: {
       canonical: `${SITE_URL}/zh-TW`,
       languages: copy ? {
+        ...addedAlternates(`${CANONICAL_SITE_URL}/zh-TW`),
         en: `${SITE_URL}/en`,
         "zh-CN": `${SITE_URL}/`,
         "zh-TW": `${SITE_URL}/zh-TW`,

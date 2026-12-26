@@ -38,9 +38,9 @@ export function consumeCareer94FirstAnswer() {
   return pending;
 }
 
-export function saveCareer94Draft(answers: Record<string, Career94Answer>, index: number) {
+export function saveCareer94Draft(answers: Record<string, Career94Answer>, index: number, storageKey = career94DraftKey) {
   try {
-    sessionStorage.setItem(career94DraftKey, JSON.stringify({ answers, index }));
+    sessionStorage.setItem(storageKey, JSON.stringify({ answers, index }));
   } catch {
     // The questionnaire can continue with its in-memory state.
   }

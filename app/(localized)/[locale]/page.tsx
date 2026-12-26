@@ -1,3 +1,7 @@
+import {isConfiguredStagingSiteUrl} from "@/lib/site";
+import { notFound } from "next/navigation";
+import { isAddedLocale } from "@/lib/i18n/assessmentPaths";
+import { publishedHome } from "@/lib/i18n/editions";
 import { withOpenDatasetSameAs } from "@/lib/site/openDatasetArchives";
 import type { Metadata } from "next";
 import { HomePageExperience } from "@/components/marketing/HomePageExperience";
@@ -26,6 +30,14 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale: localeParam } = await params;
+  if (isAddedLocale(localeParam)) {
+    const edition = publishedHome(localeParam);
+    if (!edition) notFound();
+    const {page,copy} = edition;
+    return { title: { absolute: copy.seo.title }, description: copy.seo.description,
+      alternates: { canonical: page.canonical, languages: page.languages },
+      robots: { index:page.index && !isConfiguredStagingSiteUrl(), follow:true } };
+  }
   const locale = resolveLocale(localeParam);
   const isZh = locale === "zh";
   const pathname = isZh ? "/" : "/en";
@@ -112,6 +124,18 @@ export default async function Home({
   params: Promise<{ locale: string }>;
 }) {
   const { locale: localeParam } = await params;
+  if (isAddedLocale(localeParam)) {
+    const edition = publishedHome(localeParam);
+    if (!edition) notFound();
+    const {page,copy} = edition;
+    return <main className="fm-homepage">
+      <JsonLd id={`home-webpage-${localeParam}`} data={{
+        "@context":"https://schema.org", "@type":"WebPage", url:page.canonical,
+        name:copy.hero.title, description:copy.seo.description,
+      }} />
+      <HomePageExperience locale={localeParam} copy={copy} />
+    </main>;
+  }
   const locale = resolveLocale(localeParam);
   const copy = await getHomePageContent(locale).catch(() => null);
 

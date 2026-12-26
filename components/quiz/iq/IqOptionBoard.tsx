@@ -1,4 +1,5 @@
-import { useEffect, useEffectEvent, useMemo, type KeyboardEvent } from "react";
+import { useContext, useEffect, useEffectEvent, useMemo, type KeyboardEvent } from "react";
+import { IqAssetCopy } from "./IqImageCache";
 import { IqGraphic } from "@/components/quiz/iq/IqStemSvg";
 import { normalizeIqOptionForRenderer, type IqRenderableImage, type IqRenderableSvg } from "@/lib/iq/renderer";
 import { cn } from "@/lib/utils";
@@ -61,7 +62,7 @@ export function IqOptionBoard({
   questionId: string;
   options: IqOptionItem[];
   value?: string;
-  locale: "en" | "zh" | "zh-TW";
+  locale: import("@/lib/i18n/locales").ContentLocale;
   noOptionsLabel: string;
   layoutMode?: LayoutMode;
   disabled?: boolean;
@@ -72,7 +73,7 @@ export function IqOptionBoard({
   onKeyboardSelect?: (code: string) => void;
 }) {
   const normalized = useMemo(() => normalizeOptions(options), [options]);
-  const optionPrefix = { en: "Option", zh: "选项", "zh-TW": "選項" }[locale];
+  const optionPrefix = useContext(IqAssetCopy)?.option ?? (locale==="zh"?"选项":locale==="zh-TW"?"選項":"Option");
   const optionCount = normalized.length;
   const columns = getDesktopColumns(optionCount);
 
