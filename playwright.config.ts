@@ -37,7 +37,7 @@ export default defineConfig({
       : "pnpm exec next dev -p 3000 -H 127.0.0.1",
     url: "http://127.0.0.1:3000",
     reuseExistingServer: productionServerMode ? false : reuseExistingServer,
-    timeout: productionServerMode ? 300000 : 180000,
+    timeout: productionServerMode ? 600000 : 180000,
   },
   projects: [
     {
