@@ -49,8 +49,8 @@ export function resolvePublishedPage(
       const route = assessmentRoute(row.path);
       if (!route || route.object !== object || route.stage === "take" || route.locale !== row.locale) continue;
     }
-    if (!Object.hasOwn(contentLocales, row.locale)) continue;
-    if (Object.hasOwn(assessmentPaths, object) &&
+    if (!Object.prototype.hasOwnProperty.call(contentLocales, row.locale)) continue;
+    if (Object.prototype.hasOwnProperty.call(assessmentPaths, object) &&
         row.path !== "/" + row.locale + assessmentPaths[object as keyof typeof assessmentPaths]) continue;
     const home = row.locale === "zh" ? "/" : "/" + row.locale;
     if (row.path !== home && !row.path.startsWith("/" + row.locale + "/")) continue;

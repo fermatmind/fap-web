@@ -22,7 +22,7 @@ export type AssessmentKey = keyof typeof assessmentPaths;
 export type AddedLocale = Exclude<ContentLocale, typeof DISPLAY_LOCALES[number]>;
 
 export function isAddedLocale(key: string): key is AddedLocale {
-  return Object.hasOwn(contentLocales, key) && !DISPLAY_LOCALES.some(locale => locale === key);
+  return Object.prototype.hasOwnProperty.call(contentLocales, key) && !DISPLAY_LOCALES.some(locale => locale === key);
 }
 
 export function assessmentRoute(path: string) {

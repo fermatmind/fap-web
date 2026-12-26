@@ -57,13 +57,15 @@ function HomeLanguages({ label, current }: { label: string; current: string }) {
   </details>;
 }
 
+const headerContainerClass = "max-w-[1320px] px-6 py-2.5 md:px-10 xl:px-12";
+
 export function SiteHeader(props: { locale?: DisplayLocale; productPriority?: ProductPriorityEnvSnapshot; edition?: EditionNavigation }) {
   const pathname = usePathname();
   const nav = props.edition;
   if (!nav) return <StandardHeader {...props} />;
   return <header data-site-header="true" data-private-result-print-hidden="true"
     className="sticky top-0 z-50 border-b border-[var(--fm-border-soft)] bg-white text-[var(--fm-text-main)]">
-    <Container data-testid="site-header-container" className="max-w-[1320px] px-6 py-2.5 md:px-10 xl:px-12">
+    <Container data-testid="site-header-container" className={headerContainerClass}>
       <div className="flex items-center justify-between gap-3">
         {nav.home ? <a href={nav.home} className="font-serif font-semibold tracking-tight">{nav.brand}</a> : nav.brand}
         {nav.tests.length>0 && <details className="relative">
@@ -289,7 +291,7 @@ function StandardHeader({
       </Suspense>
       <Container
         data-testid="site-header-container"
-        className="max-w-[1320px] px-6 py-2.5 md:px-10 xl:px-12"
+        className={headerContainerClass}
       >
         <div className="flex items-center justify-between gap-3">
           <div className={cn("min-w-0 shrink-0", isHomeRoute && "lg:justify-self-start")}>

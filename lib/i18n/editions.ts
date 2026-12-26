@@ -357,7 +357,7 @@ export function addedAlternates(canonical:string,snapshot=editions) {
   const row=snapshot.pages.find(item=>!isAddedLocale(item.locale) && item.published && item.index &&
     item.equivalent!==false && CANONICAL_SITE_URL+item.path===canonical &&
     (item.object==="home" ? item.path===(item.locale==="zh"?"/":"/"+item.locale) :
-      Object.hasOwn(assessmentPaths,item.object)));
+      Object.prototype.hasOwnProperty.call(assessmentPaths,item.object)));
   if(!row)return {};
   const page=resolvePublishedPage(row.object,row.locale,availablePages(snapshot));
   if(page?.canonical!==canonical)return {};

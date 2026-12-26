@@ -25,7 +25,7 @@ export type AssessmentRelease = Readonly<{
 type AttemptKey = Pick<AssessmentRelease, "object" | "locale" | "form">;
 export function validRelease(row: AssessmentRelease) {
   const product = assessmentForms[row.object];
-  return product && Object.hasOwn(product.forms,row.form) &&
+  return product && Object.prototype.hasOwnProperty.call(product.forms,row.form) &&
     row.count === (product.forms as Record<string, number>)[row.form] &&
     [row.revision,row.questions,row.scoring,row.result].every(value => value?.trim());
 }
@@ -36,7 +36,7 @@ export function resolveAssessmentRelease(
 ) {
   const { object, locale, form } = key;
   const product = assessmentForms[object];
-  if (!product || !Object.hasOwn(product.forms, form)) return null;
+  if (!product || !Object.prototype.hasOwnProperty.call(product.forms, form)) return null;
   if (history) {
     // Permission comes from this attempt's authenticated read, never its saved draft.
     if (!history.authorized || !history.revision) return null;
