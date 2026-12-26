@@ -7,9 +7,9 @@ const item=(i:number)=>({question_id:"q"+i,title:"test"+i,options:[{code:"10",la
 for(const [object,product] of Object.entries(assessmentForms)){
  if(!product.scale)continue;
  for(const [form,count] of Object.entries(product.forms)){
- it(form+" recovers across tabs without mixing answers or versions",async()=>{
+ it.each(["es","ar","fa","ur","hi","bn","mr","ta","ru","vi","th","tl"] as const)(form+" %s recovers across tabs without mixing answers or versions",async locale=>{
    localStorage.clear();
-   const r:AssessmentRelease={object:object as AssessmentRelease["object"],locale:"es",form,count,questions:"q",
+   const r:AssessmentRelease={object:object as AssessmentRelease["object"],locale,form,count,questions:"q",
     scoring:"s",result:"result",newAttempt:true,oldRead:true,revision:"R1"};
    vi.mocked(startAttempt).mockResolvedValue({ok:true,attempt_id:"first"});
    vi.mocked(fetchAttemptQuestions).mockImplementation(async({index})=>({
@@ -17,6 +17,7 @@ for(const [object,product] of Object.entries(assessmentForms)){
    vi.mocked(submitAttempt).mockResolvedValue({ok:true,attempt_id:"first"});
    if(object==="big-five")await expect(openSession(r,"owner",localStorage)).rejects.toThrow("CONSENT_REQUIRED");
    const first=await openSession(r,"owner",localStorage,{version:"v1",text:"Aviso"});
+   expect(vi.mocked(startAttempt).mock.calls.at(-1)?.[0]).toMatchObject({locale,formCode:form,release:"R1"});
    const stale=await openSession(r,"owner",localStorage);
    expect(()=>first.answer(0,"30",0)).toThrow();
    first.answer(0,"20",10);

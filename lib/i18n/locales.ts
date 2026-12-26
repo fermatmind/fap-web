@@ -82,12 +82,24 @@ export const contentLocales = {
   pl: { tag: "pl", name: "Polski", script: "Latn" },
   tr: { tag: "tr", name: "Türkçe", script: "Latn" },
   id: { tag: "id", name: "Bahasa Indonesia", script: "Latn" },
+  ar: { tag: "ar", name: "العربية", script: "Arab" },
+  fa: { tag: "fa", name: "فارسی", script: "Arab" },
+  ur: { tag: "ur", name: "اردو", script: "Arab" },
+  hi: { tag: "hi", name: "हिन्दी", script: "Deva" },
+  bn: { tag: "bn", name: "বাংলা", script: "Beng" },
+  mr: { tag: "mr", name: "मराठी", script: "Deva" },
+  ta: { tag: "ta", name: "தமிழ்", script: "Taml" },
+  ru: { tag: "ru", name: "Русский", script: "Cyrl" },
+  vi: { tag: "vi", name: "Tiếng Việt", script: "Latn" },
+  th: { tag: "th", name: "ไทย", script: "Thai" },
+  tl: { tag: "tl", name: "Tagalog", script: "Latn" },
 } as const;
 
 export type ContentLocale = keyof typeof contentLocales;
 
 export function contentLocale(value: string): ContentLocale | null {
   const normalized = value.trim().replaceAll("_", "-").toLowerCase();
+  if (/^(?:fil|tl)(?:-ph)?$/.test(normalized)) return "tl";
   if (/^zh-(hant(-[a-z]{2})?|hk|mo)$/.test(normalized)) return "zh-TW";
   if (/^zh-(hans(-[a-z]{2})?|sg)$/.test(normalized)) return "zh";
   for (const key of Object.keys(contentLocales) as ContentLocale[]) {

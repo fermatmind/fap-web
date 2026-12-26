@@ -139,7 +139,7 @@ it("rejects unreadable starts and incomplete MBTI type coverage before publicati
  expect(boundBundle(release,fixture)).toBeNull();
 });
 
-it.each(["es","pt","fr","de","ja","ko","it","nl","pl","tr","id"])("rejects every unopened %s entry even with an English preference",async locale=>{
+it.each(["es","pt","fr","de","ja","ko","it","nl","pl","tr","id","ar","fa","ur","hi","bn","mr","ta","ru","vi","th","tl"])("rejects every unopened %s entry even with an English preference",async locale=>{
  const paths=["",...Object.values(assessmentPaths).flatMap(base=>[base,base+"/take"])];
  expect(new Set(paths).size).toBe(23);
  for(const path of paths){
@@ -209,4 +209,29 @@ it("returns traditional homepage and assessment links to the exact published equ
    for(const k of Object.keys(editions))Reflect.deleteProperty(editions,k);
    Object.assign(editions,original);
  }
+});
+
+it.each(["ar","ru","vi","th"])("preserves the independent %s entertainment route",async locale=>{
+ vi.stubEnv("NODE_ENV","development");
+ vi.stubEnv("SINS_LOCAL_PREVIEW","1");
+ try {
+ const path="/"+locale+"/tests/explore/seven-sins-virtues-test";
+ const response=await proxy(new NextRequest("https://fermatmind.com"+path));
+ expect(response.headers.get("x-middleware-request-x-sins-local-path")).toBe(path);
+ } finally { vi.unstubAllEnvs(); }
+});
+
+it.each(["ar","fa","ur","hi","bn","mr","ta","ru","vi","th","tl"] as const)("binds %s navigation and sitemap to only its own fixture",locale=>{
+ const fixture:EditionSnapshot=JSON.parse(JSON.stringify(snapshot).replaceAll('"/es','"/'+locale).replaceAll('"es"','"'+locale+'"'));
+ if (locale==="tl") {
+   fixture.shells.tl!._meta.locale="fil-PH";
+   expect(publicEdition("/fil",fixture)).toBeNull();
+   expect(editionNavigation("tl",fixture)?.locale).toBe("tl");
+ }
+ const href="/"+locale+assessmentPaths.iq;
+ expect(homeChoices(fixture).map(item=>item.href)).toEqual(["/","/zh-TW","/en","/"+locale]);
+ expect(publishedHome(locale,fixture)?.copy.hero.title).toBe("native-hero");
+ expect(editionNavigation(locale,fixture)?.testLinks).toEqual([{href,label:"IQ-label"}]);
+ expect(editionSitemap(locale,fixture)).toHaveLength(2);
+ expect(publicEdition("/es",fixture)).toBeNull();
 });

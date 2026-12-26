@@ -15,15 +15,15 @@ afterEach(() => {
   route.search = "";
 });
 
-it("allows a prompt on public paths without starting analytics after consent", () => {
+it.each(["es","ar","fa","ur","hi","bn","mr","ta","ru","vi","th","tl"])("allows a prompt on public %s paths without starting analytics after consent", locale => {
   for (const path of ["", ...Object.values(assessmentPaths).flatMap(path => [path,path+"/take"])]) {
-    const pathname = "/es"+path;
+    const pathname = "/"+locale+path;
     expect(isCookieBannerPath(pathname)).toBe(true);
     expect(getBrowserAnalyticsSuppressionDecision({pathname}).suppressed).toBe(true);
     expect(shouldLoadBrowserAnalyticsScripts({pathname,consent:true,env:"production",host:"fermatmind.com",allowedHosts:["fermatmind.com"]}).allowed).toBe(false);
   }
   for (const suffix of ["/orders/1","/result/1","/print","/tests/seven-deadly-sins","/internal","/pdf-download"]) {
-    expect(isCookieBannerPath("/es"+suffix)).toBe(false);
+    expect(isCookieBannerPath("/"+locale+suffix)).toBe(false);
   }
 });
 
