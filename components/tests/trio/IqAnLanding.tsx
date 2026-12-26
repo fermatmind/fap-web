@@ -1,13 +1,16 @@
 import { iqCopy } from "@/content/iq-master/entries/iq";
 import {targets} from "../decision/targets";
-import {iqLayout} from "../master/catalog";
+import { SCALE_CANONICAL_SLUG_MAP } from "@/lib/assessmentSlugMap";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { buildBreadcrumbJsonLd, buildWebPageJsonLd } from "@/lib/seo/generateSchema";
+import { catalog, iqLayout } from "../master/catalog";
 import labels from "@/content/tests/iq-master/layout.zh.json";
 import {MasterSection as Section,MasterQuestions,MasterFinish,CoreMasterOpening} from "../master/CoreMasterShell";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { globalHistoryAtlasPath } from "@/lib/entertainment/global-history/config";
 import { LibraryBig, Shapes, ChartSpline, Timer, Award, Microscope, ArrowRight, BadgeCheck, ClipboardList, BookOpenText, Check, ChartNoAxesColumnIncreasing, Puzzle } from "lucide-react";
-import { iqAnNavigation, localizedIqAnScoreExplanations, iqAnText, localizedIqAnFaq, type IqAnLocale } from "@/lib/iq/landingAnPreview";
+import { iqAnMetadataCopy, iqAnNavigation, localizedIqAnScoreExplanations, iqAnText, localizedIqAnFaq, type IqAnLocale } from "@/lib/iq/landingAnPreview";
 import { iqFiveReferenceRows } from "@/lib/iq/landingFivePreview";
 import { iqGuideSources } from "@/lib/tests/iqLandingGuide";
 import { buildIqMixed52Example } from "@/lib/iq/resultPreviewSamples";
@@ -82,7 +85,16 @@ export function IqAnLanding({ takeHref, locale }: { takeHref: string | null; loc
       </>} />;
   const start = renderStart();
   const opening=iqLayout[locale];
+  const { ui } = catalog[locale];
+  const { title, summary } = iqAnMetadataCopy(locale);
+  const path = `/${locale}/tests/${SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN}`;
   return <div className={styles.page} data-iq-an-preview={locale} data-iq-master={locale==="zh"?"iq":undefined}>
+    <JsonLd id="iq-webpage" data={buildWebPageJsonLd({ path, locale, title, description: summary })} />
+    <JsonLd id="iq-breadcrumb" data={buildBreadcrumbJsonLd([
+      { name: ui.home, path: locale === "zh" ? "/" : `/${locale}` },
+      { name: ui.tests, path: `/${locale}/tests` },
+      { name: opening.iqCrumb, path },
+    ])} />
     <CoreMasterOpening product="iq" locale={locale} headerId="choose-version"
       actions={<>{renderStart(opening.iqStart)}<Link href={samplePath}>{opening.iqSample} <ArrowRight size={17} aria-hidden /></Link></>}
       sample={<IqSampleFigure locale={locale} score={score}/>}

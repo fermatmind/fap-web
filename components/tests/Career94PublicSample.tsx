@@ -13,7 +13,7 @@ const sampleCopy = {
   zh: {
     heading: "职业兴趣与工作方式报告样张",
     title: "职业兴趣与工作方式报告样张｜费马测试",
-    description: "查看 Career94 的虚构 IRA 案例、六维兴趣分和并列、免费完整兴趣报告及可选深度报告示例。",
+    description: "查看费马职业测试的虚构 IRA 案例、六维兴趣分和并列、免费完整兴趣报告及可选深度报告示例。",
     back: "返回免费职业测试",
     summary: ["三字代码与并列", "工时可预期 · 收入稳定", "避开固定夜班"],
     constraint: "先查过去四周的班表，并确认是否要固定上夜班。",
@@ -30,8 +30,8 @@ const sampleCopy = {
     pricing: "免注册开答，交卷免费查看完整兴趣报告。个人工作方式、条件核对与七天计划可按次解锁。若结果页提供报价，中国大陆标准价 ¥2.99，以实际标价为准，无自动续费。",
   },
   en: {
-    heading: "Career94 sample report: IRA interest profile",
-    title: "Career94 Sample Report: IRA Interest Profile | FermatMind",
+    heading: "Career test sample report: IRA interest profile",
+    title: "Career Test Sample Report: IRA Interest Profile | FermatMind",
     description: "Follow a fictional quality and process analyst from six interest scores to two job trials. See what the free report includes and how optional work style and conditions can inform a decision.",
     back: "Back to the free career test",
     summary: ["Interest code and tie", "Predictable hours · Stable income", "Rule out permanent nights"],
@@ -49,8 +49,8 @@ const sampleCopy = {
     pricing: "No sign-up is required. Your full interest report is free. The personalized work style, conditions and seven-day plan are optional. If offered at the standard U.S. price, the upgrade is US$2.99 once. See your result page for the actual offer. There is no subscription.",
   },
   "zh-TW": {
-    heading: "Career94 職涯測驗報告範例：IRA 興趣輪廓",
-    title: "Career94 職涯測驗報告範例｜IRA 興趣輪廓｜費馬測試",
+    heading: "費馬職涯測驗報告範例：IRA 興趣輪廓",
+    title: "費馬職涯測驗報告範例｜IRA 興趣輪廓｜費馬測試",
     description: "一位有四年品管與流程分析經驗的虛構作答者，想比較排程分析與產線改善。跟著興趣、班別與收入底線，看兩個職務怎麼試做。",
     back: "返回免費職涯測驗",
     summary: ["三字代碼與並列", "工時可預期 · 收入穩定", "排除固定大夜班"],

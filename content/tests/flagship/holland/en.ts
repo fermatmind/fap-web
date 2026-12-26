@@ -287,7 +287,7 @@ export const chapterText = {
       "whichUSOccupationsCouldI": "Which U.S. occupations could I explore by interest?",
       "label30ItemMiniIp60Item": "30-item Mini-IP; 60-item paper short form",
       "useUSOccupationalResources": "Use U.S. occupational resources",
-      "fermatmindCareer94": "FermatMind Career94",
+      "fermatmindCareer94": "FermatMind Career Test",
       "whatWorkStyleAndConditionsMatter": "What work style and conditions matter alongside interests?",
       "label94Items1215Min": "94 items · 12–15 min",
       "weighTradeOffsBetweenOptions": "Weigh trade-offs between options",

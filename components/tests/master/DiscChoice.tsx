@@ -18,7 +18,7 @@ export function DiscChoice() {
       "查看 MBTI 偏好说明","/zh/tests/mbti-personality-test-16-personality-types"],
   ]} choices={[
     ["DISC 的 C 和大五的尽责性是一回事吗？",
-      <><strong>两者都可能提到核对细节，关注的范围却不同。</strong>在费马 DISC 里，C 记录规范核对的行为频率。大五尽责性还涉及安排顺序、坚持完成等多个侧面。</>,
+      <><strong>两者都可能提到核对细节，关注的范围却不同。</strong>在费马 DISC 里，C 记录规范核对的行为频率。可以先对照<Link prefetch={false} href="/zh/learn/disc">DISC 四种行为风格</Link>，看看自己在团队里还常用哪些方式。大五尽责性还涉及安排顺序、坚持完成等多个侧面。</>,
       <>一个人交稿前会认真对照验收清单，动笔时却常常拖到最后一天。想读懂这种反差，可以看<Link prefetch={false} href="/zh/articles/big-five-vs-disc-measurement-and-workplace-language">两套量表的比较</Link>，两边的分数不能直接换算。</>],
     ["要把延期通知说清楚，团队需要先测一遍吗？",
       "可以直接改一条消息。“原定周三交付，联调还差两项，预计周四中午完成。周三要演示的同事，今天下午先找我拿试用版。”",
@@ -43,7 +43,7 @@ export function DiscChoiceTw() {
       "了解 MBTI 偏好","/zh-TW/tests/mbti-personality-test-16-personality-types"],
   ]} choices={[
     ["DISC 的 C 和五大人格的盡責性一樣嗎？",
-      <><strong>兩者都談到核對細節，涵蓋的範圍卻不同。</strong>費馬 DISC 的 C 記錄你多常依照規範核對細節。五大人格的盡責性還包括安排做事順序、堅持把事情做完等面向。</>,
+      <><strong>兩者都談到核對細節，涵蓋的範圍卻不同。</strong>費馬 DISC 的 C 記錄你多常依照規範核對細節。對照<Link prefetch={false} href="/zh-TW/learn/disc">DISC 四種行為風格</Link>，看看自己在團隊裡還常用哪些做法。五大人格的盡責性還包括安排做事順序、堅持把事情做完等面向。</>,
       <>有人交件前會仔細核對驗收清單，卻常拖到最後一天才動筆。可以從<Link prefetch={false} href="/zh-TW/articles/big-five-vs-disc-measurement-and-workplace-language">兩種測驗的比較</Link>了解這種反差。兩邊的分數無法直接換算。</>],
     ["想把延期通知寫清楚，整個團隊都得先做測驗嗎？",
       "可以先改寫一則訊息。「原訂週三交件，還有兩項整合測試沒完成，改到週四中午交件。週三要向客戶示範的同事，今天下午請找我拿試用版。」",
@@ -68,7 +68,7 @@ export function DiscChoiceEn() {
       "Explore MBTI preferences","/en/tests/mbti-personality-test-16-personality-types"],
   ]} choices={[
     ["Is DISC C the same as Big Five conscientiousness?",
-      <><strong>Both can involve attention to detail.</strong> In FermatMind’s DISC assessment, C measures how often you check work against a standard. Big Five conscientiousness also covers habits such as organizing tasks and following through.</>,
+      <><strong>Both can involve attention to detail.</strong> In FermatMind’s DISC assessment, C measures how often you check work against a standard. Compare the <Link prefetch={false} href="/en/learn/disc">four DISC styles</Link> to see how else you approach teamwork. Big Five conscientiousness also covers habits such as organizing tasks and following through.</>,
       <>You might check every requirement before submitting a draft but wait until the last day to start writing. This <Link prefetch={false} href="/en/articles/big-five-vs-disc-measurement-and-workplace-language">comparison of DISC and the Big Five</Link> explains why you can’t convert one score into the other.</>],
     ["Does everyone need to take a test before we can communicate better?",
       "Try rewriting a delay notice first. “We have two integration tests left, so delivery moves from Wednesday to Thursday at noon. If you have a client demo on Wednesday, ask me for a preview build this afternoon.”",

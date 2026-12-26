@@ -50,17 +50,23 @@ function parse(html: string) {
 }
 
 describe("A2 base type ↔ cognitive function result cross-links", () => {
-  it.each(LOCALES)("adds one parameter-free link in each of the 16 x 2 directions (%s)", (locale) => {
+  it.each(LOCALES)("links 16 profiles to the test and matching stack, preserving the reverse link (%s)", (locale) => {
     expect(TYPES).toHaveLength(16);
     expect(new Set(TYPES).size).toBe(16);
     for (const type of TYPES) {
       const lower = type.toLowerCase();
       const profile = parse(renderToStaticMarkup(<CognitiveFunctionsEntryLink locale={locale} typeCode={lower} />));
       const profileLinks = [...profile.querySelectorAll("a")];
-      expect(profileLinks).toHaveLength(1);
-      expect(profileLinks[0].getAttribute("href")).toBe(`/${locale}/tests/jung-cognitive-functions-test/results/${lower}`);
-      expect(profileLinks[0].textContent).toBe(ANCHORS[locale].forward(type));
-      expect(profileLinks[0].getAttribute("href")).not.toMatch(/[?#]/);
+      expect(profileLinks).toHaveLength(2);
+      expect(profileLinks[0].getAttribute("href")).toBe(`/${locale}/tests/jung-cognitive-functions-test`);
+      expect(profileLinks[0].textContent).toBe({
+        en: "64-item cognitive functions self-report",
+        zh: "64 题认知功能自评",
+        "zh-TW": "64 題認知功能自評",
+      }[locale]);
+      expect(profileLinks[1].getAttribute("href")).toBe(`/${locale}/tests/jung-cognitive-functions-test/results/${lower}`);
+      expect(profileLinks[1].textContent).toBe(ANCHORS[locale].forward(type));
+      expect(profileLinks[1].getAttribute("href")).not.toMatch(/[?#]/);
 
       const result = parse(renderToStaticMarkup(<MbtiProfileEntryLink locale={locale} typeCode={type} />));
       const resultLinks = [...result.querySelectorAll("a")];

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { NotebookPen, ScanFace, Lightbulb, MessagesSquare } from "lucide-react";
 import { ToolComparison } from "./ToolComparison";
 
@@ -22,7 +23,7 @@ export function EqChoice() {
       "给自己留一句现场能说出口的话。“你说这次交付有问题，最影响使用的是哪一步？”听完再复述一个事实，记下对方确认了什么、纠正了什么。"],
     ["想练习处理批评，先做哪种测试？",
       "如果事后也想不到其他说法，可以找情境题，比较两种回应各自遗漏了什么。如果平常知道怎么说，临场却常常打断对方，可以先用自评找出最容易卡住的环节。",
-      <>上面的交付场景是教学示例。看完<a href="#trio-insight">费马报告样张</a>，试着选一项你想改变的反应，下次谈完再问同事有没有注意到变化。</>],
+      <>上面的交付场景是教学示例。看完<a href="#trio-insight">费马报告样张</a>，对照<Link prefetch={false} href="/zh/learn/eq">情绪觉察与沟通的四项能力</Link>，选一个想改变的反应，下次谈完再问同事有没有注意到变化。</>],
   ]} closing="费马 EQ60 共 60 道自评题，免注册开答。作答可信时，交卷后免费查看四项分数和基础解读。作答可信度低时只提供作答质量反馈。"
     href="#eq-start" action="查看 60 题作答入口" />;
 }
@@ -48,7 +49,7 @@ export function EqChoiceTw() {
       "先準備一句當場說得出口的話。「你提到這份提案有問題，哪個地方最影響你接下來的工作？」聽完後，用自己的話重述一件事，記下對方確認了什麼、修正了什麼。"],
     ["想練習面對批評，先做哪種測驗？",
       "如果事後也想不到別的說法，可以先做情境題，比較兩種回應各自忽略了什麼。若你知道怎麼說，當場卻常打斷對方，可以先做自評，找出自己最容易卡在哪一步。",
-      <>以上提案情境是教學範例。看完<a href="#trio-insight">費馬範例報告</a>，挑一個想調整的反應，下次討論後再問同事有沒有注意到改變。</>],
+      <>以上提案情境是教學範例。看完<a href="#trio-insight">費馬範例報告</a>，參考<Link prefetch={false} href="/zh-TW/learn/eq">情緒與人際互動的四項能力</Link>，挑一個想調整的反應，下次討論後再問同事有沒有注意到改變。</>],
   ]} closing="費馬 EQ60 共 60 道自評題，免註冊即可開始。作答結果可信時，交卷後可免費查看四個向度的分數和基本解說。作答可信度偏低時，只提供作答品質回饋。"
     href="#eq-start" action="開始 60 題情商自評" />;
 }
@@ -74,7 +75,7 @@ export function EqChoiceEn() {
       "Try a question you can use in the moment. “Which part of the proposal makes your next step difficult?” Then repeat one point in your own words and note what your colleague confirms or corrects."],
     ["Which test can help me handle criticism?",
       "If you struggle to think of another response even afterward, try a situational question and compare what two replies leave out. If you know what to say but often interrupt, a self-assessment can help you pinpoint when that happens.",
-      <>The proposal scenarios here are teaching examples. Use the <a href="#trio-insight">FermatMind sample report</a> to pick one reaction to work on. After your next conversation, ask your colleague if they noticed a change.</>],
+      <>The proposal scenarios here are teaching examples. Compare the <a href="#trio-insight">sample report</a> with the <Link prefetch={false} href="/en/learn/eq">guide to four emotional intelligence skills</Link> and pick one reaction to work on. After your next conversation, ask your colleague if they noticed a change.</>],
   ]} closing="FermatMind’s EQ60 has 60 self-report questions. You can start without an account. If your answers pass the quality checks, you get four scores and a brief explanation for free. Otherwise, you get feedback on response quality only."
     href="#eq-start" action="Start the 60-question EQ test" />;
 }

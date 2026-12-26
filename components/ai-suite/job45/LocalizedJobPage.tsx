@@ -1,3 +1,4 @@
+import { JobPageSchema } from "./JobPageSchema";
 import dimensions from "@/components/tests/master/dimensions.module.css";
 import type { ReactNode } from "react";
 import directory from "@/content/ai-suite/job-index.json";
@@ -36,6 +37,7 @@ export function LocalizedJobPage({locale,labels,sections,reportHeading,facts,sam
     "@type":"Question",name:q,acceptedAnswer:{"@type":"Answer",text:a}
   }))};
   return <main className={`fm-page ai4 ${layout.landing}`} data-locale={locale} data-slug={pack.slug}>
+    <JobPageSchema locale={locale} />
     <div className="fm-main"><div id="interactive-tool" className="fm-tool-mount">
       <Job45 locale={locale} directory={directory} opening={{action:pack.hero.primaryCta,intro:pack.hero.subtitle,facts,sampleLabel}}>
         <CoreMasterShell product="job" locale={locale} readingOnly trust={ending.facts}

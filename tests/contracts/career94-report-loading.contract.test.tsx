@@ -45,8 +45,8 @@ describe("Career94 separate sample reader", () => {
 
   it.each([
     ["zh", "职业兴趣与工作方式报告样张", "免费开始 94 题测试", "zh"],
-    ["en", "Career94 sample report: IRA interest profile", "Start the free 94-question test", "en"],
-    ["zh-TW", "Career94 職涯測驗報告範例：IRA 興趣輪廓", "免費開始職涯測驗", "zh-TW"],
+    ["en", "Career test sample report: IRA interest profile", "Start the free 94-question test", "en"],
+    ["zh-TW", "費馬職涯測驗報告範例：IRA 興趣輪廓", "免費開始職涯測驗", "zh-TW"],
   ])("serves the %s synthetic sample without network, session or result dependencies", async (locale, heading, cta, formLocale) => {
     const params = Promise.resolve({ locale, test: "career94" });
     const metadata = await generateMetadata({ params });

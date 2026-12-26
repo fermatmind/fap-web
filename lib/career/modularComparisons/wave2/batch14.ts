@@ -350,13 +350,13 @@ export const wave2Batch14: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "职业测试",
           "meta": "工作风格",
           "tone": "roleB",
-          "title": "做 Career94 职业工作风格测评 · 推导验证与调查估计",
-          "description": "用 Career94 了解自己在推导验证与调查估计这类工作中偏好的节奏和协作方式。",
+          "title": "工作方式偏好 · 推导验证与调查估计",
+          "description": "用这份职业测试了解自己在推导验证与调查估计这类工作中偏好的节奏和协作方式。",
           "purposeHint": "适合比较长期工作条件，结果不能替代任用与资质。",
-          "ctaLabel": "做 Career94",
+          "ctaLabel": "做职业规划与工作方式测试",
           "href": "/zh/tests/career-planning-and-work-style-test"
         }
       ],
@@ -841,13 +841,13 @@ export const wave2Batch14: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "Career test",
           "meta": "Work style",
           "tone": "roleB",
-          "title": "Explore work style with Career94 · proof and estimation",
-          "description": "Use Career94 to reflect on the work rhythm and collaboration you would prefer in proof and estimation.",
+          "title": "Work style preferences · proof and estimation",
+          "description": "Use the career test to explore the work rhythm and collaboration you would prefer in proof and estimation.",
           "purposeHint": "Use it to compare how the jobs might fit the way you work.",
-          "ctaLabel": "Take Career94",
+          "ctaLabel": "Take the career and work style test",
           "href": "/en/tests/career-planning-and-work-style-test"
         }
       ],
@@ -1342,13 +1342,13 @@ export const wave2Batch14: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "職涯測驗",
           "meta": "工作風格",
           "tone": "roleB",
-          "title": "做 Career94 職涯規劃與工作風格測驗 · 推導與估計",
-          "description": "用 Career94 了解自己在推導與估計一類工作中偏好的節奏、環境與合作方式。",
+          "title": "工作方式偏好 · 推導與估計",
+          "description": "用這份職涯測驗了解自己在推導與估計一類工作中偏好的節奏、環境與合作方式。",
           "purposeHint": "要一起考量長期工作方式與聘用條件時使用。",
-          "ctaLabel": "做 Career94",
+          "ctaLabel": "做職涯規劃與工作方式測驗",
           "href": "/zh-TW/tests/career-planning-and-work-style-test"
         }
       ],
@@ -1823,13 +1823,13 @@ export const wave2Batch14: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "职业测试",
           "meta": "工作风格",
           "tone": "roleB",
-          "title": "做 Career94 职业工作风格测评 · 现场表达与校样核对",
-          "description": "用 Career94 了解自己在现场表达与校样核对这类工作中偏好的节奏和协作方式。",
+          "title": "工作方式偏好 · 现场表达与校样核对",
+          "description": "用这份职业测试了解自己在现场表达与校样核对这类工作中偏好的节奏和协作方式。",
           "purposeHint": "适合比较长期工作条件，结果不能替代任用与资质。",
-          "ctaLabel": "做 Career94",
+          "ctaLabel": "做职业规划与工作方式测试",
           "href": "/zh/tests/career-planning-and-work-style-test"
         }
       ],
@@ -2313,13 +2313,13 @@ export const wave2Batch14: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "Career test",
           "meta": "Work style",
           "tone": "roleB",
-          "title": "Explore work style with Career94 · live language work and proof review",
-          "description": "Use Career94 to reflect on the work rhythm and collaboration you would prefer in live language work and proof review.",
+          "title": "Work style preferences · live language work and proof review",
+          "description": "Use the career test to explore the work rhythm and collaboration you would prefer in live language work and proof review.",
           "purposeHint": "Use it to compare how the jobs might fit the way you work.",
-          "ctaLabel": "Take Career94",
+          "ctaLabel": "Take the career and work style test",
           "href": "/en/tests/career-planning-and-work-style-test"
         }
       ],
@@ -2814,13 +2814,13 @@ export const wave2Batch14: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "職涯測驗",
           "meta": "工作風格",
           "tone": "roleB",
-          "title": "做 Career94 職涯規劃與工作風格測驗 · 口譯與校樣",
-          "description": "用 Career94 了解自己在口譯與校樣一類工作中偏好的節奏、環境與合作方式。",
+          "title": "工作方式偏好 · 口譯與校樣",
+          "description": "用這份職涯測驗了解自己在口譯與校樣一類工作中偏好的節奏、環境與合作方式。",
           "purposeHint": "要一起考量長期工作方式與聘用條件時使用。",
-          "ctaLabel": "做 Career94",
+          "ctaLabel": "做職涯規劃與工作方式測驗",
           "href": "/zh-TW/tests/career-planning-and-work-style-test"
         }
       ],
@@ -3299,13 +3299,13 @@ export const wave2Batch14: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "职业测试",
           "meta": "工作风格",
           "tone": "roleB",
-          "title": "做 Career94 职业工作风格测评 · 治疗计划支持和研究方法",
-          "description": "用 Career94 了解自己在治疗计划支持和研究方法这类工作中偏好的节奏和协作方式。",
+          "title": "工作方式偏好 · 治疗计划支持和研究方法",
+          "description": "用这份职业测试了解自己在治疗计划支持和研究方法这类工作中偏好的节奏和协作方式。",
           "purposeHint": "适合比较长期工作条件，结果不能替代任用与资质。",
-          "ctaLabel": "做 Career94",
+          "ctaLabel": "做职业规划与工作方式测试",
           "href": "/zh/tests/career-planning-and-work-style-test"
         }
       ],
@@ -3850,13 +3850,13 @@ export const wave2Batch14: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "Career test",
           "meta": "Work style",
           "tone": "roleB",
-          "title": "Explore work style with Career94 · clinical planning and study methods",
-          "description": "Use Career94 to reflect on the work rhythm and collaboration you would prefer in clinical planning and study methods.",
+          "title": "Work style preferences · clinical planning and study methods",
+          "description": "Use the career test to explore the work rhythm and collaboration you would prefer in clinical planning and study methods.",
           "purposeHint": "Use it to compare how the jobs might fit the way you work.",
-          "ctaLabel": "Take Career94",
+          "ctaLabel": "Take the career and work style test",
           "href": "/en/tests/career-planning-and-work-style-test"
         }
       ],
@@ -4417,13 +4417,13 @@ export const wave2Batch14: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "職涯測驗",
           "meta": "工作風格",
           "tone": "roleB",
-          "title": "做 Career94 職涯規劃與工作風格測驗 · 放療計畫和生醫研究",
-          "description": "用 Career94 了解自己在放療計畫和生醫研究一類工作中偏好的節奏、環境與合作方式。",
+          "title": "工作方式偏好 · 放療計畫和生醫研究",
+          "description": "用這份職涯測驗了解自己在放療計畫和生醫研究一類工作中偏好的節奏、環境與合作方式。",
           "purposeHint": "要一起考量長期工作方式與聘用條件時使用。",
-          "ctaLabel": "做 Career94",
+          "ctaLabel": "做職涯規劃與工作方式測驗",
           "href": "/zh-TW/tests/career-planning-and-work-style-test"
         }
       ],
@@ -4913,13 +4913,13 @@ export const wave2Batch14: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "职业测试",
           "meta": "工作风格",
           "tone": "roleB",
-          "title": "做 Career94 职业工作风格测评 · 排放盘查与供需分析",
-          "description": "用 Career94 了解自己在排放盘查与供需分析这类工作中偏好的节奏和协作方式。",
+          "title": "工作方式偏好 · 排放盘查与供需分析",
+          "description": "用这份职业测试了解自己在排放盘查与供需分析这类工作中偏好的节奏和协作方式。",
           "purposeHint": "适合比较长期工作条件，结果不能替代任用与资质。",
-          "ctaLabel": "做 Career94",
+          "ctaLabel": "做职业规划与工作方式测试",
           "href": "/zh/tests/career-planning-and-work-style-test"
         }
       ],
@@ -5424,13 +5424,13 @@ export const wave2Batch14: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "Career test",
           "meta": "Work style",
           "tone": "roleB",
-          "title": "Explore work style with Career94 · inventory work and water planning",
-          "description": "Use Career94 to reflect on the work rhythm and collaboration you would prefer in inventory work and water planning.",
+          "title": "Work style preferences · inventory work and water planning",
+          "description": "Use the career test to explore the work rhythm and collaboration you would prefer in inventory work and water planning.",
           "purposeHint": "Use it to compare how the jobs might fit the way you work.",
-          "ctaLabel": "Take Career94",
+          "ctaLabel": "Take the career and work style test",
           "href": "/en/tests/career-planning-and-work-style-test"
         }
       ],
@@ -5941,13 +5941,13 @@ export const wave2Batch14: readonly ModularComparisonSpec[] = [
         },
         {
           "id": "career94",
-          "badge": "Career94",
+          "badge": "職涯測驗",
           "meta": "工作風格",
           "tone": "roleB",
-          "title": "做 Career94 職涯規劃與工作風格測驗 · 企業盤查及水務規劃",
-          "description": "用 Career94 了解自己在企業盤查及水務規劃一類工作中偏好的節奏、環境與合作方式。",
+          "title": "工作方式偏好 · 企業盤查及水務規劃",
+          "description": "用這份職涯測驗了解自己在企業盤查及水務規劃一類工作中偏好的節奏、環境與合作方式。",
           "purposeHint": "要一起考量長期工作方式與聘用條件時使用。",
-          "ctaLabel": "做 Career94",
+          "ctaLabel": "做職涯規劃與工作方式測驗",
           "href": "/zh-TW/tests/career-planning-and-work-style-test"
         }
       ],

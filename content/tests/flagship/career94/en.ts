@@ -358,7 +358,7 @@ export const career94EnFlagship = {
             },
             {
               title: "Needs and rewards · Work Adjustment",
-              text: "The Theory of Work Adjustment separates the rewards a worker needs from the abilities an employer requires. Career94 uses it as a lens for follow-up questions. The way teams work and the rewards they offer can determine whether you want to stay. Career94 uses that distinction to frame follow-up questions; it does not adopt norms from the theory.",
+              text: "The Theory of Work Adjustment separates the rewards a worker needs from the abilities an employer requires. The way teams work and the rewards they offer can determine whether you want to stay. The career test uses that distinction to frame follow-up questions; it does not adopt norms from the theory.",
               link: { label: "University of Minnesota · TWA", href: "https://vpr.psych.umn.edu/theory-work-adjustment" },
             },
             {
@@ -826,7 +826,7 @@ export const career94EnFlagship = {
           title: "Which of these four tests answers your question?",
           columns: ["Tool", "Use it to explore", "Length and time"],
           rows: [
-            ["Career94", "Compare tasks, work routines and job conditions.", "94 · 12–15 min"],
+            ["FermatMind Career Test", "Compare tasks, work routines and job conditions.", "94 · 12–15 min"],
             [{ label: "Holland 60", href: "/en/tests/holland-career-interest-test-riasec" }, "Identify the activities you want more of.", "60 · about 8 min"],
             ["MBTI personality test", "Reflect on preferences in communication and decisions.", "93 or 144 · 10 or 15 min"],
             ["Big Five", "Explore behavior across five continuous dimensions.", "90 · about 11 min"],
@@ -865,7 +865,7 @@ export const career94EnFlagship = {
       id: "career-evidence",
       title: "How accurate are career tests? What does a work style score mean?",
       label: "Evidence and limits",
-      lead: "Career94 captures self-reported preferences in this question set. A work style score of 75 on method autonomy sits toward one end of the scale. It does not tell you how much better you would perform there. Use the ruler only for the top two interest scores. Reliability asks whether results are consistent. Validity asks whether the evidence supports a specific decision. The work-style scales describe how you answered this questionnaire; the gap ruler below is specific to interests.",
+      lead: "The career test captures self-reported preferences in this question set. A work style score of 75 on method autonomy sits toward one end of the scale. It does not tell you how much better you would perform there. Use the ruler only for the top two interest scores. Reliability asks whether results are consistent. Validity asks whether the evidence supports a specific decision. The work-style scales describe how you answered this questionnaire; the gap ruler below is specific to interests.",
       blocks: [
         {
           type: "scoreBands",
@@ -901,7 +901,7 @@ export const career94EnFlagship = {
               fields: [
                 {
                   label: "Interpretation",
-                  text: "Reliability concerns consistency; validity concerns the evidence for a specific use. Career94 has no published population norms. External RIASEC research is framework context. An external study can support a general idea without validating the report for hiring, admissions or a particular occupation.",
+                  text: "Reliability concerns consistency; validity concerns the evidence for a specific use. The career test has no published population norms. External RIASEC research is framework context. An external study can support a general idea without validating the report for hiring, admissions or a particular occupation.",
                 },
                 {
                   label: "Work style",
@@ -954,7 +954,7 @@ export const career94EnFlagship = {
             },
             {
               title: "Interest fit and job performance",
-              text: "In Nye et al. (2012), baseline direct interests correlated 0.20 with performance in employee samples; person–environment interest congruence correlated 0.36. Both account for indirect range restriction and criterion unreliability. The 0.16 difference is not an estimated benefit of adding Career94 work style scores.",
+              text: "In Nye et al. (2012), baseline direct interests correlated 0.20 with performance in employee samples; person–environment interest congruence correlated 0.36. Both account for indirect range restriction and criterion unreliability. The 0.16 difference is not an estimated benefit of adding work style scores from this test.",
               link: { label: "Nye et al. · meta-analysis", href: "https://pubmed.ncbi.nlm.nih.gov/26168474/" },
               badge: "Work performance · employee samples",
               visual: {

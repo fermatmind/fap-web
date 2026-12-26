@@ -109,7 +109,7 @@ export function Career94Sticky({ locale, href, label }: { locale: DisplayLocale;
   if (!shown) return null;
   return <aside data-career-sticky className={styles.sticky} style={{ top: headerBottom }} aria-label={label}>
     <div className={styles.wrap}>
-      <p><b>{careerText(locale, ["费马职业测试", "FermatMind Career94", "費馬職業測驗"])}</b> <span>{careerText(locale, ["94 题 · 约 12–15 分钟", "94 questions · About 12–15 min", "94 題 · 約 12–15 分鐘"])}</span></p>
+      <p><b>{careerText(locale, ["费马职业测试", "FermatMind Career Test", "費馬職業測驗"])}</b> <span>{careerText(locale, ["94 题 · 约 12–15 分钟", "94 questions · About 12–15 min", "94 題 · 約 12–15 分鐘"])}</span></p>
       <TrackedEntryCtaLink href={href} eventProperties={{}} className={styles.primary}>{label} <ArrowRight size={16} aria-hidden /></TrackedEntryCtaLink>
     </div>
   </aside>;
