@@ -24,7 +24,7 @@ describe("bilingual personality test version disclosure", () => {
     expect(form.estimatedMinutes).toBe(15);
     const note = screen.getByTestId("mbti-personality-version-note");
     expect(note.textContent).toBe(screen.getByRole("link").textContent);
-    expect(screen.getByRole("link", { name: locale === "zh" ? "比较 93 题与 144 题版本" : "Compare 93- and 144-question versions" })).toHaveAttribute(
+    expect(screen.getByRole("link", { name: locale === "zh" ? "比较 36 题与 144 题版本" : "Compare 36- and 144-question versions" })).toHaveAttribute(
       "href", `/${locale}/tests/mbti-personality-test-16-personality-types#choose-version`
     );
     expect(new URL(href, "https://fermatmind.com").searchParams.get("landing_path")).toBe(sourcePath);

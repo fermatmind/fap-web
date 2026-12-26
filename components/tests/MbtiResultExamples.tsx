@@ -63,9 +63,9 @@ export function MbtiResultExamples({ locale = "en", guideHref }: { locale?: "zh"
     <section ref={section} id="result-examples" aria-labelledby="mbti-examples-title" data-testid="mbti-result-examples" className="space-y-6">
       <h2 id="mbti-examples-title">{traditional ? "答題前，先看兩個結果示例" : zh ? "答题前，先看两个结果示例" : "See a result before you start"}</h2>
       <p className="m-0 text-sm text-slate-600">
-        {traditional ? "以下為虛構教學示例，用於說明偏好百分比的讀法。93 題和 144 題都使用四組核心偏好。這裡的數字不來自作答記錄，也不用於比較兩版分數。" : zh
-          ? "以下为虚构教学示例，用于说明偏好百分比的读法。93 题和 144 题都使用四组核心偏好。这里的数字不来自作答记录，也不用于比较两版分数。"
-          : "These two synthetic examples illustrate how to read preference percentages. They are not scored attempts, real user reports, or your result. Both the 93- and 144-question forms use four core preference pairs; the figures below do not demonstrate a difference between the forms or establish that their scores are interchangeable."}
+        {traditional ? "以下為虛構教學示例，用於說明偏好百分比的讀法。36 題和 144 題都使用四組核心偏好。這裡的數字不來自作答記錄，也不用於比較兩版分數。" : zh
+          ? "以下为虚构教学示例，用于说明偏好百分比的读法。36 题和 144 题都使用四组核心偏好。这里的数字不来自作答记录，也不用于比较两版分数。"
+          : "These two synthetic examples illustrate how to read preference percentages. They are not scored attempts, real user reports, or your result. Both the 36- and 144-question forms use four core preference pairs; the figures below do not demonstrate a difference between the forms or establish that their scores are interchangeable."}
       </p>
       <div className="grid gap-6 md:grid-cols-2">
         {EXAMPLES.map((example) => (
@@ -94,14 +94,14 @@ export function MbtiResultExamples({ locale = "en", guideHref }: { locale?: "zh"
           {traditional ? "查看自己的結果時，可以把題本、四組偏好及一次觀察記在自己的文件裡。如果結果仍在載入或暫時無法查看，請使用頁面上的重試或找回入口。接著" : "查看自己的结果时，可以把题本、四组偏好及一次观察记在自己的文档里。如果结果仍在加载或暂时无法查看，请使用页面上的重试或找回入口。继续"}{" "}
           <Link href={guideHref ?? "/zh/articles/mbti-full-report-career-relationship-communication"} className="underline underline-offset-4">{traditional ? "閱讀結果解讀指南" : "阅读结果解读指南"}</Link>{" "}
           或{" "}
-          <a href="#choose-version" className="underline underline-offset-4">{traditional ? "選擇 93 題或 144 題" : "选择 93 题或 144 题"}</a>。
+          <a href="#choose-version" className="underline underline-offset-4">{traditional ? "選擇 36 題或 144 題" : "选择 36 题或 144 题"}</a>。
         </p>
       ) : (
         <>
           <p className="m-0 text-sm text-slate-600">
             After completing your chosen form, read the result overview and preference details, then choose one observation. If the result is still loading or unavailable, use its retry or recovery option; these examples cannot replace it. You can also read the{" "}
             <Link href="/en/articles/mbti-full-report-career-relationship-communication" className="underline underline-offset-4">guide to understanding and using your results</Link>{" "}
-            or <a href="#choose-version" className="underline underline-offset-4">choose the 93- or 144-question version</a>.
+            or <a href="#choose-version" className="underline underline-offset-4">choose the 36- or 144-question version</a>.
           </p>
           <p className="m-0 text-sm text-slate-600">
             Keep your own notes with the observation record: it includes a blank record and a clearly synthetic planning example, without calculating a score. Download the{" "}

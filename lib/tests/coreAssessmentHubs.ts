@@ -27,7 +27,7 @@ export const coreHubContent = {
   mbti: {
     label: ["MBTI测试", "MBTI 人格測驗", "MBTI-style personality test"],
     question: ["我习惯怎样获取信息、做决定和与人合作？", "我習慣如何取得資訊、做決定及與人合作？", "How do I prefer to take in information, decide and work with others?"],
-    timing: ["93题约10分钟，144题约15分钟", "93 題約 10 分鐘，144 題約 15 分鐘", "93 questions in about 10 min or 144 in about 15 min"],
+    timing: ["36题快速版，144题约15分钟", "36 題快速版，144 題約 15 分鐘", "36 questions or 144 questions (about 15 min)"],
     dimensions: ["源自荣格心理类型理论的四组偏好 E/I、S/N、T/F、J/P。荣格八维是类型解读框架。", "源自榮格心理類型理論的四組偏好 E/I、S/N、T/F、J/P。榮格八維是類型解讀框架。", "Four preference pairs rooted in Jung’s psychological types: E/I, S/N, T/F and J/P. Cognitive functions are an interpretive framework."],
     result: ["四字母类型、四组偏好与沟通和工作情境解读", "四字母類型、四組偏好與溝通及工作情境解讀", "Four-letter type, four preference pairs and guidance for work and communication"],
     audience: ["想理解自我、沟通和协作偏好的人", "想了解自己、溝通及合作偏好的人", "Exploring self-understanding, communication or collaboration"],

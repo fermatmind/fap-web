@@ -114,7 +114,7 @@ import {
   getMbtiStartLabel,
   getMbtiVariantLabel,
   isMbtiScaleCode,
-  listMbtiFormMetas,
+  listCurrentMbtiForms,
 } from "@/lib/mbti/forms";
 import { getIqBankLandingChoices, type IqBankLandingChoice } from "@/lib/iq/bankDisplay";
 import { IQ_MIXED_52_BANK_ID, isIqScaleCode } from "@/lib/iq/constants";
@@ -319,16 +319,16 @@ function buildFlagshipVariantFaq(kind: "mbti" | "big5", locale: "en" | "zh"): FA
     if (kind === "mbti") {
       return [
         {
-          q: "MBTI 93Q 和 144Q 有什么区别？",
-          a: "93Q 更适合先快速读懂人格轮廓与协作风格；144Q 会给出更完整的偏好结构与场景化解释。",
+          q: "MBTI 36Q 和 144Q 有什么区别？",
+          a: "36 题快速版用较少的问题了解四组偏好。144 题完整版涵盖更多日常情境。",
         },
         {
           q: "我应该先做哪一个版本？",
-          a: "如果你是第一次进入、想先建立一个容易讨论的人格框架，先做 93Q；如果你已经准备好更完整地看自己的偏好分布，再做 144Q。",
+          a: "想先了解偏好可以选 36 题。想对照自己在不同场合的反应可以选 144 题。",
         },
         {
           q: "两个版本都会给出什么？",
-          a: "两个版本都会给出 MBTI 类型语言与基础解释；144Q 会提供更完整的画像、协作提示与延伸阅读线索。",
+          a: "两版都免注册，免费查看四字母类型、四组偏好分数和完整四章报告。",
         },
         {
           q: "结果会定义我吗？",
@@ -360,16 +360,16 @@ function buildFlagshipVariantFaq(kind: "mbti" | "big5", locale: "en" | "zh"): FA
   if (kind === "mbti") {
     return [
       {
-        q: "What is the difference between MBTI 93Q and 144Q?",
-        a: "93Q is the faster read for overall type pattern and collaboration style. 144Q gives a fuller profile with deeper scene-based interpretation.",
+        q: "What is the difference between MBTI 36Q and 144Q?",
+        a: "The 36-question test gives you a quick look at four preference pairs. The 144-question test covers more everyday situations.",
       },
       {
         q: "Which version should I start with?",
-        a: "Start with 93Q if this is your first pass and you want a discussable personality frame quickly. Choose 144Q when you want the fuller profile up front.",
+        a: "Choose 36 questions for a first look or 144 to reflect on how you respond in a wider range of situations.",
       },
       {
         q: "What do both versions include?",
-        a: "Both versions provide MBTI type language and core interpretation. 144Q goes further with a fuller profile, collaboration cues, and richer follow-through guidance.",
+        a: "Both include your four-letter type, four preference scores and all four report chapters for free. No sign-up is required.",
       },
       {
         q: "Does the result define who I am?",
@@ -488,7 +488,7 @@ function getFlagshipFreeTestCopy(scaleCode: string | null | undefined, locale: "
         seoTitle: "MBTI免费测试｜16型人格测试",
         primaryCtaLabel: "开始 MBTI 免费测试",
         secondaryCtaLabelByFormCode: {
-          mbti_93: "开始 MBTI 快速版免费测试",
+          mbti_36: "开始 MBTI 快速版免费测试",
         },
         freeBoundary: "两版均可免费完成并查看 16 型人格结果、四组偏好解释与后续探索建议。",
       };
@@ -982,7 +982,7 @@ export default async function TestLandingPage({
   const isSelfUnderstanding = showsMbtiActions || showsBig5Actions || showsEnneagramActions;
   const domainRole = showsMbtiActions ? "primary" : showsBig5Actions ? "primary" : showsEnneagramActions ? "supporting" : null;
   const questionSummary = showsMbtiActions
-    ? locale === "zh" ? "93题/144题" : "93Q/144Q"
+    ? locale === "zh" ? "36题/144题" : "36Q/144Q"
     : showsBig5Actions
     ? getBig5QuestionSummary(locale, lookup?.forms)
     : showsEnneagramActions
@@ -1071,16 +1071,16 @@ export default async function TestLandingPage({
   const continuePublicContentCta = findLandingCta(landingSurface, "continue_public_content");
   const cmsPrimaryCtaLabel = cmsLandingSurfaceContent.primaryCtaLabel;
   const flagshipVariantChoices: FlagshipVariantChoice[] = showsMbtiActions
-    ? listMbtiFormMetas().map((form) => ({
+    ? listCurrentMbtiForms().map((form) => ({
         key: form.formCode,
         label: getMbtiVariantLabel(form.formCode, locale),
-        summary: form.formCode === "mbti_93"
+        summary: form.formCode === "mbti_36"
           ? traditional ? "時間有限時，先看四組核心偏好。" : locale === "zh"
             ? "时间有限时，先看四组核心偏好。"
             : "Choose this for a first look at the four core preferences."
-          : traditional ? "多 51 題，涵蓋更多行為情境。" : locale === "zh"
-            ? "多 51 道题，覆盖更多行为情境。"
-            : "Choose this if you have time for 51 additional items.",
+          : traditional ? "涵蓋更多行為情境。" : locale === "zh"
+            ? "覆盖更多行为情境。"
+            : "Choose this to explore more situations.",
         href: withAttribution(buildMbtiTakeHref(test.slug, locale, form.formCode)),
         ctaLabel: getFlagshipFreeTestCtaLabel({
           scaleCode: test.scale_code,
@@ -1200,7 +1200,7 @@ export default async function TestLandingPage({
           : undefined,
       }))
     : [];
-  const preferredMbtiForm = displayLocale === "zh" ? DEFAULT_MBTI_FORM_CODE : "mbti_93";
+  const preferredMbtiForm = displayLocale === "zh" ? DEFAULT_MBTI_FORM_CODE : "mbti_36";
   const mbtiPrimaryChoice = showsMbtiActions
     ? flagshipVariantChoices.find((choice) => choice.key === preferredMbtiForm) ?? flagshipVariantChoices[0] ?? null
     : null;
@@ -1922,7 +1922,7 @@ export default async function TestLandingPage({
             itemOrder={assessmentEditorialLayout?.itemOrder}
             methodItemIds={assessmentEditorialLayout?.methodItemIds}
             methodIntro={isMbtiLanding && displayLocale === "zh" ? <>
-              93 题和 144 题版都根据本次作答计算四组偏好的百分比。越接近 50%，代表这次作答在该维度上越接近两端均衡。可用<a className="underline underline-offset-4" href="#scored-report-example">实际计分的合成作答示例</a>对照百分比和四字母类型。结果供自我了解与沟通参考。
+              36 题和 144 题版都根据本次作答计算四组偏好的百分比。越接近 50%，代表这次作答在该维度上越接近两端均衡。可用<a className="underline underline-offset-4" href="#scored-report-example">实际计分的合成作答示例</a>对照百分比和四字母类型。结果供自我了解与沟通参考。
             </> : undefined}
             destination={displayHref}
             locale={displayLocale}

@@ -31,6 +31,16 @@ function read(relPath: string): string {
 }
 
 describe("mbti entry wiring contract", () => {
+  it.each(["zh", "zh-TW", "en"])("uses seven J/P items in the %s quick-form example", (locale) => {
+    const copy = JSON.parse(fs.readFileSync(path.join(process.cwd(), "components/tests/mbti/copy", locale + ".json"), "utf8"));
+    const example = copy.notes?.score?.text ?? copy.body.formula;
+    const j = Math.round(50 + 25 * 3 / 7);
+    expect(example).toContain("50 + 25 × 3 ÷ 7");
+    expect(example).toContain(j + "%");
+    expect(example).toContain(100 - j + "%");
+    expect(example).toContain(String(2 * j - 100));
+  });
+
   it("renders dual mbti CTAs in the tests grid card", () => {
     render(
       <TestCard
@@ -51,8 +61,35 @@ describe("mbti entry wiring contract", () => {
     );
     expectHref(
       "开始快速版",
-      "/zh/tests/mbti-personality-test-16-personality-types/take?form=mbti_93"
+      "/zh/tests/mbti-personality-test-16-personality-types/take?form=mbti_36"
     );
+  });
+
+  it("keeps the outlined quick action on the current flagship form only", () => {
+    const style = document.createElement("style");
+    // jsdom cannot parse the full page's modern CSS. Exercise the version rules in isolation.
+    const css = fs.readFileSync("public/mbti/flagship.css", "utf8");
+    style.textContent = (css.match(/[^{}]*\[data-versions\][^{}]*\{[^{}]*\}/g) ?? []).join("\n");
+    document.head.append(style);
+    try {
+      const { container } = render(
+        <div className="fm-mbti-main-page">
+          <div data-iq-master="mbti">
+            <div data-versions="">
+              {["mbti_36", "mbti_144", "mbti_93"].map((form) => (
+                <a key={form} href={"/zh/tests/mbti-personality-test-16-personality-types/take?form=" + form}>{form}</a>
+              ))}
+            </div>
+          </div>
+        </div>
+      );
+      const [quick, deep, legacy] = Array.from(container.querySelectorAll("a"));
+      expect(getComputedStyle(quick).boxShadow).toContain("inset 0 0 0 1px");
+      expect(getComputedStyle(deep).backgroundColor).toBe("rgb(36, 90, 255)");
+      expect(getComputedStyle(legacy).boxShadow).not.toContain("inset 0 0 0 1px");
+    } finally {
+      style.remove();
+    }
   });
 
   it("renders dual mbti CTAs in the home highlighted card", () => {
@@ -81,7 +118,7 @@ describe("mbti entry wiring contract", () => {
     );
     expectHref(
       "开始快速版",
-      "/zh/tests/mbti-personality-test-16-personality-types/take?form=mbti_93"
+      "/zh/tests/mbti-personality-test-16-personality-types/take?form=mbti_36"
     );
   });
 
@@ -161,7 +198,7 @@ describe("mbti entry wiring contract", () => {
       mbtiFreeTestLinks.some((link) => {
         const href = link.getAttribute("href") ?? "";
         return href.startsWith("/zh/tests/mbti-personality-test-16-personality-types/take?")
-          && href.includes("form=mbti_93")
+          && href.includes("form=mbti_36")
           && href.includes("entry_surface=mbti_test_landing");
       })
     ).toBe(true);

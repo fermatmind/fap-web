@@ -19,7 +19,7 @@ import { ReportDeck } from "./ReportDeck";
 import { loadCopy, type Language } from "./copy";
 import iq from "../trio/iq-an-landing.module.css";
 // React hoists this route-only, versioned stylesheet into the initial HTML.
-const flagshipStyles = "/mbti/flagship.css?v=badd81d7bb16";
+const flagshipStyles = "/mbti/flagship.css?v=8a960ef23e14";
 
 type Choice = {
   key: string;
@@ -104,7 +104,7 @@ export async function MbtiLanding({
       : undefined;
   }
   const deep = choice("mbti_144", copy.startFull),
-    quick = choice("mbti_93", copy.startShort);
+    quick = choice("mbti_36", copy.startShort);
   const primary = deep ?? quick;
   const entries = (hero: boolean) =>
     [deep, quick].map(

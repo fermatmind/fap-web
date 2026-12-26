@@ -1,7 +1,7 @@
 import { SCALE_CANONICAL_SLUG_MAP } from "@/lib/assessmentSlugMap";
 
 export const hollandLandingTitle = "霍兰德职业兴趣测试（60题免费版）";
-export const mbtiLandingTitle = "MBTI 免费测试（93/144题完整版）：看清你的思维偏好与人格底色";
+export const mbtiLandingTitle = "MBTI 免费测试（36/144题完整版）：看清你的思维偏好与人格底色";
 
 // Product UI authority for these six landing pages. CMS/registry text must not
 // override their headings or version-button labels; runtime availability stays API-owned.
@@ -18,7 +18,7 @@ const ASSESSMENT_LANDING_UI: Partial<Record<string, Record<"zh" | "en", string>>
 const EN_SEARCH_COPY: Partial<Record<string, { title: string; description: string }>> = {
   [SCALE_CANONICAL_SLUG_MAP.MBTI]: {
     title: "Free MBTI Personality Test with Results",
-    description: "Take a free MBTI-style test: 93 questions (~10 min) or 144 (~15 min). Get your free 16-type result and four preference scores. See a scored example before you start.",
+    description: "Take a free MBTI-style test: 36 questions or 144 (~15 min). Get your free 16-type result and four preference scores. See a scored example before you start.",
   },
   [SCALE_CANONICAL_SLUG_MAP.BIG5_OCEAN]: { title: "Free Big Five Personality Test: OCEAN Traits & Results", description: "Free 90-item Big Five test, about 11 minutes. Explore five OCEAN traits and how 30 facets contribute to your results." },
   [SCALE_CANONICAL_SLUG_MAP.ENNEAGRAM]: { title: "Free Enneagram Test: Explore Your 9-Type Profile", description: "Take the free 105-item Enneagram self-report in about 12 minutes. Compare the nine-type profile and leading candidates with your own experiences." },
@@ -35,8 +35,8 @@ const ZH_SEARCH_COPY: Partial<Record<string, { title: string; description: strin
     description: "免费完成费马 52 题综合推理练习，查看答对题数、正确率和各题型表现。",
   },
   [SCALE_CANONICAL_SLUG_MAP.MBTI]: {
-    title: "MBTI测试免费版（93/144题完整版）：16型人格与荣格八维解析",
-    description: "费马 MBTI 免费测试支持 93 题快速版与 144 题深度版，约 10–15 分钟。查看四维偏好百分比与 16 型人格，探索荣格八维、亲密关系及职场沟通案例。",
+    title: "MBTI测试免费版（36/144题完整版）：16型人格与荣格八维解析",
+    description: "费马 MBTI 免费测试支持 36 题快速版与 144 题深度版，免注册。查看四维偏好百分比与 16 型人格，探索荣格八维、亲密关系及职场沟通案例。",
   },
   [SCALE_CANONICAL_SLUG_MAP.RIASEC]: {
     title: "霍兰德职业兴趣测试免费版（60题）：RIASEC 三字代码与职业探索",
@@ -50,7 +50,7 @@ const ZH_SEARCH_COPY: Partial<Record<string, { title: string; description: strin
 
 const TRADITIONAL_MBTI_SEARCH_COPY = {
   title: "免費 MBTI 人格測驗｜查看 16 型結果與四組偏好",
-  description: "93 題約 10 分鐘，144 題約 15 分鐘。交卷後可免費查看基本人格類型與四組偏好，也可先看實際計分的報告範例。",
+  description: "36 題快速版，144 題約 15 分鐘。交卷後可免費查看基本人格類型與四組偏好，也可先看實際計分的報告範例。",
 };
 
 const HERO_DESCRIPTIONS: Partial<Record<string, Partial<Record<"zh" | "en" | "zh-TW", string>>>> = {
@@ -64,9 +64,9 @@ const HERO_DESCRIPTIONS: Partial<Record<string, Partial<Record<"zh" | "en" | "zh
     en: "Explore five continuous personality traits: openness, conscientiousness, extraversion, agreeableness and neuroticism. The 90-item test takes about 11 minutes. You can take the test and view the results for free.",
   },
   [SCALE_CANONICAL_SLUG_MAP.MBTI]: {
-    zh: "了解你的 16 型人格结果与四组偏好。时间有限，可以先做 93 题版。想比较自己在更多情境下的选择，可以做 144 题版。两版均可免费完成并查看基础结果，供自我了解与沟通参考。",
-    "zh-TW": "了解你的 16 型人格結果與四組偏好。93 題約 10 分鐘，144 題約 15 分鐘。兩個版本都可免費作答及查看基礎結果，完整報告可按次選購，供自我探索與溝通參考。",
-    en: "Take a free MBTI-style personality test and see your four-letter type and scores for the four preference pairs. Choose 93 questions (about 10 minutes) or 144 (about 15 minutes). Both versions include free basic results.",
+    zh: "了解你的 16 型人格结果与四组偏好。时间有限，可以先做 36 题版。想比较自己在更多情境下的选择，可以做 144 题版。两版均可免费完成并查看基础结果，供自我了解与沟通参考。",
+    "zh-TW": "了解你的 16 型人格結果與四組偏好。36 題快速版，144 題約 15 分鐘。兩個版本都可免費作答及查看基礎結果，供自我探索與溝通參考。",
+    en: "Take a free MBTI-style personality test and see your four-letter type and scores for the four preference pairs. Choose 36 questions or 144 (about 15 minutes). Both versions include free basic results.",
   },
   [SCALE_CANONICAL_SLUG_MAP.RIASEC]: {
     zh: "60 题约 8 分钟，作答与基础结果免费，完整报告可选付费解锁。结果会展示 RIASEC 六维兴趣，以及概括前三项的三字代码，帮助你找到想进一步体验的工作活动。",
@@ -100,7 +100,7 @@ const EDITORIAL_LAYOUTS: Partial<Record<string, AssessmentEditorialLayout>> = {
 
 const ZH_ENTRY_LABELS: Record<string, string> = {
   mbti_144: "144 题 · 约 15 分钟 · 免费测试",
-  mbti_93: "93 题 · 约 10 分钟 · 免费测试",
+  mbti_36: "36 题快速版 · 免费测试",
   big5_90: "开始 90 题 · 免费测试",
   enneagram_likert_105: "开始 105 题 · 程度选择 · 免费测试",
   riasec_60: "开始 60 题标准版 · 免费测试",
@@ -112,7 +112,7 @@ const ZH_ENTRY_LABELS: Record<string, string> = {
 
 const EN_ENTRY_LABELS: Record<string, string> = {
   mbti_144: "144 questions · About 15 minutes · Free test",
-  mbti_93: "93 questions · About 10 minutes · Free test",
+  mbti_36: "36 questions · Free test",
   big5_90: "Start 90-question test · Free test",
   enneagram_likert_105: "Start 105 items · Degree ratings · Free test",
   riasec_60: "Start 60-question Standard Edition · Free test",

@@ -565,6 +565,9 @@ function QuizTakeInner({
     }
     return savedFormCode === testKpiMetadata.formCode;
   }, [attemptId, isIqScale, savedFormCode, savedScaleCode, testKpiMetadata.formCode, testKpiMetadata.scaleCode]);
+  const legacyMbti = isMbtiScaleCode(scaleCode) && formCode === "mbti_93";
+  const offerQuickMbti = legacyMbti && (forceNewAttemptRequested ||
+    (!matchesSavedAttempt && (Boolean(attemptId) || !Object.keys(answers).length)));
   const ownerCurrentQuestionLoaded = isOwnerOriginalIq && Boolean(questions[currentIndex]);
 
   useEffect(() => {
@@ -750,6 +753,7 @@ function QuizTakeInner({
       // Hydration first exposes the server snapshot. Wait for the client draft
       // before deciding whether this IQ session needs a new server attempt.
       if (!draftReady) return;
+      if (offerQuickMbti) return;
       if (retiredIqForm && (!matchesSavedAttempt || forceNewAttemptRequested)) {
         openMixed52();
         return;
@@ -914,6 +918,13 @@ function QuizTakeInner({
               meta: response.meta,
               optionsFormat: response.options?.format,
             });
+          if (isMbtiScaleCode(scaleCode) && (formCode === "mbti_36" || formCode === "mbti_93")) {
+            const count = formCode === "mbti_36" ? 36 : 93;
+            if (response.form_code !== formCode || orderedQuestions.length !== count || displayed.length !== count ||
+                new Set(displayed.map(item => item.id)).size !== count || displayed.some(item => !item.id || item.options.length !== 5)) {
+              throw new Error("MBTI form mismatch");
+            }
+          }
           setQuestions(cognitiveTaiwan ? displayed.map(item => {
             const title = taiwan[item.id as keyof typeof taiwan];
             if (!title || item.options.length !== 5 || displayed.length !== 64 || item.options.some((o,i)=>o.id!==String(i+1))) throw new Error("題本版本不符");
@@ -985,6 +996,8 @@ function QuizTakeInner({
     matchesSavedAttempt,
     openMixed52,
     ownerCurrentQuestionLoaded,
+    formCode,
+    offerQuickMbti,
     retiredIqForm,
     questions.length,
     prepareOwnerQuestion,
@@ -1048,6 +1061,9 @@ function QuizTakeInner({
                 locale: testKpiMetadata.apiLocale,
                 meta: {
                   ...entryContext.sourceMeta,
+                  ...(testKpiMetadata.formCode === "mbti_93" && savedFormCode === "mbti_93"
+                    ? { mbti_legacy_answered_count: Object.keys(latestAnswersRef.current).length }
+                    : {}),
                   ...(entryContext.entrySurface ? { entry_surface: entryContext.entrySurface } : {}),
                   ...(entryContext.sourcePageType ? { source_page_type: entryContext.sourcePageType } : {}),
                   ...(entryContext.targetAction ? { target_action: entryContext.targetAction } : {}),
@@ -1104,6 +1120,7 @@ function QuizTakeInner({
     return pending;
   }, [
     entryContext.sourceMeta,
+    savedFormCode,
     pathname,
     anonId,
     attribution,
@@ -1125,7 +1142,7 @@ function QuizTakeInner({
   ]);
 
   const ensureAttempt = useCallback(async (runId?: number): Promise<string | null> => {
-    if (authBlockError || staleDraftError || recoveringAttemptRef.current) {
+    if (offerQuickMbti || authBlockError || staleDraftError || recoveringAttemptRef.current) {
       return null;
     }
 
@@ -1153,6 +1170,7 @@ function QuizTakeInner({
     forceNewAttemptRequested,
     isOwnerOriginalIq,
     matchesSavedAttempt,
+    offerQuickMbti,
     staleDraftError,
     startFreshAttempt,
   ]);
@@ -1245,7 +1263,18 @@ function QuizTakeInner({
       recoveringAttemptRef.current = false;
     };
   }, []);
-  const shouldBlockStaleDraft = shouldBlockInvalidDraftOnTakePage({
+  // A refresh can persist the first answer before the start response arrives.
+  // Only resume answers which belong to the loaded version of this questionnaire.
+  const resumeQuickDraft = draftReady && !questionsLoading && !attemptId && !forceNewAttemptRequested &&
+    isMbtiScaleCode(scaleCode) && (formCode === "mbti_36" || legacyMbti) &&
+    savedFormCode === formCode && answeredCount > 0 && answeredCount === Object.keys(answers).length &&
+    questions.every(item => !answers[item.id] || item.options.some(option => option.id === answers[item.id]));
+  useEffect(() => {
+    if (resumeQuickDraft && !attemptError && !authBlockError && !staleDraftError) {
+      void ensureAttempt();
+    }
+  }, [attemptError, authBlockError, ensureAttempt, resumeQuickDraft, staleDraftError]);
+  const shouldBlockStaleDraft = !resumeQuickDraft && shouldBlockInvalidDraftOnTakePage({
     answeredCount,
     totalQuestions: total,
     attemptId,
@@ -1267,6 +1296,7 @@ function QuizTakeInner({
     && !submitOverlayVisible;
   const fallbackQuestionCount = typeof questionCount === "number" && questionCount > 0 ? questionCount : total;
   const resolvedEstimatedMinutes = useMemo(() => {
+    if (formCode === "mbti_36") return null;
     if (typeof estimatedMinutes === "number" && estimatedMinutes > 0) {
       return Math.round(estimatedMinutes);
     }
@@ -1274,7 +1304,7 @@ function QuizTakeInner({
       return Math.max(1, Math.ceil(fallbackQuestionCount / 10));
     }
     return null;
-  }, [estimatedMinutes, fallbackQuestionCount]);
+  }, [estimatedMinutes, fallbackQuestionCount, formCode]);
   const traditionalHolland60 = displayLocale === "zh-TW" && isRiasecScale && formCode === DEFAULT_RIASEC_FORM_CODE;
   const traditionalEq = displayLocale === "zh-TW" && scaleCode?.trim().toUpperCase() === "EQ_60";
   const cognitiveGroup = 1 + Math.floor(currentIndex / 8);
@@ -1368,7 +1398,7 @@ function QuizTakeInner({
   // Use the normal first-selection path only after checking the delivered bank and draft.
   useEffect(() => {
     if (isMbtiScaleCode(scaleCode) &&
-        slug === "mbti-personality-test-16-personality-types" && (formCode === "mbti_144" || formCode === "mbti_93")) {
+        slug === "mbti-personality-test-16-personality-types" && (formCode === "mbti_144" || formCode === "mbti_36")) {
       if (!draftReady || questionsLoading || loadError || !questions.length) return;
       let active = true;
       void import("@/lib/quiz/mbtiFirst").then(({ consumeMbtiAnswer }) => {
@@ -1574,7 +1604,7 @@ function QuizTakeInner({
       recoveringAttemptRef.current = true;
       const recovery = await recoverStaleAttemptSubmit({
         error,
-        alreadyRecovered: autoRecoveryAttemptedRef.current,
+        alreadyRecovered: legacyMbti || autoRecoveryAttemptedRef.current,
         clearAttemptState: () => {
           clearAttemptMeta();
           setAttemptError(null);
@@ -1715,6 +1745,19 @@ function QuizTakeInner({
       void ensureAttempt();
     }
   }, [attemptError, ensureAttempt, hollandIntroComplete, inlineContinueHref, matchesSavedAttempt, router]);
+
+  if (draftReady && offerQuickMbti) {
+    return (
+      <div>
+        <p role="status">{displayLocale === "en"
+          ? "The 93-question test is now for returning participants only. To resume it, open the original test in the browser and language you used."
+          : assessmentChineseCopy(displayLocale, "93 题版仅供续答。请在原浏览器中使用原作答语言打开旧版。", "93 題版僅供續答。請使用原本的瀏覽器和作答語言開啟舊版。")}</p>
+        <Link href={pathname + "?form=mbti_36"} prefetch={false}>{displayLocale === "en"
+          ? "Start the free 36-question test"
+          : assessmentChineseCopy(displayLocale, "免费开始 36 题快速版", "免費開始 36 題快速版")}</Link>
+      </div>
+    );
+  }
 
   if (hollandIntroComplete && !loadError && !staleDraftError) {
     if (!hollandInlineAnswered.current && inlineContinueHref) return (

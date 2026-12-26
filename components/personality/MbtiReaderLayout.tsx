@@ -154,7 +154,7 @@ export function MbtiReaderHero({
                   "/zh-TW/tests/" + MBTI_ENTRY_TEST_SLUG + "#choose-version"
                 }
               >
-                比較 93 題與 144 題版本
+                比較 36 題與 144 題版本
               </a>
             )}
           </div>

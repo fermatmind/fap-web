@@ -9,7 +9,7 @@ import type { QuizQuestion } from "@/lib/quiz/types";
 describe("MBTI first-answer handoff", () => {
   beforeEach(() => sessionStorage.clear());
   for (const lang of ["zh", "zh-TW", "en"] as const) {
-    for (const form of ["mbti_93", "mbti_144"] as const) {
+    for (const form of ["mbti_36", "mbti_144"] as const) {
       const first = mbtiFirst[lang];
       const delivered: QuizQuestion = {
         id: first.id,
@@ -17,7 +17,7 @@ describe("MBTI first-answer handoff", () => {
         options: first.options.map((o) => ({ id: o.code, text: o.text })),
       };
       const questions: QuizQuestion[] = Array(
-        form === "mbti_93" ? 93 : 144,
+        form === "mbti_36" ? 36 : 144,
       ).fill(delivered);
       const consume = (items = questions, busy = false, anon = "a") =>
         consumeMbtiAnswer(anon, items, busy, form, lang);
@@ -33,7 +33,7 @@ describe("MBTI first-answer handoff", () => {
               "a",
               questions,
               false,
-              form === "mbti_93" ? "mbti_144" : "mbti_93",
+              form === "mbti_36" ? "mbti_144" : "mbti_36",
               lang,
             ),
           ).toBeUndefined();

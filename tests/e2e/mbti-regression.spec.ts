@@ -306,16 +306,16 @@ test("MBTI smoke: questions -> submit -> result remains stable", async ({ page }
 
 });
 
-test("MBTI Chinese 93Q isolated free journey submits once without checkout", async ({ page }) => {
-  const attemptId = "mbti-zh-free-93-synthetic";
+test("MBTI Chinese 36Q isolated free journey submits once without checkout", async ({ page }) => {
+  const attemptId = "mbti-zh-free-36-synthetic";
   let starts = 0;
   let submits = 0;
   let checkouts = 0;
-  const questions = Array.from({ length: 93 }, (_, index) => ({
+  const questions = Array.from({ length: 36 }, (_, index) => ({
     question_id: `SYNTHETIC_ZH_${index + 1}`,
     order: index + 1,
     text: `隔离样本题 ${index + 1}`,
-    options: [{ code: "A", text: "符合" }, { code: "B", text: "不符合" }],
+    options: ["A", "B", "C", "D", "E"].map((code, i) => ({ code, text: ["非常认同", "认同", "不确定", "不认同", "非常不认同"][i] })),
   }));
   const freeReport = {
     ...createMbtiReportFixtureWithOptions({ personalizationLocale: "zh-CN", hasUnlock: true }),
@@ -329,17 +329,17 @@ test("MBTI Chinese 93Q isolated free journey submits once without checkout", asy
   await page.route("**/api/track", (route) => fulfill(route, { ok: true }));
   await page.route("**/api/v0.3/auth/guest*", (route) => fulfill(route, { ok: true, fm_token: "fm_zh_free_synthetic_token_123456" }));
   await page.route("**/api/v0.3/me/attempts/link-anon*", (route) => fulfill(route, { ok: true, linked_attempt_ids: [] }));
-  await page.route("**/api/v0.3/scales/MBTI/questions*", (route) => fulfill(route, { ok: true, scale_code: "MBTI", form_code: "mbti_93", questions: { items: questions } }));
+  await page.route("**/api/v0.3/scales/MBTI/questions*", (route) => fulfill(route, { ok: true, scale_code: "MBTI", form_code: "mbti_36", questions: { items: questions } }));
   await page.route("**/api/v0.3/attempts/start", (route) => {
     starts += 1;
-    expect(route.request().postDataJSON()).toMatchObject({ scale_code: "MBTI", form_code: "mbti_93" });
-    return fulfill(route, { ok: true, attempt_id: attemptId, scale_code: "MBTI", form_code: "mbti_93" });
+    expect(route.request().postDataJSON()).toMatchObject({ scale_code: "MBTI", form_code: "mbti_36" });
+    return fulfill(route, { ok: true, attempt_id: attemptId, scale_code: "MBTI", form_code: "mbti_36" });
   });
   await page.route("**/api/v0.3/attempts/submit", (route) => {
     submits += 1;
     const body = route.request().postDataJSON();
     expect(body.attempt_id).toBe(attemptId);
-    expect(body.answers).toHaveLength(93);
+    expect(body.answers).toHaveLength(36);
     expect(body.answers.every((answer: { code: string }) => answer.code === "A")).toBe(true);
     return fulfill(route, { ok: true, attempt_id: attemptId });
   });
@@ -354,10 +354,10 @@ test("MBTI Chinese 93Q isolated free journey submits once without checkout", asy
   await page.route("**/api/v0.3/orders*", (route) => { checkouts += 1; return fulfill(route, { ok: false }); });
   // Published anonymous ENFP-T content captured on 2026-10-18; no private result or answer data.
   await page.route("**/api/v0.5/personality/enfp-t/desktop-clone?*", (route) => fulfill(route, publicEnfpZhDesktopCloneFixture));
-  await page.goto("/zh/tests/mbti-personality-test-16-personality-types/take?form=mbti_93");
+  await page.goto("/zh/tests/mbti-personality-test-16-personality-types/take?form=mbti_36");
   await expect(page.getByRole("heading", { name: "隔离样本题 1", exact: true })).toBeVisible();
   expect(starts).toBe(0);
-  for (let index = 0; index < 92; index += 1) {
+  for (let index = 0; index < 35; index += 1) {
     await page.getByRole("radio").first().click();
     await expect(page.getByRole("heading", { name: `隔离样本题 ${index + 2}`, exact: true })).toBeVisible();
   }

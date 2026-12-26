@@ -40,7 +40,7 @@ import {
   getMbtiVariantSummary,
   isMbtiScaleCode,
   isMbtiSlug,
-  listMbtiFormMetas,
+  listCurrentMbtiForms,
 } from "@/lib/mbti/forms";
 import { buildMbtiEntryHref, buildMbtiEntryTrackingPayload } from "@/lib/mbti/entryTracking";
 import {
@@ -81,7 +81,7 @@ export function CTASticky({
   const showsEnneagramActions = isEnneagramScaleCode(scaleCode) || isEnneagramSlug(slug);
   const showsRiasecActions = isRiasecScaleCode(scaleCode) || isRiasecSlug(slug);
   const showsEqActions = String(scaleCode ?? "").trim().toUpperCase() === "EQ_60" || slug === SCALE_CANONICAL_SLUG_MAP.EQ_60;
-  const mbtiForms = listMbtiFormMetas();
+  const mbtiForms = listCurrentMbtiForms();
   const big5Forms = listBig5FormMetas(forms);
   const mbtiPrimaryForm = mbtiForms.find((form) => form.formCode === DEFAULT_MBTI_FORM_CODE) ?? mbtiForms[0] ?? null;
   const mbtiSecondaryForm = mbtiForms.find((form) => form.formCode !== (mbtiPrimaryForm?.formCode ?? DEFAULT_MBTI_FORM_CODE)) ?? null;
@@ -183,7 +183,7 @@ export function CTASticky({
         attributionPayload,
       })
     : null;
-  const mbtiSummary = listMbtiFormMetas().map((form) => getMbtiVariantLabel(form.formCode, locale)).join(" / ");
+  const mbtiSummary = listCurrentMbtiForms().map((form) => getMbtiVariantLabel(form.formCode, locale)).join(" / ");
   const big5Summary = big5Forms.map((form) => getBig5VariantLabel(form.formCode, locale)).join(" / ");
   const enneagramSummary = listEnneagramFormMetas().map((form) => getEnneagramVariantLabel(form.formCode, locale)).join(" / ");
   const riasecSummary = listPublicRiasecFormMetas().map((form) => getRiasecVariantLabel(form.formCode, locale)).join(" / ");

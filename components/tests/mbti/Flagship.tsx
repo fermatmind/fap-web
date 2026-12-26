@@ -649,7 +649,7 @@ export function Flagship({
                     <tr>
                       <th scope="row">{t.shortVersion}</th>
                       <td data-label={t.duration}>{t.shortDuration}</td>
-                      <td data-label={t.composition}>73 + 20</td>
+                      <td data-label={t.composition}>28 + 8</td>
                       <td data-label={t.guidance}>{t.shortAudience} </td>
                     </tr>
                   </tbody>
@@ -743,7 +743,7 @@ export function Flagship({
                       <td>
                         <FormLengths
                           items={[
-                            [t.shortVersion, 93],
+                            [t.shortVersion, 36],
                             [t.fullVersion, 144],
                           ]}
                         />
