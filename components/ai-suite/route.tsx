@@ -4,11 +4,15 @@ import { CANONICAL_SITE_URL, isConfiguredStagingSiteUrl } from "@/lib/site";
 import {
   buildProductionSeoMetadata,
   ALL_AI_SUITE_SLUGS,
+  buildToolPath,
+  isVisionToolSlug,
 } from "@/lib/ai-suite/registry/tools";
 import type {
   AiSuiteSlug,
   ProductionLocale,
 } from "@/lib/ai-suite/schemas/types";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { buildWebPageJsonLd } from "@/lib/seo/generateSchema";
 import { ToolLandingPage } from "./ToolLandingPage";
 import type { ToolPageProps } from "./types";
 import directory from "@/content/ai-suite/job-index.json";
@@ -62,7 +66,30 @@ export function aiRoute(locale: ProductionLocale, slug: AiSuiteSlug) {
       };
     },
     Page() {
-      return <ToolLandingPage {...read(locale, slug)} />;
+      const landing = <ToolLandingPage {...read(locale, slug)} />;
+      if (!isVisionToolSlug(slug)) return landing;
+      const { seo, hero } = packs[locale][slug];
+      const page = buildWebPageJsonLd({
+        path: buildToolPath(locale, slug),
+        locale,
+        title: seo.title,
+        description: seo.description,
+      });
+      return (
+        <>
+          <JsonLd id="vision-webpage" data={{
+            ...page,
+            mainEntity: {
+              "@type": "WebApplication",
+              "@id": page.url + "#application",
+              name: hero.h1,
+              url: page.url,
+              inLanguage: page.inLanguage,
+            },
+          }} />
+          {landing}
+        </>
+      );
     },
   };
 }

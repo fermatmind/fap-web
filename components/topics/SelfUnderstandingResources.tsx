@@ -48,7 +48,14 @@ export function SelfUnderstandingResources({ locale, traditionalCopy, readingLin
                 </li>
               ))}
             </ol>
-              {Object.entries(atlas).filter(([,v])=>v.entry && v.group===item.id).map(([path,v])=><a className="block py-2 font-semibold underline" key={path} href={"/"+locale+path}>{v.titles[zh?0:taiwan?1:2]}</a>)}
+            {[
+              ...Object.entries(atlas)
+                .filter(([, v]) => v.entry && v.group === item.id)
+                .map(([path, v]) => ({ href: "/" + locale + path, label: v.titles[zh ? 0 : taiwan ? 1 : 2] })),
+              ...(item.relatedTest ? [{ href: withLocale(item.relatedTest.href), label: item.relatedTest.label }] : []),
+            ].map(({ href, label }) => (
+              <a className="block py-2 font-semibold underline" key={href} href={href}>{label}</a>
+            ))}
             <Link href={withLocale(item.testHref)} prefetch={false} className={`mt-1 inline-flex min-h-11 items-center gap-2 rounded-sm text-sm font-semibold text-[var(--fm-text-muted)] hover:text-[var(--fm-text-main)] hover:underline ${linkFocus}`}>
               {taiwan ? "想了解自己的結果？查看測驗" : zh ? "想了解自己的结果？查看测评" : "Explore your own result: view assessment"}<ArrowRight aria-hidden="true" className="h-3.5 w-3.5" />
             </Link>

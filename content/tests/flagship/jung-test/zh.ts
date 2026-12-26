@@ -588,7 +588,7 @@ export const jung = {
   swipe: "左右滑动查看完整对照",
   hero: {
     breadcrumb: {
-      home: { href: "/zh", label: "首页" },
+      home: { href: "/", label: "首页" },
       tests: { href: "/zh/tests", label: "测试" },
       label: "面包屑导航",
     },

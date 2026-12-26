@@ -133,7 +133,7 @@ export const enneagramZh = {
   hero: {
     breadcrumb: {
       label: "当前位置",
-      home: { label: "首页", href: "/zh" },
+      home: { label: "首页", href: "/" },
       tests: { label: "测试", href: "/zh/tests" },
     },
     eyebrow: null,
