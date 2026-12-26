@@ -1,3 +1,4 @@
+import { clickRatingOption } from "./helpers/rating-option";
 import { expectReadingLanguages } from "./helpers/result-alternates";
 import { seedAnalyticsConsent } from "./helpers/consent";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
@@ -28,7 +29,7 @@ async function full(page: Page, locale: "en" | "zh", answers: QuestionnaireAnswe
     const option = page.locator(`input[name="${q.id}"][value="${answers[q.id]}"]`);
     await expect(page.locator("[data-friendfit-overview]")).toHaveCount(0);
     if (i === 0) await option.press("Space");
-    else await option.click();
+    else await clickRatingOption(option);
     await expect(option).toHaveCount(0);
   }
   await expect(page.getByRole("heading", { level: 2, name: quiz.resultHeading![locale], exact: true })).toBeFocused();

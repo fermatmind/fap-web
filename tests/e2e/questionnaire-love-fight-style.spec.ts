@@ -1,3 +1,4 @@
+import { clickRatingOption } from "./helpers/rating-option";
 import { expectReadingLanguages } from "./helpers/result-alternates";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
 import { readFileSync } from "node:fs";
@@ -18,7 +19,7 @@ async function finish(page: Page, locale: "en" | "zh", mode: "maximum" | "minimu
     const radio = page.locator(`input[name="${quiz.questions[i].id}"][value="${id}"]`);
     if (i === 1) await expectQuestionFocus(page);
     if (i === 0) await radio.press("Space");
-    else await radio.click();
+    else await clickRatingOption(radio);
     await expect(radio).toHaveCount(0);
   }
   await expect(page.locator("[data-love-conflict-process-result]")).toBeVisible();

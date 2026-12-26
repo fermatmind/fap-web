@@ -1,3 +1,4 @@
+import { clickRatingOption } from "./helpers/rating-option";
 import { expectReadingLanguages } from "./helpers/result-alternates";
 import { expectStandaloneObservationPrivacy } from "./helpers/standalone-observation-flow";
 import { test, expect, type Page } from "@playwright/test";
@@ -21,7 +22,7 @@ async function finish(page: Page, l: Locale, values: string[]) {
       await button(page, l, "Next", "下一题");
     }
     if (i === 0) await radio.press("Space");
-    else await radio.click();
+    else await clickRatingOption(radio);
     await expect(radio).toHaveCount(0);
   }
   await expect(page.locator("#take-test h2")).toBeFocused(); const report = page.locator("[data-cultural-dimensions-report]"); await expect(report).toHaveCount(1); await expect(report.locator("[data-cultural-full]")).toHaveCount(6);
