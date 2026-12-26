@@ -879,7 +879,7 @@
   }
   .ent-foundation .guide .alternatives tbody tr {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: 1fr auto;
     align-items: center;
     gap: 4px 5px;
     padding: 10px 0;
@@ -889,9 +889,6 @@
     line-height: 1.4;
   }
   .ent-foundation .guide .alternatives td:nth-child(3) {
-    min-width: 0;
-    white-space: normal;
-    overflow-wrap: anywhere;
     grid-column: 2;
     grid-row: 1;
   }

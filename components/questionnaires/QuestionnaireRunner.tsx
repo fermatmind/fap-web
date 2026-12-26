@@ -74,13 +74,6 @@ function subscribe(listener: () => void) {
 }
 
 
-function revealQuestionContext(context: HTMLElement | null) {
-  if (!context) return;
-  const bottom = document.querySelector("[data-site-header]")?.getBoundingClientRect().bottom ?? 0;
-  const top = context.getBoundingClientRect().top;
-  if (top < bottom) window.scrollBy({ top: Math.floor(top - bottom) - 16, behavior: "instant" });
-}
-
 export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, locale, startOnEntry = false, resumeOnEntry = false, emitStartOnEntry = true, localizedNotes, workRoleReadingProfiles, loveTypeReadingProfiles, mentalAgeReadingProfile, fds32ReadingProfiles, breakupReadingProfiles, parentingReadingProfiles, workReasoningReadingProfiles }: { onComplete?: (answers: QuestionnaireAnswers) => Promise<void>; scoreQuestionnaire: typeof GeneralScorer; quiz: Questionnaire; locale: Locale; startOnEntry?: boolean; resumeOnEntry?: boolean; emitStartOnEntry?: boolean; localizedNotes?: { answer: string; result: string }; workRoleReadingProfiles?: Questionnaire["profiles"]; loveTypeReadingProfiles?: Questionnaire["profiles"]; mentalAgeReadingProfile?: Questionnaire["profiles"][number]; fds32ReadingProfiles?: Questionnaire["profiles"]; breakupReadingProfiles?: Questionnaire["profiles"]; parentingReadingProfiles?: Questionnaire["profiles"]; workReasoningReadingProfiles?: Questionnaire["profiles"] }) {
   const { displayText, traditional } = useQuestionnaireDisplayCopy();
   const traditionalArchetype = traditional && (hasTraditionalArchetype(quiz.slug) || quiz.slug === "chiikawa");
@@ -196,9 +189,6 @@ export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, loca
     if (stage !== "welcome") {
       heading.current?.focus({ preventScroll: standalone });
       if (!standalone) (stage === "answer" ? questionContext.current : heading.current)?.scrollIntoView({ block: "start" });
-      if (standalone && stage === "answer" && quiz.slug === "relationship-values") {
-        revealQuestionContext(questionContext.current);
-      }
       if (standalone && stage === "result") window.scrollTo({ top: 0, behavior: "instant" });
     }
   }, [position, stage, quiz.slug, quiz.kind, standalone]);
@@ -240,14 +230,7 @@ export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, loca
   function advance() {
     if (requiresStimulus && loadedStimulusId !== question?.id) return;
     if (question?.interaction && !selectedChoiceIds(question, answers[question.id], true)) { setMessage(zh ? displayText("请按题目要求完成选择或排序。") : "Complete the selection or ranking before continuing."); return; }
-    if (!question || !answers[question.id]) {
-      setMessage(zh ? displayText("请选择一个选项再继续。") : "Choose an option before continuing.");
-      if (standalone && quiz.slug === "relationship-values") {
-        heading.current?.focus({ preventScroll: true });
-        revealQuestionContext(questionContext.current);
-      }
-      return;
-    }
+    if (!question || !answers[question.id]) { setMessage(zh ? displayText("请选择一个选项再继续。") : "Choose an option before continuing."); return; }
     if (position < quiz.questions.length - 1) { setLoadedStimulusId(null); setPosition(position + 1); setMessage(""); return; }
     if (submitted.current) return;
     if (result.status !== "complete") { setMessage(zh ? displayText("本次结果暂不可用，请检查完整作答后重试。") : "The result is unavailable. Check that all questions are answered and try again."); return; }
